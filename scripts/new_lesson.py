@@ -28,7 +28,7 @@ def build(lesson_id, course):
     js_course = json.dumps(course, ensure_ascii=False)
     out = root / f"lessons/{lesson_id}.html"
     out.parent.mkdir(exist_ok=True)
-    out.write_text(head + data + f"\nconst COURSE = {js_course};\n" + lib + "\n" + tail, encoding="utf-8")
+    out.write_text(head + data + f"\nconst COURSE = {js_course};\n" + lib + "\n" + tail, encoding="utf-8", newline="\n")
     print("wrote", out.relative_to(root))
 
 if __name__ == "__main__":
