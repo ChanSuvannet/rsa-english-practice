@@ -2,12 +2,12 @@ import { describe, it, expect } from "vitest";
 import { render, screen, fireEvent, within } from "@testing-library/react";
 import { getPapers } from "@/lib/papers";
 import { PapersGrid } from "@/app/_components/PapersGrid";
-import { LevelView } from "@/app/[level]/_components/LevelView";
+import { CourseDashboard } from "@/app/[level]/_components/CourseDashboard";
 import { ExamRunner } from "@/app/[level]/exam/_components/ExamRunner";
 import { HomeCourse } from "@/app/_components/HomeCourse";
 import { memoryStore } from "@/lib/progress/store";
 import { examKey, vocabKey, type ExamRecord } from "@/lib/progress/keys";
-import { levelUnits } from "@/lib/progress/course";
+import { buildModules } from "@/lib/progress/course";
 import type { ExamBank, LevelInfo } from "@/types/content";
 
 const LV = (slug: LevelInfo["slug"], order: number, examReady = false): LevelInfo =>
@@ -17,7 +17,8 @@ const summary = (slug: LevelInfo["slug"], order: number) => {
   const sets = [{ n: 1, complete: true }, { n: 2, complete: false }];
   const topics = [{ id: "present-perfect", title: "Present perfect" }];
   const passages = [{ id: "main-idea", title: "Main idea" }];
-  return { info: LV(slug, order), sets, topics, passages, units: levelUnits(slug, sets, topics, passages) };
+  const modules = buildModules(slug, sets, topics, passages);
+  return { info: LV(slug, order), sets, topics, passages, modules, units: modules.flatMap((m) => m.units) };
 };
 
 describe("practice papers on the home page", () => {
@@ -35,21 +36,27 @@ describe("practice papers on the home page", () => {
 describe("home course", () => {
   it("shows 4 levels and a Continue box pointing at the first unit", () => {
     render(<HomeCourse levels={[summary("b1", 1), summary("b2", 2), summary("c1", 3), summary("c2", 4)].map((s, i) => ({ ...s, info: LEVELS[i] }))} store={memoryStore()} />);
-    for (const n of ["Level b1", "Level b2", "Level c1", "Level c2"]) expect(screen.getByText(n)).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: /Start/ })).toHaveAttribute("href", "/b1/vocabulary/1");
+    for (const n of ["Level b1", "Level b2", "Level c1", "Level c2"]) expect(screen.getByRole("heading", { name: n })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Start →" })).toHaveAttribute("href", "/b1/vocabulary/1");
   });
 });
 
-describe("level page", () => {
+describe("course page (level dashboard)", () => {
+  it("shows a Start learning button pointing at the first lesson and the module syllabus", () => {
+    render(<CourseDashboard summary={summary("b1", 1)} levels={LEVELS} store={memoryStore()} />);
+    expect(screen.getByRole("link", { name: /Start learning/ })).toHaveAttribute("href", "/b1/vocabulary/1");
+    expect(screen.getByText("Module 1")).toBeInTheDocument();
+  });
+
   it("shows an incomplete word set as Coming soon, not a link", () => {
-    render(<LevelView summary={summary("b1", 1)} levels={LEVELS} store={memoryStore()} />);
+    render(<CourseDashboard summary={summary("b1", 1)} levels={LEVELS} store={memoryStore()} />);
     expect(screen.getByRole("link", { name: /Word set 1/ })).toHaveAttribute("href", "/b1/vocabulary/1");
     expect(screen.getByText("Word set 2").closest("a")).toBeNull();
     expect(screen.getByText(/Coming soon/)).toBeInTheDocument();
   });
 
   it("shows B2 as locked until the B1 exam is passed", () => {
-    render(<LevelView summary={summary("b2", 2)} levels={LEVELS} store={memoryStore({ [vocabKey("b1", 1)]: { best: 9 } })} />);
+    render(<CourseDashboard summary={summary("b2", 2)} levels={LEVELS} store={memoryStore({ [vocabKey("b1", 1)]: { best: 9 } })} />);
     expect(screen.getByText(/Pass the B1 exam to open B2/)).toBeInTheDocument();
   });
 });

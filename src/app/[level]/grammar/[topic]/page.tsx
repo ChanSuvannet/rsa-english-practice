@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getLevel, getLevels, getTopic, getTopics } from "@/lib/content";
-import { levelSummary, nextInOrder } from "@/lib/summary";
+import { levelSummary, moduleLabel, nextInOrder } from "@/lib/summary";
 import { grammarKey } from "@/lib/progress/keys";
-import { PracticeList } from "@/components/PracticeList";
+import { LessonShell } from "@/components/LessonShell";
+import { QuizStepper } from "@/components/QuizStepper";
 import { ReportLink } from "@/components/ReportLink";
-import { Glossary, LearnBlock, Section, Trap, UnitHeader } from "../../_components/Lesson";
+import { Examples, Glossary, Goal, Intro, LearnBlock, Trap } from "../../_components/Lesson";
 import { LockNotice } from "../../_components/LockNotice";
 
 type Params = { params: Promise<{ level: string; topic: string }> };
@@ -28,19 +29,21 @@ export default async function TopicPage({ params }: Params) {
   const topic = level ? await getTopic(level.slug, p.topic) : null;
   if (!level || !topic) notFound();
   const [summary, levels] = await Promise.all([levelSummary(level), getLevels()]);
-  const next = nextInOrder(summary.units, `/${level.slug}/grammar/${topic.id}`);
-  let n = 0;
+  const href = `/${level.slug}/grammar/${topic.id}`;
+  const next = nextInOrder(summary.units, href);
+  const key = grammarKey(level.slug, topic.id);
   return (
-    <main className="narrow">
-      <UnitHeader level={level} track="Grammar" title={topic.title} goal={topic.goal} goalKm={topic.goalKm} />
-      <LockNotice level={level} levels={levels} />
-      <Section n={++n} title="Learn"><LearnBlock learn={topic.learn} learnKm={topic.learnKm} examples={topic.examples} /></Section>
-      <Section n={++n} title="Watch out in the exam"><Trap html={topic.trap} /></Section>
-      {topic.words.length > 0 && <Section n={++n} title="Hard words"><Glossary words={topic.words} /></Section>}
-      <Section n={++n} title="Practice">
-        <PracticeList questions={topic.questions} storageKey={grammarKey(level.slug, topic.id)} nextHref={next?.href} nextLabel={next ? `Next: ${next.title} →` : undefined} backHref={`/${level.slug}`} />
-      </Section>
-      <ReportLink title={`${level.id} Grammar: ${topic.title}`} />
+    <main>
+      <LessonShell
+        courseHref={`/${level.slug}`} courseTitle={`${level.id} ${level.name}`} moduleLabel={moduleLabel(summary, href)}
+        title={topic.title} kindLabel="Grammar" storageKey={key} modules={summary.modules} currentHref={href}
+        steps={[
+          { label: "Learn", content: <><LockNotice level={level} levels={levels} /><Goal goal={topic.goal} goalKm={topic.goalKm} /><LearnBlock learn={topic.learn} learnKm={topic.learnKm} /></> },
+          { label: "Examples", content: <><Intro>Read each example and the note that explains the rule.</Intro><Examples examples={topic.examples} /></> },
+          { label: "Watch out", content: <><Intro>These are the traps the RSA exam uses for this rule.</Intro><Trap html={topic.trap} /><Glossary words={topic.words} /></> },
+          { label: "Practice", content: <><QuizStepper questions={topic.questions} storageKey={key} nextHref={next?.href} nextLabel={next ? `Next: ${next.title} →` : undefined} backHref={`/${level.slug}`} /><ReportLink title={`${level.id} Grammar: ${topic.title}`} /></> },
+        ]}
+      />
     </main>
   );
 }

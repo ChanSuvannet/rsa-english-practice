@@ -1,7 +1,0 @@
-.pbar { display: flex; align-items: center; gap: 12px; color: var(--pencil); font-size: .92rem; position: sticky; top: 56px; z-index: 2; background: var(--paper); padding: 8px 0; }
-.pbar > div { flex: 1; }
-.live { color: var(--ink); font-variant-numeric: tabular-nums; }
-.result { text-align: center; background: var(--sheet); border: 2px solid var(--mark); border-radius: 12px; padding: 24px 18px; margin-top: 24px; }
-.big { font-family: var(--serif); font-size: 3rem; font-weight: 700; line-height: 1; color: var(--mark); }
-.result p { margin: 10px 0 0; color: var(--pencil); }
-.row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }

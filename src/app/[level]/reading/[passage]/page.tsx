@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getLevel, getLevels, getPassage, getPassages } from "@/lib/content";
-import { levelSummary, nextInOrder } from "@/lib/summary";
+import { levelSummary, moduleLabel, nextInOrder } from "@/lib/summary";
 import { readingKey } from "@/lib/progress/keys";
-import { PracticeList } from "@/components/PracticeList";
+import { LessonShell } from "@/components/LessonShell";
+import { QuizStepper } from "@/components/QuizStepper";
 import { ReportLink } from "@/components/ReportLink";
-import { Glossary, LearnBlock, Passage, Section, Trap, UnitHeader } from "../../_components/Lesson";
+import { Examples, Goal, Intro, LearnBlock, ReadingSplit, Trap } from "../../_components/Lesson";
 import { LockNotice } from "../../_components/LockNotice";
 
 type Params = { params: Promise<{ level: string; passage: string }> };
@@ -28,20 +29,20 @@ export default async function PassagePage({ params }: Params) {
   const x = level ? await getPassage(level.slug, p.passage) : null;
   if (!level || !x) notFound();
   const [summary, levels] = await Promise.all([levelSummary(level), getLevels()]);
-  const next = nextInOrder(summary.units, `/${level.slug}/reading/${x.id}`);
-  let n = 0;
+  const href = `/${level.slug}/reading/${x.id}`;
+  const next = nextInOrder(summary.units, href);
+  const key = readingKey(level.slug, x.id);
   return (
-    <main className="narrow">
-      <UnitHeader level={level} track="Reading" title={x.skill} goal={x.goal} goalKm={x.goalKm} />
-      <LockNotice level={level} levels={levels} />
-      <Section n={++n} title="Learn the skill"><LearnBlock learn={x.learn} learnKm={x.learnKm} examples={x.examples} /></Section>
-      <Section n={++n} title="Watch out in the exam"><Trap html={x.trap} /></Section>
-      {x.words.length > 0 && <Section n={++n} title="Hard words"><Glossary words={x.words} /></Section>}
-      <Section n={++n} title="Read and answer">
-        <Passage html={x.passage} />
-        <PracticeList questions={x.questions} storageKey={readingKey(level.slug, x.id)} nextHref={next?.href} nextLabel={next ? `Next: ${next.title} →` : undefined} backHref={`/${level.slug}`} />
-      </Section>
-      <ReportLink title={`${level.id} Reading: ${x.skill}`} />
+    <main>
+      <LessonShell
+        courseHref={`/${level.slug}`} courseTitle={`${level.id} ${level.name}`} moduleLabel={moduleLabel(summary, href)}
+        title={`${x.skill}: ${x.title}`} kindLabel="Reading" storageKey={key} modules={summary.modules} currentHref={href}
+        steps={[
+          { label: "The skill", content: <><LockNotice level={level} levels={levels} /><Goal goal={x.goal} goalKm={x.goalKm} /><LearnBlock learn={x.learn} learnKm={x.learnKm} />{x.examples.length > 0 && <div style={{ marginTop: 14 }}><Examples examples={x.examples} /></div>}</> },
+          { label: "Watch out", content: <><Intro>The traps to avoid when you answer this kind of question.</Intro><Trap html={x.trap} /></> },
+          { label: "Read & answer", content: <><ReadingSplit passage={x.passage} words={x.words}><QuizStepper questions={x.questions} storageKey={key} nextHref={next?.href} nextLabel={next ? `Next: ${next.title} →` : undefined} backHref={`/${level.slug}`} /></ReadingSplit><ReportLink title={`${level.id} Reading: ${x.skill}`} /></> },
+        ]}
+      />
     </main>
   );
 }

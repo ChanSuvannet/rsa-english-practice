@@ -1,0 +1,151 @@
+"use client";
+// Practice questions one at a time: choose → Check → feedback → Next. Saves the same record
+// format as before ({answers: {1: k, …}, best, last, done, at}) so existing progress keeps working.
+import { useEffect, useState } from "react";
+import Link from "next/link";
+import type { Question } from "@/types/content";
+import type { ProgressStore } from "@/lib/progress/store";
+import { useStore } from "@/lib/progress/useStore";
+import type { UnitRecord } from "@/lib/progress/keys";
+import { QuestionCard } from "./QuestionCard";
+import styles from "./QuizStepper.module.css";
+
+type Props = {
+  questions: Question[];
+  storageKey: string;
+  /** score needed for the unit to count as done (0 = finishing is enough) */
+  passScore?: number;
+  nextHref?: string;
+  nextLabel?: string;
+  backHref?: string;
+  store?: ProgressStore;
+};
+
+const timestamp = () => Date.now(); // only called from click handlers
+
+export function QuizStepper({ questions, storageKey, passScore = 0, nextHref, nextLabel, backHref, store: injected }: Props) {
+  const store = useStore(injected);
+  const [rec, setRec] = useState<UnitRecord>({ answers: {} });
+  const [cur, setCur] = useState(0);
+  const [pending, setPending] = useState<number | undefined>(undefined);
+  const [showResult, setShowResult] = useState(false);
+  const [armed, setArmed] = useState(false);
+  const n = questions.length;
+
+  useEffect(() => {
+    if (!store) return;
+    const r = store.get<UnitRecord>(storageKey);
+    const answers = r?.answers && typeof r.answers === "object" ? r.answers : {};
+    const first = questions.findIndex((_, i) => answers[i + 1] === undefined);
+    /* eslint-disable react-hooks/set-state-in-effect -- load saved progress once the store exists */
+    setRec({ ...(r ?? {}), answers });
+    setCur(first === -1 ? 0 : first);
+    setShowResult(first === -1 && n > 0);
+    /* eslint-enable react-hooks/set-state-in-effect */
+  }, [store, storageKey, questions, n]);
+
+  const answers: Record<string, number> = rec.answers ?? {};
+  const answered = questions.filter((_, i) => answers[i + 1] !== undefined).length;
+  const score = questions.reduce((s, q, i) => s + (answers[i + 1] === q.answer ? 1 : 0), 0);
+
+  // Write only the fields this component owns, on top of what is stored now.
+  const persist = (next: UnitRecord) => {
+    const curStored = store?.get<UnitRecord>(storageKey) ?? {};
+    const { answers: a, best, last, done, at } = next;
+    store?.set(storageKey, { ...curStored, answers: a, best, last, done, at });
+  };
+
+  const checkAnswer = () => {
+    if (pending === undefined) return;
+    const k = pending;
+    setPending(undefined);
+    setRec((prev) => {
+      const prevAnswers: Record<string, number> = prev.answers ?? {};
+      if (prevAnswers[cur + 1] !== undefined) return prev;
+      const nextAnswers: Record<string, number> = { ...prevAnswers, [cur + 1]: k };
+      const next: UnitRecord = { ...prev, answers: nextAnswers };
+      if (questions.every((_, j) => nextAnswers[j + 1] !== undefined)) {
+        const sc = questions.reduce((s, q, j) => s + (nextAnswers[j + 1] === q.answer ? 1 : 0), 0);
+        next.last = sc;
+        next.best = Math.max(prev.best ?? 0, sc);
+        next.done = prev.done === true || sc >= passScore;
+        next.at = timestamp();
+      }
+      persist(next);
+      return next;
+    });
+  };
+
+  const goNext = () => {
+    const after = questions.findIndex((_, i) => i > cur && answers[i + 1] === undefined);
+    const any = questions.findIndex((_, i) => answers[i + 1] === undefined);
+    if (after !== -1) setCur(after);
+    else if (any !== -1) setCur(any);
+    else setShowResult(true);
+    setPending(undefined);
+  };
+
+  const retry = () => {
+    if (!armed) { setArmed(true); setTimeout(() => setArmed(false), 4000); return; }
+    setArmed(false);
+    const next = { ...rec, answers: {} };
+    setRec(next);
+    persist(next);
+    setCur(0);
+    setShowResult(false);
+  };
+
+  if (!n) return null;
+
+  if (showResult) {
+    const pct = score / n;
+    const msg = pct >= 0.9 ? "Excellent! You are ready for the next lesson." : pct >= 0.7 ? "Good work. Review the ones you missed, then move on." : "Go back over the lesson, then try once more.";
+    return (
+      <div className={styles.result} role="status">
+        <div className={styles.ring} style={{ ["--p" as string]: `${Math.round(pct * 100)}` }}>
+          <span className={styles.big} data-testid="score">{score} / {n}</span>
+        </div>
+        <p className={styles.state}>{rec.done ? "Lesson complete ✓" : `Not complete yet – you need ${passScore} / ${n}.`}</p>
+        <p className="muted">Best score: {rec.best ?? score} / {n}. {msg}</p>
+        <div className={styles.dots} aria-label="Your answers">
+          {questions.map((q, i) => (
+            <button key={i} type="button" className={`${styles.dot} ${answers[i + 1] === q.answer ? styles.ok : styles.no}`} aria-label={`Review question ${i + 1}`} onClick={() => { setShowResult(false); setCur(i); }}>{i + 1}</button>
+          ))}
+        </div>
+        <div className={styles.row}>
+          <button type="button" className={`btn ${armed ? "armed" : ""}`} onClick={retry}>{armed ? "Tap again to clear your answers" : "Try again"}</button>
+          {nextHref ? <Link className="btn primary" href={nextHref}>{nextLabel ?? "Next lesson →"}</Link>
+            : backHref ? <Link className="btn primary" href={backHref}>Back to the course</Link> : null}
+        </div>
+      </div>
+    );
+  }
+
+  const q = questions[cur];
+  const saved = answers[cur + 1];
+  const isAnswered = saved !== undefined;
+  const allDone = answered === n;
+  return (
+    <div className={styles.quiz}>
+      <div className={styles.head}>
+        <span className={styles.count}>Question {cur + 1} of {n}</span>
+        <span className="muted">{answered} answered · {score} correct</span>
+      </div>
+      <div className={styles.dots}>
+        {questions.map((qq, i) => {
+          const a = answers[i + 1];
+          const cls = a === undefined ? "" : a === qq.answer ? styles.ok : styles.no;
+          return <button key={i} type="button" className={`${styles.dot} ${cls} ${i === cur ? styles.cur : ""}`} aria-label={`Go to question ${i + 1}`} aria-current={i === cur ? "step" : undefined} onClick={() => { setCur(i); setPending(undefined); }}>{i + 1}</button>;
+        })}
+      </div>
+      <QuestionCard n={cur + 1} question={q} chosen={isAnswered ? saved : pending} reveal={isAnswered} locked={isAnswered} onChoose={(k) => setPending(k)} />
+      <div className={styles.actions}>
+        {isAnswered ? (
+          <button type="button" className="btn primary" onClick={goNext}>{allDone ? "See your result →" : "Next question →"}</button>
+        ) : (
+          <button type="button" className="btn primary" disabled={pending === undefined} onClick={checkAnswer}>Check answer</button>
+        )}
+      </div>
+    </div>
+  );
+}

@@ -1,79 +1,65 @@
 "use client";
+// Home page course area: a "Continue learning" card and one course card per level.
 import Link from "next/link";
 import type { LevelSummary } from "@/lib/summary";
 import type { ProgressStore } from "@/lib/progress/store";
 import { useStore } from "@/lib/progress/useStore";
-import { examStatus, isLevelOpen, levelProgress, nextUnit } from "@/lib/progress/course";
-import { ProgressBar } from "@/components/ProgressBar";
+import { buildModules, examStatus, isLevelOpen, levelProgress, nextUnit } from "@/lib/progress/course";
+import { ProgressRing } from "@/components/ProgressRing";
 import styles from "./home.module.css";
 
-const TRACK = { vocab: "Word sets", grammar: "Grammar", reading: "Reading" } as const;
+const KIND = { vocab: "Words", grammar: "Grammar", reading: "Reading" } as const;
+const BLURB: Record<string, string> = {
+  B1: "Everyday public-service English: core words, the main tenses and finding the main idea.",
+  B2: "Longer texts and trickier grammar: passives, conditionals, inference.",
+  C1: "Formal English for policy and administration: inversion, participle clauses, tone.",
+  C2: "Exam-level precision: nuance, register and fast reading of dense texts.",
+};
 
 export function HomeCourse({ levels, store: injected }: { levels: LevelSummary[]; store?: ProgressStore }) {
   const store = useStore(injected);
   const infos = levels.map((l) => l.info);
   const open = (slug: string) => (store ? isLevelOpen(store, infos, slug) : slug === infos[0]?.slug);
-  // Continue: next unfinished unit in the highest open level that still has one
-  const candidates = [...levels].filter((l) => open(l.info.slug)).reverse();
-  let cont: { level: LevelSummary; unit: NonNullable<ReturnType<typeof nextUnit>> } | null = null;
-  for (const l of candidates) {
+  const withUnits = levels.map((l) => ({ ...l, units: buildModules(l.info.slug, l.sets, l.topics, l.passages).flatMap((m) => m.units) }));
+  let cont: { level: (typeof withUnits)[number]; unit: NonNullable<ReturnType<typeof nextUnit>> } | null = null;
+  for (const l of [...withUnits].filter((x) => open(x.info.slug)).reverse()) {
     const u = store ? nextUnit(store, l.units) : l.units[0] ?? null;
     if (u) { cont = { level: l, unit: u }; break; }
   }
-  const started = !!store && levels.some((l) => levelProgress(store, l.units).done > 0);
-  const kind = cont ? { vocab: "Vocabulary", grammar: "Grammar", reading: "Reading" }[cont.unit.kind] : "";
+  const started = !!store && withUnits.some((l) => levelProgress(store, l.units).done > 0);
 
   return (
     <>
       <div className={styles.go}>
         <div className={styles.goTxt}>
-          <div className={styles.goLab}>{cont ? (started ? "Continue where you left off" : "Start the course") : "All available units done"}</div>
-          <div className={styles.goWhat}>
-            {cont ? `${cont.level.info.id} · ${kind} – ${cont.unit.title}` : "Great work! Take a level exam or a full practice paper while new units are added."}
-          </div>
+          <div className={styles.goLab}>{cont ? (started ? "Continue learning" : "Start the course") : "All available lessons done"}</div>
+          <div className={styles.goWhat}>{cont ? cont.unit.title : "Great work! Take a level exam or a practice paper while new lessons are added."}</div>
+          {cont && <div className={styles.goSub}>{cont.level.info.id} {cont.level.info.name} · {KIND[cont.unit.kind]}</div>}
         </div>
-        {cont ? (
-          <Link className={styles.goBtn} href={cont.unit.href}>{started ? "Continue →" : "Start →"}</Link>
-        ) : (
-          <a className={styles.goBtn} href="#papers">Practice papers →</a>
-        )}
+        {cont ? <Link className={styles.goBtn} href={cont.unit.href}>{started ? "Continue →" : "Start →"}</Link> : <a className={styles.goBtn} href="#papers">Practice papers →</a>}
       </div>
 
-      <h2 id="course" className={styles.h2}>Course · B1 → C2</h2>
-      <p className={styles.sub}>
-        Each level teaches its words, grammar and reading skills, then ends with a level exam. Pass it with 70% to open the next level –
-        or take any exam early to skip ahead.
-      </p>
+      <h2 id="course" className={styles.h2}>Courses</h2>
+      <p className={styles.sub}>Four levels, B1 to C2. Each course has short lessons in words, grammar and reading, and ends with a level exam: pass it with 70% to open the next course – or take any exam early to skip ahead.</p>
       <div className={styles.levels}>
-        {levels.map((l) => {
+        {withUnits.map((l) => {
           const isOpen = open(l.info.slug);
-          const p = store ? levelProgress(store, l.units) : { vocab: [0, l.units.filter((u) => u.kind === "vocab").length], grammar: [0, l.topics.length], reading: [0, l.passages.length], done: 0, total: l.units.length };
-          const ex = store ? examStatus(store, l.info.slug) : { taken: false, best: 0, passed: false, inProgress: false };
+          const p = store ? levelProgress(store, l.units) : { done: 0, total: l.units.length };
+          const ex = store ? examStatus(store, l.info.slug) : { passed: false, taken: false, best: 0, inProgress: false };
+          const modules = buildModules(l.info.slug, l.sets, l.topics, l.passages).length;
           const empty = l.units.length === 0;
           return (
             <Link key={l.info.slug} href={`/${l.info.slug}`} className={`${styles.level} ${isOpen ? "" : styles.locked}`}>
-              <div className={styles.lvHead}>
+              <div className={styles.lvTop}>
                 <span className={styles.badge}>{l.info.id}</span>
-                <span className={styles.lvName}>{l.info.name}</span>
-                <span className={styles.lvState}>{ex.passed ? "Passed ✓" : isOpen ? "" : "🔒 Locked"}</span>
+                {empty ? <span className={styles.tag}>Coming soon</span> : ex.passed ? <span className={`${styles.tag} ${styles.tagOk}`}>Passed ✓</span> : !isOpen ? <span className={styles.tag}>🔒 Locked</span> : null}
               </div>
-              {empty ? (
-                <p className={styles.soon}>Coming soon</p>
-              ) : (
-                <ul className={styles.tracks}>
-                  {(["vocab", "grammar", "reading"] as const).map((k) => (
-                    <li key={k}>
-                      <span>{TRACK[k]}</span>
-                      <ProgressBar done={p[k][0]} total={p[k][1]} label={`${l.info.id} ${TRACK[k]}`} />
-                      <b>{p[k][0]}/{p[k][1]}</b>
-                    </li>
-                  ))}
-                </ul>
-              )}
-              <p className={styles.exam}>
-                Level exam: {ex.passed ? "passed ✓" : ex.taken ? `best ${ex.best}` : ex.inProgress ? "in progress" : "not taken"}
-                {!l.info.examReady && !empty ? " · preview" : ""}
-              </p>
+              <h3 className={styles.lvName}>{l.info.name}</h3>
+              <p className={styles.blurb}>{BLURB[l.info.id]}</p>
+              <div className={styles.lvFoot}>
+                {!empty && <ProgressRing pct={p.total ? (p.done / p.total) * 100 : 0} size={3.2} label={`${l.info.id} progress`} />}
+                <span className={styles.lvMeta}>{empty ? "Lessons are being written" : `${modules} module${modules === 1 ? "" : "s"} · ${p.total} lessons`}</span>
+              </div>
             </Link>
           );
         })}

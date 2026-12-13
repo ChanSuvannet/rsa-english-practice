@@ -1,12 +1,16 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getLevel, getLevels, getSet, getSets } from "@/lib/content";
-import { levelSummary, nextInOrder } from "@/lib/summary";
+import { levelSummary, moduleLabel, nextInOrder } from "@/lib/summary";
 import { makeSetQuiz } from "@/lib/quiz";
+import { vocabKey } from "@/lib/progress/keys";
+import { VOCAB_PASS } from "@/lib/progress/course";
+import { LessonShell } from "@/components/LessonShell";
+import { Flashcards } from "@/components/Flashcards";
+import { QuizStepper } from "@/components/QuizStepper";
 import { ReportLink } from "@/components/ReportLink";
-import { UnitHeader } from "../../_components/Lesson";
+import { Goal, Intro } from "../../_components/Lesson";
 import { LockNotice } from "../../_components/LockNotice";
-import { VocabSet } from "../../_components/VocabSet";
 
 type Params = { params: Promise<{ level: string; set: string }> };
 
@@ -27,14 +31,20 @@ export default async function SetPage({ params }: Params) {
   const set = level ? await getSet(level.slug, Number(p.set)) : null;
   if (!level || !set || !set.complete) notFound();
   const [summary, levels] = await Promise.all([levelSummary(level), getLevels()]);
-  const next = nextInOrder(summary.units, `/${level.slug}/vocabulary/${set.n}`);
+  const href = `/${level.slug}/vocabulary/${set.n}`;
+  const next = nextInOrder(summary.units, href);
+  const key = vocabKey(level.slug, set.n);
   const title = `Word set ${set.n}`;
   return (
-    <main className="narrow">
-      <UnitHeader level={level} track="Vocabulary" title={title} goal={`Learn these 20 words, then score 7/10 or more in the quiz.`} goalKm="រៀនពាក្យទាំង ២០ នេះ ហើយធ្វើតេស្តឲ្យបាន ៧/១០ ឬច្រើនជាងនេះ។" />
-      <LockNotice level={level} levels={levels} />
-      <VocabSet slug={level.slug} n={set.n} words={set.words} quiz={makeSetQuiz(set.words, set.n)} nextHref={next?.href} nextLabel={next ? `Next: ${next.title} →` : undefined} />
-      <ReportLink title={`${level.id} ${title}`} />
+    <main>
+      <LessonShell
+        courseHref={`/${level.slug}`} courseTitle={`${level.id} ${level.name}`} moduleLabel={moduleLabel(summary, href)}
+        title={title} kindLabel="Words" storageKey={key} modules={summary.modules} currentHref={href}
+        steps={[
+          { label: "Flashcards", content: <><LockNotice level={level} levels={levels} /><Goal goal={`Learn these ${set.words.length} words, then score ${VOCAB_PASS}/10 or more in the quiz.`} goalKm="រៀនពាក្យទាំងនេះ ហើយធ្វើតេស្តឲ្យបាន ៧/១០ ឬច្រើនជាងនេះ។" /><Flashcards words={set.words} storageKey={key} /></> },
+          { label: "Quiz", content: <><Intro>10 questions about the words in this set. Score {VOCAB_PASS}/10 or more to finish the lesson.</Intro><QuizStepper questions={makeSetQuiz(set.words, set.n)} storageKey={key} passScore={VOCAB_PASS} nextHref={next?.href} nextLabel={next ? `Next: ${next.title} →` : undefined} backHref={`/${level.slug}`} /><ReportLink title={`${level.id} ${title}`} /></> },
+        ]}
+      />
     </main>
   );
 }

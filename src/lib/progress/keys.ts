@@ -12,6 +12,7 @@ export type UnitRecord = {
   done?: boolean;
   at?: number;
   known?: string[]; // vocabulary: words ticked "I know this"
+  step?: number; // lesson player: the step the student was on
 };
 
 /** Saved state of a level exam. `draw` holds question ids; see src/lib/exam.ts. */

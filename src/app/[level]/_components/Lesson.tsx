@@ -1,37 +1,20 @@
-// Shared server-rendered parts of a unit page (no browser code).
-import Link from "next/link";
-import type { Gloss, LevelInfo } from "@/types/content";
+// Server-rendered building blocks of lesson steps (no browser code).
+import type { Gloss } from "@/types/content";
 import { Html } from "@/components/Html";
 import styles from "./unit.module.css";
 
-export function UnitHeader({ level, track, title, goal, goalKm }: { level: LevelInfo; track: string; title: string; goal?: string; goalKm?: string }) {
+export function Goal({ goal, goalKm }: { goal: string; goalKm?: string }) {
   return (
-    <>
-      <p className={styles.crumb}><Link href={`/${level.slug}`}>← {level.id} {level.name}</Link> · {track}</p>
-      <div className={styles.chips}><span className="chip dark">{level.id}</span><span className="chip">{track}</span></div>
-      <h1 className={styles.h1}>{title}</h1>
-      {goal && (
-        <div className={styles.goal}>
-          <span aria-hidden="true">🎯</span>
-          <div><p><b>Goal:</b> {goal}</p>{goalKm && <p lang="km">{goalKm}</p>}</div>
-        </div>
-      )}
-    </>
+    <div className={styles.goal}>
+      <span className={styles.goalIco} aria-hidden="true">🎯</span>
+      <div><p><b>Goal:</b> {goal}</p>{goalKm && <p lang="km">{goalKm}</p>}</div>
+    </div>
   );
 }
 
-export function Section({ n, title, children }: { n: number; title: string; children: React.ReactNode }) {
+export function LearnBlock({ learn, learnKm }: { learn: string; learnKm?: string }) {
   return (
-    <section className={styles.section}>
-      <h2><span className={styles.num}>{n}</span>{title}</h2>
-      {children}
-    </section>
-  );
-}
-
-export function LearnBlock({ learn, learnKm, examples }: { learn: string; learnKm?: string; examples: [string, string][] }) {
-  return (
-    <div className="card">
+    <div className={`card ${styles.learn}`}>
       <Html html={learn} />
       {learnKm && (
         <details className={styles.km}>
@@ -39,13 +22,19 @@ export function LearnBlock({ learn, learnKm, examples }: { learn: string; learnK
           <div lang="km"><Html html={learnKm} inline /></div>
         </details>
       )}
-      {examples.length > 0 && (
-        <div className={styles.ex}>
-          {examples.map(([s, note], i) => (
-            <div key={i} className={styles.exRow}><Html html={s} inline /><span>{note}</span></div>
-          ))}
+    </div>
+  );
+}
+
+export function Examples({ examples }: { examples: [string, string][] }) {
+  return (
+    <div className={styles.exList}>
+      {examples.map(([s, note], i) => (
+        <div key={i} className={styles.exCard}>
+          <Html className={styles.exSentence} html={s} />
+          <p className={styles.exNote}>{note}</p>
         </div>
-      )}
+      ))}
     </div>
   );
 }
@@ -55,9 +44,10 @@ export function Trap({ html }: { html: string }) {
 }
 
 export function Glossary({ words, open = false }: { words: Gloss[]; open?: boolean }) {
+  if (!words.length) return null;
   return (
     <details className={styles.gloss} open={open}>
-      <summary>{words.length} words with Khmer meaning</summary>
+      <summary>Hard words with Khmer meaning ({words.length})</summary>
       <table>
         <thead><tr><th>Word</th><th>Meaning</th><th>Khmer</th></tr></thead>
         <tbody>{words.map(([w, m, km]) => <tr key={w}><td><b>{w}</b></td><td>{m}</td><td lang="km">{km}</td></tr>)}</tbody>
@@ -66,6 +56,19 @@ export function Glossary({ words, open = false }: { words: Gloss[]; open?: boole
   );
 }
 
-export function Passage({ html }: { html: string }) {
-  return <Html className={styles.passage} html={html} />;
+/** Reading: the passage and the questions side by side on wide screens. */
+export function ReadingSplit({ passage, words, children }: { passage: string; words: Gloss[]; children: React.ReactNode }) {
+  return (
+    <div className={styles.split}>
+      <div className={styles.splitText}>
+        <Html className={styles.passage} html={passage} />
+        <Glossary words={words} />
+      </div>
+      <div className={styles.splitQs}>{children}</div>
+    </div>
+  );
+}
+
+export function Intro({ children }: { children: React.ReactNode }) {
+  return <p className={styles.intro}>{children}</p>;
 }
