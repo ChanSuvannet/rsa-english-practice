@@ -20,9 +20,9 @@ export function isUnitDone(store: ProgressStore, kind: UnitKind, slug: string, i
 export type Module = { n: number; title: string; units: UnitRef[] };
 
 /**
- * The course syllabus of a level: one module per grammar topic (or per passage / group of word
- * sets when there are more of those). Complete word sets are spread evenly over the modules,
- * earlier modules first; each module then has its grammar topic and its reading passage.
+ * The course syllabus of a level: one module per grammar topic (or about 4 reading passages per
+ * module when there are few topics). Complete word sets and reading passages are spread evenly
+ * over the modules, earlier modules first: each module = its word sets, its grammar topic, its passages.
  */
 export function buildModules(
   slug: string,
@@ -33,16 +33,21 @@ export function buildModules(
   const v: UnitRef[] = sets.filter((s) => s.complete !== false).map((s) => ({ kind: "vocab", id: String(s.n), title: `Word set ${s.n}`, href: `/${slug}/vocabulary/${s.n}`, key: vocabKey(slug, s.n) }));
   const g: UnitRef[] = topics.map((t) => ({ kind: "grammar", id: t.id, title: t.title, href: `/${slug}/grammar/${t.id}`, key: grammarKey(slug, t.id) }));
   const r: UnitRef[] = passages.map((p) => ({ kind: "reading", id: p.id, title: p.title, href: `/${slug}/reading/${p.id}`, key: readingKey(slug, p.id) }));
-  const count = Math.max(g.length, r.length, v.length ? 1 : 0);
-  const base = count ? Math.floor(v.length / count) : 0;
-  const extra = count ? v.length % count : 0;
+  // One module per grammar topic; with few topics, about 4 reading passages per module.
+  const count = Math.max(g.length, Math.ceil(r.length / 4), v.length ? 1 : 0);
+  /** Split `list` over the modules: earlier modules get the extra items. */
+  const spread = <T,>(list: T[]) => {
+    const base = Math.floor(list.length / count), extra = list.length % count;
+    const out: T[][] = [];
+    let at = 0;
+    for (let i = 0; i < count; i++) { const take = base + (i < extra ? 1 : 0); out.push(list.slice(at, at + take)); at += take; }
+    return out;
+  };
+  const vs = count ? spread(v) : [], rs = count ? spread(r) : [];
   const modules: Module[] = [];
-  let next = 0;
   for (let i = 0; i < count; i++) {
-    const take = base + (i < extra ? 1 : 0);
-    const units = [...v.slice(next, next + take), ...(g[i] ? [g[i]] : []), ...(r[i] ? [r[i]] : [])];
-    next += take;
-    modules.push({ n: i + 1, title: g[i]?.title ?? r[i]?.title ?? `Word sets ${units[0]?.id ?? ""}`.trim(), units });
+    const units = [...vs[i], ...(g[i] ? [g[i]] : []), ...rs[i]];
+    modules.push({ n: i + 1, title: g[i]?.title ?? rs[i][0]?.title ?? `Word sets ${units[0]?.id ?? ""}`.trim(), units });
   }
   return modules;
 }

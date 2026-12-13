@@ -30,3 +30,19 @@ describe("course modules", () => {
     expect(buildModules("c2", [], [], [])).toEqual([]);
   });
 });
+
+describe("many reading passages", () => {
+  it("keeps one module per grammar topic and spreads 50 passages over them (4 first, then 3)", () => {
+    const m = buildModules("b1", sets(40), topics(15), passages(50));
+    expect(m).toHaveLength(15);
+    expect(m.map((x) => x.units.filter((u) => u.kind === "reading").length)).toEqual([4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]);
+    expect(m.flatMap((x) => x.units).filter((u) => u.kind === "reading")).toHaveLength(50);
+    expect(m[0].units.map((u) => u.kind)).toEqual(["vocab", "vocab", "vocab", "grammar", "reading", "reading", "reading", "reading"]);
+  });
+
+  it("uses about 4 passages per module when there are few grammar topics", () => {
+    const m = buildModules("b1", sets(4), topics(2), passages(20));
+    expect(m).toHaveLength(5);
+    expect(m.flatMap((x) => x.units)).toHaveLength(26);
+  });
+});

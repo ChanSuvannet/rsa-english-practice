@@ -20,7 +20,8 @@ the repo but is built so that move is a swap of one layer, not a rewrite.
 - Per level (B1, B2, C1, C2), three banks the pages are built from:
   - **Vocabulary:** ~800 words for B1, learned in **sets of 20** (word cards → quiz).
   - **Grammar:** ~15 topics, each with rule, exam trap and **20 practice questions**.
-  - **Reading:** ~15 passages, each teaching one reading skill with **8–10 questions**.
+  - **Reading:** **50 passages** (owner request: 5 per reading skill × 10 skills), each teaching
+    one reading skill with **8–10 questions**.
 - A **level exam**: 150 questions drawn at random from a separate exam bank
   (60 Grammar · 45 Vocabulary · 45 Reading = 5 passages × 9). Pass = 70% (105). Passing unlocks
   the next level. Failing lists weak words/topics/skills; retake any time with a new draw.
