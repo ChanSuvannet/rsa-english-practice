@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+.vercel/
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+# Local editor/extension runtime files (contain paths from this PC)
+.github/modernize/

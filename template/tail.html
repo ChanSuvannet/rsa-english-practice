@@ -1,0 +1,158 @@
+// ---------- build ----------
+const Q = []; // flat list
+const paper = document.getElementById("paper");
+const row = (k,v) => v ? `<div class="r"><span class="k">${k}</span><span class="v">${v}</span></div>` : "";
+function exHTML(item){
+  const e = item.ex, A = `<b>Answer ${L[item.ans]}${item.letters ? "" : " – " + item.opts[item.ans]}.</b>`;
+  if (typeof e === "string") return A + " " + e;
+  const fix = e.fix ? `<p class="fixp"><b class="fix">Answer key corrected</b> (original key: ${e.fix}).</p>` : "";
+  if (e.form) return fix + A + `<div class="tbl">${row("Form",e.form)}${row("Key clue",e.clue)}${row("What’s missing",e.miss)}${row("Why",e.why)}${HW[item.n] ? row("Hard words", HW[item.n].map(r=>`<b>${r[0]}</b> = ${r[1]} (<span lang="km">${r[2]}</span>)`).join("<br>")) : ""}</div>`;
+  return fix + A + `<div class="tbl">${row("Word",e.w)}${row("Meaning",e.m)}${row("Khmer",`<span lang="km">${e.km}</span>`)}${row("Answer",item.opts[item.ans])}${row("Wrong options to know",e.wrong)}${row("Note",e.note)}</div>`;
+}
+function glossHTML(g){
+  return `<details class="gloss"><summary>Hard words with Khmer meaning</summary><table><thead><tr><th>Word</th><th>Meaning</th><th>Khmer</th></tr></thead><tbody>${g.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td lang="km">${r[2]}</td></tr>`).join("")}</tbody></table></details>`;
+}
+PARTS.forEach((part, pi) => {
+  const h = document.createElement("div");
+  h.className = "part";
+  h.innerHTML = `<h2>${part.title}</h2><span>${part.pts}</span>`;
+  paper.appendChild(h);
+  part.blocks.forEach(b => {
+    const ins = document.createElement("p"); ins.className = "instr"; ins.textContent = b.instr; paper.appendChild(ins);
+    if (b.passage){ const p = document.createElement("div"); p.className="passage"; p.innerHTML = b.passage; paper.appendChild(p); }
+    if (!b.gloss && pi === 0){ const g = b.qs.flatMap((q,i)=>(HW[b.start+i]||[]).map(r=>[`${r[0]} <small>(Q${b.start+i})</small>`,r[1],r[2]])); if (g.length) b.gloss = g; }
+    if (b.gloss && !b.passage){ const gd=document.createElement("div"); gd.innerHTML=glossHTML(b.gloss); paper.appendChild(gd.firstChild); }
+    if (b.gloss && b.passage){ const gd=document.createElement("div"); gd.innerHTML=glossHTML(b.gloss); paper.appendChild(gd.firstChild); }
+    if (b.summaries){
+      const s = document.createElement("div"); s.className="passage"; s.style.marginTop="12px";
+      s.innerHTML = "<h3>Summary sentences</h3><ul class='summ'>" + b.summaries.map((t,i)=>`<li><b>${L[i]})</b>${t}</li>`).join("") + "</ul>";
+      paper.appendChild(s);
+    }
+    b.qs.forEach((q, i) => {
+      const n = b.start + i;
+      const opts = b.letters ? b.summaries.map((_,k)=>L[k]) : q[1];
+      const item = {n, text:q[0], opts, ans:q[2], ex:q[3], letters:!!b.letters, part:pi};
+      Q.push(item);
+      const el = document.createElement("div"); el.className = "q"; el.id = "q"+n;
+      el.innerHTML = `<p class="q-text"><span class="n">${n}.</span>${item.text}</p>
+        <div class="opts ${item.letters?'letters':''}" role="radiogroup" aria-label="Question ${n}">
+        ${opts.map((o,k)=> item.letters
+          ? `<button class="opt" role="radio" aria-checked="false" data-n="${n}" data-k="${k}" aria-label="${L[k]}"><span class="bub">${L[k]}</span></button>`
+          : `<button class="opt" role="radio" aria-checked="false" data-n="${n}" data-k="${k}"><span class="bub">${L[k]}</span><span>${o}</span></button>`).join("")}
+        </div>
+        <div class="ex">${exHTML(item)}</div>`;
+      paper.appendChild(el);
+    });
+  });
+});
+
+// answer sheet grid
+const grids = [document.getElementById("g1"),document.getElementById("g2"),document.getElementById("g3")];
+Q.forEach(q => {
+  const a = document.createElement("a"); a.className="cell"; a.href="#q"+q.n; a.textContent=q.n; a.id="c"+q.n;
+  grids[q.part].appendChild(a);
+});
+
+// ---------- state ----------
+let S = {answers:{}, start:null, submitted:false};
+try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch(e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} };
+
+function paint(){
+  Q.forEach(q => {
+    const el = document.getElementById("q"+q.n);
+    const chosen = S.answers[q.n];
+    el.querySelectorAll(".opt").forEach(b => {
+      const k = +b.dataset.k;
+      b.classList.toggle("sel", chosen === k);
+      b.setAttribute("aria-checked", chosen === k ? "true":"false");
+      b.classList.toggle("right", S.submitted && k === q.ans);
+      b.classList.toggle("bad", S.submitted && chosen === k && k !== q.ans);
+      b.disabled = S.submitted;
+    });
+    el.classList.toggle("done", S.submitted);
+    el.classList.toggle("ok", S.submitted && chosen === q.ans);
+    const c = document.getElementById("c"+q.n);
+    c.className = "cell" + (S.submitted ? (chosen === q.ans ? " good" : " badc") : (chosen !== undefined ? " ans" : ""));
+  });
+  const done = Object.keys(S.answers).length;
+  document.getElementById("count").textContent = `${done} / 100 answered`;
+  document.getElementById("submitBtn").disabled = S.submitted;
+  document.getElementById("startBtn").classList.toggle("hidden", !!S.start || S.submitted);
+  document.getElementById("resetBtn").classList.toggle("hidden", !S.start || S.submitted);
+  if (S.submitted) showResult();
+}
+
+paper.addEventListener("click", e => {
+  const b = e.target.closest(".opt"); if (!b || S.submitted) return;
+  const n = +b.dataset.n, k = +b.dataset.k;
+  if (S.answers[n] === k) delete S.answers[n]; else S.answers[n] = k;
+  if (!S.start) S.start = Date.now();
+  save(); paint(); tick();
+});
+
+function confirmTap(btn, label, action){
+  if (btn.dataset.armed){ clearTimeout(btn._t); delete btn.dataset.armed; btn.textContent = btn.dataset.orig; btn.classList.remove("armed"); action(); return; }
+  btn.dataset.orig = btn.textContent; btn.dataset.armed = "1"; btn.textContent = label; btn.classList.add("armed");
+  btn._t = setTimeout(() => { delete btn.dataset.armed; btn.textContent = btn.dataset.orig; btn.classList.remove("armed"); }, 4000);
+}
+// ---------- timer ----------
+const LIMIT = 90*60*1000;
+const clock = document.getElementById("clock");
+function tick(){
+  if (!S.start){ clock.textContent = "90:00"; return; }
+  const end = S.submittedAt || Date.now();
+  let left = LIMIT - (end - S.start);
+  const over = left < 0; left = Math.abs(left);
+  const m = Math.floor(left/60000), s = Math.floor(left/1000)%60;
+  clock.textContent = (over ? "+" : "") + String(m).padStart(2,"0") + ":" + String(s).padStart(2,"0");
+  clock.classList.toggle("low", over || left < 10*60*1000);
+  clock.title = over ? "Time is over – this shows how long you went past 90 minutes" : "Time remaining";
+}
+setInterval(tick, 1000); tick();
+document.getElementById("startBtn").onclick = () => { S.start = Date.now(); save(); paint(); tick(); };
+document.getElementById("resetBtn").onclick = (e) => {
+  confirmTap(e.currentTarget, "Tap again to reset time", () => { S.start = null; delete S.submittedAt; save(); paint(); tick(); });
+};
+
+// ---------- submit & results ----------
+document.getElementById("submitBtn").onclick = (e) => {
+  const left = 100 - Object.keys(S.answers).length;
+  const go = () => { S.submitted = true; S.submittedAt = Date.now(); if (!S.start) S.start = S.submittedAt; save(); paint(); tick(); window.scrollTo({top:0}); };
+  if (left > 0) confirmTap(e.currentTarget, `${left} unanswered – tap again to submit`, go); else go();
+};
+
+function showResult(){
+  const sc = [0,0,0]; Q.forEach(q => { if (S.answers[q.n] === q.ans) sc[q.part]++; });
+  const total = sc[0]+sc[1]+sc[2];
+  if (!S.score || S.score[0]!==total){ S.score=[total,sc[0],sc[1],sc[2]]; save(); }
+  const used = Math.round(((S.submittedAt||Date.now()) - S.start)/60000);
+  const weakest = ["Grammar","Vocabulary","Reading"][[sc[0]/40,sc[1]/30,sc[2]/30].reduce((m,v,i,a)=>v<a[m]?i:m,0)];
+  const r = document.getElementById("result");
+  r.classList.remove("hidden");
+  r.innerHTML = `<div class="big">${total}<span> / 100</span></div>
+    <p class="verdict">Finished in ${used} minute${used===1?"":"s"}. Your weakest part today: <b>${weakest}</b>. Read the explanations below, then write each mistake in your notebook.</p>
+    <div class="scores"><div>Grammar<b>${sc[0]} / 40</b></div><div>Vocabulary<b>${sc[1]} / 30</b></div><div>Reading<b>${sc[2]} / 30</b></div></div>
+    <div class="row"><button class="btn" id="onlyWrong">Show only mistakes</button><button class="btn" id="retry">Clear answers and retake</button></div>`;
+  document.getElementById("onlyWrong").onclick = (e) => {
+    const on = paper.classList.toggle("hide-right");
+    e.target.textContent = on ? "Show all questions" : "Show only mistakes";
+  };
+  document.getElementById("retry").onclick = (e) => {
+    confirmTap(e.currentTarget, "Tap again to clear everything", () => {
+      S = {answers:{}, start:null, submitted:false}; save();
+      r.classList.add("hidden"); r.innerHTML = ""; paper.classList.remove("hide-right"); paint(); tick(); window.scrollTo({top:0});
+    });
+  };
+}
+
+// mobile answer sheet toggle
+const aside = document.getElementById("aside");
+document.getElementById("sheetToggle").onclick = () => aside.classList.toggle("closed");
+if (window.matchMedia("(min-width:1001px)").matches) aside.classList.remove("closed");
+window.matchMedia("(min-width:1001px)").addEventListener("change", m => { if (m.matches) aside.classList.remove("closed"); });
+
+paint();
+</script>
+</body>
+</html>

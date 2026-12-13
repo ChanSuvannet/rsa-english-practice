@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Example Exam Day {{N}} – RSA English Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Public+Sans:wght@400;500;600;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F6F7F9; --sheet:#FFFFFF; --ink:#1B2A4A; --pencil:#5B6474; --line:#D9DDE5;
+  --mark:#1F6F5C; --mark-soft:#E3F1EC; --wrong:#B3261E; --wrong-soft:#FBE9E7; --gold:#9A6B00;
+  --serif:"Literata", Georgia, "Times New Roman", serif;
+  --sans:"Public Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#11161F; --sheet:#18202C; --ink:#E4E9F2; --pencil:#9AA4B5; --line:#2C3646;
+    --mark:#5BC0A0; --mark-soft:#173229; --wrong:#F2877D; --wrong-soft:#3A1E1C; --gold:#E0B44E;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#11161F; --sheet:#18202C; --ink:#E4E9F2; --pencil:#9AA4B5; --line:#2C3646;
+  --mark:#5BC0A0; --mark-soft:#173229; --wrong:#F2877D; --wrong-soft:#3A1E1C; --gold:#E0B44E;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--sheet)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+
+header.top{max-width:1180px;margin:0 auto;padding:28px 20px 8px}
+.paper-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-end;border-bottom:3px double var(--ink);padding-bottom:14px}
+.paper-head h1{font-family:var(--serif);font-weight:700;font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.15;margin:0}
+.paper-head p{margin:4px 0 0;color:var(--pencil)}
+.day{font-family:var(--serif);font-size:clamp(2.6rem,7vw,4.2rem);font-weight:700;line-height:1;color:var(--mark)}
+.day small{display:block;font-family:var(--sans);font-size:.85rem;font-weight:500;color:var(--pencil);text-align:right}
+.meta{display:flex;flex-wrap:wrap;gap:6px 28px;padding:10px 0;color:var(--pencil);font-size:.95rem}
+.meta b{color:var(--ink)}
+
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--sheet);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1180px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.clock{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.2rem;min-width:5.2ch}
+.clock.low{color:var(--wrong)}
+.count{color:var(--pencil)}
+.bar .sp{flex:1}
+.btn{border:1.5px solid var(--ink);background:transparent;border-radius:6px;padding:7px 14px;font-weight:600;cursor:pointer}
+.btn.primary{background:var(--ink);color:var(--sheet)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn.armed{background:var(--wrong);border-color:var(--wrong);color:#fff}
+.sheet-toggle{display:none}
+
+.wrap{max-width:1180px;margin:0 auto;padding:18px 20px 80px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;align-items:start}
+main{min-width:0}
+aside{position:sticky;top:calc(env(safe-area-inset-top,0px) + 70px)}
+
+.notice{background:var(--sheet);border:1px solid var(--line);border-left:4px solid var(--mark);padding:14px 16px;border-radius:4px;margin-bottom:22px}
+.notice p{margin:0 0 6px}.notice p:last-child{margin:0}
+
+.part{margin:34px 0 8px;display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:6px}
+.part h2{font-family:var(--serif);font-size:1.45rem;margin:0}
+.part span{font-weight:600;color:var(--pencil)}
+.instr{font-weight:600;margin:20px 0 10px}
+.passage{background:var(--sheet);border:1px solid var(--line);border-radius:4px;padding:18px 22px;font-family:var(--serif);line-height:1.75;max-width:72ch}
+.passage h3{font-size:1.1rem;margin:0 0 8px}
+.passage p{margin:0 0 12px;text-indent:1.4em}
+.passage p.np{text-indent:0}
+.passage p:last-child{margin-bottom:0}
+.passage .pn{font-family:var(--sans);font-weight:700;color:var(--mark)}
+.summ{list-style:none;padding:0;margin:0;font-style:italic}
+.summ li{padding:3px 0}
+.summ b{font-style:normal;display:inline-block;width:1.8em}
+
+.q{padding:16px 0;border-bottom:1px solid var(--line);max-width:72ch}
+.q-text{font-family:var(--serif);font-size:1.06rem;line-height:1.65;margin:0 0 10px}
+.q-text .n{font-family:var(--sans);font-weight:700;color:var(--mark);margin-right:6px}
+.q-text u{text-decoration-thickness:2px;text-underline-offset:3px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px}
+.opts.letters{grid-template-columns:repeat(10,minmax(0,2.6rem));gap:6px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;background:transparent;border:1px solid transparent;border-radius:6px;padding:6px 8px;cursor:pointer;line-height:1.4}
+.opt:hover{border-color:var(--line)}
+.bub{flex:none;width:1.6rem;height:1.6rem;border-radius:50%;border:1.5px solid var(--pencil);display:grid;place-items:center;font-size:.8rem;font-weight:700;color:var(--pencil)}
+.opt.sel .bub{background:var(--mark);border-color:var(--mark);color:var(--sheet)}
+.opt.sel{background:var(--mark-soft)}
+.letters .opt{justify-content:center;padding:4px}
+.q.done .opt{cursor:default}
+.q.done .opt.right{background:var(--mark-soft);border-color:var(--mark)}
+.q.done .opt.right .bub{background:var(--mark);border-color:var(--mark);color:var(--sheet)}
+.q.done .opt.sel.bad{background:var(--wrong-soft);border-color:var(--wrong)}
+.q.done .opt.sel.bad .bub{background:var(--wrong);border-color:var(--wrong);color:var(--sheet)}
+.ex{display:none;margin-top:10px;padding:10px 12px;border-radius:4px;background:var(--paper);border-left:3px solid var(--gold);font-size:.95rem}
+.q.done .ex{display:block}
+.ex b{color:var(--gold)}
+.ex b.fix,.ex .fix{color:var(--wrong)}
+.fixp{margin:0 0 6px}
+.tbl{margin-top:8px;display:grid;gap:0;border-top:1px solid var(--line)}
+.tbl .r{display:grid;grid-template-columns:9.5rem 1fr;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}
+.tbl .k{font-weight:600;color:var(--pencil);font-size:.88rem}
+.tbl .v i{font-style:normal;font-weight:600}
+[lang="km"]{font-family:"Noto Sans Khmer",var(--sans);line-height:1.7}
+.gloss{max-width:72ch;margin:12px 0 4px;background:var(--sheet);border:1px solid var(--line);border-radius:4px;padding:10px 14px}
+.gloss summary{cursor:pointer;font-weight:600;color:var(--mark)}
+.gloss table{width:100%;border-collapse:collapse;margin-top:10px;font-size:.93rem}
+.gloss th{text-align:left;color:var(--pencil);font-weight:600;border-bottom:2px solid var(--line);padding:6px 8px 6px 0}
+.gloss td{border-bottom:1px solid var(--line);padding:6px 8px 6px 0;vertical-align:top}
+@media (max-width:620px){.tbl .r{grid-template-columns:1fr;gap:2px}}
+.hide-right .q.done.ok{display:none}
+
+.sheet{background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:14px}
+.sheet h3{margin:0 0 4px;font-size:1rem}
+.sheet p{margin:0 0 10px;font-size:.85rem;color:var(--pencil)}
+.grid{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.cell{aspect-ratio:1;border:1px solid var(--line);border-radius:4px;font-size:.68rem;display:grid;place-items:center;text-decoration:none;color:var(--pencil);font-variant-numeric:tabular-nums}
+.cell.ans{background:var(--mark);border-color:var(--mark);color:var(--sheet);font-weight:700}
+.cell.good{background:var(--mark);border-color:var(--mark);color:var(--sheet)}
+.cell.badc{background:var(--wrong);border-color:var(--wrong);color:var(--sheet)}
+.grid-label{font-size:.75rem;color:var(--pencil);margin:10px 0 4px}
+
+.result{background:var(--sheet);border:2px solid var(--ink);border-radius:6px;padding:20px 22px;margin-bottom:24px}
+.result .big{font-family:var(--serif);font-size:3.2rem;font-weight:700;line-height:1;color:var(--mark)}
+.result .big span{font-size:1.4rem;color:var(--pencil)}
+.scores{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.scores div{border-top:3px solid var(--line);padding-top:6px}
+.scores b{display:block;font-size:1.3rem}
+.result .row{display:flex;gap:10px;flex-wrap:wrap}
+.verdict{margin:8px 0 0;color:var(--pencil)}
+.hidden{display:none!important}
+.home-link{display:inline-block;margin-bottom:10px;color:var(--mark);font-weight:600;text-decoration:none}
+
+@media (max-width:1000px){
+  .wrap{grid-template-columns:minmax(0,1fr)}
+  aside{position:static;order:-1}
+  aside.closed{display:none}
+  .sheet-toggle{display:inline-block}
+}
+@media (max-width:620px){
+  .opts{grid-template-columns:1fr}
+  .opts.letters{grid-template-columns:repeat(5,minmax(0,2.8rem))}
+  .scores{grid-template-columns:1fr}
+  .passage{padding:14px 16px}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home-link" href="/">← All papers</a>
+  <div class="paper-head">
+    <div>
+      <h1>Senior Civil Servant Entrance Exam<br>English Practice Paper</h1>
+      <p>Modelled on the Royal School of Administration format</p>
+    </div>
+    <div class="day">Day {{N}}<small>of 30 · real-exam level</small></div>
+  </div>
+  <div class="meta"><span><b>Time allowed:</b> 90 minutes</span><span><b>Total:</b> 100 points</span><span><b>Sections:</b> Grammar 40, Vocabulary 30, Reading 30</span></div>
+</header>
+
+<div class="bar"><div class="bar-in">
+  <span class="clock" id="clock">90:00</span>
+  <button class="btn" id="startBtn">Start timer</button>
+  <button class="btn hidden" id="resetBtn">Reset timer</button>
+  <span class="count" id="count">0 / 100 answered</span>
+  <span class="sp"></span>
+  <button class="btn sheet-toggle" id="sheetToggle">Answer sheet</button>
+  <button class="btn primary" id="submitBtn">Submit answers</button>
+</div></div>
+
+<div class="wrap">
+  <main id="main">
+    <div class="result hidden" id="result"></div>
+    <div class="notice">
+      <p><b>Instructions:</b> Choose the best answer for each question. Each correct answer is worth 1 point.</p>
+      <p>After you submit, every grammar question shows its form, key clue, what’s missing, why, and hard words; every vocabulary question shows the meaning, Khmer and the wrong options. Each reading passage has a “Hard words” list – try to open it only after the test.</p>
+      <p>Your answers are saved in this browser, so you can close the page and come back.</p>
+    </div>
+    <div id="paper"></div>
+  </main>
+  <aside class="closed" id="aside">
+    <div class="sheet">
+      <h3>Answer sheet</h3>
+      <p>Tap a number to jump to that question.</p>
+      <div class="grid-label">Grammar 1–40</div><div class="grid" id="g1"></div>
+      <div class="grid-label">Vocabulary 41–70</div><div class="grid" id="g2"></div>
+      <div class="grid-label">Reading 71–100</div><div class="grid" id="g3"></div>
+    </div>
+  </aside>
+</div>
+
+<script>
+const KEY = "rsa-english-day{{N}}";
+const L = "ABCDEFGHIJ";
+

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RSA English Practice</title>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F6F7F9;--sheet:#fff;--ink:#1B2A4A;--pencil:#5B6474;--line:#D9DDE5;--mark:#1F6F5C;--mark-soft:#E3F1EC}
+@media (prefers-color-scheme:dark){:root{--paper:#11161F;--sheet:#18202C;--ink:#E4E9F2;--pencil:#9AA4B5;--line:#2C3646;--mark:#5BC0A0;--mark-soft:#173229}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:32px 16px 60px}
+h1{font-family:Literata,Georgia,serif;font-size:clamp(1.7rem,4vw,2.5rem);margin:0;border-bottom:3px double var(--ink);padding-bottom:12px}
+p.sub{color:var(--pencil);margin:10px 0 26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.card{display:grid;gap:4px;padding:16px;background:var(--sheet);border:1px solid var(--line);border-radius:8px;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--mark)}
+.d{font-family:Literata,Georgia,serif;font-size:1.8rem;font-weight:700;color:var(--mark)}
+.t{font-weight:600}.l{font-size:.85rem;color:var(--pencil)}
+.s{margin-top:6px;font-size:.9rem;color:var(--pencil)}
+.card.done .s{color:var(--mark);font-weight:700}
+.card.done{background:var(--mark-soft)}
+</style>
+</head>
+<body>
+<main>
+  <h1>RSA English Practice</h1>
+  <p class="sub">Senior civil servant entrance exam · {{COUNT}} papers · 100 questions, 90 minutes each. Scores are saved in this browser.</p>
+  <div class="grid">
+{{CARDS}}
+  </div>
+</main>
+<script>
+document.querySelectorAll(".card").forEach(c => {
+  try {
+    const s = JSON.parse(localStorage.getItem(c.dataset.key) || "null");
+    if (s && s.score) { c.classList.add("done"); c.querySelector(".s").textContent = `Score ${s.score[0]}/100 · G ${s.score[1]} · V ${s.score[2]} · R ${s.score[3]}`; }
+    else if (s && s.answers && Object.keys(s.answers).length) c.querySelector(".s").textContent = `In progress: ${Object.keys(s.answers).length}/100 answered`;
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

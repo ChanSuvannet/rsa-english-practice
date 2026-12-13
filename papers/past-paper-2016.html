@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RSA Past Paper 2016 – English</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Public+Sans:wght@400;500;600;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F6F7F9; --sheet:#FFFFFF; --ink:#1B2A4A; --pencil:#5B6474; --line:#D9DDE5;
+  --mark:#1F6F5C; --mark-soft:#E3F1EC; --wrong:#B3261E; --wrong-soft:#FBE9E7; --gold:#9A6B00;
+  --serif:"Literata", Georgia, "Times New Roman", serif;
+  --sans:"Public Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#11161F; --sheet:#18202C; --ink:#E4E9F2; --pencil:#9AA4B5; --line:#2C3646;
+    --mark:#5BC0A0; --mark-soft:#173229; --wrong:#F2877D; --wrong-soft:#3A1E1C; --gold:#E0B44E;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#11161F; --sheet:#18202C; --ink:#E4E9F2; --pencil:#9AA4B5; --line:#2C3646;
+  --mark:#5BC0A0; --mark-soft:#173229; --wrong:#F2877D; --wrong-soft:#3A1E1C; --gold:#E0B44E;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--sheet)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+
+header.top{max-width:1180px;margin:0 auto;padding:28px 20px 8px}
+.paper-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-end;border-bottom:3px double var(--ink);padding-bottom:14px}
+.paper-head h1{font-family:var(--serif);font-weight:700;font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.15;margin:0}
+.paper-head p{margin:4px 0 0;color:var(--pencil)}
+.day{font-family:var(--serif);font-size:clamp(2.6rem,7vw,4.2rem);font-weight:700;line-height:1;color:var(--mark)}
+.day small{display:block;font-family:var(--sans);font-size:.85rem;font-weight:500;color:var(--pencil);text-align:right}
+.meta{display:flex;flex-wrap:wrap;gap:6px 28px;padding:10px 0;color:var(--pencil);font-size:.95rem}
+.meta b{color:var(--ink)}
+
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--sheet);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1180px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.clock{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.2rem;min-width:5.2ch}
+.clock.low{color:var(--wrong)}
+.count{color:var(--pencil)}
+.bar .sp{flex:1}
+.btn{border:1.5px solid var(--ink);background:transparent;border-radius:6px;padding:7px 14px;font-weight:600;cursor:pointer}
+.btn.primary{background:var(--ink);color:var(--sheet)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn.armed{background:var(--wrong);border-color:var(--wrong);color:#fff}
+.sheet-toggle{display:none}
+
+.wrap{max-width:1180px;margin:0 auto;padding:18px 20px 80px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;align-items:start}
+main{min-width:0}
+aside{position:sticky;top:calc(env(safe-area-inset-top,0px) + 70px)}
+
+.notice{background:var(--sheet);border:1px solid var(--line);border-left:4px solid var(--mark);padding:14px 16px;border-radius:4px;margin-bottom:22px}
+.notice p{margin:0 0 6px}.notice p:last-child{margin:0}
+
+.part{margin:34px 0 8px;display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:6px}
+.part h2{font-family:var(--serif);font-size:1.45rem;margin:0}
+.part span{font-weight:600;color:var(--pencil)}
+.instr{font-weight:600;margin:20px 0 10px}
+.passage{background:var(--sheet);border:1px solid var(--line);border-radius:4px;padding:18px 22px;font-family:var(--serif);line-height:1.75;max-width:72ch}
+.passage h3{font-size:1.1rem;margin:0 0 8px}
+.passage p{margin:0 0 12px;text-indent:1.4em}
+.passage p.np{text-indent:0}
+.passage p:last-child{margin-bottom:0}
+.passage .pn{font-family:var(--sans);font-weight:700;color:var(--mark)}
+.summ{list-style:none;padding:0;margin:0;font-style:italic}
+.summ li{padding:3px 0}
+.summ b{font-style:normal;display:inline-block;width:1.8em}
+
+.q{padding:16px 0;border-bottom:1px solid var(--line);max-width:72ch}
+.q-text{font-family:var(--serif);font-size:1.06rem;line-height:1.65;margin:0 0 10px}
+.q-text .n{font-family:var(--sans);font-weight:700;color:var(--mark);margin-right:6px}
+.q-text u{text-decoration-thickness:2px;text-underline-offset:3px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px}
+.opts.letters{grid-template-columns:repeat(10,minmax(0,2.6rem));gap:6px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;background:transparent;border:1px solid transparent;border-radius:6px;padding:6px 8px;cursor:pointer;line-height:1.4}
+.opt:hover{border-color:var(--line)}
+.bub{flex:none;width:1.6rem;height:1.6rem;border-radius:50%;border:1.5px solid var(--pencil);display:grid;place-items:center;font-size:.8rem;font-weight:700;color:var(--pencil)}
+.opt.sel .bub{background:var(--mark);border-color:var(--mark);color:var(--sheet)}
+.opt.sel{background:var(--mark-soft)}
+.letters .opt{justify-content:center;padding:4px}
+.q.done .opt{cursor:default}
+.q.done .opt.right{background:var(--mark-soft);border-color:var(--mark)}
+.q.done .opt.right .bub{background:var(--mark);border-color:var(--mark);color:var(--sheet)}
+.q.done .opt.sel.bad{background:var(--wrong-soft);border-color:var(--wrong)}
+.q.done .opt.sel.bad .bub{background:var(--wrong);border-color:var(--wrong);color:var(--sheet)}
+.ex{display:none;margin-top:10px;padding:10px 12px;border-radius:4px;background:var(--paper);border-left:3px solid var(--gold);font-size:.95rem}
+.q.done .ex{display:block}
+.ex b{color:var(--gold)}
+.ex b.fix,.ex .fix{color:var(--wrong)}
+.fixp{margin:0 0 6px}
+.tbl{margin-top:8px;display:grid;gap:0;border-top:1px solid var(--line)}
+.tbl .r{display:grid;grid-template-columns:9.5rem 1fr;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}
+.tbl .k{font-weight:600;color:var(--pencil);font-size:.88rem}
+.tbl .v i{font-style:normal;font-weight:600}
+[lang="km"]{font-family:"Noto Sans Khmer",var(--sans);line-height:1.7}
+.gloss{max-width:72ch;margin:12px 0 4px;background:var(--sheet);border:1px solid var(--line);border-radius:4px;padding:10px 14px}
+.gloss summary{cursor:pointer;font-weight:600;color:var(--mark)}
+.gloss table{width:100%;border-collapse:collapse;margin-top:10px;font-size:.93rem}
+.gloss th{text-align:left;color:var(--pencil);font-weight:600;border-bottom:2px solid var(--line);padding:6px 8px 6px 0}
+.gloss td{border-bottom:1px solid var(--line);padding:6px 8px 6px 0;vertical-align:top}
+@media (max-width:620px){.tbl .r{grid-template-columns:1fr;gap:2px}}
+.hide-right .q.done.ok{display:none}
+
+.sheet{background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:14px}
+.sheet h3{margin:0 0 4px;font-size:1rem}
+.sheet p{margin:0 0 10px;font-size:.85rem;color:var(--pencil)}
+.grid{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.cell{aspect-ratio:1;border:1px solid var(--line);border-radius:4px;font-size:.68rem;display:grid;place-items:center;text-decoration:none;color:var(--pencil);font-variant-numeric:tabular-nums}
+.cell.ans{background:var(--mark);border-color:var(--mark);color:var(--sheet);font-weight:700}
+.cell.good{background:var(--mark);border-color:var(--mark);color:var(--sheet)}
+.cell.badc{background:var(--wrong);border-color:var(--wrong);color:var(--sheet)}
+.grid-label{font-size:.75rem;color:var(--pencil);margin:10px 0 4px}
+
+.result{background:var(--sheet);border:2px solid var(--ink);border-radius:6px;padding:20px 22px;margin-bottom:24px}
+.result .big{font-family:var(--serif);font-size:3.2rem;font-weight:700;line-height:1;color:var(--mark)}
+.result .big span{font-size:1.4rem;color:var(--pencil)}
+.scores{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.scores div{border-top:3px solid var(--line);padding-top:6px}
+.scores b{display:block;font-size:1.3rem}
+.result .row{display:flex;gap:10px;flex-wrap:wrap}
+.verdict{margin:8px 0 0;color:var(--pencil)}
+.hidden{display:none!important}
+.home-link{display:inline-block;margin-bottom:10px;color:var(--mark);font-weight:600;text-decoration:none}
+
+@media (max-width:1000px){
+  .wrap{grid-template-columns:minmax(0,1fr)}
+  aside{position:static;order:-1}
+  aside.closed{display:none}
+  .sheet-toggle{display:inline-block}
+}
+@media (max-width:620px){
+  .opts{grid-template-columns:1fr}
+  .opts.letters{grid-template-columns:repeat(5,minmax(0,2.8rem))}
+  .scores{grid-template-columns:1fr}
+  .passage{padding:14px 16px}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home-link" href="/">← All papers</a>
+  <div class="paper-head">
+    <div>
+      <h1>Examination for Senior Civil Servants<br>English Past Paper</h1>
+      <p>Royal School of Administration, 9th recruitment, 23–24 January 2016</p>
+    </div>
+    <div class="day">2016<small>real exam</small></div>
+  </div>
+  <div class="meta"><span><b>Time allowed:</b> 90 minutes</span><span><b>Total:</b> 100 points</span><span><b>Sections:</b> Grammar 40, Vocabulary 30, Reading 30</span></div>
+</header>
+
+<div class="bar"><div class="bar-in">
+  <span class="clock" id="clock">90:00</span>
+  <button class="btn" id="startBtn">Start timer</button>
+  <button class="btn hidden" id="resetBtn">Reset timer</button>
+  <span class="count" id="count">0 / 100 answered</span>
+  <span class="sp"></span>
+  <button class="btn sheet-toggle" id="sheetToggle">Answer sheet</button>
+  <button class="btn primary" id="submitBtn">Submit answers</button>
+</div></div>
+
+<div class="wrap">
+  <main id="main">
+    <div class="result hidden" id="result"></div>
+    <div class="notice">
+      <p><b>Instructions:</b> Choose the best answer for each question. Each correct answer is worth 1 point.</p>
+      <p>This is the real 2016 paper. Six answers in the original answer key are wrong (questions 8, 11, 28, 29, 40 and 87); this version marks the correct answer and explains the change. After you submit, every question shows its form, key clue and reason; vocabulary questions also show the Khmer meaning. Each reading passage has a “Hard words” list – try to open it only after the test. Some original sentences contain typing errors, as on the real exam.</p>
+      <p>Your answers are saved in this browser, so you can close the page and come back. Press <b>Submit answers</b> when you finish to see your score and an explanation for every question.</p>
+    </div>
+    <div id="paper"></div>
+  </main>
+  <aside class="closed" id="aside">
+    <div class="sheet">
+      <h3>Answer sheet</h3>
+      <p>Tap a number to jump to that question.</p>
+      <div class="grid-label">Grammar 1–40</div><div class="grid" id="g1"></div>
+      <div class="grid-label">Vocabulary 41–70</div><div class="grid" id="g2"></div>
+      <div class="grid-label">Reading 71–100</div><div class="grid" id="g3"></div>
+    </div>
+  </aside>
+</div>
+
+<script>
+const KEY = "rsa-english-pastpaper-2016";
+const L = "ABCDEFGHIJ";
+
+const P1 = `<h3>Educating Lawyers for the 21st Century</h3>
+<p>How can today’s law students best be educated to serve society in the twenty-first century? To answer this question, the Stanford faculty, together with a diverse group of lawyers, policy makers and business leaders, recently concluded a three-day seminar on the changing role of the legal profession. Their findings suggested that, despite the public’s overwhelming demands for a deregulated society, for every obsolete bylaw and regulation being struck from law books, hundreds of codicils and revisions are being added.</p>
+<p>Furthermore, they concluded, while America rightfully continues to be considered the most internally litigious nation, the rest of the world is busy erecting complex trade regulations to base external suits. They found widespread agreement that new technologies, the increasingly global nature of legal transactions, and the proliferation of regulatory regimes will require lawyers to master an array of new skills. It is to answer this call that Stanford have instituted a number of changes to its curriculum. Building on strong foundations in legal analysis, research and writing in the first year, the advanced curriculum helps students to acquire skills in areas such as policy making, problem-solving, institutional design and dispute resolution.</p>
+<p>Legal analysis is integrated with knowledge from other disciplines to prepare Stanford graduates for the multifaceted challenges they are certain to encounter. Most instruction takes place in small classes and through individual research. It also takes innovative forms: Stanford was a pioneer in the development of clinical teaching through simulation and individualized feedback, offering opportunities for students to work with members of the public serving one of the Bay Area’s most disadvantaged communities.</p>
+<p>The faculty is considering another technique to complement the curricular innovations mentioned above. The technique involves case studies, similar to those of business schools, to challenge students to consider the interaction of legal and non-legal factors involved. Resolving a complex environmental problem or structuring a business deal, for example, requires more than just lawyers, so interdisciplinary research projects will be pursued to allow faculty and law students, joined by practitioners and policy makers, to work together.</p>`;
+
+const P2 = `<h3>The Population Explosion</h3>
+<p>The population of the earth is growing fast. In 1950, it was 2.5 billion. By 1992, it had jumped to 5.5 billion. By the year 2050, it will probably reach 10 billion. The worldwide trend is clearly towards rapid population growth. However, it is not happening in all parts of the world. The population of industrialized countries has almost stopped growing. But in less-developed countries, it continues to grow at a very fast rate. Every year, about 97 million people are added to the world population. About 90 percent of these are in less-developed countries.</p>
+<p>The reason for this difference in population growth lies in the birth rate. (The birth rate is the average number of children per woman of child-bearing age.) Population increases or decreases according to the birth rate. When the birth rate is over 2.0, the population grows. When it is less than 2.0, the population decreases. In industrialized countries, a very low birth rate has caused population growth to slow down or stop altogether. Italy has the lowest birth rate in the world – only 1.3. In most European countries and in Japan, the birth rate is under 2.0. The birth rate in the United States is just over 2.0.</p>
+<p>While birth rates have been declining in these countries, life expectancy has been increasing. (Life expectancy is the average length of a person’s life.) In almost all the industrialized countries, life expectancy is now well over 70 years of age. This means that the percentage of older people in the population is increasing. In Italy, for example, one quarter of all Italians will be over 65 years old by the year 2015.</p>
+<p>In less-developed countries, the situation is completely different. The birth rate in many places is extremely high. It is over 7.0 in many African countries and as high as 8.3 in Rwanda. At the same time, life expectancy in these countries is very low. For example, the life expectancy of an Ethiopian is less than 40 years. The population, on average, is very young, which means a high percentage of women of child-bearing age. Thus, even if birth rates decline, the population will continue to increase for many years.</p>
+<p>Rapid population growth also partly explains why less-developed countries remain much poorer than industrialized countries. There is already an enormous difference in wealth. The average annual income per person in industrialized countries is about $16,500. In less-developed countries, it is only about $750. As the population increases, so do the problems. Crowding on the land means that water, food, and fire-wood become ever more difficult to find. Hunger and disease kill millions, especially children. And, as a result, people flood to the cities, or to other countries to look for a better life.</p>
+<p>Thus, the population explosion is another global problem that needs a global solution.</p>`;
+
+const SUMM = [
+ "There are a number of factors which may delay the process of globalization.",
+ "The differences between people become less important as a result of economic globalization.",
+ "Several corporate household names exemplify current global trends.",
+ "International free trade is directed by global agreements and covers a far greater range of commodities than was traditional.",
+ "The developed world continues to dominate the process of globalization.",
+ "Economic power does not necessarily dictate policy when human issues stand in its way.",
+ "The size of foreign investment and the globalization of service industries are clearly demonstrated in most areas of the world.",
+ "Concentration of economic power is tending to cause greater tension between the rich and the poor.",
+ "The rich and the poor have been so far apart for such a long time.",
+ "The poor countries buy the products which have been produced in the rich countries."
+];
+const P3 = `<h3>Economic Globalization</h3>
+<p class="np">Money is increasingly stateless, with most countries abandoning exchange controls. Businesses of all sizes can now operate on a global basis.</p>
+<p class="np"><b>The global market place.</b> Money and goods are moved from country to country with little regard for distances or borders. More and more services are traded internationally. On the other hand, labor remains largely immobile (and therefore vulnerable to job losses) – an anomaly which can have serious social implications. The growth in international trade is a telling indicator of the globalization of business in recent decades. Between 1900 and 1950, world trade barely doubled. Since then, the volume of trade has risen twelvefold. In OECD countries, the majority of goods used by households and industries include imported materials or parts. Complex manufacturing activities now span the globe.</p>
+<p class="np"><span class="pn">89.</span> Perhaps the most obvious sign of globalization is in the economic area. The logos of corporate giants such as Coca-Cola, Nike, Shell and Mercedes are a common sight in cities on every continent. While trade has long been a part of the international scene, its volume has rocketed in the last decade, along with foreign capital investment. Business operates in a worldwide environment, with competition in faraway countries as much of a threat to a manufacturer or service provider as a rival in a neighboring town.</p>
+<p class="np"><span class="pn">90.</span> In 1996, foreign direct investment (FDI) around the world was $553 billion – more than twice the figure for 1990 ($239 billion). The biggest recipient countries were the US ($77 billion), China ($40 billion), the UK ($32 billion) and France ($22 billion) followed by Brazil ($10 billion), Singapore ($9 billion), Indonesia, the Netherlands and Mexico ($8 billion each), and Australia, Canada and Spain ($6 billion each). Some $15 billion was invested in the former Soviet bloc in Europe and Central Asia. Elsewhere in the developing world, Malaysia, Peru, India, Argentina, Chile, Colombia, Thailand, Venezuela, Vietnam, the Philippines and Nigeria all had FDI exceeding $1 billion. Meanwhile, global merchandise exports grew from $1.9 trillion in 1980 to $5.4 trillion in 1996. Trade in services has leapt ahead too. For example, it has become commonplace for European airlines to get their computer programming done in Asia and for banks, accountants and advertising agencies to sell their services in dozens of different countries.</p>
+<p class="np"><span class="pn">91.</span> Services and intellectual property rights are now covered by the international rules of the World Trade Organization, making it easier and more lucrative for companies to sell services and know-how across borders. Trade in goods has been encouraged by the fall in tariff barriers brought about by successive GATT rounds. The weighted mean tariff for products entering the European Union was down to 5% by 1997 and just over 4% in the US. The comparative figure for Japan was less than 3%. India’s weighted mean tariff fell from 83% in 1990 to 27.7% in 1997 as it gradually opened itself to international trade and investment.</p>
+<p class="np"><span class="pn">92.</span> Of course, tariffs do not tell the whole story, since trade can equally be impeded by cultural differences, domestic regulation, language barriers and, as the World Bank delicately puts it, “private collusive behavior and information asymmetries”.</p>
+<p class="np"><span class="pn">93.</span> The three most powerful trading blocs are the EU, APEC and NAFTA which together account for over 90% of international trade. Economic globalization is a phenomenon which impacts on all countries but which is of main benefit to the industrialized world – which has goods to sell and money to buy. Africa, the lost continent, has increased its trade with the outside world but its share of global FDI and trade is tiny.</p>
+<p class="np"><span class="pn">94.</span> One of the dangers of economic globalization is the further concentration of power in those who are already rich. The gap between rich and poor nations has widened in recent years, despite the catch-up success of a few countries such as the Asian “tigers”. A similar division is taking place between individual haves and have-nots even within the industrialized countries. Those without money are pushed to the margins of society, while commercial thinking spreads from business to penetrate socio-cultural sectors such as education, health care, the arts and even religion.</p>
+<p class="np"><span class="pn">95.</span> Globalization, as driven largely by short-term economic pressures, is based on consumerism, with people being regarded primarily as “customers”. They are segmented by income group rather than by cultural differences. The value of, say, social manners or communal worship tends to be submerged, along with “non-economic” considerations such as animal rights or the “health” of the oceans.</p>
+<p class="np"><span class="pn">96.</span> Yet the image of global business as a juggernaut destroying everything in its path is misleading. Companies may try to shape consumer demand but cannot disregard customer concerns such as health and environment. The more sophisticated companies take care to emphasize their social responsibilities, working more closely with governments and NGOs to ensure that “sustainability” is built into their long-term business plans. For example, Unilever’s support for the Marine Stewardship Council shows how economic power can be used to protect global resources.</p>`;
+
+const CLOZE = `<p>In most capital cities, which were built long before the heyday of the private car, there is rarely enough space for moving traffic, and certainly not enough for parked <b>(63)</b> ______. Buses may not move slowly because of the volume of <b>(64)</b> ______, thus encouraging commuters to abandon public transport. Banning traffic from some areas may help, but such a <b>(65)</b> ______ actually diminish the number of cars coming into the city. What has happened in effect is that the needs of private car have become the number one priority, and the older functions of the city center as meeting place and focus for social life have been lost. The new city cannot <b>(66)</b> ______ without a series of ring roads. Giant car parks are its new places and cathedrals. During working hours of the day, there is the constant <b>(67)</b> ______ of traffic, but at night the center is almost empty, apart from a few homeless in doorways. Most people have <b>(68)</b> ______ back to the suburbs, and very few of those who live in the center have cars, for often there is nowhere to park them. The old city, with its narrow streets, may still retain a lively <b>(69)</b> ______ but that may be because it exists as an island, where no cars are permitted. Unless the local authorities have not yet plucked up the courage to ban most traffic from the streets, in which the city center is <b>(70)</b> ______ by day, and a gigantic car park by night.</p>`;
+
+const GLOSS_CLOZE = [
+ ["heyday","the time of greatest success or popularity","សម័យរុងរឿង"],
+ ["commuters","people who travel to work every day","អ្នកធ្វើដំណើរទៅធ្វើការប្រចាំថ្ងៃ"],
+ ["abandon","stop using; leave","បោះបង់"],
+ ["diminish","make smaller; reduce","កាត់បន្ថយ"],
+ ["ring roads","roads that go around a city","ផ្លូវក្រវ៉ាត់ក្រុង"],
+ ["retain","keep","រក្សាទុក"],
+ ["pluck up the courage","find the bravery to do something difficult","ហ៊ានធ្វើ / ប្រមូលភាពក្លាហាន"]
+];
+const GLOSS1 = [
+ ["seminar","a meeting for discussion and training","សិក្ខាសាលា"],
+ ["deregulated","with fewer government rules","ដែលបន្ធូរ ឬលុបបទប្បញ្ញត្តិ"],
+ ["obsolete","out of date; no longer used","ហួសសម័យ"],
+ ["bylaw","a rule made by a local authority or organisation","បទបញ្ជាមូលដ្ឋាន"],
+ ["codicil","an addition to a legal document","ឯកសារបន្ថែមលើលិខិតច្បាប់"],
+ ["litigious","often taking disputes to court","ចូលចិត្តប្តឹងផ្តល់"],
+ ["proliferation","a rapid increase in number","ការកើនឡើងយ៉ាងឆាប់រហ័ស"],
+ ["regime","a system of rules or government","របប"],
+ ["curriculum","the subjects in a course of study","កម្មវិធីសិក្សា"],
+ ["dispute resolution","solving disagreements","ដំណោះស្រាយវិវាទ"],
+ ["multifaceted","having many different parts","ពហុមុខ / មានច្រើនផ្នែក"],
+ ["pioneer","the first person to do something","អ្នកត្រួសត្រាយផ្លូវ"],
+ ["simulation","acting out a real situation for practice","ការធ្វើត្រាប់ / ការក្លែងធ្វើ"],
+ ["disadvantaged","poor; without normal opportunities","ជួបការលំបាក / ខ្វះខាត"],
+ ["complement","add to something to make it complete","បំពេញបន្ថែម"],
+ ["interdisciplinary","using several subjects together","អន្តរវិញ្ញាសា"],
+ ["practitioners","people who work in a profession","អ្នកអនុវត្តវិជ្ជាជីវៈ"]
+];
+const GLOSS2 = [
+ ["birth rate","average number of children per woman","អត្រាកំណើត"],
+ ["life expectancy","average length of a person’s life","អាយុកាលមធ្យម"],
+ ["industrialized","with many factories and modern industry","ដែលមានឧស្សាហូបនីយកម្ម"],
+ ["less-developed","poorer, with less industry","ដែលអភិវឌ្ឍតិច"],
+ ["child-bearing age","the age when a woman can have children","វ័យអាចមានកូន"],
+ ["decline","become smaller; go down","ថយចុះ"],
+ ["enormous","very large","ធំធេង"],
+ ["crowding","too many people in one place","ការកកកុញ"],
+ ["infer","understand something that is not stated directly","សន្និដ្ឋាន"]
+];
+const GLOSS3 = [
+ ["stateless","not belonging to any country","មិនជាប់នឹងរដ្ឋណាមួយ"],
+ ["exchange controls","government limits on changing currency","ការត្រួតពិនិត្យការប្តូររូបិយប័ណ្ណ"],
+ ["immobile","not able to move","មិនអាចផ្លាស់ទីបាន"],
+ ["vulnerable","easily hurt or damaged","ងាយរងគ្រោះ"],
+ ["anomaly","something unusual or unexpected","ភាពមិនប្រក្រតី"],
+ ["foreign direct investment (FDI)","money a foreign company invests in a country","វិនិយោគផ្ទាល់ពីបរទេស"],
+ ["recipient","a person or country that receives something","អ្នកទទួល"],
+ ["lucrative","making a lot of money","រកប្រាក់ចំណេញបានច្រើន"],
+ ["tariff","a tax on imported goods","ពន្ធគយ"],
+ ["impede","slow down or block","រារាំង"],
+ ["collusive","secretly working together dishonestly","ឃុបឃិតគ្នា"],
+ ["asymmetry","lack of balance or equality","ភាពមិនស្មើគ្នា"],
+ ["trading bloc","a group of countries that trade together","ប្លុកពាណិជ្ជកម្ម"],
+ ["haves and have-nots","rich people and poor people","អ្នកមាន និងអ្នកក្រ"],
+ ["margins of society","the edge of society, ignored and excluded","គែមសង្គម (ត្រូវគេមិនអើពើ)"],
+ ["consumerism","a focus on buying things","លទ្ធិប្រើប្រាស់និយម"],
+ ["segmented","divided into groups","បែងចែកជាក្រុម"],
+ ["submerged","hidden; pushed under","ត្រូវលិចបាត់ / ត្រូវបំភ្លេច"],
+ ["juggernaut","a huge force that nobody can stop","កម្លាំងដ៏ធំដែលមិនអាចទប់បាន"],
+ ["sustainability","using resources so they last for the future","និរន្តរភាព"]
+];
+const GLOSS4 = [
+ ["bloom","produce flowers","រីក (ផ្កា)"],
+ ["doubtful","not sure something is true","សង្ស័យ"],
+ ["cholesterol","a fatty substance in the blood","កូឡេស្តេរ៉ុល"],
+ ["death toll","the number of people killed","ចំនួនអ្នកស្លាប់"],
+ ["soaring","rising very fast","កើនឡើងយ៉ាងខ្លាំង"],
+ ["violation","breaking a law or rule","ការរំលោភ"]
+];
+
+const HW = {
+ 1:[["gold rush","many people rushing to a place to find gold","រលកនៃការស្វែងរកមាស"],["prospectors","people searching for gold or minerals","អ្នករុករករ៉ែ"],["invaded","entered in large numbers","ហូរចូលយ៉ាងច្រើន / ឈ្លានពាន"]],
+ 2:[["undergoing","experiencing (a change)","កំពុងឆ្លងកាត់"],["flowering","a period of growth and success","ការរីកចម្រើន"],["renaissance","a rebirth of art and culture","ការរស់ឡើងវិញនៃវប្បធម៌"]],
+ 3:[["bring into question","make people doubt","ធ្វើឱ្យមានការសង្ស័យ"],["effectiveness","how well something works","ប្រសិទ្ធភាព"]],
+ 4:[["overwhelmingly","by a very large majority","យ៉ាងលើសលប់"],["oppose","be against","ប្រឆាំង"],["presidency","the office of the president","តំណែងប្រធានាធិបតី"]],
+ 5:[["bicentennial","200th anniversary","ខួបលើកទី ២០០"],["appropriate","suitable","សមរម្យ"],["pamphlet","a small thin booklet","ខិត្តប័ណ្ណ"],["edition","one version of a printed text","ការបោះពុម្ព"]],
+ 6:[["predecessor","the one that came before","អ្នក / របស់ពីមុន"]],
+ 7:[["dehydrated","dried; with the water removed","ស្ងួត (ដកទឹកចេញ)"],["heat proof","not damaged by heat","ធន់នឹងកម្តៅ"],["warehouse","a large building for storing goods","ឃ្លាំង"]],
+ 8:[["empowered","given official power","ទទួលសិទ្ធិអំណាច"],["summon(s)","officially order someone to come","កោះហៅ"],["detain","keep someone in custody","ឃុំខ្លួន"],["designated","officially chosen for a purpose","ដែលបានកំណត់"]],
+ 9:[["real estate","land and buildings","អចលនទ្រព្យ"],["coveted","strongly wanted by many people","ដែលគេប្រាថ្នាខ្លាំង"],["commodity","a product that is bought and sold","ទំនិញ"]],
+ 10:[["resignation","leaving a job by choice","ការលាលែងពីតំណែង"],["aides","assistants to an important person","ជំនួយការ"]],
+ 12:[["arguments","reasons given to support an idea","អំណះអំណាង"]],
+ 13:[["initiate","start","ផ្តួចផ្តើម"],["pension","money paid after retirement","ប្រាក់សោធននិវត្តន៍"],["recouped","got back (money spent)","ទទួលបានវិញ"],["absenteeism","often being absent from work","អវត្តមានញឹកញាប់"]],
+ 14:[["reminiscent of","making you think of; similar to","ដែលរំលឹកដល់ / ស្រដៀងនឹង"]],
+ 15:[["longevity","long life","អាយុវែង"],["life span","how long something lives","អាយុកាល"]],
+ 16:[["aggression","angry, violent behaviour","ការឈ្លានពាន"],["instinct","a natural feeling you are born with","សភាវគតិ"],["redundant","no longer needed","លែងត្រូវការ"]],
+ 17:[["camouflage","hide by matching the background","ក្លែងបន្លំលាក់ខ្លួន"],["uniform","special clothes for soldiers or workers","ឯកសណ្ឋាន"]],
+ 18:[["minority","the smaller group","ភាគតិច"]],
+ 19:[["enthusiastic","very interested and excited","សាទរខ្លាំង"]],
+ 20:[["accommodate","make room for; adapt to","សម្រួល / ទទួលយក"],["succeeding","coming after; next","បន្តបន្ទាប់"]],
+ 21:[["descendants","children, grandchildren and later family","កូនចៅជំនាន់ក្រោយ"],["nomads","people who move from place to place","ជនពនេចរ"],["straits","a narrow sea passage","ច្រកសមុទ្រ"]],
+ 22:[["conclusion","the end","ការបញ្ចប់"],["union","a workers’ organisation","សហជីព"],["congressional representative","a member of the US parliament","តំណាងរាស្ត្រនៃសភាអាមេរិក"]],
+ 23:[["statistical","using numbers and data","ផ្នែកស្ថិតិ"],["entry wound","the hole where a bullet enters the body","មុខរបួសចូល"],["impact","the force of hitting","កម្លាំងប៉ះទង្គិច"]],
+ 24:[["Postmaster General","head of the postal service","អគ្គនាយកប្រៃសណីយ៍"],["tirelessly","without stopping or getting tired","ដោយមិនចេះនឿយហត់"],["efficiency","working well without waste","ប្រសិទ្ធភាព"]],
+ 25:[["cater for","provide what people want","បំពេញតាមតម្រូវការ"],["quarters","four equal parts","វគ្គមួយភាគបួន"]],
+ 27:[["condemn","strongly criticise","ថ្កោលទោស"],["contribution","what something gives or adds","ការចូលរួមចំណែក"]],
+ 28:[["nerve gas","a poisonous gas that attacks the nerves","ឧស្ម័នពុលប្រព័ន្ធប្រសាទ"],["weapons of mass destruction","weapons that can kill very many people","អាវុធប្រល័យលោក"]],
+ 29:[["sparked","caused suddenly","បង្កឱ្យកើត"],["rioting","violent behaviour by a crowd","កុប្បកម្ម"],["norm","the usual practice","ទម្លាប់ធម្មតា / បទដ្ឋាន"]],
+ 30:[["trunk","an elephant’s long nose","ប្រមោយ"],["undergrowth","bushes and plants under trees","ព្រៃគុម្ពោត"],["inaccessible","hard to reach","ពិបាកចូលដល់"]],
+ 31:[["endangered species","animals that may soon disappear","ប្រភេទសត្វជិតផុតពូជ"],["set forth","state clearly","ចែង"],["curbs","limits","ការរឹតត្បិត"],["big game hunting","hunting large wild animals","ការបរបាញ់សត្វធំៗ"]],
+ 32:[["ecology","the relationship between living things and nature","អេកូឡូស៊ី"]],
+ 33:[["misogynist","a man who hates women","អ្នកស្អប់ស្ត្រី"],["detract from","make something seem less good","បន្ថយតម្លៃ"],["astonishing","very surprising","គួរឱ្យភ្ញាក់ផ្អើល"]],
+ 34:[["inflation","general rise in prices","អតិផរណា"],["at all costs","whatever happens","ទោះជាយ៉ាងណាក៏ដោយ"]],
+ 35:[["aftermath","the period after a bad event","ក្រោយហេតុការណ៍"],["amendments","changes to a law","វិសោធនកម្ម"],["abolish","end officially","លុបបំបាត់"],["suffrage","the right to vote","សិទ្ធិបោះឆ្នោត"],["regardless of","without considering","ដោយមិនគិតពី"]],
+ 36:[["plateau","a high, flat area of land","ខ្ពង់រាប"],["backed by","supported by","ដោយមានការគាំទ្រពី"],["showpiece","the best example, shown with pride","ស្នាដៃគំរូ"]],
+ 37:[["master","learn completely","ស្ទាត់ជំនាញ"]],
+ 39:[["crop rotation","growing different crops in turn","ការដាំដំណាំឆ្លាស់"],["optimum","best","ល្អបំផុត"],["age-old","very old","ចាស់បុរាណ"]],
+ 40:[["premiums","money paid for insurance","បុព្វលាភធានារ៉ាប់រង"],["deterred","stopped or discouraged","រារាំង / បង្អាក់"],["influx","arrival in large numbers","ការហូរចូល"]]
+};
+const G = (form, clue, miss, why, fix) => ({form, clue, miss, why, fix});
+const V = (w, m, km, wrong, note, fix) => ({w, m, km, wrong, note, fix});
+
+const PARTS = [
+ {title:"Section 1. Grammar", pts:"40 marks", blocks:[
+  {instr:"For questions 1 to 25, choose (A), (B), (C) or (D) that best fills the gap in each sentence.", start:1, qs:[
+   ["The Nevada gold rush began in 1859 ______ within weeks the area was invaded by prospectors from the East.",["because","that","and","while"],2,G("Clause + <b>and</b> + clause (joining two events in order)","Two complete clauses: “The gold rush began…” and “the area was invaded…”; “within weeks” shows the next event in time.","A conjunction to join the two clauses.","<i>and</i> adds the next event. <i>because</i> gives the wrong reason; <i>while</i> means at the same time; <i>that</i> starts a noun clause.")],
+   ["Jacob Lawrence ______ in the New York district of Harlem when it was undergoing a flowering of black culture called the ‘Harlem Renaissance.’",["born","who was born","was born","being born"],2,G("Subject + <b>was born</b> (passive past)","The subject “Jacob Lawrence” has no main verb in the sentence.","The main verb.","<i>born</i> and <i>being born</i> are not full verbs; <i>who was born</i> makes a relative clause, so the sentence still has no main verb.")],
+   ["Recent events in what was once Yugoslavia have brought into question the purpose and ______ of the United Nations as an organization to maintain peace in the world.",["are generally effective","to be general effectively","general effectiveness","being generally effective"],2,G("Parallel nouns: the <b>noun</b> and <b>adjective + noun</b> of …","“the purpose and ___ of” – “purpose” is a noun.","A noun phrase to match “purpose”.","Only <i>general effectiveness</i> is a noun phrase. The others are verbs or verb phrases.")],
+   ["Only once over the past few years ______ so overwhelmingly to oppose the will of the presidency.",["the Senate has voted","the Senate will vote","has the Senate voted","the Senate voted"],2,G("<b>Only once</b> + auxiliary + subject + V3 (inversion)","“Only once” starts the sentence; “over the past few years” needs the present perfect.","Auxiliary (has) + subject + past participle.","A and D have normal word order; B is the wrong tense.")],
+   ["______ our recent celebration of the bicentennial of the Bill of Rights, it is particularly appropriate that the House of Representatives issues this pamphlet edition of the Constitution.",["Depending on","Only due to","In light of","Merely"],2,G("<b>In light of</b> + noun, main clause","A noun phrase follows (our recent celebration) and the meaning is “because of the celebration, it is appropriate”.","A preposition meaning “considering / because of”.","<i>Depending on</i> = it changes according to; <i>Only due to</i> is too strong; <i>Merely</i> is an adverb and cannot take a noun here.")],
+   ["Unlike its predecessor, which only accepted ______ Apple software, ______ to Microsoft and DOS programs.",["and switched the new Apple Power","switching the new Apple Power","is switching the new Apple Power","the new Apple Power can be switched"],3,G("<b>Unlike</b> X, + subject + verb","“Unlike its predecessor, which only accepted Apple software,” is not a main clause. The main clause is missing.","Subject + verb of the main clause.","Only D has a subject (the new Apple Power) + verb (can be switched). Note: the first gap in the original paper needs nothing.")],
+   ["The dehydrated milk was sent in heat proof ______ packs ideal for storage in the UNICEF warehouse.",["that making them","that is","which made it","and its"],2,G("…, <b>which</b> + verb (which refers to the whole idea)","The packs made the milk “ideal for storage”.","A relative pronoun + verb.","Official answer C. This sentence is poorly written in the original paper, so don’t spend much time on it.")],
+   ["The Committee for Un-American Activities was empowered not only to summons individuals for questioning ______ to detain them in a specially designated detention center.",["and to","but occasionally","occasionally","and also"],1,G("<b>not only</b> … <b>but (also)</b> … (paired conjunction)","“not only to summons…”","The word “but” to complete the pair.","Only B has “but”: not only to summon … but occasionally to detain. “and also” breaks the pair.","D")],
+   ["In Bombay, ______ can run as high as in New York, real estate is an especially coveted commodity.",["where land prices","land prices","who’s land prices","because of land prices"],0,G("Place, <b>where</b> + subject + verb, main clause","Two verbs: “can run” and “is”. The main clause is “real estate is…”, so the first part must be a relative clause about Bombay.","Relative adverb (where) + subject.","B gives two clauses with no connector; <i>who’s</i> = who is; <i>because of</i> + noun cannot take the verb “can run”.")],
+   ["The resignation of the president was a shock to government aides and party supporters ______ by the vice president who knew of the illness.",["and also had been expected","which is expected","expected","but had been expected"],3,G("… <b>but had been</b> + V3 (contrast + past perfect passive)","“a shock to aides” vs. “the vice president who knew of the illness” – a contrast.","A contrast word + passive verb.","<i>but</i> shows the contrast; past perfect because the expectation came before the resignation.")],
+   ["Einstein explained that the reason why he had only one bar of soap to shave, wash and shampoo his hair with was that more soap products ______ too complicated.",["had been","is","are being","would have been"],3,G("<b>would have</b> + V3 (imagined / unreal situation)","“he had only one bar of soap” – more soap products are only an imagined situation.","A conditional verb form.","<i>had been</i> would mean the products really existed. The imagined situation needs <i>would have been</i>.","A")],
+   ["Supporters of nuclear energy to produce electricity ______ three arguments, two of them economic and the third political.",["while usually quoting","usually quoting","who usually quote","usually quote"],3,G("Long subject + <b>main verb</b>","“Supporters (of nuclear energy to produce electricity)” is a long subject with no verb.","The main verb (plural, present simple).","A and B are -ing forms, not main verbs; C makes a relative clause, still no main verb.")],
+   ["A major reason for a company ______ a health and pension plan is that in the long term their investment is recouped by lower absenteeism.",["to initiate and maintaining","to initiate and maintain","which initiate and maintain","that initiating and maintaining"],1,G("a reason <b>for</b> sb <b>to</b> V <b>and</b> (to) V","“A major reason for a company ___” and the main verb “is” comes later.","A to-infinitive, with two verbs in parallel.","A mixes <i>to</i> + <i>-ing</i> (not parallel); C and D are not correct after “for a company”.")],
+   ["______ last October, the Euro Palace is in some ways reminiscent of the White House.",["Finishes","Finished","Finishing","To finish"],1,G("<b>V3</b> (past participle) at the start, + subject + verb","“last October” and the palace was finished by builders (passive meaning).","A participle that describes the subject.","<i>Finishing</i> would mean the palace finished something (active); <i>Finishes</i> is a full verb; <i>To finish</i> shows purpose.")],
+   ["With regard to the longevity of stars, ______, the longer the life span.",["the slower is the development","when development is slow","the slower the development","slowing development"],2,G("<b>The</b> + comparative + noun, <b>the</b> + comparative + noun","“the longer the life span” – the second half of the pattern.","The first half, in the same shape.","C matches the second half exactly (no verb). B and D do not use the pattern.")],
+   ["In tomorrow’s society, the traditional role of men will disappear ______ their capacity for aggression and instinct to dominate women will be redundant.",["because of","depends on","as","but as"],2,G("Clause + <b>as</b> (= because) + clause","“their capacity … will be redundant” is a full clause with a verb.","A conjunction of reason.","<i>because of</i> needs a noun only; <i>depends on</i> is a verb; <i>but as</i> adds a wrong contrast.")],
+   ["The chameleon’s capacity to change color and camouflage itself is being studied by scientists ______ to the creation of a new uniform.",["in order","with a view","trying to make","in the hope"],1,G("<b>with a view to</b> + noun / V-ing (= with the aim of)","“to the creation” – the word “to” is already there, followed by a noun.","The phrase that goes before “to + noun”.","<i>in order to</i> needs a verb; <i>in the hope of</i> uses “of”, not “to”; C makes “trying to make to the creation”.")],
+   ["______, the financial success of World Cup ’94, compared to basketball and American football, soccer remains a minority sports activity.",["In addition to","Despite","Although","Because of"],1,G("<b>Despite</b> + noun, subject + verb","“the financial success” (noun) + the contrast “remains a minority sport”.","A preposition of contrast.","<i>Although</i> needs a clause; <i>In addition to</i> and <i>Because of</i> give the wrong meaning.")],
+   ["______ were the astronauts that the training period was shortened by several weeks.",["Enthusiastically","So enthusiastic","Although enthusiastic","However enthusiastic"],1,G("<b>So</b> + adjective + be + subject + <b>that</b> … (inversion)","“___ were the astronauts that …” – the verb comes before the subject, and “that” shows a result.","So + adjective.","Only <i>So</i> pairs with <i>that</i> for a result.")],
+   ["______ they wisely built in a flexibility to accommodate change so that a living instrument of government could be passed down to succeeding generations.",["In order to","Although","Because","By so doing"],3,G("<b>By so doing</b>, subject + verb (= by doing this)","The gap is followed by a full main clause “they wisely built…”.","An adverb phrase that links to an earlier action.","<i>In order to</i> needs a verb; <i>Although</i> and <i>Because</i> would make the only clause dependent, with no main clause.")],
+   ["In brief, the article claimed ______ American Indians are the descendants of Turkic nomads who reached the continent by crossing the Bering Straits.",["of","that the","if","how the"],1,G("claim + <b>that</b> + clause","“claimed ___ American Indians are …” – a full clause follows.","“that” to start a noun clause.","<i>claim of</i> is wrong; <i>if</i> and <i>how</i> change the meaning.")],
+   ["______ the conclusion of the war, Baker was able to return to his career as a union lawyer and became a congressional representative.",["It was","On","In addition to the","With"],1,G("<b>On</b> + noun (= when / just after)","“the conclusion of the war” is a time event.","A preposition of time.","<i>On the conclusion of</i> = when it ended. <i>It was</i> makes two clauses; <i>In addition to the the</i> doubles “the”.")],
+   ["According to statistical analysis of the findings, ______ the harder the impact of the bullet.",["the smaller the entry wound become","and the smaller the entry wound","but the smaller is the entry wound","the smaller the entry wound"],3,G("<b>The</b> + comparative + noun, <b>the</b> + comparative + noun","“the harder the impact” – the second half of the pattern.","The first half, in the same shape, with no conjunction.","A has a wrong verb; B and C add a conjunction.")],
+   ["______ as the first Postmaster General, worked tirelessly to improve the efficiency of the postal service.",["It was Benjamin Franklin,","Being Benjamin Franklin,","While Benjamin Franklin,","Benjamin Franklin,"],3,G("Subject, <b>(appositive)</b>, verb","The verb “worked” has no subject.","The subject.","Only D gives a simple subject: Benjamin Franklin, (as the first Postmaster General), worked …")],
+   ["To cater for American tastes, ______ soccer matches of four quarters instead of two halves.",["junior leagues are experimenting on","junior leagues are experimenting with","junior leagues will be experimenting","as junior leagues are experimenting at"],1,G("<b>experiment with</b> + noun (try something new)","“soccer matches of four quarters” is a new idea they are trying.","Subject + verb + correct preposition.","<i>experiment on</i> = test on people/animals; C has no preposition; D makes a dependent clause.")]
+  ]},
+  {instr:"For questions 26 to 40, choose (A), (B), (C) or (D) that best fills the gap in each sentence.", start:26, qs:[
+   ["The Bay Bridge though longer than the Golden Gate Bridge ______ less well known to tourists visiting San Francisco.",["is","but is","being","have been"],0,G("Subject (+ though phrase) + <b>verb</b>","“The Bay Bridge” (singular) has no main verb.","A singular main verb.","<i>but is</i> – “though” already shows contrast; <i>being</i> is not a full verb; <i>have been</i> is plural.")],
+   ["While some people condemn television as a negative influence on children, ______ contribution to children’s education.",["others praise it to its","others praise it for it’s","but others praise it for its","others praise it for its"],3,G("<b>While</b> + clause, + clause; praise sb <b>for</b> sth; <b>its</b>","The sentence starts with “While”; “contribution” needs a possessive.","Subject + verb + “for” + possessive.","<i>praise to</i> is wrong; <i>it’s</i> = it is; <i>While … but</i> uses two connectors.")],
+   ["The terrorist nerve gas attack on the Tokyo subway is a nightmare true, ______ society is to weapons of mass destruction.",["which reveal how","it reveals how","and revealing how","revealing how"],3,G("…, <b>V-ing</b> (participle clause showing a result)","A complete sentence comes before the comma.","A participle phrase, not a new sentence.","<i>it reveals</i> joins two sentences with only a comma (a comma splice); <i>which reveal</i> has the wrong verb form; <i>and revealing</i> is not parallel. The original sentence is also missing words.","B")],
+   ["Forced random blood testing, ______ as the incident that sparked the rioting, has become the norm throughout the prison system.",["such","similar","like","same"],0,G("<b>such as</b> + example","The word “as” is already in the sentence after the gap.","The word that forms a fixed phrase with “as”.","<i>such</i> + <i>as</i> = such as. <i>like as</i>, <i>similar as</i> and <i>same as</i> without “the” are all wrong.","C")],
+   ["The elephant uses its trunk ______ feeding to pull down branches and brush aside undergrowth enabling it to get to the most inaccessible leaves.",["when","is","that it is","was"],0,G("<b>when</b> + V-ing (shortened time clause)","“feeding” has no subject or auxiliary.","A conjunction of time.","<i>when feeding</i> = when it is feeding. B, C and D add a second verb.")],
+   ["The Endangered Species Act of 1973 set forth the basic rules that apply in the US today, but ______ curbs on travel companies selling big game hunting tours.",["no","include","included no","are including"],2,G("…, but + <b>past verb</b> + no + noun","“set forth” is past; after “but” the same subject needs a second verb.","A past verb.","<i>no</i> alone has no verb; <i>include</i> and <i>are including</i> are the wrong tense.")],
+   ["Warmer temperatures led to changes in the ecology of Europe, ______ the animal population and methods of hunting.",["affecting","and affected","which affects","effecting"],0,G("…, <b>V-ing</b> (result of the main clause)","Comma + object “the animal population”.","A participle meaning “and this affected”.","<i>effect</i> (verb) = bring about; <i>which affects</i> is the wrong tense; <i>and affected</i> has the wrong subject.")],
+   ["______ world chess champion Bobby Fisher was a misogynist is well known, but that hardly detracts from his astonishing ability.",["That","Because","While","Being"],0,G("<b>That</b> + clause + is well known (a noun clause as subject)","“___ Fisher was a misogynist” is the subject of “is well known”.","A word to make the clause a noun.","Only <i>That</i> makes a clause act like a noun. (The sentence is slightly cleaned up from the original, which repeats a gap.)")],
+   ["Perhaps we should ______ inflation at all costs.",["then reducing","and reduce","although reduce","rather than reducing"],3,G("<b>rather than</b> + V-ing","“should ___ inflation”.","Official answer D.","The original sentence is missing words. In the exam, don’t spend time on items like this.")],
+   ["In the aftermath of the Civil War, the 13th, 14th, and 15th Amendments to the Constitution ______ the mission of the Bill of Rights by abolishing slavery and by taking the first steps toward providing suffrage for citizens regardless of race.",["continued","continuing","and continues","is continuing"],0,G("Subject + <b>past verb</b>","“In the aftermath of the Civil War” = past; the subject “Amendments” is plural and has no verb.","A past main verb.","<i>continuing</i> is not a full verb; C adds “and”; D is singular and the wrong tense.")],
+   ["The Piedmont Plateau supports Carolina’s rich tobacco trade and, backed by cigarette profits, ______ the show piece of Winston-Salem.",["Wake Forest College becoming","while Wake Forest College becomes","because Wake Forest College became","Wake Forest College has become"],3,G("… and, (participle phrase), <b>subject + verb</b>","After “and” there is an extra phrase, then a new clause is needed.","A new subject + verb.","A has no full verb; B and C add a second connector after “and”.")],
+   ["There are two basic fields of study that must be mastered to successfully complete the computer engineering course: software programming and ______.",["hardware designing","another that is hardware designing","one is hardware designing","also hardware designing"],0,G("Parallel structure: <b>noun + -ing</b> and <b>noun + -ing</b>","“software programming and ___”.","A phrase with the same form.","Only A matches “software programming”.")],
+   ["Although a hero of the 1812 war, Andrew Jackson was a peace loving man and only rarely ______ a gun after he became president.",["he carried","did he carry","when he carried","that he carried"],1,G("<b>only rarely</b> + auxiliary + subject + verb (inversion)","“only rarely” comes before the gap.","did + subject + base verb.","Negative adverbs like rarely, seldom, never need inverted word order.")],
+   ["On most of the farms, crop rotation is now computer guided for optimum timing and land usage ______.",["even such age old techniques as","when even such an age old technique as","even such an age old technique as","even such an age old technique is"],2,G("<b>even such a/an</b> + noun + <b>as</b>","“crop rotation” is singular, so we need “an age old technique”.","Official answer C.","The original sentence is incomplete. A is plural; B adds “when”; D adds a verb.")],
+   ["Neither the threat of another earthquake striking the region nor the high insurance premiums ______ to have deterred the influx of investors.",["seem","and seems","but would seem","seems"],0,G("<b>Neither</b> A <b>nor</b> B + verb agrees with B","The nearer subject is “the high insurance premiums” (plural).","A plural verb.","<i>seems</i> is singular; B and C add an extra conjunction.","D")]
+  ]}
+ ]},
+ {title:"Section 2. Vocabulary", pts:"30 marks", blocks:[
+  {instr:"For questions 41 to 56, choose A, B, C or D that best replaces or has a similar meaning to the underlined word or phrase in each sentence.", start:41, qs:[
+   ["More than three dozen novels were written by blacks between 1853 and 1899, autobiography <u>dominated</u> African American literature in the early 19th century.",["Controlled","Supported","Confirmed","Retarded"],0,V("dominated (v.)","controlled; was the strongest part","ត្រួតត្រា / គ្រប់គ្រង","supported = គាំទ្រ; confirmed = បញ្ជាក់; retarded = slowed down (ពន្យឺត)")],
+   ["During the rest of the decade, the valley <u>resembled</u> a boomtown.",["Separated","Looked like","Took place","Rested"],1,V("resembled (v.)","looked like; was similar to","ស្រដៀងនឹង / ដូចនឹង","separated = បំបែក; took place = កើតឡើង; rested = សម្រាក")],
+   ["For years the area <u>slumbered</u> serenely in its obscurity, until 1969 when the Forest Service granted a permit to Disney Enterprises.",["Sprawled","Crammed","Slept","Shriveled"],2,V("slumbered (v.)","slept; stayed quiet and inactive","ដេកលក់ / នៅស្ងៀមស្ងាត់","sprawled = spread out untidily (លាតសន្ធឹង); crammed = filled too full (ញាត់ណែន); shriveled = became dry and small (ស្វិតរួញ)")],
+   ["Clouds are created as the moist warm air cools and <u>condenses</u> to form water droplets.",["Shares","Melts","Forms","Thickens"],2,V("condenses (v.)","changes from gas into liquid; becomes thicker","ក្លាយពីចំហាយទៅជាទឹក / ខាប់","shares = ចែករំលែក; melts = រលាយ; thickens = ខាប់ (also a meaning of condense)","Official answer C. This item is debatable because “thickens” is also correct in a dictionary.")],
+   ["Language is an important factor in <u>accumulation</u> of culture.",["Acquisition","Accomplishment","Stimulation","Alleviation"],0,V("accumulation (n.)","gradually gathering or getting more","ការប្រមូលផ្តុំ / ការសន្សំបន្តិចម្តងៗ","acquisition = getting (ការទទួលបាន); accomplishment = success (សមិទ្ធផល); stimulation = ការជំរុញ; alleviation = ការបន្ធូរបន្ថយ")],
+   ["Throughout the 1800s some American most talented painters chose to <u>depict</u> landscapes and the daily activities of ordinary people.",["To admire","To show","To aspire","To ascertain"],1,V("depict (v.)","show or describe in a picture or words","គូរបង្ហាញ / ពណ៌នា","admire = កោតសរសើរ; aspire = ប្រាថ្នា; ascertain = find out for sure (ស្វែងរកឱ្យដឹងច្បាស់)")],
+   ["The few places left on earth that have not been altered by humankind are almost invariably <u>hostile</u> to human.",["Helpful","Hopeful","Unfriendly","Unaggressive"],2,V("hostile (adj.)","unfriendly; dangerous","អរិភាព / មិនរាក់ទាក់","helpful = ជួយ; hopeful = មានសង្ឃឹម; unaggressive = មិនឈ្លានពាន (the opposite)")],
+   ["In their homeland, the immigrants faced constant scarcity of labor and the lack liquid capital and circulating currency. These conditions <u>inspired</u> diversity and innovation.",["Envied","Relapsed","Refurbished","Encouraged"],3,V("inspired (v.)","encouraged; gave the idea or energy for","បំផុសគំនិត / លើកទឹកចិត្ត","envied = ច្រណែន; relapsed = became worse again (ធ្លាក់ចុះវិញ); refurbished = repaired and redecorated (ជួសជុលកែលម្អ)")],
+   ["Businesses are springing up and <u>thriving</u>.",["Constraint","Flourishing","Surviving","Reliable"],1,V("thriving (v./adj.)","growing strongly; very successful","រីកចម្រើន / ចម្រុងចម្រើន","constraint = limit (ការរឹតត្បិត); surviving = only staying alive (រស់រាន); reliable = គួរឱ្យទុកចិត្ត")],
+   ["Because of not having enough funds for several years, the nursing home care would <u>exhaust</u> the assets and available income of the most elderly people in just 1 year.",["Run out","Enhance","Gravitate","Generate"],0,V("exhaust (v.)","use up completely","ប្រើអស់ / ធ្វើឱ្យអស់","enhance = improve (បង្កើនគុណភាព); gravitate = move towards (ទាក់ទាញឆ្ពោះទៅ); generate = create (បង្កើត)")],
+   ["The federal government already faces a budget <u>deficit</u>, which threatens cutbacks in existing programs.",["Deposit","Circle","Loss","Relief"],2,V("deficit (n.)","spending more money than you receive","ឱនភាព (ថវិកា)","deposit = money put in a bank (ប្រាក់បញ្ញើ); circle = រង្វង់; relief = ការធូរស្រាល / ជំនួយ")],
+   ["Weyco launched a <u>policy</u> that prohibits its employees from smoking within the premises.",["service","group","rule","measure"],2,V("policy (n.)","an official rule or plan","គោលនយោបាយ","service = សេវា; group = ក្រុម; measure = action (វិធានការ) – close, but “rule” is the best match")],
+   ["However, the <u>opponents</u> of this policy argue that it is a violation of employee’s rights.",["against","proof of","an example of","pro"],0,V("opponents (n.)","people who are against something","អ្នកប្រឆាំង","pro = in favour of (គាំទ្រ) – the opposite; proof of = ភស្តុតាង")],
+   ["Employees must submit to <u>random</u> tests that detect if someone has smoked.",["frequent","announced","regular","unannounced"],3,V("random (adj.)","without a plan or pattern, so no warning","ដោយចៃដន្យ","frequent = ញឹកញាប់; announced = បានប្រកាសជាមុន (the opposite); regular = ទៀងទាត់")],
+   ["Those who smoke may be <u>suspended</u> or fired.",["scolded","sent home","hired","revered"],1,V("suspended (v.)","stopped from working for a period of time","ផ្អាកការងារ","scolded = ស្តីបន្ទោស; hired = ជួលឱ្យធ្វើការ; revered = deeply respected (គោរពបូជា)")],
+   ["Such bans are not legal everywhere: more than 20 states have passed laws that bar companies from <u>discriminating</u> against workers for lifestyle decisions.",["recognizing","giving favors to","treating unfairly","segregating with"],2,V("discriminating against (v.)","treating someone unfairly","រើសអើង","recognizing = ទទួលស្គាល់; giving favours to = ផ្តល់អនុគ្រោះ; segregating = separating groups (បំបែកក្រុម)")]
+  ]},
+  {instr:"For questions 57 to 62, choose (A), (B), (C) or (D) that best fills in the gap in each sentence.", start:57, qs:[
+   ["Along with the usual historical ______, this museum features an up-to-date display of hands-on information technology.",["fames","funds","values","exhibits"],3,V("exhibits (n.)","objects shown to the public in a museum","វត្ថុតាំងពិពណ៌","fames = not used in the plural; funds = មូលនិធិ; values = តម្លៃ")],
+   ["Besides the many exotic plants, these botanical gardens ______ an array of native birds and other wildlife.",["elevate","bright","embed","feature"],3,V("feature (v.)","include as an important part","មានបង្ហាញ / មានជាចំណុចពិសេស","elevate = raise (លើកកម្ពស់); bright = adjective, not a verb (ភ្លឺ); embed = fix inside (បង្កប់)")],
+   ["When arriving at the university, most international students are initially happy and excited, but after a while, they sometimes find it hard to adjust to the new country, different way of life, custom and values. On top of that, they also have to deal with the ______ of loss and inferiority to the local students.",["faith","great","sense","time"],2,V("sense (n.)","a feeling (a sense of loss = a feeling of loss)","អារម្មណ៍","faith = ជំនឿ; great = an adjective; time = ពេលវេលា")],
+   ["Japan boasts more vending machines per person than any other country in the world, with one for every 22 people. America, by contrast, has one for every 46; the European Community only one for every 200. Japanese vending machines are also more ______ sales.",["productive","brilliant","supportive","proceeding"],0,V("productive (adj.)","producing a lot; giving good results","មានផលិតភាព / ផ្តល់ផលច្រើន","brilliant = អស្ចារ្យ; supportive = គាំទ្រ; proceeding = continuing (ដំណើរការ)")],
+   ["It is almost summertime in Japan, which means it is time to head for the beach. Not the gritty stretch that ______ Japan from the ocean – a garbage dump and drag-race strip combined, atop dark volcanic sand.",["imports","separates","cogitate","fine"],1,V("separates (v.)","divides; is between two things","បំបែក / ខណ្ឌចែក","imports = នាំចូល; cogitate = think deeply (គិតពិចារណា); fine = ល្អ / ពិន័យ")],
+   ["Because of high cost and great distance, for some developed countries, it is time to head for the ______ beach park, with its predictable waves, clean, rubberized, sand-grained flooring and perfect weather – rain or shine.",["outdoor","indoor","open-air","natural"],1,V("indoor (adj.)","inside a building","ក្នុងអគារ","outdoor = ក្រៅអគារ; open-air = នៅទីវាល; natural = ធម្មជាតិ – rubber floors and perfect weather “rain or shine” must be indoors")]
+  ]},
+  {instr:"For questions 63 to 70, choose the most suitable word for each space.", start:63, passage:CLOZE, gloss:GLOSS_CLOZE, qs:[
+   ["(63)",["vehicles","pedestrians","drivers","areas"],0,V("vehicles (n.)","cars, buses and trucks","យានយន្ត","pedestrians = អ្នកថ្មើរជើង; drivers = អ្នកបើកបរ; areas = តំបន់ – only vehicles can be “parked”")],
+   ["(64)",["this","noise","congestion","traffic"],3,V("traffic (n.)","vehicles moving on roads","ចរាចរណ៍","noise = សំឡេងរំខាន; congestion = ការកកស្ទះ – “the volume of traffic” is the usual collocation")],
+   ["(65)",["area","issue","solution","way"],2,V("solution (n.)","a way to solve a problem","ដំណោះស្រាយ","issue = បញ្ហា; area = តំបន់; way = មធ្យោបាយ – banning traffic is presented as a solution")],
+   ["(66)",["build","survive","plan","construction"],1,V("survive (v.)","continue to exist","រស់រាន / បន្តមាន","build = សាងសង់ (needs an object); plan = ផែនការ; construction = សំណង់ (a noun)")],
+   ["(67)",["din","amount","parking","filing"],0,V("din (n.)","loud, continuous noise","សំឡេងអ៊ូអរ","amount = ចំនួន; parking = ការចតរថយន្ត; filing = ការរៀបចំឯកសារ")],
+   ["(68)",["parked","left","commuted","got"],1,V("left (v., past of leave)","went away","ចាកចេញ","parked = ចត; commuted = travelled to work (ធ្វើដំណើរទៅធ្វើការ) – also logical; got = បាន","Official answer B.")],
+   ["(69)",["activity","role","air","population"],0,V("activity (n.)","things happening; life and movement","សកម្មភាព","role = តួនាទី; air = ខ្យល់; population = ប្រជាជន")],
+   ["(70)",["surrounded","sparse","congested","deserted"],3,V("deserted (adj.)","empty, with no people","ស្ងាត់ជ្រងំ / គ្មានមនុស្ស","surrounded = ហ៊ុំព័ទ្ធ; sparse = few and spread out (តិចតួច); congested = កកស្ទះ","Official answer D. “congested” is also arguable for “by day”.")]
+  ]}
+ ]},
+ {title:"Section 3. Reading Comprehension", pts:"30 marks", blocks:[
+  {instr:"For questions 71 to 80, read the passage and answer the questions that follow.", start:71, passage:P1, gloss:GLOSS1, qs:[
+   ["What was the surprising conclusion of the seminar?",["A prediction of a changing role in the legal profession","A member of the public was hit in the face","Law was becoming more complex than simplified","Hundreds of codicils and revisions were being added to the law"],2,"Despite demands for deregulation, more rules are being added, so law is becoming MORE complex. D is a detail; C is the surprising conclusion."],
+   ["What would be the best title for the passage?",["Stanford’s curriculum","The lawyer of the 21st century","The changing role of the legal profession","Law and politics"],2,"The whole passage follows the seminar on “the changing role of the legal profession” and Stanford’s response."],
+   ["What could best replace ‘array’ in paragraph 2?",["Variation","Range","Learning","Understanding"],1,"an array of new skills = a range of new skills (ជួរ / ចំនួនច្រើនប្រភេទ)."],
+   ["What was agreed at the seminar?",["There would be more authoritarian countries","The training of lawyers would have to change","New technologies would require new global transactions","New leaders with new skills would be needed"],1,"“widespread agreement that … will require lawyers to master an array of new skills”, so training must change."],
+   ["What comparison is made between America and the rest of the world?",["They both have built trade barriers","They both frequently go to courts to resolve disputes","America’s trade is more internal than the rest of the world","Americans are more literate than those from the rest of the world"],1,"America is “litigious” (goes to court a lot) internally; the rest of the world creates rules for external lawsuits. Both use courts."],
+   ["What has Stanford done as a result of the seminar?",["Built a new institute","Opened a one year course in legal analysis, research and writing","Changed its educational program","They have joined with other colleges"],2,"“Stanford have instituted a number of changes to its curriculum.”"],
+   ["What could best replace ‘simulation’ in paragraph 3?",["Stimulation","Encouragement","Acting","Teaching"],2,"simulation = acting out a real situation, like role-play. Don’t confuse with stimulation (ការជំរុញ)."],
+   ["What kind of people did students help?",["Innovators","Wealthy clients","Clinic patients","Underprivileged citizens"],3,"“one of the Bay Area’s most disadvantaged communities” = underprivileged citizens."],
+   ["What could best replace ‘complement’ in paragraph 4?",["Add to","Replace","Praise","Complicate"],0,"complement = add to and complete (បំពេញបន្ថែម). Don’t confuse with compliment = praise (សរសើរ)."],
+   ["What curriculum change is being studied?",["The addition of handicrafts","To combine the practice of law with other subjects to solve cases","To include business studies","To structure solutions to environmental problems"],1,"Case studies about “the interaction of legal and non-legal factors” and interdisciplinary projects."]
+  ]},
+  {instr:"For questions 81 to 88, read the passage and answer the questions that follow.", start:81, passage:P2, gloss:GLOSS2, qs:[
+   ["This passage is about",["population growth in less-developed countries","birth rates around the world","population growth in different parts of the world","life expectancy in industrialized countries"],2,"It compares industrialized and less-developed countries. A, B and D are only parts of the passage."],
+   ["Population growth is",["fastest in less-developed countries","slowest in less-developed countries","happening everywhere at the same rate","slowing down around the world"],0,"“in less-developed countries, it continues to grow at a very fast rate.”"],
+   ["Population generally grows fastest when",["life expectancy increases","the birth rate increases","average income increases","the birth rate declines"],1,"“Population increases or decreases according to the birth rate.”"],
+   ["The birth rate in industrialized countries is",["about 1.3","generally high","rapidly increasing","around 2.0 or less"],3,"Most European countries and Japan are under 2.0; the US is just over 2.0. (1.3 is only Italy.)"],
+   ["We can infer from this passage that life expectancy in Italy",["is lower than in Japan","is under 70 years","is over 70 years","will decline in a few years"],2,"Italy is industrialized, and “in almost all the industrialized countries, life expectancy is now well over 70.”"],
+   ["In some less-developed countries, the birth rate is",["as high as 8.0","generally around 2.0","slowly decreasing","lower than in the industrialized countries"],0,"Rwanda has 8.3, so some countries are as high as 8.0 (or more)."],
+   ["The population in less-developed countries is very young because of a",["high life expectancy and low birth rate","low life expectancy and high birth rate","low average annual income","high percentage of women of child-bearing age"],1,"<b class='fix'>Answer key corrected (original key: D).</b> Many babies (high birth rate) and short lives (low life expectancy) make the population young. The passage says a young population LEADS TO many women of child-bearing age – it is the result, not the cause."],
+   ["Many less-developed countries stay poor because of",["their low annual income","the crowded cities","hunger and disease","the rapidly increasing population"],3,"“Rapid population growth also partly explains why less-developed countries remain much poorer.”"]
+  ]},
+  {instr:"For questions 89 to 96, read the text on ECONOMIC GLOBALIZATION. Choose the summarizing sentence (A–J) that matches each paragraph. There are more summary sentences than needed.", start:89, passage:P3, gloss:GLOSS3, summaries:SUMM, letters:true, qs:[
+   ["Paragraph 89",null,2,"C. Coca-Cola, Nike, Shell and Mercedes are “corporate household names” (well-known brands)."],
+   ["Paragraph 90",null,6,"G. Large FDI figures and services sold in many countries."],
+   ["Paragraph 91",null,3,"D. WTO and GATT rules (global agreements) now cover services and intellectual property too."],
+   ["Paragraph 92",null,0,"A. Culture, regulation and language barriers can impede (delay) trade."],
+   ["Paragraph 93",null,4,"E. Globalization is “of main benefit to the industrialized world”."],
+   ["Paragraph 94",null,7,"H. Power concentrates in the rich, and the gap between rich and poor widens."],
+   ["Paragraph 95",null,1,"B. People are grouped by income rather than by cultural differences."],
+   ["Paragraph 96",null,5,"F. Companies cannot ignore concerns like health and the environment."]
+  ]},
+  {instr:"For questions 97 to 100, read each short paragraph and choose A, B, C or D that is the best ending for each paragraph.", start:97, gloss:GLOSS4, qs:[
+   ["Most flowering plants bloom in spring or summer. But there are some plants that also have flowers in the winter. One of these is the peony. Certain kinds of peonies can produce beautiful red or pink flowers even ______",["on the warmest days of the year","when other flowers are blooming","on the coldest days of the year","when it has no leaves"],2,"The paragraph is about flowering in winter, so “even on the coldest days”."],
+   ["It may be possible in the future to choose the sex of your child. Researchers in France believe that they have found a way to influence the sex of an unborn child. They say that it depends on what the woman eats in the period before she gets pregnant. However, other researchers are doubtful about this theory. They say that the process is really much more complex. According to these critics, the new theory ______",["will change the way women eat","is much too complicated","does not deal with other factors","is influenced by the French people’s love of good food"],2,"The critics say the process is MORE complex than the theory, so the theory leaves out other factors. B is the opposite."],
+   ["Everyone knows that too much wine can have many bad effects on the body. Doctors discovered recently that a small amount of red wine may have at least one good effect. It may lower the level of cholesterol in the blood. However, new research now proves that this is not the result of the alcohol in the wine. Instead, scientists have learned that there is a special chemical that lowers cholesterol. This chemical is present in purple grape juice and perhaps in other grape products. So people with high cholesterol ______",["should drink lots of wine","should go to a doctor","can get the same benefit without drinking wine","should drink white wine"],2,"The chemical is also in grape juice, so they don’t need wine."],
+   ["Death toll and rates of injuries from traffic accidents in Cambodia, especially Phnom Penh, are now soaring dramatically. There are many factors that contribute to the accidents, ranging from drunk driving, violation of traffic law, poor road conditions and vehicles; however, most road users can prevent themselves from being victims and violators of traffic law if they ______",["use public transportation more than their personal transportation","escalate the amount of alcohol consumption","strictly obey the traffic law and are well aware of other road users’ feelings","use shortcuts and safer roads in the city"],2,"The ending must match “victims and violators of traffic law”: obeying the law."]
+  ]}
+ ]}
+];
+
+// ---------- build ----------
+const Q = []; // flat list
+const paper = document.getElementById("paper");
+const row = (k,v) => v ? `<div class="r"><span class="k">${k}</span><span class="v">${v}</span></div>` : "";
+function exHTML(item){
+  const e = item.ex, A = `<b>Answer ${L[item.ans]}${item.letters ? "" : " – " + item.opts[item.ans]}.</b>`;
+  if (typeof e === "string") return A + " " + e;
+  const fix = e.fix ? `<p class="fixp"><b class="fix">Answer key corrected</b> (original key: ${e.fix}).</p>` : "";
+  if (e.form) return fix + A + `<div class="tbl">${row("Form",e.form)}${row("Key clue",e.clue)}${row("What’s missing",e.miss)}${row("Why",e.why)}${HW[item.n] ? row("Hard words", HW[item.n].map(r=>`<b>${r[0]}</b> = ${r[1]} (<span lang="km">${r[2]}</span>)`).join("<br>")) : ""}</div>`;
+  return fix + A + `<div class="tbl">${row("Word",e.w)}${row("Meaning",e.m)}${row("Khmer",`<span lang="km">${e.km}</span>`)}${row("Answer",item.opts[item.ans])}${row("Wrong options to know",e.wrong)}${row("Note",e.note)}</div>`;
+}
+function glossHTML(g){
+  return `<details class="gloss"><summary>Hard words with Khmer meaning</summary><table><thead><tr><th>Word</th><th>Meaning</th><th>Khmer</th></tr></thead><tbody>${g.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td lang="km">${r[2]}</td></tr>`).join("")}</tbody></table></details>`;
+}
+PARTS.forEach((part, pi) => {
+  const h = document.createElement("div");
+  h.className = "part";
+  h.innerHTML = `<h2>${part.title}</h2><span>${part.pts}</span>`;
+  paper.appendChild(h);
+  part.blocks.forEach(b => {
+    const ins = document.createElement("p"); ins.className = "instr"; ins.textContent = b.instr; paper.appendChild(ins);
+    if (b.passage){ const p = document.createElement("div"); p.className="passage"; p.innerHTML = b.passage; paper.appendChild(p); }
+    if (!b.gloss && pi === 0){ const g = b.qs.flatMap((q,i)=>(HW[b.start+i]||[]).map(r=>[`${r[0]} <small>(Q${b.start+i})</small>`,r[1],r[2]])); if (g.length) b.gloss = g; }
+    if (b.gloss && !b.passage){ const gd=document.createElement("div"); gd.innerHTML=glossHTML(b.gloss); paper.appendChild(gd.firstChild); }
+    if (b.gloss && b.passage){ const gd=document.createElement("div"); gd.innerHTML=glossHTML(b.gloss); paper.appendChild(gd.firstChild); }
+    if (b.summaries){
+      const s = document.createElement("div"); s.className="passage"; s.style.marginTop="12px";
+      s.innerHTML = "<h3>Summary sentences</h3><ul class='summ'>" + b.summaries.map((t,i)=>`<li><b>${L[i]})</b>${t}</li>`).join("") + "</ul>";
+      paper.appendChild(s);
+    }
+    b.qs.forEach((q, i) => {
+      const n = b.start + i;
+      const opts = b.letters ? b.summaries.map((_,k)=>L[k]) : q[1];
+      const item = {n, text:q[0], opts, ans:q[2], ex:q[3], letters:!!b.letters, part:pi};
+      Q.push(item);
+      const el = document.createElement("div"); el.className = "q"; el.id = "q"+n;
+      el.innerHTML = `<p class="q-text"><span class="n">${n}.</span>${item.text}</p>
+        <div class="opts ${item.letters?'letters':''}" role="radiogroup" aria-label="Question ${n}">
+        ${opts.map((o,k)=> item.letters
+          ? `<button class="opt" role="radio" aria-checked="false" data-n="${n}" data-k="${k}" aria-label="${L[k]}"><span class="bub">${L[k]}</span></button>`
+          : `<button class="opt" role="radio" aria-checked="false" data-n="${n}" data-k="${k}"><span class="bub">${L[k]}</span><span>${o}</span></button>`).join("")}
+        </div>
+        <div class="ex">${exHTML(item)}</div>`;
+      paper.appendChild(el);
+    });
+  });
+});
+
+// answer sheet grid
+const grids = [document.getElementById("g1"),document.getElementById("g2"),document.getElementById("g3")];
+Q.forEach(q => {
+  const a = document.createElement("a"); a.className="cell"; a.href="#q"+q.n; a.textContent=q.n; a.id="c"+q.n;
+  grids[q.part].appendChild(a);
+});
+
+// ---------- state ----------
+let S = {answers:{}, start:null, submitted:false};
+try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch(e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} };
+
+function paint(){
+  Q.forEach(q => {
+    const el = document.getElementById("q"+q.n);
+    const chosen = S.answers[q.n];
+    el.querySelectorAll(".opt").forEach(b => {
+      const k = +b.dataset.k;
+      b.classList.toggle("sel", chosen === k);
+      b.setAttribute("aria-checked", chosen === k ? "true":"false");
+      b.classList.toggle("right", S.submitted && k === q.ans);
+      b.classList.toggle("bad", S.submitted && chosen === k && k !== q.ans);
+      b.disabled = S.submitted;
+    });
+    el.classList.toggle("done", S.submitted);
+    el.classList.toggle("ok", S.submitted && chosen === q.ans);
+    const c = document.getElementById("c"+q.n);
+    c.className = "cell" + (S.submitted ? (chosen === q.ans ? " good" : " badc") : (chosen !== undefined ? " ans" : ""));
+  });
+  const done = Object.keys(S.answers).length;
+  document.getElementById("count").textContent = `${done} / 100 answered`;
+  document.getElementById("submitBtn").disabled = S.submitted;
+  document.getElementById("startBtn").classList.toggle("hidden", !!S.start || S.submitted);
+  document.getElementById("resetBtn").classList.toggle("hidden", !S.start || S.submitted);
+  if (S.submitted) showResult();
+}
+
+paper.addEventListener("click", e => {
+  const b = e.target.closest(".opt"); if (!b || S.submitted) return;
+  const n = +b.dataset.n, k = +b.dataset.k;
+  if (S.answers[n] === k) delete S.answers[n]; else S.answers[n] = k;
+  if (!S.start) S.start = Date.now();
+  save(); paint(); tick();
+});
+
+function confirmTap(btn, label, action){
+  if (btn.dataset.armed){ clearTimeout(btn._t); delete btn.dataset.armed; btn.textContent = btn.dataset.orig; btn.classList.remove("armed"); action(); return; }
+  btn.dataset.orig = btn.textContent; btn.dataset.armed = "1"; btn.textContent = label; btn.classList.add("armed");
+  btn._t = setTimeout(() => { delete btn.dataset.armed; btn.textContent = btn.dataset.orig; btn.classList.remove("armed"); }, 4000);
+}
+// ---------- timer ----------
+const LIMIT = 90*60*1000;
+const clock = document.getElementById("clock");
+function tick(){
+  if (!S.start){ clock.textContent = "90:00"; return; }
+  const end = S.submittedAt || Date.now();
+  let left = LIMIT - (end - S.start);
+  const over = left < 0; left = Math.abs(left);
+  const m = Math.floor(left/60000), s = Math.floor(left/1000)%60;
+  clock.textContent = (over ? "+" : "") + String(m).padStart(2,"0") + ":" + String(s).padStart(2,"0");
+  clock.classList.toggle("low", over || left < 10*60*1000);
+  clock.title = over ? "Time is over – this shows how long you went past 90 minutes" : "Time remaining";
+}
+setInterval(tick, 1000); tick();
+document.getElementById("startBtn").onclick = () => { S.start = Date.now(); save(); paint(); tick(); };
+document.getElementById("resetBtn").onclick = (e) => {
+  confirmTap(e.currentTarget, "Tap again to reset time", () => { S.start = null; delete S.submittedAt; save(); paint(); tick(); });
+};
+
+// ---------- submit & results ----------
+document.getElementById("submitBtn").onclick = (e) => {
+  const left = 100 - Object.keys(S.answers).length;
+  const go = () => { S.submitted = true; S.submittedAt = Date.now(); if (!S.start) S.start = S.submittedAt; save(); paint(); tick(); window.scrollTo({top:0}); };
+  if (left > 0) confirmTap(e.currentTarget, `${left} unanswered – tap again to submit`, go); else go();
+};
+
+function showResult(){
+  const sc = [0,0,0]; Q.forEach(q => { if (S.answers[q.n] === q.ans) sc[q.part]++; });
+  const total = sc[0]+sc[1]+sc[2];
+  if (!S.score || S.score[0]!==total){ S.score=[total,sc[0],sc[1],sc[2]]; save(); }
+  const used = Math.round(((S.submittedAt||Date.now()) - S.start)/60000);
+  const weakest = ["Grammar","Vocabulary","Reading"][[sc[0]/40,sc[1]/30,sc[2]/30].reduce((m,v,i,a)=>v<a[m]?i:m,0)];
+  const r = document.getElementById("result");
+  r.classList.remove("hidden");
+  r.innerHTML = `<div class="big">${total}<span> / 100</span></div>
+    <p class="verdict">Finished in ${used} minute${used===1?"":"s"}. Your weakest part today: <b>${weakest}</b>. Read the explanations below, then write each mistake in your notebook.</p>
+    <div class="scores"><div>Grammar<b>${sc[0]} / 40</b></div><div>Vocabulary<b>${sc[1]} / 30</b></div><div>Reading<b>${sc[2]} / 30</b></div></div>
+    <div class="row"><button class="btn" id="onlyWrong">Show only mistakes</button><button class="btn" id="retry">Clear answers and retake</button></div>`;
+  document.getElementById("onlyWrong").onclick = (e) => {
+    const on = paper.classList.toggle("hide-right");
+    e.target.textContent = on ? "Show all questions" : "Show only mistakes";
+  };
+  document.getElementById("retry").onclick = (e) => {
+    confirmTap(e.currentTarget, "Tap again to clear everything", () => {
+      S = {answers:{}, start:null, submitted:false}; save();
+      r.classList.add("hidden"); r.innerHTML = ""; paper.classList.remove("hide-right"); paint(); tick(); window.scrollTo({top:0});
+    });
+  };
+}
+
+// mobile answer sheet toggle
+const aside = document.getElementById("aside");
+document.getElementById("sheetToggle").onclick = () => aside.classList.toggle("closed");
+if (window.matchMedia("(min-width:1001px)").matches) aside.classList.remove("closed");
+window.matchMedia("(min-width:1001px)").addEventListener("change", m => { if (m.matches) aside.classList.remove("closed"); });
+
+paint();
+</script>
+</body>
+</html>

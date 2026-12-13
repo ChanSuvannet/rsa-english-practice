@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Example Exam Day 1 – RSA English Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Public+Sans:wght@400;500;600;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F6F7F9; --sheet:#FFFFFF; --ink:#1B2A4A; --pencil:#5B6474; --line:#D9DDE5;
+  --mark:#1F6F5C; --mark-soft:#E3F1EC; --wrong:#B3261E; --wrong-soft:#FBE9E7; --gold:#9A6B00;
+  --serif:"Literata", Georgia, "Times New Roman", serif;
+  --sans:"Public Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#11161F; --sheet:#18202C; --ink:#E4E9F2; --pencil:#9AA4B5; --line:#2C3646;
+    --mark:#5BC0A0; --mark-soft:#173229; --wrong:#F2877D; --wrong-soft:#3A1E1C; --gold:#E0B44E;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#11161F; --sheet:#18202C; --ink:#E4E9F2; --pencil:#9AA4B5; --line:#2C3646;
+  --mark:#5BC0A0; --mark-soft:#173229; --wrong:#F2877D; --wrong-soft:#3A1E1C; --gold:#E0B44E;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--sheet)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+
+header.top{max-width:1180px;margin:0 auto;padding:28px 20px 8px}
+.paper-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-end;border-bottom:3px double var(--ink);padding-bottom:14px}
+.paper-head h1{font-family:var(--serif);font-weight:700;font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.15;margin:0}
+.paper-head p{margin:4px 0 0;color:var(--pencil)}
+.day{font-family:var(--serif);font-size:clamp(2.6rem,7vw,4.2rem);font-weight:700;line-height:1;color:var(--mark)}
+.day small{display:block;font-family:var(--sans);font-size:.85rem;font-weight:500;color:var(--pencil);text-align:right}
+.meta{display:flex;flex-wrap:wrap;gap:6px 28px;padding:10px 0;color:var(--pencil);font-size:.95rem}
+.meta b{color:var(--ink)}
+
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--sheet);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1180px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.clock{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.2rem;min-width:5.2ch}
+.clock.low{color:var(--wrong)}
+.count{color:var(--pencil)}
+.bar .sp{flex:1}
+.btn{border:1.5px solid var(--ink);background:transparent;border-radius:6px;padding:7px 14px;font-weight:600;cursor:pointer}
+.btn.primary{background:var(--ink);color:var(--sheet)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn.armed{background:var(--wrong);border-color:var(--wrong);color:#fff}
+.sheet-toggle{display:none}
+
+.wrap{max-width:1180px;margin:0 auto;padding:18px 20px 80px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;align-items:start}
+main{min-width:0}
+aside{position:sticky;top:calc(env(safe-area-inset-top,0px) + 70px)}
+
+.notice{background:var(--sheet);border:1px solid var(--line);border-left:4px solid var(--mark);padding:14px 16px;border-radius:4px;margin-bottom:22px}
+.notice p{margin:0 0 6px}.notice p:last-child{margin:0}
+
+.part{margin:34px 0 8px;display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:6px}
+.part h2{font-family:var(--serif);font-size:1.45rem;margin:0}
+.part span{font-weight:600;color:var(--pencil)}
+.instr{font-weight:600;margin:20px 0 10px}
+.passage{background:var(--sheet);border:1px solid var(--line);border-radius:4px;padding:18px 22px;font-family:var(--serif);line-height:1.75;max-width:72ch}
+.passage h3{font-size:1.1rem;margin:0 0 8px}
+.passage p{margin:0 0 12px;text-indent:1.4em}
+.passage p.np{text-indent:0}
+.passage p:last-child{margin-bottom:0}
+.passage .pn{font-family:var(--sans);font-weight:700;color:var(--mark)}
+.summ{list-style:none;padding:0;margin:0;font-style:italic}
+.summ li{padding:3px 0}
+.summ b{font-style:normal;display:inline-block;width:1.8em}
+
+.q{padding:16px 0;border-bottom:1px solid var(--line);max-width:72ch}
+.q-text{font-family:var(--serif);font-size:1.06rem;line-height:1.65;margin:0 0 10px}
+.q-text .n{font-family:var(--sans);font-weight:700;color:var(--mark);margin-right:6px}
+.q-text u{text-decoration-thickness:2px;text-underline-offset:3px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px}
+.opts.letters{grid-template-columns:repeat(10,minmax(0,2.6rem));gap:6px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;background:transparent;border:1px solid transparent;border-radius:6px;padding:6px 8px;cursor:pointer;line-height:1.4}
+.opt:hover{border-color:var(--line)}
+.bub{flex:none;width:1.6rem;height:1.6rem;border-radius:50%;border:1.5px solid var(--pencil);display:grid;place-items:center;font-size:.8rem;font-weight:700;color:var(--pencil)}
+.opt.sel .bub{background:var(--mark);border-color:var(--mark);color:var(--sheet)}
+.opt.sel{background:var(--mark-soft)}
+.letters .opt{justify-content:center;padding:4px}
+.q.done .opt{cursor:default}
+.q.done .opt.right{background:var(--mark-soft);border-color:var(--mark)}
+.q.done .opt.right .bub{background:var(--mark);border-color:var(--mark);color:var(--sheet)}
+.q.done .opt.sel.bad{background:var(--wrong-soft);border-color:var(--wrong)}
+.q.done .opt.sel.bad .bub{background:var(--wrong);border-color:var(--wrong);color:var(--sheet)}
+.ex{display:none;margin-top:10px;padding:10px 12px;border-radius:4px;background:var(--paper);border-left:3px solid var(--gold);font-size:.95rem}
+.q.done .ex{display:block}
+.ex b{color:var(--gold)}
+.ex b.fix,.ex .fix{color:var(--wrong)}
+.fixp{margin:0 0 6px}
+.tbl{margin-top:8px;display:grid;gap:0;border-top:1px solid var(--line)}
+.tbl .r{display:grid;grid-template-columns:9.5rem 1fr;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}
+.tbl .k{font-weight:600;color:var(--pencil);font-size:.88rem}
+.tbl .v i{font-style:normal;font-weight:600}
+[lang="km"]{font-family:"Noto Sans Khmer",var(--sans);line-height:1.7}
+.gloss{max-width:72ch;margin:12px 0 4px;background:var(--sheet);border:1px solid var(--line);border-radius:4px;padding:10px 14px}
+.gloss summary{cursor:pointer;font-weight:600;color:var(--mark)}
+.gloss table{width:100%;border-collapse:collapse;margin-top:10px;font-size:.93rem}
+.gloss th{text-align:left;color:var(--pencil);font-weight:600;border-bottom:2px solid var(--line);padding:6px 8px 6px 0}
+.gloss td{border-bottom:1px solid var(--line);padding:6px 8px 6px 0;vertical-align:top}
+@media (max-width:620px){.tbl .r{grid-template-columns:1fr;gap:2px}}
+.hide-right .q.done.ok{display:none}
+
+.sheet{background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:14px}
+.sheet h3{margin:0 0 4px;font-size:1rem}
+.sheet p{margin:0 0 10px;font-size:.85rem;color:var(--pencil)}
+.grid{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.cell{aspect-ratio:1;border:1px solid var(--line);border-radius:4px;font-size:.68rem;display:grid;place-items:center;text-decoration:none;color:var(--pencil);font-variant-numeric:tabular-nums}
+.cell.ans{background:var(--mark);border-color:var(--mark);color:var(--sheet);font-weight:700}
+.cell.good{background:var(--mark);border-color:var(--mark);color:var(--sheet)}
+.cell.badc{background:var(--wrong);border-color:var(--wrong);color:var(--sheet)}
+.grid-label{font-size:.75rem;color:var(--pencil);margin:10px 0 4px}
+
+.result{background:var(--sheet);border:2px solid var(--ink);border-radius:6px;padding:20px 22px;margin-bottom:24px}
+.result .big{font-family:var(--serif);font-size:3.2rem;font-weight:700;line-height:1;color:var(--mark)}
+.result .big span{font-size:1.4rem;color:var(--pencil)}
+.scores{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.scores div{border-top:3px solid var(--line);padding-top:6px}
+.scores b{display:block;font-size:1.3rem}
+.result .row{display:flex;gap:10px;flex-wrap:wrap}
+.verdict{margin:8px 0 0;color:var(--pencil)}
+.hidden{display:none!important}
+.home-link{display:inline-block;margin-bottom:10px;color:var(--mark);font-weight:600;text-decoration:none}
+
+@media (max-width:1000px){
+  .wrap{grid-template-columns:minmax(0,1fr)}
+  aside{position:static;order:-1}
+  aside.closed{display:none}
+  .sheet-toggle{display:inline-block}
+}
+@media (max-width:620px){
+  .opts{grid-template-columns:1fr}
+  .opts.letters{grid-template-columns:repeat(5,minmax(0,2.8rem))}
+  .scores{grid-template-columns:1fr}
+  .passage{padding:14px 16px}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home-link" href="/">← All papers</a>
+  <div class="paper-head">
+    <div>
+      <h1>Senior Civil Servant Entrance Exam<br>English Practice Paper</h1>
+      <p>Modelled on the Royal School of Administration format</p>
+    </div>
+    <div class="day">Day 1<small>of 30</small></div>
+  </div>
+  <div class="meta"><span><b>Time allowed:</b> 90 minutes</span><span><b>Total:</b> 100 points</span><span><b>Sections:</b> Grammar 40, Vocabulary 30, Reading 30</span></div>
+</header>
+
+<div class="bar"><div class="bar-in">
+  <span class="clock" id="clock">90:00</span>
+  <button class="btn" id="startBtn">Start timer</button>
+  <button class="btn hidden" id="resetBtn">Reset timer</button>
+  <span class="count" id="count">0 / 100 answered</span>
+  <span class="sp"></span>
+  <button class="btn sheet-toggle" id="sheetToggle">Answer sheet</button>
+  <button class="btn primary" id="submitBtn">Submit answers</button>
+</div></div>
+
+<div class="wrap">
+  <main id="main">
+    <div class="result hidden" id="result"></div>
+    <div class="notice">
+      <p><b>Instructions:</b> Choose the best answer for each question. Each correct answer is worth 1 point.</p>
+      <p>After you submit, every grammar question shows its form, key clue, what’s missing, why, and hard words; every vocabulary question shows the meaning, Khmer and the wrong options. Each reading passage has a “Hard words” list – try to open it only after the test.</p>
+      <p>Your answers are saved in this browser, so you can close the page and come back.</p>
+    </div>
+    <div id="paper"></div>
+  </main>
+  <aside class="closed" id="aside">
+    <div class="sheet">
+      <h3>Answer sheet</h3>
+      <p>Tap a number to jump to that question.</p>
+      <div class="grid-label">Grammar 1–40</div><div class="grid" id="g1"></div>
+      <div class="grid-label">Vocabulary 41–70</div><div class="grid" id="g2"></div>
+      <div class="grid-label">Reading 71–100</div><div class="grid" id="g3"></div>
+    </div>
+  </aside>
+</div>
+
+<script>
+const KEY = "rsa-english-day1";
+const L = "ABCDEFGHIJ";
+
+const P1 = `<h3>Decentralisation and Local Government</h3>
+<p>In many developing countries, decisions about public services such as schools, health centres and roads have traditionally been made by central ministries in the capital. In recent decades, however, a growing number of governments have transferred some of this authority to provincial, district and commune councils. This process, known as decentralisation, is based on a simple idea: people who live closest to a problem usually understand it best, and local officials can respond to citizens’ needs more quickly than distant ministries.</p>
+<p>Supporters point to several advantages. When local councils control part of the budget, they can choose projects that reflect local priorities rather than national averages. A village that badly needs a clean water supply, for instance, should not have to wait for a ministry to approve a standard school building it does not want. Decentralisation can also strengthen democracy, because citizens are more likely to attend meetings, voice complaints and hold leaders accountable when decisions are made in their own community.</p>
+<p>Nevertheless, decentralisation is far from a guaranteed success. Local councils often lack trained staff, reliable data and the financial resources to carry out their new responsibilities. If power is transferred without adequate funding – a situation critics describe as “unfunded mandates” – councils may be blamed for failures that are beyond their control. There is also a risk that local elites will capture the new resources, using them to reward their supporters rather than to serve the wider public.</p>
+<p>For these reasons, most experts argue that decentralisation should be gradual. Responsibilities should be transferred step by step, together with the funds and skills needed to manage them. Central ministries do not disappear in this model; instead, their role shifts from delivering services directly to setting standards, monitoring performance and supporting weaker councils.</p>`;
+
+const P2 = `<h3>Urbanisation in Asia</h3>
+<p>In 1950, fewer than one in five people in Asia lived in towns and cities. Today the figure is about half, and by 2050 it is expected to reach almost two-thirds. Every day, tens of thousands of people move from the countryside to urban areas in search of jobs, education and a better standard of living.</p>
+<p>The speed of this change varies greatly from country to country. In Japan and South Korea, more than 80 percent of the population is already urban, and the growth of cities has almost stopped. In contrast, countries such as Cambodia, Laos and Myanmar remain largely rural, with only about a quarter to just over a third of their people living in cities. It is in these countries that urban populations are now growing fastest.</p>
+<p>Cities offer clear economic advantages. Because businesses, workers and customers are concentrated in one place, it is cheaper to provide electricity, water and transport, and companies can find skilled staff more easily. As a result, cities typically produce a much larger share of a country’s wealth than their share of its population.</p>
+<p>However, rapid urban growth also creates serious problems. When cities expand faster than governments can build roads, drains and housing, many newcomers end up in informal settlements without clean water or proper sanitation. Traffic congestion and air pollution increase, and flooding becomes more frequent as natural drainage areas are covered with concrete.</p>
+<p>Well-planned cities, therefore, are not built by chance. They require governments to invest in infrastructure before, not after, the population arrives.</p>`;
+
+const SUMM = [
+ "Aid sometimes serves the interests of the donor more than those of the receiver.",
+ "The number and variety of aid providers has grown considerably.",
+ "Foreign aid should be stopped completely because it never works.",
+ "Health and education show some of the clearest benefits of aid.",
+ "Too many separate donors can overload a recipient government’s administration.",
+ "An early success shaped expectations about what aid could achieve.",
+ "Long-term development depends mainly on a country’s own institutions and policies.",
+ "Heavy reliance on aid may make governments less accountable to their own citizens.",
+ "Most aid is now given by private companies rather than by governments.",
+ "International agreements have attempted to make aid more effective."
+];
+const P3 = `<h3>Foreign Aid and Development</h3>
+<p class="np"><span class="pn">89.</span> Since the end of the Second World War, rich countries have given hundreds of billions of dollars to poorer nations in the form of grants, loans and technical assistance. The best-known early example was the Marshall Plan, under which the United States helped to rebuild Western Europe after 1948. Its success encouraged the belief that money from abroad could speed up development elsewhere.</p>
+<p class="np"><span class="pn">90.</span> Today aid comes from a wide range of sources. Besides national governments, major donors include multilateral institutions such as the World Bank and the Asian Development Bank, private foundations and thousands of non-governmental organisations. In recent years, emerging economies, including China, have also become important lenders.</p>
+<p class="np"><span class="pn">91.</span> Aid has produced some remarkable achievements, particularly in health. Vaccination campaigns funded by donors have saved millions of children’s lives, and smallpox has been eliminated altogether. Support for primary education has also helped to raise enrolment rates in many of the world’s poorest countries.</p>
+<p class="np"><span class="pn">92.</span> Critics, however, argue that large flows of aid can weaken the link between a government and its citizens. If a state receives most of its revenue from foreign donors rather than from taxes, it may feel more responsible to those donors than to its own people.</p>
+<p class="np"><span class="pn">93.</span> Another common complaint is that aid is often tied to the interests of the donor. Some donors require the money to be spent on goods and services from their own companies, while others direct aid towards countries of strategic or political importance rather than those in greatest need.</p>
+<p class="np"><span class="pn">94.</span> Coordination is a further problem. When dozens of donors operate in the same country, each with its own reporting requirements and priorities, the recipient government’s limited staff may spend more time writing reports and hosting visiting missions than actually managing programmes.</p>
+<p class="np"><span class="pn">95.</span> In response to these criticisms, donors and recipients signed a series of international agreements in the 2000s, such as the Paris Declaration on Aid Effectiveness (2005). These committed donors to align their support with national development plans and to use countries’ own systems for budgeting and purchasing wherever possible.</p>
+<p class="np"><span class="pn">96.</span> Ultimately, most economists agree that aid can support development but cannot create it on its own. Sustained progress depends above all on domestic factors: stable institutions, sound economic policies and a capable public service that can turn resources into results.</p>`;
+
+const CLOZE = `<p>Over the past two decades, Cambodia has experienced rapid economic growth. However, the benefits have not been <b>(63)</b> ______ shared between urban and rural areas. Many young people have <b>(64)</b> ______ their villages to look for work in Phnom Penh or in neighbouring countries. This movement has <b>(65)</b> ______ to a shortage of labour on farms, while the capital struggles to provide enough housing and services for its growing population. To <b>(66)</b> ______ this problem, the government has introduced programmes to create jobs in the provinces. Vocational training centres now offer courses that <b>(67)</b> ______ the needs of local industries. In addition, improvements in roads and electricity have made it more <b>(68)</b> ______ for companies to invest outside the capital. Experts agree that these measures are a step in the right <b>(69)</b> ______, but they warn that real progress will <b>(70)</b> ______ on long-term commitment and effective coordination between ministries.</p>`;
+
+// [question, [options], answerIndex, explanation]
+const PARTS = [
+ {title:"Part I. Grammar", pts:"40 points", blocks:[
+  {instr:"For questions 1 to 25, choose A, B, C or D that best fills the gap in each sentence.", start:1, qs:[
+   ["The Mekong River flows through six countries, ______ it one of the most important waterways in Asia.",["makes","it makes","making","to make"],2,"A participle clause (making …) shows the result of the main clause. “makes” or “it makes” would need a conjunction."],
+   ["______ independence from France in 1953, Cambodia joined the United Nations in 1955.",["Having gained","Gained","It gained","Was gaining"],0,"The perfect participle (Having + past participle) shows an action finished before the main action. “Gained” alone would have a passive meaning."],
+   ["Angkor Wat, ______ in the early 12th century, is the largest religious monument in the world.",["was built","which built","building","built"],3,"A reduced relative clause: “which was built” → “built”. The sentence already has a main verb (is)."],
+   ["Not only ______ the cost of living, but it also reduces public trust in government.",["inflation raises","does inflation raise","inflation does raise","raises inflation"],1,"When a sentence begins with “Not only”, we use question word order (inversion): Not only does inflation raise …"],
+   ["The committee recommended that every ministry ______ an annual report on its spending.",["publishes","published","publish","will publish"],2,"After recommend / suggest / insist that …, formal English uses the subjunctive: the base form (publish) for every subject."],
+   ["______ the population of Phnom Penh has grown rapidly, public transport has not kept pace.",["Despite","Because of","In spite","Although"],3,"A full clause (subject + verb) follows, so we need a conjunction: Although. “Despite” and “Because of” are followed by a noun."],
+   ["The purpose of the new law is to protect consumers and ______ fair competition.",["promote","promoting","to promoted","promotion"],0,"Parallel structure: to protect … and (to) promote. The “to” can be left out the second time."],
+   ["Rice is the staple food of Cambodia, and ______ grown in almost every province.",["is it","it is","being","it"],1,"After “and”, the new clause needs a subject and a verb in normal order: it is grown."],
+   ["The more efficient the public service becomes, ______ citizens are to trust it.",["more likely","most likely","the most likely","the more likely"],3,"Double comparative pattern: The more …, the more … Both halves need “the” + comparative."],
+   ["Only after the evidence had been examined ______ to reopen the case.",["did the court decide","the court decided","decided the court","the court did decide"],0,"“Only after …” at the start of a sentence causes inversion in the main clause: did the court decide."],
+   ["Researchers have found ______ regular exercise improves both memory and concentration.",["what","which","that","it"],2,"“that” introduces a noun clause as the object of “found”. A full clause follows, so “what” is wrong."],
+   ["Tonle Sap Lake is unusual ______ its water flows in two directions during the year.",["because of","in that","due to","so that"],1,"“in that” means “because / in the sense that” and is followed by a clause. “because of” and “due to” need a noun; “so that” shows purpose."],
+   ["Many economists believe that education, ______ physical infrastructure, is the key to long-term growth.",["rather","than","more","more than"],3,"“more than physical infrastructure” is a comparison phrase placed between commas. “rather” would need “than” (rather than)."],
+   ["The report was so poorly written ______ the minister asked for it to be revised.",["that","as","which","than"],0,"Result pattern: so + adjective/adverb + that + clause."],
+   ["______ is widely accepted that corruption slows economic development.",["What","That","There","It"],3,"Dummy subject “It”: It is accepted / believed / known that …"],
+   ["Hardly had the new regulations come into force ______ businesses began to complain.",["than","then","when","that"],2,"Fixed pairs: Hardly / Scarcely … when; No sooner … than."],
+   ["The number of tourists visiting Siem Reap ______ steadily since 2022.",["have risen","has risen","are rising","rising"],1,"“The number of …” is singular, and “since 2022” needs the present perfect: has risen. (Compare: “A number of tourists have …” is plural.)"],
+   ["The economy grew by 5 percent last year, ______ was higher than expected.",["that","what","it","which"],3,"“which” after a comma can refer to the whole previous clause. “that” cannot follow a comma in this way."],
+   ["______ the director been informed earlier, he would have cancelled the trip.",["Had","If","Has","Should"],0,"Inverted third conditional: Had + subject + past participle = If the director had been informed."],
+   ["Each of the candidates ______ required to submit a copy of their degree.",["are","were","is","have been"],2,"“Each of …” takes a singular verb: Each … is."],
+   ["______ its small size, Singapore has one of the largest economies in Southeast Asia.",["Although","Despite","Even","However"],1,"“its small size” is a noun phrase, so we need a preposition: Despite. “Although” needs a clause."],
+   ["The minister, along with his advisers, ______ expected to attend the conference.",["are","were","have been","is"],3,"Phrases like “along with / as well as / together with” do not change the subject. The subject is “The minister” (singular): is."],
+   ["Photosynthesis is the process ______ green plants convert sunlight into energy.",["which","that","by which","in that"],2,"Plants convert sunlight BY a process, so the relative pronoun needs the preposition: the process by which …"],
+   ["Rarely ______ such a large increase in public investment in a single year.",["has the country seen","the country has seen","the country saw","seen the country has"],0,"Negative adverbs such as Rarely, Seldom, Never at the start cause inversion: Rarely has the country seen …"],
+   ["All documents must be signed, ______ and returned to the office before Friday.",["dating","dated","to date","date"],1,"Parallel structure in a list of passive verbs: signed, dated and returned."]
+  ]},
+  {instr:"For questions 26 to 40, choose A, B, C or D that best completes each sentence.", start:26, qs:[
+   ["It’s high time the ministry ______ its outdated procedures.",["reviews","will review","has reviewed","reviewed"],3,"“It’s (high) time + subject + past simple” talks about the present: It’s high time we reviewed …"],
+   ["I’d rather you ______ the confidential files on your desk overnight.",["don’t leave","won’t leave","didn’t leave","not leave"],2,"“would rather + another subject” takes the past simple for present/future meaning: I’d rather you didn’t leave …"],
+   ["The audit ______ by an independent firm next month.",["will be conducted","will conduct","is conducting","has conducted"],0,"The audit does not do the action; it receives it, so we need the passive. “next month” = future: will be conducted."],
+   ["You ______ the documents before signing them. Now the contract contains several errors.",["must check","could check","would have checked","should have checked"],3,"“should have + past participle” criticises a past action that did not happen."],
+   ["She denied ______ the confidential report to journalists.",["to leak","having leaked","to have leaked","leak"],1,"“deny” is followed by a gerund. “having leaked” stresses that the action was in the past."],
+   ["Under no circumstances ______ use public funds for personal purposes.",["officials should","officials can","should officials","officials must"],2,"“Under no circumstances” at the start of a sentence needs inversion: the auxiliary comes before the subject – Under no circumstances should officials use …"],
+   ["Such ______ the demand for the new service that the website crashed on its first day.",["was","is","were","being"],0,"Inversion with “Such + be + subject + that”. The subject “the demand” is singular and the time is past: was."],
+   ["The deputy director is said ______ the ministry last month.",["to leave","leaving","having left","to have left"],3,"“is said / believed / reported + to have + past participle” is used for a past action reported now."],
+   ["______ for the support of donor countries, the project would have failed.",["If it were not","Unless","Had it not been","Without it"],2,"Third conditional (would have failed) needs a past perfect form: Had it not been for = If it had not been for."],
+   ["Neither the minister nor his advisers ______ willing to comment on the scandal.",["was","were","is","has been"],1,"With neither … nor, the verb agrees with the nearer subject: “his advisers” is plural, so were."],
+   ["He speaks as though he ______ the head of the department, but he is only a junior officer.",["is","has been","will be","were"],3,"The situation is unreal (he is NOT the head), so we use the unreal past: as though he were."],
+   ["Come what ______, the elections will be held on schedule.",["may","will","can","should"],0,"Fixed expression: Come what may = whatever happens."],
+   ["The candidates, most of ______ had worked in the public sector, were interviewed yesterday.",["them","who","which","whom"],3,"After a preposition (most of, some of, all of) in a relative clause, use whom for people. “them” would create two sentences joined only by a comma."],
+   ["______ the instructions, the officer was able to complete the form quickly.",["Read","Having read","To be read","Being read"],1,"The reading happened first, then completing the form: Having read. The officer did the reading, so the passive forms are wrong."],
+   ["Little ______ that the decision would affect so many people.",["the committee knew","knew the committee","did the committee know","the committee did know"],2,"“Little” as a negative adverb at the start causes inversion: Little did the committee know …"]
+  ]}
+ ]},
+ {title:"Part II. Vocabulary", pts:"30 points", blocks:[
+  {instr:"For questions 41 to 52, choose A, B, C or D that has the closest meaning to the underlined word.", start:41, qs:[
+   ["The government plans to <u>implement</u> the new tax policy next year.",["cancel","delay","carry out","discuss"],2,"implement = put into action, carry out."],
+   ["The minister gave a <u>concise</u> summary of the report.",["brief","confusing","detailed","official"],0,"concise = short and clear, brief."],
+   ["Corruption can <u>undermine</u> public confidence in the courts.",["strengthen","weaken","measure","explain"],1,"undermine = gradually weaken or damage."],
+   ["Tourism has become a <u>vital</u> source of income for Siem Reap.",["small","new","temporary","essential"],3,"vital = extremely important, essential."],
+   ["The committee will <u>scrutinise</u> every application before making a decision.",["approve quickly","reject","copy","examine closely"],3,"scrutinise = examine very carefully. (noun: scrutiny)"],
+   ["The new rules are <u>ambiguous</u>, so officials interpret them in different ways.",["strict","modern","unclear","fair"],2,"ambiguous = having more than one possible meaning, unclear."],
+   ["Heavy rain <u>hampered</u> the rescue operation.",["slowed down","helped","started","ended"],0,"hamper = make it difficult to do something; hinder, slow down."],
+   ["Farmers were given <u>incentives</u> to grow more rice.",["punishments","rewards","orders","lessons"],1,"incentive = something that encourages a person to do something, such as a reward or payment."],
+   ["The decision was <u>unanimous</u>; nobody voted against it.",["surprising","delayed","secret","agreed by everyone"],3,"unanimous = agreed by all members."],
+   ["The ministry is trying to <u>alleviate</u> poverty in rural areas.",["measure","increase","reduce","study"],2,"alleviate = make a problem less severe; reduce, ease."],
+   ["The auditors found several <u>discrepancies</u> between the two sets of figures.",["similarities","differences","additions","spelling errors"],1,"discrepancy = a difference between things that should be the same."],
+   ["The project was <u>abandoned</u> because of a lack of funds.",["given up","completed","postponed","reviewed"],0,"abandon = stop completely, give up. (postpone = delay to a later time)"]
+  ]},
+  {instr:"For questions 53 to 62, choose A, B, C or D that best fills the gap in each sentence.", start:53, qs:[
+   ["The new law will come into ______ on 1 January.",["power","action","force","practice"],2,"Collocation: come into force (also: come into effect) = start to apply."],
+   ["After weeks of discussion, the committee finally ______ a consensus.",["got","did","took","reached"],3,"Collocation: reach a consensus / an agreement / a compromise / a decision."],
+   ["The director refused to ______ responsibility for the failure of the project.",["make","take","do","give"],1,"Collocation: take (or accept) responsibility for something."],
+   ["Please ______ me to send the report before Friday.",["remember","recall","remind","notice"],2,"remind somebody to do something = help them not forget. “remember” has no object person in this pattern."],
+   ["The new policy will have a positive ______ on small businesses.",["affect","result","cause","effect"],3,"effect is a noun (have an effect on); affect is usually a verb."],
+   ["All civil servants must ______ with the new code of conduct.",["comply","obey","follow","respect"],0,"comply WITH something. obey, follow and respect take a direct object without “with”."],
+   ["The ministry has launched a campaign to raise public ______ of road safety.",["knowledge","awareness","attention","notice"],1,"Collocation: raise awareness of something."],
+   ["Due to falling exports, the factory had to ______ 300 workers.",["take off","put off","call off","lay off"],3,"lay off = dismiss workers because there is not enough work. put off = postpone; call off = cancel."],
+   ["The evidence was ______, so the judge dismissed the case.",["insufficient","inefficient","ineffective","inadequately"],0,"insufficient = not enough. inefficient = wasting time or money; “inadequately” is an adverb."],
+   ["The two ministries will work in close ______ to fight human trafficking.",["operation","corporation","cooperation","cooperative"],2,"in close cooperation = working together. A corporation is a large company."]
+  ]},
+  {instr:"For questions 63 to 70, read the passage and choose the most suitable word for each space.", start:63, passage:CLOZE, qs:[
+   ["(63)",["equal","equally","equality","equalise"],1,"An adverb is needed to describe the verb “shared”: equally shared."],
+   ["(64)",["gone","moved","departed","left"],3,"leave + place (no preposition): left their villages. moved and departed would need “from”."],
+   ["(65)",["resulted","caused","led","made"],2,"lead to = cause. “resulted” would need “in”; “caused” takes no “to”."],
+   ["(66)",["address","deal","cope","respond"],0,"address a problem = start dealing with it. deal and cope need “with”; respond needs “to”."],
+   ["(67)",["reach","meet","fill","answer"],1,"Collocation: meet the needs of …"],
+   ["(68)",["attracted","attraction","attractive","attracting"],2,"make it + adjective + for …: made it more attractive."],
+   ["(69)",["way","road","path","direction"],3,"Fixed expression: a step in the right direction."],
+   ["(70)",["consist","depend","insist","result"],1,"depend on = be decided by. consist of; insist on (a person demands); result in."]
+  ]}
+ ]},
+ {title:"Part III. Reading Comprehension", pts:"30 points", blocks:[
+  {instr:"For questions 71 to 80, read the passage and answer the questions that follow.", start:71, passage:P1, qs:[
+   ["What is the passage mainly about?",["The history of central ministries","How to build schools in rural areas","The benefits and risks of transferring power to local government","Why democracy fails in developing countries"],2,"Paragraph 1 introduces decentralisation, paragraph 2 gives advantages, paragraph 3 gives problems, paragraph 4 gives advice."],
+   ["According to paragraph 1, decentralisation is based on the idea that",["people closest to a problem usually understand it best","ministries need bigger budgets","central government is always corrupt","councils should be elected every year"],0,"“…people who live closest to a problem usually understand it best.”"],
+   ["The word “voice” in paragraph 2 is closest in meaning to",["sing","hide","hear","express"],3,"Here “voice” is a verb: to voice complaints = to express them."],
+   ["The example of the village that needs clean water shows that",["villages do not want development","local councils can choose projects that match local needs","schools are more important than water","ministries build too many roads"],1,"The example supports the point that councils “can choose projects that reflect local priorities”."],
+   ["Why may decentralisation strengthen democracy?",["Councils have more money than ministries","Local leaders are paid less","Ministries organise more elections","Citizens take part more when decisions are made locally"],3,"“citizens are more likely to attend meetings, voice complaints and hold leaders accountable when decisions are made in their own community.”"],
+   ["“Unfunded mandates” in paragraph 3 refers to",["responsibilities given without enough money","projects paid for by foreign donors","illegal payments to officials","money that has not been spent"],0,"The passage defines it: power transferred “without adequate funding”."],
+   ["The word “capture” in paragraph 3 is closest in meaning to",["arrest","take control of","photograph","lose"],1,"Local elites may capture resources = take control of them for their own use."],
+   ["Which of the following is NOT mentioned as a problem for local councils?",["A lack of trained staff","A lack of reliable data","A lack of financial resources","Too much interference from foreign donors"],3,"Foreign donors are never mentioned. The other three appear in paragraph 3."],
+   ["According to paragraph 4, the role of central ministries will",["disappear completely","focus more on delivering services directly","shift to setting standards, monitoring and support","be transferred to private companies"],2,"“their role shifts from delivering services directly to setting standards, monitoring performance and supporting weaker councils.”"],
+   ["The writer’s attitude towards decentralisation is best described as",["strongly opposed","supportive but cautious","completely uncritical","uninterested"],1,"The writer lists real benefits but also risks, and recommends a gradual approach."]
+  ]},
+  {instr:"For questions 81 to 88, read the passage and answer the questions that follow.", start:81, passage:P2, qs:[
+   ["This passage is mainly about",["life in Japan","farming in Cambodia","the growth of cities in Asia and its effects","air pollution in Asia"],2,"The passage covers urban growth, how it differs between countries, its advantages and its problems."],
+   ["In 1950, the proportion of Asians living in cities was",["less than 20 percent","about half","almost two-thirds","over 80 percent"],0,"“fewer than one in five” = less than 20 percent."],
+   ["According to the passage, urban populations are growing fastest in",["Japan and South Korea","Europe","countries that are already over 80 percent urban","countries that are still largely rural"],3,"“It is in these countries [Cambodia, Laos, Myanmar] that urban populations are now growing fastest.”"],
+   ["Why is it cheaper to provide services in cities?",["Workers earn lower wages","People and businesses are concentrated in one place","The government pays all the costs","Cities have less traffic"],1,"“Because businesses, workers and customers are concentrated in one place, it is cheaper…”"],
+   ["We can infer from paragraph 3 that",["cities produce less wealth than rural areas","cities have no real economic advantage","each city dweller produces more wealth on average than a rural person","Japanese cities are poorer than others"],2,"If cities produce a larger share of wealth than their share of population, wealth per person must be higher in cities."],
+   ["Which problem is NOT mentioned in paragraph 4?",["Informal settlements","Rising crime","Air pollution","Flooding"],1,"Crime is not mentioned. Informal settlements, pollution and flooding all are."],
+   ["According to the passage, flooding becomes more frequent because",["rainfall has increased","rivers have been moved","most cities are near the sea","natural drainage areas are covered with concrete"],3,"“…flooding becomes more frequent as natural drainage areas are covered with concrete.”"],
+   ["What is the writer’s main recommendation?",["Invest in infrastructure before the population arrives","Stop people moving to cities","Build new cities only in rural countries","Let cities grow without planning"],0,"The final paragraph: governments must “invest in infrastructure before, not after, the population arrives.”"]
+  ]},
+  {instr:"For questions 89 to 96, read the text on FOREIGN AID. Choose the summary sentence (A–J) that best matches each paragraph. There are more summary sentences than needed.", start:89, passage:P3, summaries:SUMM, letters:true, qs:[
+   ["Paragraph 89",null,5,"F. The Marshall Plan’s success “encouraged the belief” that aid could speed up development = an early success shaped expectations."],
+   ["Paragraph 90",null,1,"B. The paragraph lists many kinds of donors: governments, banks, foundations, NGOs and new lenders."],
+   ["Paragraph 91",null,3,"D. Vaccination (health) and primary education are given as achievements."],
+   ["Paragraph 92",null,7,"H. A state funded by donors may feel more responsible to donors than to its own people."],
+   ["Paragraph 93",null,0,"A. Aid is “tied to the interests of the donor”."],
+   ["Paragraph 94",null,4,"E. Many donors with different reporting requirements overload the government’s limited staff."],
+   ["Paragraph 95",null,9,"J. The Paris Declaration is an international agreement to make aid more effective."],
+   ["Paragraph 96",null,6,"G. Progress depends “above all on domestic factors”. (C and I are distractors: the text never says aid never works or that companies give most aid.)"]
+  ]},
+  {instr:"For questions 97 to 100, read each short paragraph and choose A, B, C or D that is the best ending.", start:97, qs:[
+   ["Cambodia’s dry season runs from November to April, and the rainy season lasts from May to October. During the rainy season, the Mekong rises so much that water flows backwards into the Tonle Sap Lake, which can grow to several times its normal size. For this reason, many fishing families living around the lake ______",["move their homes or floating villages as the water level changes","stop fishing completely during the rainy season","prefer to live in Phnom Penh","never notice any change in the lake"],0,"The paragraph is about the lake changing size, so the logical result is that families adapt by moving with the water."],
+   ["Many people believe that working longer hours always leads to higher productivity. However, studies of office workers have found that after about 50 hours a week, output per hour falls sharply. Tired employees make more mistakes, which then take time to correct. This suggests that ______",["employees should work at least 60 hours a week","working beyond a certain point may not increase what is achieved","tired employees never make mistakes","productivity has nothing to do with working hours"],1,"The word “However” signals a contrast with the common belief: more hours do not always mean more results. D goes too far."],
+   ["A ministry introduced an online system so that citizens could apply for business licences without visiting its office. In the first year, applications rose by 40 percent and the average processing time fell from three weeks to five days. However, staff noticed that very few applications came from rural provinces. The ministry therefore decided to ______",["close the online system","raise the licence fee","offer help at provincial offices for people with limited internet access","accept applications only from Phnom Penh"],2,"The problem identified is low rural use, so the logical solution helps rural people while keeping the successful system."],
+   ["Reading regularly in a foreign language has many benefits. It shows learners new vocabulary in context, shows how grammar is used naturally and improves reading speed. However, if the texts are much too difficult, learners spend most of their time using a dictionary and quickly lose motivation. Teachers therefore advise students to ______",["avoid reading altogether","read only academic textbooks","look up every word they do not know","choose texts that are challenging but mostly understandable"],3,"The paragraph praises reading but warns against texts that are too hard, so the advice is to choose the right level."]
+  ]}
+ ]}
+];
+
+
+const GLOSS_CLOZE = [
+ ["decades","periods of ten years","ទសវត្សរ៍"],["rural","in the countryside","ជនបទ"],["urban","in towns and cities","ទីក្រុង"],
+ ["shortage of labour","not enough workers","ការខ្វះកម្លាំងពលកម្ម"],["vocational training","training for a job or skill","ការបណ្តុះបណ្តាលវិជ្ជាជីវៈ"],
+ ["commitment","a promise to keep working on something","ការប្តេជ្ញាចិត្ត"],["coordination","organising people to work together","ការសម្របសម្រួល"]];
+const GLOSS1 = [
+ ["decentralisation","moving power from the centre to local areas","វិមជ្ឈការ"],["authority","the power to decide","សិទ្ធិអំណាច"],
+ ["commune council","the elected local council of a commune","ក្រុមប្រឹក្សាឃុំ"],["priorities","the most important things to do first","អាទិភាព"],
+ ["hold accountable","make someone answer for their actions","ធ្វើឱ្យទទួលខុសត្រូវ"],["nevertheless","however; even so","ទោះជាយ៉ាងណាក៏ដោយ"],
+ ["adequate","enough","គ្រប់គ្រាន់"],["mandate","an official task or duty","អាណត្តិ / ភារកិច្ច"],
+ ["elites","a small powerful group","ពួកវរជន"],["gradual","slow, step by step","បន្តិចម្តងៗ"],["monitoring","checking regularly","ការត្រួតពិនិត្យតាមដាន"]];
+const GLOSS2 = [
+ ["urbanisation","the growth of towns and cities","នគរូបនីយកម្ម"],["concentrated","gathered in one place","ប្រមូលផ្តុំ"],
+ ["informal settlements","housing built without permission or planning","តំបន់លំនៅដ្ឋានក្រៅផ្លូវការ"],["sanitation","toilets and clean waste systems","អនាម័យ"],
+ ["congestion","too much traffic","ការកកស្ទះ"],["drainage","the system that takes away water","ប្រព័ន្ធបង្ហូរទឹក"],
+ ["infrastructure","roads, water, power and other basic systems","ហេដ្ឋារចនាសម្ព័ន្ធ"]];
+const GLOSS3 = [
+ ["grants","money given that is not paid back","ជំនួយឥតសំណង"],["loans","money that must be paid back","ប្រាក់កម្ចី"],
+ ["technical assistance","help with skills and expertise","ជំនួយបច្ចេកទេស"],["multilateral","involving many countries","ពហុភាគី"],
+ ["non-governmental organisation","an organisation not run by government","អង្គការក្រៅរដ្ឋាភិបាល"],["eliminated","removed completely","លុបបំបាត់"],
+ ["enrolment","the number of people registered at school","ការចុះឈ្មោះចូលរៀន"],["revenue","money a government or company receives","ចំណូល"],
+ ["strategic","important for long-term plans or power","ជាយុទ្ធសាស្ត្រ"],["recipient","the one who receives","អ្នកទទួល"],
+ ["align with","bring into line with","ធ្វើឱ្យស្របនឹង"],["sustained","continuing for a long time","ជាប់លាប់"],["domestic","inside the country","ក្នុងស្រុក"]];
+const GLOSS4 = [
+ ["floating village","a village built on water","ភូមិបណ្តែតទឹក"],["productivity","how much work is produced","ផលិតភាព"],
+ ["output","the amount produced","លទ្ធផល / ផលិតផល"],["processing time","the time needed to deal with an application","រយៈពេលដំណើរការ"],
+ ["motivation","the wish to do something","ការលើកទឹកចិត្ត"]];
+
+const HW = {
+ 1:[["waterway","a river or canal used for travel","ផ្លូវទឹក"]],
+ 2:[["independence","freedom from another country’s control","ឯករាជ្យ"]],
+ 3:[["religious monument","a large building for religion","វិមានសាសនា"]],
+ 4:[["inflation","a general rise in prices","អតិផរណា"],["cost of living","the money needed for daily life","តម្លៃជីវភាព"],["public trust","people’s confidence","ទំនុកចិត្តសាធារណៈ"]],
+ 5:[["recommend","advise","ផ្តល់អនុសាសន៍"],["annual","every year","ប្រចាំឆ្នាំ"]],
+ 6:[["keep pace with","grow as fast as","រក្សាល្បឿនឱ្យទាន់"]],
+ 7:[["consumers","people who buy goods","អ្នកប្រើប្រាស់"],["competition","rivalry between businesses","ការប្រកួតប្រជែង"]],
+ 8:[["staple food","the main food people eat","អាហារចម្បង"]],
+ 9:[["efficient","working well without waste","មានប្រសិទ្ធភាព"]],
+ 10:[["evidence","facts that prove something","ភស្តុតាង"],["reopen the case","look at a legal case again","បើកសំណុំរឿងឡើងវិញ"]],
+ 11:[["concentration","the ability to focus","ការផ្តោតអារម្មណ៍"]],
+ 13:[["infrastructure","roads, power and other basic systems","ហេដ្ឋារចនាសម្ព័ន្ធ"],["long-term","over a long time","រយៈពេលវែង"]],
+ 14:[["revised","corrected and changed","កែសម្រួល"]],
+ 15:[["corruption","dishonest use of power for money","អំពើពុករលួយ"],["widely accepted","believed by most people","ទទួលស្គាល់ទូទៅ"]],
+ 16:[["regulations","official rules","បទប្បញ្ញត្តិ"],["come into force","start to apply","ចូលជាធរមាន"]],
+ 17:[["steadily","gradually and continuously","ជាប់លាប់ជាបន្តបន្ទាប់"]],
+ 19:[["informed","told","បានជូនដំណឹង"]],
+ 20:[["candidates","people applying for a job or exam","បេក្ខជន"],["submit","hand in","ដាក់ស្នើ"]],
+ 22:[["advisers","people who give expert advice","ទីប្រឹក្សា"],["conference","a large formal meeting","សន្និសីទ"]],
+ 23:[["photosynthesis","how plants make food from light","រស្មីសំយោគ"],["convert","change into","បំប្លែង"]],
+ 24:[["public investment","government spending on projects","វិនិយោគសាធារណៈ"]],
+ 26:[["outdated","old-fashioned","ហួសសម័យ"],["procedures","official steps for doing something","នីតិវិធី"]],
+ 27:[["confidential","secret, private","សម្ងាត់"]],
+ 28:[["audit","an official check of accounts","សវនកម្ម"],["conduct","carry out","ធ្វើ / ប្រព្រឹត្ត"]],
+ 30:[["leak","give secret information to others","បែកធ្លាយ (ព័ត៌មាន)"]],
+ 31:[["public funds","government money","មូលនិធិសាធារណៈ"]],
+ 32:[["crashed","(a website) stopped working","គាំង"],["demand","how much people want something","តម្រូវការ"]],
+ 33:[["deputy director","the second-highest manager","អនុប្រធាន"]],
+ 34:[["donor countries","countries that give aid","ប្រទេសម្ចាស់ជំនួយ"]],
+ 35:[["scandal","a shocking public event about wrong behaviour","រឿងអាស្រូវ"]],
+ 37:[["on schedule","at the planned time","តាមកាលវិភាគ"]],
+ 38:[["public sector","government organisations","វិស័យសាធារណៈ"]]
+};
+const G = (form, clue, miss, why, fix) => ({form, clue, miss, why, fix});
+const V = (w, m, km, wrong, note, fix) => ({w, m, km, wrong, note, fix});
+const EX = {
+ 1:G("…, <b>V-ing</b> + object (participle clause showing a result)","A full sentence comes before the comma: “The Mekong River flows through six countries,”","A participle, not a second main verb.","<i>makes</i> / <i>it makes</i> would join two sentences with only a comma; <i>to make</i> shows purpose, not result."),
+ 2:G("<b>Having + V3</b>, subject + verb (action finished first)","1953 happened before 1955, and Cambodia did the action.","A perfect participle (active).","<i>Gained</i> alone has a passive meaning; <i>It gained</i> makes two sentences with a comma; <i>Was gaining</i> has no subject."),
+ 3:G("Subject, <b>V3</b> (reduced relative clause), verb","The sentence already has a main verb (is the largest…), and Angkor Wat was built by people (passive).","A past participle = “which was built”.","<i>was built</i> adds a second main verb; <i>which built</i> and <i>building</i> are active."),
+ 4:G("<b>Not only</b> + aux + subject + verb, but (also) …","“Not only” starts the sentence.","does + subject + base verb.","A and C use normal word order; D changes the subject."),
+ 5:G("recommend / suggest / insist <b>that</b> + subject + <b>base verb</b>","“recommended that every ministry ___”.","The base form of the verb (subjunctive).","Even with a singular subject we use <i>publish</i>, not publishes, published or will publish."),
+ 6:G("<b>Although</b> + subject + verb, main clause","After the gap comes a full clause (the population … has grown), and the meaning is contrast.","A conjunction of contrast.","<i>Despite</i> and <i>Because of</i> need a noun; <i>In spite</i> is incomplete (in spite of)."),
+ 7:G("Parallel: <b>to</b> V … <b>and</b> (to) V","“to protect consumers and ___”.","A base verb to match “protect”.","<i>promoting</i> and <i>promotion</i> break the pattern; <i>to promoted</i> is not a correct form."),
+ 8:G("…, and + <b>subject + verb</b>","After “and” a new clause starts, but it has no subject.","Subject + verb (passive “is grown”).","<i>is it</i> is question order; <i>being</i> and <i>it</i> have no full verb."),
+ 9:G("<b>The</b> + comparative …, <b>the</b> + comparative …","“The more efficient …, ___ citizens are to trust it.”","the + comparative adjective.","Both halves need “the” + -er / more; <i>most</i> is superlative."),
+ 10:G("<b>Only after</b> + clause, + aux + subject + verb","“Only after the evidence had been examined” starts the sentence.","did + subject + base verb.","B has normal order; C and D are wrong forms."),
+ 11:G("verb + <b>that</b> + full clause (noun clause)","“found ___ regular exercise improves…” – a complete clause follows.","A word that starts a noun clause.","<i>what</i> needs a missing part inside its clause; <i>which</i> and <i>it</i> cannot start this object clause."),
+ 12:G("… <b>in that</b> + clause (= because / in the sense that)","A full clause follows: “its water flows…”.","A conjunction meaning “because”.","<i>because of</i> and <i>due to</i> need a noun; <i>so that</i> shows purpose."),
+ 13:G("noun, <b>more than</b> + noun, verb (comparison)","“education, ___ physical infrastructure, is …”","A comparison phrase.","<i>rather</i> needs “than”; <i>than</i> or <i>more</i> alone is incomplete."),
+ 14:G("<b>so</b> + adjective/adverb + <b>that</b> + clause (result)","“so poorly written ___ the minister asked…”","“that” to show the result.","<i>so … as</i> and <i>so … than</i> are wrong; <i>which</i> cannot follow “so + adverb”."),
+ 15:G("<b>It</b> is + V3 + <b>that</b> … (empty subject)","“___ is widely accepted that …”","An empty subject.","<i>There is … that</i> is wrong; <i>What</i> or <i>That</i> would need a different sentence."),
+ 16:G("<b>Hardly</b> had + S + V3 … <b>when</b> …","“Hardly had the new regulations come into force…”","The partner word of “Hardly”.","Hardly / Scarcely → when; No sooner → than."),
+ 17:G("<b>The number of</b> + plural noun + <b>singular</b> verb","“The number of tourists” and “since 2022” (present perfect).","A singular present perfect verb.","<i>have risen</i> is plural; <i>are rising</i> and <i>rising</i> don’t fit “since”."),
+ 18:G("…, <b>which</b> + verb (which = the whole idea before)","A comma, then “___ was higher than expected”.","A relative pronoun as subject.","<i>that</i> cannot follow a comma; <i>what</i> is wrong; <i>it</i> makes a comma splice."),
+ 19:G("<b>Had</b> + subject + V3, … would have V3 (inverted 3rd conditional)","“would have cancelled” in the second half; “been informed” after the gap.","Had (= If … had).","<i>If the director been</i> is missing “had”; <i>Has</i> and <i>Should</i> don’t match “would have”."),
+ 20:G("<b>Each of</b> + plural noun + <b>singular</b> verb","“Each of the candidates”.","A singular verb.","are, were and have been are plural."),
+ 21:G("<b>Despite</b> + noun phrase, main clause","“its small size” is a noun phrase, and the meaning is contrast.","A preposition of contrast.","<i>Although</i> needs a clause; <i>Even</i> and <i>However</i> can’t take a noun like this."),
+ 22:G("Subject, <b>along with</b> X, + verb agreeing with the first subject","“The minister” is singular; “along with his advisers” is extra information.","A singular verb.","The phrase between the commas does not change the subject."),
+ 23:G("the process <b>by which</b> + clause (preposition + which)","Plants convert sunlight BY the process.","Preposition + relative pronoun.","<i>which</i> and <i>that</i> lose the needed preposition; <i>in that</i> means “because”."),
+ 24:G("<b>Rarely</b> + aux + subject + V3 (inversion)","“Rarely” starts the sentence.","has + subject + seen.","Normal word order is wrong after negative adverbs."),
+ 25:G("Parallel list: V3, V3 and V3 (passive)","“must be signed, ___ and returned”.","A past participle.","<i>dating</i>, <i>to date</i> and <i>date</i> break the parallel list."),
+ 26:G("<b>It’s (high) time</b> + subject + <b>past simple</b>","“It’s high time the ministry ___”.","A past simple verb with present meaning.","Present, future and present perfect are all wrong after “It’s time + subject”."),
+ 27:G("<b>I’d rather</b> + another person + <b>past simple</b>","“I’d rather you ___”.","A negative past simple verb.","When the subject is different, would rather takes the past: didn’t leave."),
+ 28:G("Future passive: <b>will be + V3</b>","“The audit” receives the action (by an independent firm, next month).","A passive future verb.","B, C and D are active, but an audit cannot conduct anything."),
+ 29:G("<b>should have + V3</b> (criticism of the past)","“Now the contract contains several errors” – the checking didn’t happen.","A past modal.","<i>must check</i> and <i>could check</i> are present; <i>would have checked</i> needs an if-clause."),
+ 30:G("<b>deny + having + V3</b> (gerund)","The verb “denied”.","A gerund (-ing) form.","deny is never followed by a to-infinitive."),
+ 31:G("<b>Under no circumstances</b> + should + subject + verb","The negative phrase starts the sentence.","Auxiliary + subject (inverted).","A, B and D have normal word order."),
+ 32:G("<b>Such</b> + be + subject + <b>that</b> … (inversion)","“Such ___ the demand … that the website crashed” (past).","A singular past form of be.","“the demand” is singular → was, not were; <i>is</i> is the wrong tense."),
+ 33:G("is said / believed + <b>to have + V3</b>","“is said” (now) + “last month” (past action).","A perfect infinitive.","<i>to leave</i> is not past; -ing forms don’t follow “is said”."),
+ 34:G("<b>Had it not been for</b> + noun, … would have V3","“would have failed” = 3rd conditional.","An inverted past perfect.","<i>If it were not for</i> is 2nd conditional; <i>Unless</i> and <i>Without it</i> don’t fit “for the support”."),
+ 35:G("<b>Neither</b> A <b>nor</b> B + verb agrees with B","The nearer subject is “his advisers” (plural).","A plural verb.","was, is and has been are singular."),
+ 36:G("<b>as though</b> + subject + <b>were</b> (unreal)","“but he is only a junior officer” – the idea is not true.","The unreal past of be.","<i>is</i> would mean it might be true."),
+ 37:G("Fixed expression: <b>Come what may</b>","“Come what ___,”","The fixed word “may”.","It means “whatever happens”. No other modal is used in this expression."),
+ 38:G("noun, <b>most of whom</b> + verb (people, after a preposition)","“most of ___ had worked” – people, after “of”.","An object relative pronoun for people.","<i>them</i> makes a comma splice; <i>who</i> can’t follow a preposition; <i>which</i> is for things."),
+ 39:G("<b>Having + V3</b>, subject + verb","The reading happened first, and the officer did it (active).","A perfect participle.","<i>Read</i> alone looks passive or like an order; C and D are passive."),
+ 40:G("<b>Little</b> + did + subject + verb (inversion)","“Little” starts the sentence.","did + subject + know.","A has normal order; B and D are wrong forms."),
+ 41:V("implement (v.)","put into action; carry out","អនុវត្ត","cancel = លុបចោល; delay = ពន្យារពេល; discuss = ពិភាក្សា"),
+ 42:V("concise (adj.)","short and clear","សង្ខេប / ខ្លីតែច្បាស់","confusing = ធ្វើឱ្យច្រឡំ; detailed = លម្អិត (the opposite); official = ផ្លូវការ"),
+ 43:V("undermine (v.)","gradually weaken","ធ្វើឱ្យចុះខ្សោយ","strengthen = ពង្រឹង (the opposite); measure = វាស់; explain = ពន្យល់"),
+ 44:V("vital (adj.)","extremely important","សំខាន់បំផុត / ចាំបាច់","small = តូច; new = ថ្មី; temporary = បណ្តោះអាសន្ន"),
+ 45:V("scrutinise (v.)","examine very carefully","ពិនិត្យយ៉ាងល្អិតល្អន់","approve quickly = អនុម័តរហ័ស; reject = បដិសេធ; copy = ចម្លង"),
+ 46:V("ambiguous (adj.)","unclear; having more than one meaning","មិនច្បាស់លាស់","strict = តឹងរ៉ឹង; modern = ទំនើប; fair = យុត្តិធម៌"),
+ 47:V("hampered (v.)","made difficult; slowed down","រារាំង / ធ្វើឱ្យយឺត","helped = ជួយ (the opposite); started = ចាប់ផ្តើម; ended = បញ្ចប់"),
+ 48:V("incentives (n.)","rewards that encourage people to act","ការលើកទឹកចិត្ត (រង្វាន់)","punishments = ការដាក់ទណ្ឌកម្ម (the opposite); orders = បញ្ជា; lessons = មេរៀន"),
+ 49:V("unanimous (adj.)","agreed by everyone","ឯកច្ឆន្ទ","surprising = គួរឱ្យភ្ញាក់ផ្អើល; delayed = ពន្យារ; secret = សម្ងាត់"),
+ 50:V("alleviate (v.)","make a problem less severe","បន្ធូរបន្ថយ","measure = វាស់; increase = បង្កើន (the opposite); study = សិក្សា"),
+ 51:V("discrepancies (n.)","differences that should not exist","ភាពមិនស៊ីគ្នា","similarities = ភាពស្រដៀង (the opposite); additions = ការបន្ថែម; spelling errors = កំហុសអក្ខរាវិរុទ្ធ"),
+ 52:V("abandoned (v.)","given up completely","បោះបង់ចោល","completed = បញ្ចប់; postponed = ពន្យារពេល (only delayed, not stopped); reviewed = ពិនិត្យឡើងវិញ"),
+ 53:V("come into force (phrase)","start to apply (for a law)","ចូលជាធរមាន","power = អំណាច; action = សកម្មភាព; practice = ការអនុវត្ត – only “force” or “effect” go with “come into”"),
+ 54:V("reach a consensus (phrase)","arrive at full agreement","ឈានដល់ការឯកភាព","got, did and took do not go with “consensus”"),
+ 55:V("take responsibility (phrase)","accept that something is your duty or fault","ទទួលខុសត្រូវ","make, do and give do not go with “responsibility”"),
+ 56:V("remind (v.)","help someone not forget","រំលឹក","remember = ចងចាំ (no person + to); recall = នឹកឃើញ; notice = សម្គាល់ឃើញ"),
+ 57:V("effect (n.)","a result; an influence","ផលប៉ះពាល់","affect = a verb (ប៉ះពាល់); result needs “of”, not “on”; cause = មូលហេតុ"),
+ 58:V("comply with (v.)","obey a rule","អនុវត្តតាម / គោរពតាម","obey, follow and respect take an object with no “with”"),
+ 59:V("raise awareness (phrase)","help people know and understand","លើកកម្ពស់ការយល់ដឹង","knowledge, attention and notice do not go with “raise … of”"),
+ 60:V("lay off (phr. v.)","dismiss workers because there is not enough work","បញ្ឈប់ពីការងារ","take off = ហោះឡើង / ដោះ; put off = ពន្យារពេល; call off = លុបចោល"),
+ 61:V("insufficient (adj.)","not enough","មិនគ្រប់គ្រាន់","inefficient = wasting time (គ្មានប្រសិទ្ធភាព); ineffective = not working (គ្មានប្រសិទ្ធផល); inadequately = an adverb"),
+ 62:V("cooperation (n.)","working together","កិច្ចសហប្រតិបត្តិការ","operation = ប្រតិបត្តិការ; corporation = សាជីវកម្ម; cooperative = an adjective, or សហករណ៍"),
+ 63:V("equally (adv.)","in the same amount","ស្មើៗគ្នា","equal = adjective; equality = ភាពស្មើគ្នា (noun); equalise = verb – the gap describes the verb “shared”, so an adverb is needed"),
+ 64:V("leave (v.) → left","go away from a place","ចាកចេញពី","gone, moved and departed would need “from”"),
+ 65:V("lead to (v.) → led to","cause","នាំឱ្យ","resulted needs “in”; caused takes no “to”; made does not fit"),
+ 66:V("address a problem (phrase)","start to deal with a problem","ដោះស្រាយបញ្ហា","deal and cope need “with”; respond needs “to”"),
+ 67:V("meet the needs (phrase)","provide what is needed","បំពេញតម្រូវការ","reach, fill and answer do not go with “needs”"),
+ 68:V("attractive (adj.)","interesting; appealing","គួរឱ្យទាក់ទាញ","attracted = adjective for a person’s feeling; attraction = noun; attracting = -ing form"),
+ 69:V("a step in the right direction (phrase)","progress that is good but not finished","ជំហានទៅទិសដៅត្រឹមត្រូវ","way, road and path are not used in this fixed phrase"),
+ 70:V("depend on (v.)","be decided by","អាស្រ័យលើ","consist of = មានផ្សំ; insist on = ទទូច; result in = នាំឱ្យ")
+};
+const GLB = {63:GLOSS_CLOZE, 71:GLOSS1, 81:GLOSS2, 89:GLOSS3, 97:GLOSS4};
+PARTS.forEach(p => p.blocks.forEach(b => {
+  if (GLB[b.start]) b.gloss = GLB[b.start];
+  b.qs.forEach((q,i) => { if (EX[b.start+i]) q[3] = EX[b.start+i]; });
+}));
+
+// ---------- build ----------
+const Q = []; // flat list
+const paper = document.getElementById("paper");
+const row = (k,v) => v ? `<div class="r"><span class="k">${k}</span><span class="v">${v}</span></div>` : "";
+function exHTML(item){
+  const e = item.ex, A = `<b>Answer ${L[item.ans]}${item.letters ? "" : " – " + item.opts[item.ans]}.</b>`;
+  if (typeof e === "string") return A + " " + e;
+  const fix = e.fix ? `<p class="fixp"><b class="fix">Answer key corrected</b> (original key: ${e.fix}).</p>` : "";
+  if (e.form) return fix + A + `<div class="tbl">${row("Form",e.form)}${row("Key clue",e.clue)}${row("What’s missing",e.miss)}${row("Why",e.why)}${HW[item.n] ? row("Hard words", HW[item.n].map(r=>`<b>${r[0]}</b> = ${r[1]} (<span lang="km">${r[2]}</span>)`).join("<br>")) : ""}</div>`;
+  return fix + A + `<div class="tbl">${row("Word",e.w)}${row("Meaning",e.m)}${row("Khmer",`<span lang="km">${e.km}</span>`)}${row("Answer",item.opts[item.ans])}${row("Wrong options to know",e.wrong)}${row("Note",e.note)}</div>`;
+}
+function glossHTML(g){
+  return `<details class="gloss"><summary>Hard words with Khmer meaning</summary><table><thead><tr><th>Word</th><th>Meaning</th><th>Khmer</th></tr></thead><tbody>${g.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td lang="km">${r[2]}</td></tr>`).join("")}</tbody></table></details>`;
+}
+PARTS.forEach((part, pi) => {
+  const h = document.createElement("div");
+  h.className = "part";
+  h.innerHTML = `<h2>${part.title}</h2><span>${part.pts}</span>`;
+  paper.appendChild(h);
+  part.blocks.forEach(b => {
+    const ins = document.createElement("p"); ins.className = "instr"; ins.textContent = b.instr; paper.appendChild(ins);
+    if (b.passage){ const p = document.createElement("div"); p.className="passage"; p.innerHTML = b.passage; paper.appendChild(p); }
+    if (!b.gloss && pi === 0){ const g = b.qs.flatMap((q,i)=>(HW[b.start+i]||[]).map(r=>[`${r[0]} <small>(Q${b.start+i})</small>`,r[1],r[2]])); if (g.length) b.gloss = g; }
+    if (b.gloss && !b.passage){ const gd=document.createElement("div"); gd.innerHTML=glossHTML(b.gloss); paper.appendChild(gd.firstChild); }
+    if (b.gloss && b.passage){ const gd=document.createElement("div"); gd.innerHTML=glossHTML(b.gloss); paper.appendChild(gd.firstChild); }
+    if (b.summaries){
+      const s = document.createElement("div"); s.className="passage"; s.style.marginTop="12px";
+      s.innerHTML = "<h3>Summary sentences</h3><ul class='summ'>" + b.summaries.map((t,i)=>`<li><b>${L[i]})</b>${t}</li>`).join("") + "</ul>";
+      paper.appendChild(s);
+    }
+    b.qs.forEach((q, i) => {
+      const n = b.start + i;
+      const opts = b.letters ? b.summaries.map((_,k)=>L[k]) : q[1];
+      const item = {n, text:q[0], opts, ans:q[2], ex:q[3], letters:!!b.letters, part:pi};
+      Q.push(item);
+      const el = document.createElement("div"); el.className = "q"; el.id = "q"+n;
+      el.innerHTML = `<p class="q-text"><span class="n">${n}.</span>${item.text}</p>
+        <div class="opts ${item.letters?'letters':''}" role="radiogroup" aria-label="Question ${n}">
+        ${opts.map((o,k)=> item.letters
+          ? `<button class="opt" role="radio" aria-checked="false" data-n="${n}" data-k="${k}" aria-label="${L[k]}"><span class="bub">${L[k]}</span></button>`
+          : `<button class="opt" role="radio" aria-checked="false" data-n="${n}" data-k="${k}"><span class="bub">${L[k]}</span><span>${o}</span></button>`).join("")}
+        </div>
+        <div class="ex">${exHTML(item)}</div>`;
+      paper.appendChild(el);
+    });
+  });
+});
+
+// answer sheet grid
+const grids = [document.getElementById("g1"),document.getElementById("g2"),document.getElementById("g3")];
+Q.forEach(q => {
+  const a = document.createElement("a"); a.className="cell"; a.href="#q"+q.n; a.textContent=q.n; a.id="c"+q.n;
+  grids[q.part].appendChild(a);
+});
+
+// ---------- state ----------
+let S = {answers:{}, start:null, submitted:false};
+try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch(e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} };
+
+function paint(){
+  Q.forEach(q => {
+    const el = document.getElementById("q"+q.n);
+    const chosen = S.answers[q.n];
+    el.querySelectorAll(".opt").forEach(b => {
+      const k = +b.dataset.k;
+      b.classList.toggle("sel", chosen === k);
+      b.setAttribute("aria-checked", chosen === k ? "true":"false");
+      b.classList.toggle("right", S.submitted && k === q.ans);
+      b.classList.toggle("bad", S.submitted && chosen === k && k !== q.ans);
+      b.disabled = S.submitted;
+    });
+    el.classList.toggle("done", S.submitted);
+    el.classList.toggle("ok", S.submitted && chosen === q.ans);
+    const c = document.getElementById("c"+q.n);
+    c.className = "cell" + (S.submitted ? (chosen === q.ans ? " good" : " badc") : (chosen !== undefined ? " ans" : ""));
+  });
+  const done = Object.keys(S.answers).length;
+  document.getElementById("count").textContent = `${done} / 100 answered`;
+  document.getElementById("submitBtn").disabled = S.submitted;
+  document.getElementById("startBtn").classList.toggle("hidden", !!S.start || S.submitted);
+  document.getElementById("resetBtn").classList.toggle("hidden", !S.start || S.submitted);
+  if (S.submitted) showResult();
+}
+
+paper.addEventListener("click", e => {
+  const b = e.target.closest(".opt"); if (!b || S.submitted) return;
+  const n = +b.dataset.n, k = +b.dataset.k;
+  if (S.answers[n] === k) delete S.answers[n]; else S.answers[n] = k;
+  if (!S.start) S.start = Date.now();
+  save(); paint(); tick();
+});
+
+function confirmTap(btn, label, action){
+  if (btn.dataset.armed){ clearTimeout(btn._t); delete btn.dataset.armed; btn.textContent = btn.dataset.orig; btn.classList.remove("armed"); action(); return; }
+  btn.dataset.orig = btn.textContent; btn.dataset.armed = "1"; btn.textContent = label; btn.classList.add("armed");
+  btn._t = setTimeout(() => { delete btn.dataset.armed; btn.textContent = btn.dataset.orig; btn.classList.remove("armed"); }, 4000);
+}
+// ---------- timer ----------
+const LIMIT = 90*60*1000;
+const clock = document.getElementById("clock");
+function tick(){
+  if (!S.start){ clock.textContent = "90:00"; return; }
+  const end = S.submittedAt || Date.now();
+  let left = LIMIT - (end - S.start);
+  const over = left < 0; left = Math.abs(left);
+  const m = Math.floor(left/60000), s = Math.floor(left/1000)%60;
+  clock.textContent = (over ? "+" : "") + String(m).padStart(2,"0") + ":" + String(s).padStart(2,"0");
+  clock.classList.toggle("low", over || left < 10*60*1000);
+  clock.title = over ? "Time is over – this shows how long you went past 90 minutes" : "Time remaining";
+}
+setInterval(tick, 1000); tick();
+document.getElementById("startBtn").onclick = () => { S.start = Date.now(); save(); paint(); tick(); };
+document.getElementById("resetBtn").onclick = (e) => {
+  confirmTap(e.currentTarget, "Tap again to reset time", () => { S.start = null; delete S.submittedAt; save(); paint(); tick(); });
+};
+
+// ---------- submit & results ----------
+document.getElementById("submitBtn").onclick = (e) => {
+  const left = 100 - Object.keys(S.answers).length;
+  const go = () => { S.submitted = true; S.submittedAt = Date.now(); if (!S.start) S.start = S.submittedAt; save(); paint(); tick(); window.scrollTo({top:0}); };
+  if (left > 0) confirmTap(e.currentTarget, `${left} unanswered – tap again to submit`, go); else go();
+};
+
+function showResult(){
+  const sc = [0,0,0]; Q.forEach(q => { if (S.answers[q.n] === q.ans) sc[q.part]++; });
+  const total = sc[0]+sc[1]+sc[2];
+  if (!S.score || S.score[0]!==total){ S.score=[total,sc[0],sc[1],sc[2]]; save(); }
+  const used = Math.round(((S.submittedAt||Date.now()) - S.start)/60000);
+  const weakest = ["Grammar","Vocabulary","Reading"][[sc[0]/40,sc[1]/30,sc[2]/30].reduce((m,v,i,a)=>v<a[m]?i:m,0)];
+  const r = document.getElementById("result");
+  r.classList.remove("hidden");
+  r.innerHTML = `<div class="big">${total}<span> / 100</span></div>
+    <p class="verdict">Finished in ${used} minute${used===1?"":"s"}. Your weakest part today: <b>${weakest}</b>. Read the explanations below, then write each mistake in your notebook.</p>
+    <div class="scores"><div>Grammar<b>${sc[0]} / 40</b></div><div>Vocabulary<b>${sc[1]} / 30</b></div><div>Reading<b>${sc[2]} / 30</b></div></div>
+    <div class="row"><button class="btn" id="onlyWrong">Show only mistakes</button><button class="btn" id="retry">Clear answers and retake</button></div>`;
+  document.getElementById("onlyWrong").onclick = (e) => {
+    const on = paper.classList.toggle("hide-right");
+    e.target.textContent = on ? "Show all questions" : "Show only mistakes";
+  };
+  document.getElementById("retry").onclick = (e) => {
+    confirmTap(e.currentTarget, "Tap again to clear everything", () => {
+      S = {answers:{}, start:null, submitted:false}; save();
+      r.classList.add("hidden"); r.innerHTML = ""; paper.classList.remove("hide-right"); paint(); tick(); window.scrollTo({top:0});
+    });
+  };
+}
+
+// mobile answer sheet toggle
+const aside = document.getElementById("aside");
+document.getElementById("sheetToggle").onclick = () => aside.classList.toggle("closed");
+if (window.matchMedia("(min-width:1001px)").matches) aside.classList.remove("closed");
+window.matchMedia("(min-width:1001px)").addEventListener("change", m => { if (m.matches) aside.classList.remove("closed"); });
+
+paint();
+</script>
+</body>
+</html>
