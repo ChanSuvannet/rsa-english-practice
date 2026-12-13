@@ -2597,6 +2597,194 @@
     ]
   },
   {
+    "id": "true-or-not-stated-2",
+    "title": "Farmers Working Together",
+    "skill": "True or not stated",
+    "goal": "Decide if a statement is true, false or not stated, paying attention to paraphrase, plans for the future, reasons and who did what.",
+    "goalKm": "សម្រេចថាសេចក្ដីថ្លែងមួយ ពិត មិនពិត ឬមិនបានបញ្ជាក់ ដោយប្រុងប្រយ័ត្នចំពោះការប្រើពាក្យផ្សេង ផែនការអនាគត មូលហេតុ និងអ្នកដែលធ្វើសកម្មភាព។",
+    "learn": "<p>You know the three possible answers: <b>true</b>, <b>false</b> and <b>not stated</b>. This lesson shows four places where students often make mistakes.</p>\n<ul>\n<li><b>Paraphrase.</b> A true statement often uses <b>different words</b> from the passage: <i>“The office is closed on Sundays”</i> = <i>“Nobody can visit the office on Sundays.”</i> Do not choose “not stated” just because the words are new. Look for the same <b>idea</b>.</li>\n<li><b>Plans and hopes.</b> <i>hopes to</i>, <i>plans to</i>, <i>will</i> and <i>next year</i> describe the future. If a statement says that the plan <b>has already happened</b>, it is false.</li>\n<li><b>Reasons.</b> The passage may give two facts without joining them. If the statement adds <i>because</i> or <i>so</i>, check that the writer also gives this reason. If not, it is not stated.</li>\n<li><b>Who did it?</b> One paragraph may mention several people or groups. Check that the statement gives each action to the right person.</li>\n</ul>\n<p>Look at this text: <i>“The district office gave the farmers advice. The farmers then dug a new canal. They hope to repair the old road next year.”</i></p>",
+    "learnKm": "សេចក្ដីថ្លែងពិតអាចប្រើពាក្យខុសពីអត្ថបទ។ ផែនការ (hopes to, will) មិនមែនជារឿងដែលបានកើតឡើងរួចហើយទេ។ បើសេចក្ដីថ្លែងបន្ថែមមូលហេតុដែលអត្ថបទមិនបាននិយាយ វាជា «មិនបានបញ្ជាក់»។",
+    "examples": [
+      [
+        "<b>TRUE:</b> <i>The farmers received advice from the district office.</i>",
+        "paraphrase – the same idea in different words"
+      ],
+      [
+        "<b>FALSE:</b> <i>The farmers have repaired the old road.</i>",
+        "<i>hope to … next year</i> – it has not happened yet"
+      ],
+      [
+        "<b>FALSE:</b> <i>The district office dug the canal.</i>",
+        "wrong group – the farmers dug it"
+      ],
+      [
+        "<b>NOT STATED:</b> <i>The farmers dug the canal because the office told them to.</i>",
+        "the text gives no reason for digging the canal"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – new words, same meaning.</b> A statement in different words can still be true. Compare ideas, not words.</p>\n<p><b class=\"t\">Trap 2 – a plan is not a fact.</b> If the passage says someone <i>hopes</i> or <i>plans</i> to do something, a statement that says it has been done is false.</p>\n<p><b class=\"t\">Trap 3 – the extra reason or result.</b> Both facts may be in the passage, but if the statement joins them with <i>because</i> or <i>so</i> and the writer does not, the statement is not stated.</p>",
+    "passage": "<h3>Farmers Working Together</h3>\n<p><span class=\"pn\">[1]</span> Small farmers in Cambodia often face the same problems. They buy seed and fertiliser in small amounts, so they pay high prices. After the harvest, each family sells its rice or vegetables alone, usually to a trader who comes to the village and decides the price. Many families also have no place to store their crops, so they must sell immediately, even when prices are low.</p>\n<p><span class=\"pn\">[2]</span> In one commune in Takeo province, forty-two families decided to solve these problems together. Five years ago, with advice from the provincial agriculture department, they formed an agricultural cooperative. Each member paid a small joining fee and bought one share. The members then elected a committee of five people, including two women, to manage the cooperative’s work.</p>\n<p><span class=\"pn\">[3]</span> The cooperative now buys seed and fertiliser in large amounts for all its members. Because it buys more, it pays less, and members save money. It has also built a small warehouse where members can keep their rice after the harvest. Instead of selling at once, they can wait until prices rise. Last year, the cooperative signed an agreement with a rice mill in the provincial town, which now buys most of the members’ rice directly.</p>\n<p><span class=\"pn\">[4]</span> Being part of the cooperative has not always been easy. Some members were slow to repay small loans from the cooperative’s savings fund, and in the second year two families left because they disagreed with the committee. Meetings can also be long, because every member has the right to speak before an important decision is made.</p>\n<p><span class=\"pn\">[5]</span> Even so, most members say that their lives have improved. A woman who grows vegetables says she now has time to sell at the town market, because the cooperative handles the paperwork. The committee hopes to buy a small tractor next year, which members could rent at a low price. Neighbouring communes have also asked the cooperative to explain how it was set up.</p>",
+    "words": [
+      [
+        "cooperative",
+        "a business that is owned and run by its members, who share the benefits",
+        "សហគមន៍កសិកម្ម"
+      ],
+      [
+        "trader",
+        "a person who buys and sells goods",
+        "ឈ្មួញ"
+      ],
+      [
+        "share",
+        "one part of a business that a member owns",
+        "ភាគហ៊ុន"
+      ],
+      [
+        "elect",
+        "to choose someone by voting",
+        "បោះឆ្នោតជ្រើសរើស"
+      ],
+      [
+        "warehouse",
+        "a large building where goods are stored",
+        "ឃ្លាំង"
+      ],
+      [
+        "repay",
+        "to pay back money that you borrowed",
+        "សងប្រាក់វិញ"
+      ],
+      [
+        "fund",
+        "an amount of money kept for a special purpose",
+        "មូលនិធិ"
+      ],
+      [
+        "paperwork",
+        "the forms and documents that are part of a job",
+        "កិច្ចការឯកសារ"
+      ],
+      [
+        "tractor",
+        "a strong farm vehicle used to pull machines",
+        "ត្រាក់ទ័រ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which statement is TRUE according to paragraph 1?",
+        "options": [
+          "Traders usually decide the price of the farmers’ crops.",
+          "Small farmers buy fertiliser in large amounts.",
+          "Most families have large stores for their crops.",
+          "Farmers sell their crops together as a group."
+        ],
+        "answer": 0,
+        "why": "Paragraph 1: each family sells “to a trader who comes to the village and <b>decides the price</b>” → <b>A</b>. B is false (“in small amounts”), C is false (“no place to store their crops”) and D is false (“each family sells … alone”)."
+      },
+      {
+        "q": "“The cooperative was formed by forty-two families.” According to the passage, this statement is",
+        "options": [
+          "false – the provincial agriculture department formed it",
+          "true – paragraph 2 says forty-two families formed it",
+          "not stated – the passage does not say who formed it",
+          "false – only five people formed it"
+        ],
+        "answer": 1,
+        "why": "Paragraph 2: “forty-two families … <b>formed an agricultural cooperative</b>” → <b>true</b>. The department only gave “advice” (A – wrong group); the five people are the committee, elected later (D)."
+      },
+      {
+        "q": "The passage does NOT state that",
+        "options": [
+          "the cooperative buys seed and fertiliser in large amounts",
+          "the members elected a committee of five people",
+          "the cooperative has a savings fund that gives small loans",
+          "the committee members receive a salary"
+        ],
+        "answer": 3,
+        "why": "Nothing in the passage is about paying the committee, so <b>D is not stated</b>. A is in paragraph 3, B in paragraph 2, and C in paragraph 4 (“small loans from the cooperative’s savings fund”)."
+      },
+      {
+        "q": "“The provincial agriculture department paid for the cooperative’s warehouse.” According to the passage, this statement is",
+        "options": [
+          "true – the department helped the cooperative",
+          "false – the members paid for it with their joining fees",
+          "not stated – the department gave advice, but the passage does not say who paid for the warehouse",
+          "true – paragraph 3 says so"
+        ],
+        "answer": 2,
+        "why": "The department gave “advice” (paragraph 2), and paragraph 3 says only that the cooperative “has also built a small warehouse”. Who paid is never given → <b>not stated</b>. B is also a guess that the passage does not support."
+      },
+      {
+        "q": "“Members can keep their rice and sell it later, when prices are higher.” According to the passage, this statement is",
+        "options": [
+          "not stated – prices are not mentioned",
+          "false – members must sell immediately after the harvest",
+          "true – but only for vegetables",
+          "true – paragraph 3 says they can store rice in the warehouse and wait until prices rise"
+        ],
+        "answer": 3,
+        "why": "Paragraph 3: members “can keep their rice after the harvest. Instead of selling at once, they can <b>wait until prices rise</b>” – the same idea in different words (Trap 1) → <b>D</b>. B describes the situation <i>before</i> the cooperative (paragraph 1)."
+      },
+      {
+        "q": "“The rice mill buys all of the members’ rice.” According to the passage, this statement is",
+        "options": [
+          "false – the mill buys most of the rice, not all of it",
+          "true – paragraph 3 says so",
+          "not stated – the passage does not mention a mill",
+          "true – because the agreement was signed last year"
+        ],
+        "answer": 0,
+        "why": "Paragraph 3: the mill “now buys <b>most</b> of the members’ rice”. <i>Most</i> ≠ <i>all</i>, so the statement is <b>false</b>. The mill is mentioned, so C is wrong."
+      },
+      {
+        "q": "“Every family that joined at the start is still a member.” According to the passage, this statement is",
+        "options": [
+          "true – the members work together",
+          "not stated – the passage says nothing about families leaving",
+          "false – two families left in the second year",
+          "true – paragraph 5 says most members are happy"
+        ],
+        "answer": 2,
+        "why": "Paragraph 4: “in the second year <b>two families left</b> because they disagreed with the committee.” The passage says the opposite of the statement, so it is <b>false</b>, not “not stated”."
+      },
+      {
+        "q": "“The cooperative already owns a tractor.” According to the passage, this statement is",
+        "options": [
+          "true – members rent it at a low price",
+          "false – the committee only hopes to buy one next year",
+          "not stated – tractors are not mentioned",
+          "true – the neighbouring communes use it"
+        ],
+        "answer": 1,
+        "why": "Paragraph 5: “The committee <b>hopes to buy</b> a small tractor <b>next year</b>.” This is a plan, not a fact, so the statement is <b>false</b> (Trap 2). Tractors are mentioned, so C is wrong."
+      },
+      {
+        "q": "“The vegetable grower now earns more money than before.” According to the passage, this statement is",
+        "options": [
+          "true – she sells at the town market",
+          "false – she earns less because of the paperwork",
+          "true – paragraph 5 says so",
+          "not stated – the passage says she has time to sell at the town market, not how much she earns"
+        ],
+        "answer": 3,
+        "why": "Paragraph 5 says only that “she now has time to sell at the town market”. It says nothing about her income, so the statement is <b>not stated</b>. A is a sensible guess, but the writer never says it (Trap 3)."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "how to grow vegetables for the town market",
+          "how a group of families formed a cooperative that has helped them, despite some difficulties",
+          "why traders pay low prices for rice",
+          "the history of farming in Takeo province"
+        ],
+        "answer": 1,
+        "why": "The passage describes the farmers’ problems [1], the new cooperative [2], what it does [3], its difficulties [4] and the results [5] → <b>B</b>. A and C are only details; D is not discussed."
+      }
+    ]
+  },
+  {
     "id": "order-of-events-2",
     "title": "A Road That Stays Open All Year",
     "skill": "Order of events",
@@ -3522,6 +3710,189 @@
     ]
   },
   {
+    "id": "words-from-context-3",
+    "title": "A Library for Everyone",
+    "skill": "Words from context",
+    "goal": "Guess the meaning of a new word by deciding what kind of word it is, whether it is positive or negative, and reading on to find the clue.",
+    "goalKm": "ទាយអត្ថន័យពាក្យថ្មី ដោយពិនិត្យប្រភេទពាក្យ ន័យវិជ្ជមាន ឬអវិជ្ជមាន ហើយអានបន្តដើម្បីរកតម្រុយ។",
+    "learn": "<p>You already know the main kinds of context clue: definition, example, contrast, and cause or result. This lesson adds <b>three quick steps</b> that help when the clue is not easy to see.</p>\n<ul>\n<li><b>Step 1 – What kind of word is it?</b> Look at its position. After <i>the</i>, <i>a</i> or <i>of</i> it is usually a <b>noun</b> (a person, thing or idea). After <i>can</i>, <i>will</i>, <i>to</i> or a subject such as <i>children</i> it is a <b>verb</b> (an action). Before a noun, or after <i>was</i> or <i>is</i>, it is often an <b>adjective</b> (it describes). The right option is the same kind of word.</li>\n<li><b>Step 2 – Good or bad?</b> Decide if the word has a positive or a negative feeling. Words nearby such as <i>complained</i>, <i>proud</i>, <i>worries</i> or <i>surprised</i> tell you. This often removes half of the options at once.</li>\n<li><b>Step 3 – Read on.</b> The clue is not always in the same sentence. It may come in the <b>next</b> sentence, after a semicolon (;), or after <i>Instead</i>, <i>In fact</i> or <i>For example</i>.</li>\n</ul>\n<p>Look at this text: <i>“The old office was cramped. Six officers shared one small room, and there was no space for visitors to sit.”</i></p>",
+    "learnKm": "ជាដំបូង មើលថាពាក្យនោះជានាម កិរិយាសព្ទ ឬគុណនាម។ បន្ទាប់មក ពិនិត្យថាវាមានន័យល្អ ឬអាក្រក់។ ចូរអានប្រយោគបន្ទាប់ផង ព្រោះតម្រុយអាចនៅទីនោះ។",
+    "examples": [
+      [
+        "<b>Step 1:</b> <i>The old office was <u>cramped</u>.</i>",
+        "after <i>was</i> and describing the office → an adjective"
+      ],
+      [
+        "<b>Step 2:</b> <i>there was no space for visitors to sit</i>",
+        "a bad situation → <i>cramped</i> has a negative meaning"
+      ],
+      [
+        "<b>Step 3:</b> <i>Six officers shared one small room …</i>",
+        "the clue is in the next sentence"
+      ],
+      [
+        "<b>Meaning:</b> <i>cramped = too small for the people in it</i>",
+        "test it: “The old office was too small for the people in it” – it makes sense"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the wrong kind of word.</b> The option is an action when the word describes something, or a thing when the word is a person. Even if the idea is close, it cannot replace the word in the sentence.</p>\n<p><b class=\"t\">Trap 2 – the everyday meaning.</b> Some words have a common meaning that does not fit the text (for example <i>a TV remote</i>). Choose the meaning that fits <b>this</b> sentence.</p>\n<p><b class=\"t\">Trap 3 – the wrong feeling.</b> The option has a positive meaning, but the sentence is about a problem (or the other way round). Check the words around it, such as <i>complained</i> or <i>proud</i>.</p>",
+    "passage": "<h3>A Library for Everyone</h3>\n<p><span class=\"pn\">[1]</span> For many years, the public library in one provincial town in Kampong Cham was a quiet, neglected building. Nobody had repaired the leaking roof or bought new books for a long time, and the few visitors complained about the heat and the dust. Many of the books were outdated; some science books still described computers that nobody had used for twenty years.</p>\n<p><span class=\"pn\">[2]</span> Three years ago, the provincial department of culture decided to change this. With help from the town hall, the building was renovated: workers put on a new roof, painted the walls, and installed fans and bright lights. The library did not have to buy most of its new books. Instead, they were donated by local businesses, former students and a group of teachers who collected books from their friends.</p>\n<p><span class=\"pn\">[3]</span> The results surprised everyone. Within a few months, the number of patrons rose sharply; on some days more than a hundred people came to read, study or borrow books. On Saturday mornings, children flock to the new reading corner, and staff sometimes have to bring extra chairs from the office. In the evenings, students preparing for exams use the quiet tables, and older readers come to read the daily newspapers.</p>\n<p><span class=\"pn\">[4]</span> The library now offers more than books. It runs free literacy classes, where adults who never went to school learn to read and write. Twice a month, a small van carries boxes of books to remote villages, some of them two hours by motorbike from the town, where there is no library or bookshop at all.</p>\n<p><span class=\"pn\">[5]</span> The head librarian is proud of these changes, but she also has worries. The van is old, and the budget for fuel and repairs is small. She is not sure how long the library can sustain the village service without more support. She hopes that the commune councils, whose villages benefit from the van, will agree to share the costs.</p>",
+    "words": [
+      [
+        "leaking",
+        "letting water come in through a hole or crack",
+        "លេចទឹក"
+      ],
+      [
+        "install",
+        "to put a machine or equipment in place so it can be used",
+        "ដំឡើង"
+      ],
+      [
+        "former student",
+        "a person who studied at a school in the past",
+        "អតីតសិស្ស"
+      ],
+      [
+        "reading corner",
+        "a part of a room with books and seats for reading",
+        "កន្លែងអាន"
+      ],
+      [
+        "librarian",
+        "a person who works in a library",
+        "បណ្ណារក្ស"
+      ],
+      [
+        "budget",
+        "the money that is available to spend on something",
+        "ថវិកា"
+      ],
+      [
+        "commune council",
+        "the elected local government of a commune",
+        "ក្រុមប្រឹក្សាឃុំ"
+      ],
+      [
+        "context clue",
+        "words near a new word that help you guess its meaning",
+        "តម្រុយបរិបទ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "In paragraph 1, the word <u>neglected</u> is closest in meaning to",
+        "options": [
+          "not looked after",
+          "very modern",
+          "closed to the public",
+          "quiet and peaceful"
+        ],
+        "answer": 0,
+        "why": "The next sentence is the clue: “Nobody had repaired the leaking roof or bought new books for a long time” – the building was <b>not looked after</b>. B is the opposite; C is wrong because there were “a few visitors”; D repeats the word <i>quiet</i> from the same sentence, but <i>neglected</i> is a different, negative idea."
+      },
+      {
+        "q": "In paragraph 1, the word <u>outdated</u> means",
+        "options": [
+          "too expensive",
+          "old and no longer up to date",
+          "written in a foreign language",
+          "damaged by water"
+        ],
+        "answer": 1,
+        "why": "The example after the semicolon explains it: science books “still described computers that nobody had used for twenty years” → the books were <b>old and no longer up to date</b>. Price, language and water damage are not the clue."
+      },
+      {
+        "q": "In paragraph 2, the word <u>renovated</u> is closest in meaning to",
+        "options": [
+          "sold",
+          "moved to another town",
+          "repaired and improved",
+          "closed for good"
+        ],
+        "answer": 2,
+        "why": "The colon after the word gives the clue: “workers put on a new roof, painted the walls, and installed fans and bright lights” → the building was <b>repaired and improved</b>. The other options do not match these actions."
+      },
+      {
+        "q": "In paragraph 2, books that were <u>donated</u> were",
+        "options": [
+          "borrowed for a short time",
+          "bought at a low price",
+          "sent back to the owners",
+          "given without payment"
+        ],
+        "answer": 3,
+        "why": "Contrast clue: “The library <i>did not have to buy</i> most of its new books. <i>Instead</i>, they were donated” → the books were <b>given without payment</b>. B is a trap: buying at a low price is still buying."
+      },
+      {
+        "q": "In paragraph 3, the word <u>patrons</u> means",
+        "options": [
+          "people who give money to the library",
+          "people who use the library",
+          "people who work in the library",
+          "teachers who collect books"
+        ],
+        "answer": 1,
+        "why": "After the semicolon the writer explains: “more than a hundred people came to read, study or borrow books” → patrons are <b>people who use the library</b>. A is another meaning of <i>patron</i> (a supporter who gives money), but it does not fit this sentence (Trap 2)."
+      },
+      {
+        "q": "In paragraph 3, children <u>flock</u> to the reading corner. This means that they",
+        "options": [
+          "complain loudly about it",
+          "leave it early",
+          "come to it in large numbers",
+          "fly to it like birds"
+        ],
+        "answer": 2,
+        "why": "Result clue: “staff sometimes have to bring extra chairs” – so many children <b>come in large numbers</b>. D uses the everyday meaning of <i>flock</i> (a group of birds), which does not fit (Trap 2); A and B are negative, but the paragraph describes a success (Trap 3)."
+      },
+      {
+        "q": "In paragraph 4, <u>literacy</u> classes help adults to",
+        "options": [
+          "read and write",
+          "find a job abroad",
+          "repair old books",
+          "drive a van"
+        ],
+        "answer": 0,
+        "why": "Definition clue: the classes are “where adults who never went to school <b>learn to read and write</b>” → literacy = the ability to read and write. The other options are not in the text."
+      },
+      {
+        "q": "In paragraph 4, <u>remote</u> villages are",
+        "options": [
+          "villages controlled by the town hall",
+          "villages far from towns and difficult to reach",
+          "villages near the provincial town",
+          "villages with large libraries"
+        ],
+        "answer": 1,
+        "why": "The clues come after the word: “two hours by motorbike from the town, where there is no library or bookshop at all” → <b>far away and difficult to reach</b>. C is the opposite; D goes against “no library … at all”; A comes from another meaning (a remote control)."
+      },
+      {
+        "q": "In paragraph 5, the word <u>sustain</u> is closest in meaning to",
+        "options": [
+          "begin",
+          "end",
+          "advertise",
+          "keep going"
+        ],
+        "answer": 3,
+        "why": "The librarian “has worries” because “the van is old” and “the budget … is small”, so she is not sure how long the library can <b>keep</b> the service <b>going</b>. A and C do not fit an existing service; B makes no sense – she is worried that the service will stop, not hoping to end it."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "how to become a librarian",
+          "why children do not like reading",
+          "how a neglected library was improved and now serves many more people, although its village service needs support",
+          "the history of Kampong Cham province"
+        ],
+        "answer": 2,
+        "why": "The passage describes the old library [1], the renovation [2], the new users [3], the new services [4] and the worries about the future [5] → <b>C</b>. B is the opposite of paragraph 3; A and D are not discussed."
+      }
+    ]
+  },
+  {
     "id": "writers-purpose-3",
     "title": "Our Forests Are Worth Protecting",
     "skill": "Writer's purpose",
@@ -3701,6 +4072,189 @@
         ],
         "answer": 3,
         "why": "The whole passage argues that forests should be protected, even though it takes effort → <b>D</b>. The other titles are about small details or topics not covered."
+      }
+    ]
+  },
+  {
+    "id": "order-of-events-3",
+    "title": "A Commune Cleans Up",
+    "skill": "Order of events",
+    "goal": "Put events in time order with a timeline, using words such as while, until, once, following and prior to.",
+    "goalKm": "រៀបលំដាប់ព្រឹត្តិការណ៍តាមពេលវេលា ដោយប្រើបន្ទាត់ពេលវេលា និងពាក្យដូចជា while, until, once, following និង prior to។",
+    "learn": "<p>For order-of-events questions, make a <b>timeline</b>: a short list of the events from the earliest to the latest. This lesson shows some time words that students often misread.</p>\n<ul>\n<li><b>while</b> – two actions happen <b>at the same time</b>: <i>While the officers studied the plan, the chief visited a town.</i></li>\n<li><b>until</b> – an action continues and then <b>stops</b> at a certain point: <i>We worked by hand until the machine arrived</i> (after it arrived, we stopped working by hand).</li>\n<li><b>once</b> / <b>as soon as</b> – the second action begins <b>right after</b> the first one is finished.</li>\n<li><b>following</b> = after; <b>prior to</b> = before. These formal words are common in official texts.</li>\n<li><b>only after … did</b> – the first action had to be finished before the second one could start.</li>\n</ul>\n<p>Also watch the <b>start of the passage</b>. Writers often begin with <i>today</i> and then go back in time (<i>two years ago</i>, <i>before</i>, <i>had + past participle</i>). The first event in the text may be the <b>last</b> one in time.</p>\n<p>Look at this text: <i>“Prior to the meeting, staff had printed the agenda. Once the director arrived, the meeting began.”</i></p>",
+    "learnKm": "while = ក្នុងពេលជាមួយគ្នា។ until = រហូតដល់ (បន្ទាប់មកឈប់)។ following = បន្ទាប់ពី, prior to = មុន។ អត្ថបទអាចចាប់ផ្ដើមដោយស្ថានភាពបច្ចុប្បន្ន ហើយទើបត្រឡប់ទៅអតីតកាល។",
+    "examples": [
+      [
+        "<b>1st:</b> <i>staff had printed the agenda</i>",
+        "<i>prior to</i> + past perfect → this happened earliest"
+      ],
+      [
+        "<b>2nd:</b> <i>the director arrived</i>",
+        "<i>once</i> shows the action that had to finish first"
+      ],
+      [
+        "<b>3rd:</b> <i>the meeting began</i>",
+        "it started right after the director arrived"
+      ],
+      [
+        "<b>Wrong:</b> <i>The meeting began, and then staff printed the agenda.</i>",
+        "<i>prior to</i> means before, not after"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – <i>while</i> is not <i>then</i>.</b> Two actions joined by <i>while</i> happened at the same time; neither of them came first.</p>\n<p><b class=\"t\">Trap 2 – the <i>until</i> sentence.</b> “A until B” means that A continued and stopped when B happened. A did <b>not</b> start at B.</p>\n<p><b class=\"t\">Trap 3 – <i>today</i> at the start.</b> The first sentence of a passage may describe the end of the story. Do not choose it as the first event.</p>",
+    "passage": "<h3>A Commune Cleans Up</h3>\n<p><span class=\"pn\">[1]</span> Today, a green truck collects rubbish from every street in one commune in Siem Reap province twice a week. Two years ago, the situation was very different. Before the service started, most families burned their rubbish or threw it into an empty field behind the market, which smelled terrible in the hot season.</p>\n<p><span class=\"pn\">[2]</span> The change began at a commune council meeting in January. Several market sellers had complained that tourists were avoiding the area because of the smell. Following this meeting, the council asked the district office for advice. While district officers were studying the problem, the commune chief visited a nearby town that already had a collection service, to learn how it worked.</p>\n<p><span class=\"pn\">[3]</span> In March, using the district’s advice and what the chief had learned, the council invited all the village leaders to a meeting at the pagoda. There, it presented a plan: a private company would collect the rubbish, and each household would pay a small monthly fee. The leaders discussed the plan in their villages for two weeks. Only after most families had agreed did the council sign a contract with the company.</p>\n<p><span class=\"pn\">[4]</span> Prior to the first collection in May, volunteers gave every household a leaflet that explained the collection days. Students from the secondary school painted signs that said “No rubbish here” and put them up beside the old field. The first weeks of collection were difficult: some families did not put their bags out on time, and the truck could not enter two narrow lanes. Until the company bought a smaller vehicle in August, workers had to carry the bags out of those lanes by hand.</p>\n<p><span class=\"pn\">[5]</span> Once the service was running smoothly, the council turned to the old field. Volunteers cleared it in September, and the commune has since turned it into a small park. The council now plans to start collecting plastic bottles separately next year.</p>",
+    "words": [
+      [
+        "rubbish",
+        "things that people throw away",
+        "សំរាម"
+      ],
+      [
+        "complain",
+        "to say that you are not happy about something",
+        "ត្អូញត្អែរ"
+      ],
+      [
+        "household",
+        "all the people who live together in one home",
+        "គ្រួសារ"
+      ],
+      [
+        "contract",
+        "a written agreement between two sides",
+        "កិច្ចសន្យា"
+      ],
+      [
+        "leaflet",
+        "a printed sheet of paper that gives information",
+        "ខិត្តប័ណ្ណ"
+      ],
+      [
+        "lane",
+        "a narrow road or street",
+        "ផ្លូវតូច"
+      ],
+      [
+        "smoothly",
+        "without problems",
+        "យ៉ាងរលូន"
+      ],
+      [
+        "timeline",
+        "a list of events in the order in which they happened",
+        "បន្ទាត់ពេលវេលា"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which of these events happened first?",
+        "options": [
+          "The council held a meeting in January.",
+          "Market sellers complained about the smell.",
+          "The council asked the district office for advice.",
+          "The commune chief visited a nearby town."
+        ],
+        "answer": 1,
+        "why": "“Several market sellers <b>had complained</b>” – the past perfect shows this happened before the January meeting → <b>B</b>. The request for advice came “Following this meeting”, and the chief’s visit came while the officers were studying the problem."
+      },
+      {
+        "q": "What happened while the district officers were studying the problem?",
+        "options": [
+          "The council signed a contract with the company.",
+          "The council met the village leaders at the pagoda.",
+          "Volunteers gave a leaflet to every household.",
+          "The commune chief visited a nearby town that had a collection service."
+        ],
+        "answer": 3,
+        "why": "“<b>While</b> district officers were studying the problem, <b>the commune chief visited a nearby town</b>” – the two actions happened at the same time → <b>D</b>. A, B and C all happened later (March to May)."
+      },
+      {
+        "q": "When did the council sign the contract with the company?",
+        "options": [
+          "before the January meeting",
+          "on the day of the meeting at the pagoda",
+          "after most families had agreed to the plan",
+          "after the first collection in May"
+        ],
+        "answer": 2,
+        "why": "“<b>Only after most families had agreed</b> did the council sign a contract” → <b>C</b>. The leaders discussed the plan for two weeks after the pagoda meeting, so B is too early; D is too late because the company made the first collection."
+      },
+      {
+        "q": "Which of these happened BEFORE the first collection in May?",
+        "options": [
+          "Volunteers gave every household a leaflet.",
+          "The company bought a smaller vehicle.",
+          "Volunteers cleared the old field.",
+          "The truck had trouble entering two narrow lanes."
+        ],
+        "answer": 0,
+        "why": "“<b>Prior to</b> the first collection in May, volunteers gave every household a leaflet” → <b>A</b>. The smaller vehicle came in August, the field was cleared in September, and the problem with the lanes came during the first weeks of collection."
+      },
+      {
+        "q": "“Until the company bought a smaller vehicle in August, workers had to carry the bags out of those lanes by hand.” This sentence means that",
+        "options": [
+          "workers began carrying the bags by hand in August",
+          "workers carried the bags by hand only until the smaller vehicle arrived",
+          "the smaller vehicle arrived before the first collection",
+          "workers still carry the bags out of the lanes by hand today"
+        ],
+        "answer": 1,
+        "why": "“A until B” means that A continued and stopped when B happened (Trap 2): workers carried the bags by hand <b>from the first collections until August</b> → <b>B</b>. A reverses the meaning; C is wrong because the vehicle came in August, after May; D goes against <i>until</i>."
+      },
+      {
+        "q": "What did the council do once the service was running smoothly?",
+        "options": [
+          "It asked the district office for advice.",
+          "It signed a contract with the company.",
+          "It gave leaflets to every household.",
+          "It turned its attention to the old field."
+        ],
+        "answer": 3,
+        "why": "“<b>Once</b> the service was running smoothly, the council <b>turned to the old field</b>” → <b>D</b>. A, B and C all happened before the service started."
+      },
+      {
+        "q": "Put these events in the correct order. (1) The truck began collecting rubbish. (2) Village leaders discussed the plan in their villages. (3) Volunteers cleared the old field. (4) The commune chief visited a nearby town.",
+        "options": [
+          "4 – 2 – 1 – 3",
+          "2 – 4 – 1 – 3",
+          "4 – 1 – 2 – 3",
+          "2 – 1 – 4 – 3"
+        ],
+        "answer": 0,
+        "why": "The chief’s visit was after the January meeting (4); the leaders discussed the plan after the March meeting (2); collection began in May (1); the field was cleared in September (3) → <b>A</b>."
+      },
+      {
+        "q": "Which of these has NOT happened yet?",
+        "options": [
+          "Volunteers cleared the old field.",
+          "The company bought a smaller vehicle.",
+          "The commune collects plastic bottles separately.",
+          "The commune turned the old field into a small park."
+        ],
+        "answer": 2,
+        "why": "“The council now <b>plans</b> to start collecting plastic bottles separately <b>next year</b>” – a future plan → <b>C</b>. A and D happened in and after September, and B in August."
+      },
+      {
+        "q": "The first sentence of the passage describes",
+        "options": [
+          "the January council meeting",
+          "the situation today, after all the changes",
+          "the situation two years ago",
+          "the plan for next year"
+        ],
+        "answer": 1,
+        "why": "The passage begins with “<b>Today</b>, a green truck collects rubbish …” – the result of the story – and then goes back to “Two years ago” → <b>B</b> (Trap 3). The meeting and the old situation come later in the text."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "why tourists avoid Siem Reap",
+          "how to make a park out of an empty field",
+          "problems with private rubbish companies",
+          "the steps that one commune took to start a rubbish collection service"
+        ],
+        "answer": 3,
+        "why": "The passage follows the commune from the complaints and the first meeting to the plan, the contract, the first collections and the park → <b>D</b>. A is not stated (tourists avoided only one area); B and C are single details."
       }
     ]
   },
@@ -3889,6 +4443,194 @@
         ],
         "answer": 2,
         "why": "The passage covers growth [1], jobs [2], unequal benefits [3], village projects [4] and protecting the temples [5] → <b>C</b>. A is not suggested; B is only half the story (Trap 1); D is not stated."
+      }
+    ]
+  },
+  {
+    "id": "main-idea-4",
+    "title": "Selling Cambodian Rice to the World",
+    "skill": "Main idea",
+    "goal": "Tell the topic from the main idea, and use repeated words and the first and last paragraphs to find the main idea of a passage.",
+    "goalKm": "ញែកប្រធានបទចេញពីគំនិតចម្បង ហើយប្រើពាក្យដែលនិយាយដដែលៗ និងកថាខណ្ឌដំបូង និងចុងក្រោយ ដើម្បីរកគំនិតចម្បងនៃអត្ថបទ។",
+    "learn": "<p>The <b>topic</b> and the <b>main idea</b> are not the same thing. The topic is <i>what</i> the text is about, in two or three words (<i>rice farming</i>). The main idea is <i>what the writer says</i> about the topic, in a full sentence (<i>Rice farmers earn more when they work together</i>). Main-idea options in the exam are usually full sentences, so you need the main idea, not only the topic.</p>\n<p><b>Three more ways to find the main idea:</b></p>\n<ul>\n<li><b>Follow the repeated words.</b> A word or idea that comes back in almost every paragraph (for example <i>quality</i> or <i>safety</i>) usually belongs in the main idea.</li>\n<li><b>Compare the first and the last paragraph.</b> Writers often introduce their point at the start and say it again, in other words, at the end. The middle paragraphs explain and support it.</li>\n<li><b>Use the title test.</b> Imagine each option as the title of the passage. A good title fits every paragraph; a weak one fits only one paragraph, or none.</li>\n</ul>\n<p>Look at this short paragraph: <i>“Many farmers now sell their rice to mills. These mills want clean, dry grain, and they pay more for it. Farmers who dry their rice well therefore earn more.”</i></p>",
+    "learnKm": "ប្រធានបទ គឺជារឿងដែលអត្ថបទនិយាយអំពី (ពាក្យពីរបីម៉ាត់)។ គំនិតចម្បង គឺជាអ្វីដែលអ្នកនិពន្ធនិយាយអំពីប្រធានបទនោះ (ប្រយោគពេញ)។ ពាក្យដែលនិយាយដដែលៗ និងកថាខណ្ឌដំបូង និងចុងក្រោយ ជួយអ្នករកគំនិតចម្បង។",
+    "examples": [
+      [
+        "<b>Topic:</b> <i>selling rice to mills</i>",
+        "only a few words – what the paragraph is about"
+      ],
+      [
+        "<b>Main idea:</b> <i>Mills pay more for clean, dry rice, so good drying helps farmers earn more.</i>",
+        "a full sentence – what the writer says about the topic"
+      ],
+      [
+        "<b>Too narrow:</b> <i>Mills want dry grain.</i>",
+        "true, but only one detail"
+      ],
+      [
+        "<b>Too broad:</b> <i>Farming is hard work everywhere.</i>",
+        "the paragraph is not about all farming in the world"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the topic, not the main idea.</b> The option names the subject (for example “Rice in Cambodia”) but does not say what the writer tells us about it. It is not complete enough to be the main idea.</p>\n<p><b class=\"t\">Trap 2 – the introduction only.</b> The first paragraph often gives background. An option that sums up only the opening paragraph is too narrow for the whole passage.</p>\n<p><b class=\"t\">Trap 3 – the writer’s point turned around.</b> The option uses words from the text but says the opposite of the writer’s view. Check the last paragraph: it often shows what the writer really thinks.</p>",
+    "passage": "<h3>Selling Cambodian Rice to the World</h3>\n<p><span class=\"pn\">[1]</span> Rice has always been at the heart of life in Cambodia. Most rural families grow it, and almost every meal includes it. In the past, farmers grew rice mainly to feed their own families and to sell at local markets. Today, however, rice is also an important export, and Cambodian rice is sold in many countries in Asia and Europe.</p>\n<p><span class=\"pn\">[2]</span> Why has the export trade grown? Part of the answer is better roads and more modern rice mills, which can clean, dry and pack large amounts of rice quickly. But the main reason is quality. Cambodian fragrant rice, with its soft grains and pleasant smell, has won international prizes, and buyers abroad are willing to pay a good price for it.</p>\n<p><span class=\"pn\">[3]</span> Selling to foreign buyers is not easy, though. Importing countries set strict standards. Rice must be clean and dried correctly, and it must not contain stones, insects or too many broken grains. Every bag must be labelled, and some buyers want to know exactly which farms the rice came from. If one shipment fails the checks, the buyer may cancel future orders.</p>\n<p><span class=\"pn\">[4]</span> To meet these standards, mills, farmers and the government are working together. In one district in Battambang province, a mill signs contracts with farmers before the planting season. The mill provides good seed and advice, and the farmers agree to sell their harvest to the mill at a fixed price. Agriculture officers visit the fields to train farmers in the correct use of fertiliser and in harvesting at the right time.</p>\n<p><span class=\"pn\">[5]</span> Cambodia’s rice exports also face strong competition from neighbouring countries, which produce large amounts of rice, often at a lower cost. Officials and business leaders believe that Cambodia cannot win by selling the cheapest rice. Instead, its future in the world market depends on high quality and a good reputation, built field by field and bag by bag.</p>",
+    "words": [
+      [
+        "export",
+        "to sell goods to another country; goods sold to another country",
+        "នាំចេញ / ទំនិញនាំចេញ"
+      ],
+      [
+        "mill",
+        "a factory where rice is cleaned, dried and prepared for sale",
+        "រោងម៉ាស៊ីនកិនស្រូវ"
+      ],
+      [
+        "grain",
+        "one small seed of rice or another cereal",
+        "គ្រាប់ (អង្ករ ឬស្រូវ)"
+      ],
+      [
+        "fragrant",
+        "having a pleasant smell",
+        "ក្រអូប"
+      ],
+      [
+        "standard",
+        "a level of quality that something must reach",
+        "ស្តង់ដារ"
+      ],
+      [
+        "shipment",
+        "an amount of goods sent together at one time",
+        "ទំនិញដែលដឹកជញ្ជូនម្ដងៗ"
+      ],
+      [
+        "contract",
+        "a written agreement between two sides",
+        "កិច្ចសន្យា"
+      ],
+      [
+        "competition",
+        "trying to be more successful than others",
+        "ការប្រកួតប្រជែង"
+      ],
+      [
+        "reputation",
+        "the opinion that people have about someone or something",
+        "កេរ្តិ៍ឈ្មោះ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What is the main idea of the whole passage?",
+        "options": [
+          "Cambodian farmers grow rice mainly for their own families.",
+          "Cambodia’s rice exports have grown, and their future depends on keeping quality high.",
+          "A mill in Battambang signs contracts with farmers.",
+          "Rice is the most important food in Asia."
+        ],
+        "answer": 1,
+        "why": "The passage moves from the growth of exports [1]–[2] to standards [3], cooperation [4] and the final point that the future “depends on high quality” [5] → <b>B</b>. A describes only the past (paragraph 1); C is one detail from paragraph 4 (too narrow); D is far too broad."
+      },
+      {
+        "q": "Which is the best title for the passage?",
+        "options": [
+          "How to Cook Fragrant Rice",
+          "Rice Farming in Battambang",
+          "Quality: The Key to Selling Cambodian Rice Abroad",
+          "The History of Rice in Asia"
+        ],
+        "answer": 2,
+        "why": "The word <i>quality</i> and the idea of standards come back in paragraphs 2, 3, 4 and 5, and the passage is about exports → <b>C</b> fits every paragraph. B fits only paragraph 4; A and D are not discussed."
+      },
+      {
+        "q": "Paragraph 1 is mainly about",
+        "options": [
+          "how rice changed from a crop for families and local markets into an important export",
+          "what Cambodian families eat at every meal",
+          "the European countries that buy Cambodian rice",
+          "the problems of rural families"
+        ],
+        "answer": 0,
+        "why": "Paragraph 1 says farmers once grew rice “mainly to feed their own families and to sell at local markets”, but “Today … rice is also an important export” → <b>A</b>. B is one detail; C and D are not discussed (no countries are named)."
+      },
+      {
+        "q": "Paragraph 2 begins with a question. Which sentence gives the main idea of the paragraph?",
+        "options": [
+          "“Part of the answer is better roads and more modern rice mills.”",
+          "“Mills can clean, dry and pack large amounts of rice quickly.”",
+          "“Buyers abroad are willing to pay a good price for it.”",
+          "“But the main reason is quality.”"
+        ],
+        "answer": 3,
+        "why": "The main idea is the answer to the opening question “Why has the export trade grown?”, and the writer says <b>“the main reason is quality”</b> → <b>D</b>. A is only “part of the answer”; B and C are supporting details."
+      },
+      {
+        "q": "In paragraph 3, the information that rice “must not contain stones, insects or too many broken grains” is",
+        "options": [
+          "the main idea of the whole passage",
+          "one example of the strict standards that importing countries set",
+          "a problem that only Cambodian farmers have",
+          "the reason why rice exports have grown"
+        ],
+        "answer": 1,
+        "why": "Paragraph 3 says “Importing countries set strict standards”, then gives examples of them, including no stones or insects → <b>B</b>. It is a detail, not the main idea (A); C is not stated; the reason for growth is in paragraph 2 (D)."
+      },
+      {
+        "q": "What is the main idea of paragraph 3?",
+        "options": [
+          "Foreign buyers have strict rules, so selling rice abroad is difficult.",
+          "Every bag of rice must be labelled.",
+          "Foreign buyers never cancel their orders.",
+          "Insects destroy much of Cambodia’s rice."
+        ],
+        "answer": 0,
+        "why": "The paragraph begins “Selling to foreign buyers is not easy” and “Importing countries set strict standards” → <b>A</b>. B is one detail (too narrow); C is the opposite of “the buyer may cancel future orders”; D is not stated."
+      },
+      {
+        "q": "Paragraph 4 is mainly about",
+        "options": [
+          "how much fertiliser farmers should use",
+          "the history of rice mills in Battambang",
+          "why farmers do not like fixed prices",
+          "how mills, farmers and the government work together to meet the standards"
+        ],
+        "answer": 3,
+        "why": "The topic sentence is “To meet these standards, mills, farmers and the government are working together” → <b>D</b>. Fertiliser is one detail (A); B and C are not discussed."
+      },
+      {
+        "q": "Which option is TOO NARROW to be the main idea of paragraph 4?",
+        "options": [
+          "Different groups are working together to meet export standards.",
+          "Cooperation between mills, farmers and officials helps rice meet buyers’ standards.",
+          "Agriculture officers visit the fields.",
+          "Mills, farmers and the government each play a part in improving rice quality."
+        ],
+        "answer": 2,
+        "why": "Officers visiting the fields is only one small detail from the end of paragraph 4, so <b>C</b> is too narrow. A, B and D all describe the whole paragraph."
+      },
+      {
+        "q": "The main idea of paragraph 5 is NOT in its first sentence. Which option best states it?",
+        "options": [
+          "Neighbouring countries produce large amounts of rice.",
+          "Cambodia’s future in rice exports depends on high quality and a good reputation, not low prices.",
+          "Cambodia should try to sell the cheapest rice in the world.",
+          "Officials and business leaders often disagree about rice."
+        ],
+        "answer": 1,
+        "why": "The first sentence only describes the competition. The writer’s point comes after it: Cambodia “cannot win by selling the cheapest rice … its future … depends on high quality and a good reputation” → <b>B</b>. A is a supporting detail; C is the opposite of the writer’s view (Trap 3); D is not stated – they agree."
+      },
+      {
+        "q": "According to paragraph 4, what do the farmers in the Battambang district agree to do?",
+        "options": [
+          "sell their harvest to the mill at a fixed price",
+          "buy their seed from a foreign company",
+          "grow rice only once a year",
+          "pack and label the rice themselves"
+        ],
+        "answer": 0,
+        "why": "“The farmers agree to <b>sell their harvest to the mill at a fixed price</b>” → <b>A</b>. The seed comes from the mill, not a foreign company (B); C and D are not stated."
       }
     ]
   },
@@ -4260,6 +5002,189 @@
         ],
         "answer": 0,
         "why": "The length of a pharmacist’s study is never mentioned → <b>A</b>. The others appear in paragraphs 2, 5 and 3."
+      }
+    ]
+  },
+  {
+    "id": "summary-matching-4",
+    "title": "Safer Roads for Schoolchildren",
+    "skill": "Summary matching",
+    "goal": "Choose the best summary of a paragraph or of the whole passage, and include both parts of a paragraph that changes direction with but or however.",
+    "goalKm": "ជ្រើសរើសសេចក្ដីសង្ខេបល្អបំផុតនៃកថាខណ្ឌ ឬអត្ថបទទាំងមូល ដោយរួមបញ្ចូលផ្នែកទាំងពីរ នៅពេលកថាខណ្ឌប្ដូរទិសដោយពាក្យ but ឬ however។",
+    "learn": "<p>You know that a good summary covers the <b>whole</b> paragraph in new words. Here are four more tips for summary questions.</p>\n<ul>\n<li><b>Watch for a turn.</b> If a paragraph has <i>but</i>, <i>however</i> or <i>even so</i>, it often has <b>two parts</b>. A good summary includes both, for example <i>“The plan works, but problems remain.”</i> A summary of only one part is too narrow.</li>\n<li><b>Name the group, not the list.</b> When a paragraph gives a list (<i>rice, vegetables and fruit</i>), the summary usually uses one general word for all of them (<i>farm products</i>).</li>\n<li><b>Easy ones first.</b> When you match several paragraphs with several summaries, start with the one you are sure about. Fewer choices are left for the difficult ones.</li>\n<li><b>The whole passage.</b> A summary of the whole text joins the beginning (the topic or problem) and the end (the result or the writer’s final point).</li>\n</ul>\n<p>Look at this paragraph: <i>“The new bus service is cheap, and buses run every ten minutes. However, they are often full, and there are no buses after 7 p.m.”</i></p>",
+    "learnKm": "បើកថាខណ្ឌមានពាក្យ but ឬ however វាច្រើនតែមានពីរផ្នែក ហើយសេចក្ដីសង្ខេបល្អត្រូវមានទាំងពីរផ្នែក។ ចូរប្រើពាក្យទូទៅមួយ ជំនួសបញ្ជីព័ត៌មានលម្អិត។",
+    "examples": [
+      [
+        "<b>Good summary:</b> <i>The bus service has advantages, but it also has problems.</i>",
+        "includes both parts, before and after <i>However</i>"
+      ],
+      [
+        "<b>Too narrow:</b> <i>The bus service is cheap.</i>",
+        "only the first part"
+      ],
+      [
+        "<b>Too narrow:</b> <i>There are no buses after 7 p.m.</i>",
+        "only one of the problems"
+      ],
+      [
+        "<b>Wrong:</b> <i>Few people use the new buses.</i>",
+        "goes against the text – the buses are often full"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – half the paragraph.</b> The summary gives only the part before <i>however</i> or only the part after it.</p>\n<p><b class=\"t\">Trap 2 – stronger than the text.</b> The summary turns <i>fewer accidents</i> into <i>no accidents</i>, or <i>plans to</i> into <i>has done</i>. A summary must not say more than the writer says.</p>\n<p><b class=\"t\">Trap 3 – a detail that is easy to remember.</b> A detail with a number or a name stays in your mind, but it is rarely the summary of a paragraph.</p>",
+    "passage": "<h3>Safer Roads for Schoolchildren</h3>\n<p><span class=\"pn\">[1]</span> Every school day, large numbers of Cambodian children walk or cycle to school, or ride on the back of a parent’s motorbike. For many of them, the most dangerous part of the day is not in the classroom but on the road. Near busy schools, motorbikes, cars and trucks often drive fast, and few drivers slow down when children are crossing.</p>\n<p><span class=\"pn\">[2]</span> In one district in Kandal province, a primary school beside a national road decided to act after two pupils were injured in the same month. The school director met the commune police, parents and the district education office. Together, they agreed on a plan with three parts: changes to the road, lessons for the children and help from parents.</p>\n<p><span class=\"pn\">[3]</span> First, the district authorities painted a zebra crossing in front of the school gate and put up large signs that warn drivers to slow down. They also built speed bumps on both sides of the school. Drivers now have to brake as they come near the gate, even when they are in a hurry.</p>\n<p><span class=\"pn\">[4]</span> Changes to the road were not enough on their own, however. Teachers began a weekly road safety lesson in which pupils practise looking both ways, crossing only at the zebra crossing and wearing a helmet on a motorbike. Parents help too. Every morning and afternoon, two parent volunteers in bright jackets stand at the crossing and stop the traffic when children need to cross, and at the busiest times a commune police officer stands with them.</p>\n<p><span class=\"pn\">[5]</span> In the year since the plan began, no pupil from the school has been injured on the road. The director is pleased, but she warns that one good year does not prove that the problem is solved. Drivers still go fast in the evenings and at weekends, when nobody is at the crossing. Even so, three other schools in the district have asked to copy the plan.</p>",
+    "words": [
+      [
+        "injured",
+        "hurt, for example in an accident",
+        "រងរបួស"
+      ],
+      [
+        "authorities",
+        "the people or offices with official power in an area",
+        "អាជ្ញាធរ"
+      ],
+      [
+        "zebra crossing",
+        "a place on a road, marked with white lines, where people can cross",
+        "កន្លែងឆ្លងកាត់សម្រាប់ថ្មើរជើង"
+      ],
+      [
+        "speed bump",
+        "a raised part across a road that makes vehicles go slowly",
+        "ខ្នងបន្ថយល្បឿនលើផ្លូវ"
+      ],
+      [
+        "brake",
+        "to make a vehicle go more slowly or stop",
+        "ជាន់ហ្វ្រាំង"
+      ],
+      [
+        "helmet",
+        "a hard hat that protects your head",
+        "មួកសុវត្ថិភាព"
+      ],
+      [
+        "volunteer",
+        "a person who helps without being paid",
+        "អ្នកស្ម័គ្រចិត្ត"
+      ],
+      [
+        "traffic",
+        "the cars, motorbikes and trucks on a road",
+        "ចរាចរណ៍"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which sentence best summarises paragraph 1?",
+        "options": [
+          "Roads near schools can be dangerous for children, because traffic is fast and drivers rarely slow down.",
+          "Most Cambodian children ride bicycles to school.",
+          "Classrooms are dangerous places for children.",
+          "Two pupils were injured in the same month."
+        ],
+        "answer": 0,
+        "why": "Paragraph 1 says “the most dangerous part of the day is … on the road”, vehicles “often drive fast”, and “few drivers slow down” → <b>A</b>. B is not stated (children walk, cycle or ride on motorbikes); C is the opposite; D is from paragraph 2."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 2?",
+        "options": [
+          "A school director met the commune police.",
+          "After two pupils were hurt, the school and its local partners agreed on a three-part plan.",
+          "Parents refused to help the school.",
+          "Speed bumps were built on both sides of the school."
+        ],
+        "answer": 1,
+        "why": "Paragraph 2 gives the reason (“two pupils were injured”), the people who met and the result (“a plan with three parts”) → <b>B</b>. A is only one detail; C is the opposite of the text; D is from paragraph 3."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 3?",
+        "options": [
+          "Drivers near the school are always in a hurry.",
+          "Teachers taught pupils how to cross the road.",
+          "Changes to the road, such as a crossing, signs and speed bumps, make drivers slow down near the school.",
+          "A zebra crossing was painted in front of the school gate."
+        ],
+        "answer": 2,
+        "why": "Paragraph 3 lists the crossing, the signs and the speed bumps, and says drivers “now have to brake” → <b>C</b> names the whole group. D is only one item from the list (too narrow); B is from paragraph 4; A is too strong – the text says “even when they are in a hurry”, not “always”."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 4?",
+        "options": [
+          "Pupils practise looking both ways before they cross.",
+          "Police officers now teach the road safety lessons.",
+          "No pupil has been injured since the plan began.",
+          "Weekly lessons for pupils and help from parents were added to the road changes."
+        ],
+        "answer": 3,
+        "why": "“Changes to the road were not enough on their own” – so the school added lessons (teachers) and help at the crossing (parents) → <b>D</b>. A is one detail; B is not stated (teachers give the lessons); C is from paragraph 5."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 5?",
+        "options": [
+          "The plan seems to be working, but the director warns that the danger has not disappeared.",
+          "The road near the school is now completely safe at all times.",
+          "Three other schools have already copied the plan.",
+          "Drivers go fast in the evenings."
+        ],
+        "answer": 0,
+        "why": "Paragraph 5 has two parts: “no pupil … has been injured” <b>but</b> “one good year does not prove that the problem is solved” → <b>A</b> includes both. B is the opposite of the warning; C is stronger than the text – the schools have only “asked to copy” it (Trap 2); D is one detail."
+      },
+      {
+        "q": "“No pupil from the school has been injured on the road in the past year.” This is a poor summary of paragraph 5 because it",
+        "options": [
+          "comes from another paragraph",
+          "gives only the first part and leaves out the director’s warning",
+          "is not stated anywhere in the passage",
+          "is the opposite of what the paragraph says"
+        ],
+        "answer": 1,
+        "why": "The sentence is true – it is the first sentence of paragraph 5 – but the paragraph turns at <i>but</i> to the director’s warning. A summary of only one part is <b>too narrow</b> (Trap 1) → <b>B</b>."
+      },
+      {
+        "q": "Which paragraph does this summary match best? “Changes to the road itself now make drivers slow down near the school.”",
+        "options": [
+          "Paragraph 1",
+          "Paragraph 2",
+          "Paragraph 3",
+          "Paragraph 4"
+        ],
+        "answer": 2,
+        "why": "<b>Paragraph 3</b> describes the crossing, the signs and the speed bumps, and says “Drivers now have to brake”. Paragraph 1 says drivers go fast (the problem), and paragraph 4 is about lessons and parents."
+      },
+      {
+        "q": "Which sentence is a poor summary of paragraph 4 because it adds an idea that is NOT in the paragraph?",
+        "options": [
+          "Pupils learn about road safety every week.",
+          "Parent volunteers stop the traffic so that children can cross.",
+          "A police officer sometimes stands with the volunteers.",
+          "Pupils who pass a road safety test receive a free helmet."
+        ],
+        "answer": 3,
+        "why": "Paragraph 4 says pupils practise “wearing a helmet”, but it never mentions a test or free helmets → <b>D</b> adds a new idea. A (“a weekly road safety lesson”), B (“stop the traffic when children need to cross”) and C (“at the busiest times a commune police officer stands with them”) are all in the paragraph."
+      },
+      {
+        "q": "According to paragraph 5, when do drivers still go fast near the school?",
+        "options": [
+          "early in the morning",
+          "during school hours",
+          "when the police are at the crossing",
+          "in the evenings and at weekends"
+        ],
+        "answer": 3,
+        "why": "“Drivers still go fast <b>in the evenings and at weekends</b>, when nobody is at the crossing” → <b>D</b>. The paragraph names only these times, “when nobody is at the crossing”; A, B and C are not given."
+      },
+      {
+        "q": "Which sentence is the best summary of the whole passage?",
+        "options": [
+          "By working with the authorities, teachers and parents, one school has made its road safer, although some risk remains.",
+          "All schools in Kandal province now have speed bumps.",
+          "Children should not travel to school by motorbike.",
+          "The police alone are responsible for road safety near schools."
+        ],
+        "answer": 0,
+        "why": "The passage moves from the danger [1] and the plan [2] to the road changes, lessons and parents’ help [3]–[4], and ends with good results and a warning [5] → <b>A</b>. B and C are not stated; D goes against the text – many groups share the work."
       }
     ]
   },
@@ -5001,6 +5926,189 @@
     ]
   },
   {
+    "id": "reference-words-5",
+    "title": "A Bank in Your Pocket",
+    "skill": "Reference words",
+    "goal": "Find what reference words point to, including general nouns (the service), words for part of a group (others, the other) and words for a place or an action (there, do it).",
+    "goalKm": "ស្វែងរកថាពាក្យយោងសំដៅទៅលើអ្វី រួមទាំងនាមទូទៅ ពាក្យសម្រាប់ផ្នែកមួយនៃក្រុម និងពាក្យសម្រាប់ទីកន្លែង ឬសកម្មភាព។",
+    "learn": "<p>You have practised <i>it, they, this, which, one</i> and <i>do so</i>. Writers also point back in other ways that the exam likes to test.</p>\n<ul>\n<li><b>A new noun for the same thing.</b> Instead of repeating <i>mobile banking</i>, the writer may write <i>the service</i>, <i>the system</i> or <i>this method</i>. Instead of <i>the smartphone</i>, it may be <i>the device</i>. Ask: which thing already mentioned can this general noun describe?</li>\n<li><b>Words for part of a group:</b> <i>some … others</i>, <i>one … the other</i>, <i>both</i>, <i>each</i>. First find the group (for example <i>two officers</i> or <i>older villagers</i>), then decide which part of the group the word means.</li>\n<li><b>Words for a place or an action.</b> <i>there</i> = in or to a place already named; <i>do it</i>, <i>do the same</i> = an action already described.</li>\n</ul>\n<p><b>Always check by replacing:</b> put your answer in place of the reference word and read the sentence again. It must agree with the passage, not only with the grammar.</p>\n<p>Look at this text: <i>“Two officers went to the training in Siem Reap. One stayed there for the whole week; the other went back to the office on Wednesday. Next year, both will go again.”</i></p>",
+    "learnKm": "អ្នកនិពន្ធអាចប្រើនាមថ្មីមួយ (ឧ. the service) ដើម្បីសំដៅទៅរបស់ដែលបាននិយាយរួចហើយ។ ពាក្យ others, the other និង both សំដៅទៅផ្នែកនៃក្រុមមួយ។ ពាក្យ there សំដៅទីកន្លែង ហើយ do it សំដៅសកម្មភាព។",
+    "examples": [
+      [
+        "<i><u>One</u> stayed there for the whole week</i>",
+        "<b>One</b> = one of the two officers"
+      ],
+      [
+        "<i>One stayed <u>there</u></i>",
+        "<b>there</b> = in Siem Reap – the place already named"
+      ],
+      [
+        "<i><u>the other</u> went back to the office</i>",
+        "<b>the other</b> = the second of the two officers"
+      ],
+      [
+        "<i>Next year, <u>both</u> will go again.</i>",
+        "<b>both</b> = the two officers together"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the wrong part of the group.</b> In “Some staff use the app; others prefer cash,” <i>others</i> means other members of staff – the ones who do <b>not</b> use the app. Choose the part of the group that matches the action in the sentence.</p>\n<p><b class=\"t\">Trap 2 – a general noun is not a new thing.</b> <i>The service</i> or <i>the device</i> usually points back to something already named. Do not choose a new thing that has not been mentioned yet.</p>\n<p><b class=\"t\">Trap 3 – place, thing or action?</b> <i>there</i> replaces a place, <i>it</i> usually replaces a thing, and <i>do it</i> replaces an action. An option of the wrong type cannot be correct, even if it is in the same sentence.</p>",
+    "passage": "<h3>A Bank in Your Pocket</h3>\n<p><span class=\"pn\">[1]</span> In one village in Svay Rieng province, the nearest bank branch is about forty kilometres away. For many years, this meant that villagers kept their savings at home, often hidden in a box or under a mattress. Such hiding places were not safe: money could be stolen, eaten by mice or lost in a fire.</p>\n<p><span class=\"pn\">[2]</span> Today, many villagers use mobile banking. With an app on a smartphone, they can check their balance, pay bills and send money in a few seconds. The service is especially useful for families whose sons and daughters work in Phnom Penh or abroad. Instead of waiting for a relative to carry cash home, they receive the money directly on their phones.</p>\n<p><span class=\"pn\">[3]</span> Mrs Chhorn Sophea, a primary school teacher, opened her account two years ago. Her salary is paid into it every month, and she pays the electricity bills for both her own house and her parents’ house from her phone. “My parents live in the next village,” she explains. “Before, I had to ride there every month to pay their bill. Now I do it in one minute.”</p>\n<p><span class=\"pn\">[4]</span> Not everyone has made the same change. Mr Keo Rith, a rice farmer, has two phones: an old one that can only make calls, and a smartphone that his son gave him. He uses the old phone every day, but he rarely touches the other, because he is afraid of pressing the wrong button. Many older villagers feel the same. Some do not trust a bank that they cannot see; others simply prefer to hold cash in their hands.</p>\n<p><span class=\"pn\">[5]</span> To help such people, a bank agent now visits the village market every Saturday. There, she shows people how to open an account, send money safely and keep their PIN secret. Those who attend usually start by sending small amounts. Once they feel confident, many of them try larger payments on their own.</p>",
+    "words": [
+      [
+        "branch",
+        "one office of a bank or company in a particular place",
+        "សាខា"
+      ],
+      [
+        "savings",
+        "money that you keep to use later",
+        "ប្រាក់សន្សំ"
+      ],
+      [
+        "mattress",
+        "the thick, soft part of a bed that you lie on",
+        "ពូក"
+      ],
+      [
+        "balance",
+        "the amount of money in a bank account",
+        "សមតុល្យគណនី"
+      ],
+      [
+        "salary",
+        "money that you receive every month for your job",
+        "ប្រាក់ខែ"
+      ],
+      [
+        "bank agent",
+        "a person who offers a bank’s services in a village, shop or market",
+        "ភ្នាក់ងារធនាគារ"
+      ],
+      [
+        "PIN",
+        "a secret number that you use to open your account or app",
+        "លេខកូដសម្ងាត់"
+      ],
+      [
+        "confident",
+        "sure that you can do something well",
+        "មានទំនុកចិត្ត"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "In paragraph 1, the word <u>this</u> in “this meant that villagers kept their savings at home” refers to",
+        "options": [
+          "the fact that the nearest bank branch was far away",
+          "the village in Svay Rieng province",
+          "a box under the mattress",
+          "the villagers’ savings"
+        ],
+        "answer": 0,
+        "why": "<i>This</i> points to the whole idea in the sentence before: the nearest bank branch is “about forty kilometres away” → <b>A</b>. Because the bank was far, people kept money at home. A village, a box or the savings cannot “mean” this."
+      },
+      {
+        "q": "In paragraph 1, <u>Such hiding places</u> are",
+        "options": [
+          "bank branches",
+          "boxes and places under a mattress",
+          "villages far from a town",
+          "places where mice live"
+        ],
+        "answer": 1,
+        "why": "<i>Such hiding places</i> points back to where the money was “hidden in a box or under a mattress” → <b>B</b>. A bank branch is not a hiding place, and the mice are a danger to the money, not the place where it was hidden."
+      },
+      {
+        "q": "In paragraph 2, <u>The service</u> in “The service is especially useful” refers to",
+        "options": [
+          "a bus service to Phnom Penh",
+          "the electricity company",
+          "mobile banking",
+          "the bank branch"
+        ],
+        "answer": 2,
+        "why": "The paragraph begins “many villagers use <b>mobile banking</b>” and describes what it does; <i>The service</i> is a general noun for the same thing (Trap 2). No bus service is mentioned, the electricity company is not in this paragraph, and the branch is too far away to be useful."
+      },
+      {
+        "q": "In paragraph 2, the word <u>they</u> in “they receive the money directly on their phones” refers to",
+        "options": [
+          "the sons and daughters in Phnom Penh",
+          "the families at home in the village",
+          "relatives who carry cash home",
+          "bank staff"
+        ],
+        "answer": 1,
+        "why": "The sentence before talks about “families whose sons and daughters work in Phnom Penh or abroad”. The families <b>receive</b> the money; the sons and daughters <i>send</i> it, so A is the wrong part of the group. C is singular in the text (“a relative”), and it is the old way, not the new one."
+      },
+      {
+        "q": "In paragraph 3, the word <u>there</u> in “I had to ride there every month” means",
+        "options": [
+          "to the bank branch",
+          "to Phnom Penh",
+          "to her school",
+          "to the next village, where her parents live"
+        ],
+        "answer": 3,
+        "why": "The sentence just before says “My parents live <b>in the next village</b>”, and she rode there to pay their bill → <b>D</b>. The bank branch, Phnom Penh and her school are not the place named just before."
+      },
+      {
+        "q": "In paragraph 3, <u>do it</u> in “Now I do it in one minute” means",
+        "options": [
+          "ride to the next village",
+          "open a bank account",
+          "pay her parents’ electricity bill",
+          "receive her salary"
+        ],
+        "answer": 2,
+        "why": "<i>do it</i> replaces the action in the sentence before: “ride there every month <b>to pay their bill</b>”. Now she pays the bill from her phone in one minute → <b>C</b>. A is wrong: the point is that she no longer needs to ride there; nobody can ride to another village in one minute."
+      },
+      {
+        "q": "In paragraph 4, the words <u>the other</u> in “he rarely touches the other” refer to",
+        "options": [
+          "his old phone",
+          "his son",
+          "the wrong button",
+          "the smartphone that his son gave him"
+        ],
+        "answer": 3,
+        "why": "Mr Rith has two phones: “an old one” and “a smartphone”. He uses the old phone every day, so <i>the other</i> is <b>the smartphone</b>. A is the phone he <i>does</i> use; B and C are not one of the two phones."
+      },
+      {
+        "q": "In paragraph 4, the word <u>others</u> in “others simply prefer to hold cash in their hands” refers to",
+        "options": [
+          "other older villagers",
+          "other banks",
+          "other phones",
+          "other bank agents"
+        ],
+        "answer": 0,
+        "why": "The group is “Many older villagers”: <i>Some</i> of them do not trust a bank; <i>others</i> (= <b>other older villagers</b>) prefer cash. Banks, phones and agents cannot “prefer” to hold cash."
+      },
+      {
+        "q": "In paragraph 5, <u>Those who attend</u> are",
+        "options": [
+          "the bank agents",
+          "Mr Keo Rith’s sons",
+          "relatives who work in Phnom Penh",
+          "villagers who come to learn from the bank agent at the market"
+        ],
+        "answer": 3,
+        "why": "The sentence before describes the agent showing “people” at the market how to use an account; <i>those who attend</i> are <b>the villagers who come</b> to learn → <b>D</b>. The agent teaches; she does not attend (A). B and C are not at the market."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "why bank branches are closing in rural areas",
+          "how a teacher pays her electricity bill",
+          "how mobile banking makes life easier for many villagers, although some still need help to use it",
+          "why all older people refuse to use smartphones"
+        ],
+        "answer": 2,
+        "why": "The passage describes the old problem [1], the benefits of mobile banking [2]–[3], the people who have not changed [4] and the help they receive [5] → <b>C</b>. B is one example (too narrow); A is not stated; D is too strong – the passage says “many”, not “all”."
+      }
+    ]
+  },
+  {
     "id": "writers-purpose-5",
     "title": "Is Your Water Really Safe?",
     "skill": "Writer's purpose",
@@ -5368,6 +6476,194 @@
         ],
         "answer": 1,
         "why": "The passage lists the steps in order: preparation [1], opening [2], voting [3], count [4] and delivery [5] → <b>B</b>. It does not discuss the other topics."
+      }
+    ]
+  },
+  {
+    "id": "best-ending-5",
+    "title": "A Semester Abroad",
+    "skill": "Best ending",
+    "goal": "Choose the ending that correctly completes a sentence about the passage, using link words such as instead of, rather than, unless and in order to.",
+    "goalKm": "ជ្រើសរើសចំណែកបញ្ចប់ដែលបំពេញប្រយោគអំពីអត្ថបទបានត្រឹមត្រូវ ដោយប្រើពាក្យភ្ជាប់ដូចជា instead of, rather than, unless និង in order to។",
+    "learn": "<p>Best-ending questions test whether you understand <b>how ideas are connected</b>. The beginning of the sentence often contains a link word that tells you exactly what kind of ending you need. Here are some that you have not practised yet:</p>\n<ul>\n<li><b>instead of + -ing</b> → the ending is the action that was done <b>in place of</b> the first one.</li>\n<li><b>rather than</b> → the ending is the thing that was <b>not</b> chosen or not done.</li>\n<li><b>unless</b> → means <i>if … not</i>. The ending is what will happen if something does <b>not</b> happen.</li>\n<li><b>in order to</b> (or just <b>to</b>) → the ending is a <b>purpose</b>: why someone did something.</li>\n</ul>\n<p>Also check <b>who</b> the sentence is about. If the beginning is about the student, the ending must describe something the <b>student</b> did – not the teacher, the friends or the university.</p>\n<p>Look at this text: <i>“Instead of waiting for the bus, Dara walked to the ministry. He left home early in order to be on time for the meeting.”</i></p>",
+    "learnKm": "instead of = ជំនួសឲ្យ, rather than = ជាជាង, unless = បើមិន … ទេ, in order to = ដើម្បី។ ពាក្យភ្ជាប់ទាំងនេះប្រាប់អ្នកថា ចំណែកបញ្ចប់ត្រូវជាប្រភេទអ្វី។",
+    "examples": [
+      [
+        "<i>Instead of waiting for the bus, Dara</i> <b>walked to the ministry</b>.",
+        "<i>instead of</i> → the action he did in place of waiting"
+      ],
+      [
+        "<i>Dara left home early in order to</i> <b>be on time for the meeting</b>.",
+        "<i>in order to</i> → a purpose"
+      ],
+      [
+        "<b>Wrong:</b> <i>Instead of waiting for the bus, Dara left home early.</i>",
+        "a true fact, but the text says he <i>walked</i> instead of waiting"
+      ],
+      [
+        "<b>Wrong:</b> <i>Dara left home early in order to wait for the bus.</i>",
+        "goes against the text – he did not wait for the bus"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the wrong way round.</b> With <i>instead of</i> and <i>rather than</i>, one option often gives the other half of the idea: the thing the person <b>did</b> when the sentence needs the thing they did <b>not</b> do, or the opposite.</p>\n<p><b class=\"t\">Trap 2 – the wrong person.</b> The ending is true, but it describes what <b>someone else</b> in the passage did.</p>\n<p><b class=\"t\">Trap 3 – a fact, not a purpose.</b> After <i>in order to</i> or <i>so that</i>, the ending must say <b>why</b>. A true fact from the same paragraph that is not the purpose is wrong.</p>",
+    "passage": "<h3>A Semester Abroad</h3>\n<p><span class=\"pn\">[1]</span> Sok Pisey is a third-year student of public administration at a university in Phnom Penh. Last year, she spent one semester at a partner university in Malaysia through an exchange programme for students from ASEAN countries. Under the programme, students pay their normal fees at their home university, and the courses they pass abroad count towards their degree at home.</p>\n<p><span class=\"pn\">[2]</span> Pisey applied because she wanted to see how another ASEAN country manages its public services. She was chosen after an interview in English, and her university gave her a small grant to help pay for her flight and accommodation. Even so, she had to save money from her part-time job for several months, because the grant did not cover her food and daily travel.</p>\n<p><span class=\"pn\">[3]</span> The first weeks were hard. Lectures were in English, and the students spoke with many different accents. Instead of staying silent in class, Pisey decided to ask a question in every lecture, even a short one. She also joined a study group with students from Indonesia, Vietnam and the Philippines, which met every Friday to prepare for exams together.</p>\n<p><span class=\"pn\">[4]</span> The experience changed the way she studies. At her partner university, students were expected to read articles before each class and discuss them, rather than only copy notes from the lecturer. Pisey now prepares for every class in the same way. She also learned a lot outside the classroom: sharing a kitchen with students from five countries taught her to be patient and to respect different habits and religions.</p>\n<p><span class=\"pn\">[5]</span> Back in Phnom Penh, Pisey has started a small club to help other students apply for exchange programmes. Unless more Cambodian students prepare early, she says, many good places will go to students from other countries. Her advice is simple: improve your English, keep your grades high and do not be afraid to leave home.</p>",
+    "words": [
+      [
+        "semester",
+        "one of the two main parts of a university year",
+        "ឆមាស"
+      ],
+      [
+        "exchange programme",
+        "a plan in which students study for a time at a university in another country",
+        "កម្មវិធីផ្លាស់ប្ដូរនិស្សិត"
+      ],
+      [
+        "degree",
+        "the qualification you get when you finish a university course",
+        "សញ្ញាបត្រ"
+      ],
+      [
+        "grant",
+        "money given for a special purpose that you do not pay back",
+        "ប្រាក់ឧបត្ថម្ភ"
+      ],
+      [
+        "accommodation",
+        "a place to live or stay",
+        "កន្លែងស្នាក់នៅ"
+      ],
+      [
+        "part-time job",
+        "a job for only part of the day or week",
+        "ការងារក្រៅម៉ោង"
+      ],
+      [
+        "lecture",
+        "a talk given to a group of students at a university",
+        "ការបង្រៀននៅសាកលវិទ្យាល័យ"
+      ],
+      [
+        "accent",
+        "the way people from one place pronounce words",
+        "សំនៀង"
+      ],
+      [
+        "patient",
+        "able to wait or deal with problems calmly",
+        "អត់ធ្មត់"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Under the exchange programme, students",
+        "options": [
+          "pay their fees to the partner university abroad",
+          "pay their normal fees at their home university",
+          "do not have to pass any courses abroad",
+          "receive a degree from the partner university"
+        ],
+        "answer": 1,
+        "why": "Paragraph 1: “students <b>pay their normal fees at their home university</b>” → <b>B</b>. A is the opposite; C goes against “the courses they pass abroad count towards their degree”; D is wrong because the courses count towards their degree “at home”."
+      },
+      {
+        "q": "Pisey applied for the programme because she",
+        "options": [
+          "wanted to see how another ASEAN country manages its public services",
+          "had failed some courses in Phnom Penh",
+          "wanted to find a job in Malaysia",
+          "had already studied in Indonesia"
+        ],
+        "answer": 0,
+        "why": "Paragraph 2: “Pisey applied because <b>she wanted to see how another ASEAN country manages its public services</b>” → <b>A</b>. B, C and D are not stated; Indonesia is only mentioned because of her study group."
+      },
+      {
+        "q": "Although Pisey’s university gave her a small grant, she",
+        "options": [
+          "did not need any more money",
+          "paid nothing for her flight",
+          "decided not to go to Malaysia",
+          "had to save money from her part-time job for several months"
+        ],
+        "answer": 3,
+        "why": "<i>Although</i> needs a contrast. The passage says “<b>Even so</b>, she had to save money from her part-time job for several months” → <b>D</b>. A and C are the opposite of the text; B goes further than the text – the grant only helped “to help pay for” the flight."
+      },
+      {
+        "q": "Pisey had to save money because",
+        "options": [
+          "the grant did not cover her food and daily travel",
+          "her interview was in English",
+          "living costs in Phnom Penh were very high",
+          "her university did not give her a grant"
+        ],
+        "answer": 0,
+        "why": "“… because <b>the grant did not cover her food and daily travel</b>” → <b>A</b>. B is true, but it is not the reason; C is not stated; D is false – she received a small grant."
+      },
+      {
+        "q": "Instead of staying silent in class, Pisey",
+        "options": [
+          "copied notes from the lecturer",
+          "left the lectures early",
+          "asked a question in every lecture",
+          "spoke only in Khmer"
+        ],
+        "answer": 2,
+        "why": "Paragraph 3: “Instead of staying silent in class, Pisey decided to <b>ask a question in every lecture</b>” → <b>C</b>. A uses words from paragraph 4, where copying notes is what students did <i>not</i> only do; B and D are not stated."
+      },
+      {
+        "q": "The study group with students from Indonesia, Vietnam and the Philippines met every Friday in order to",
+        "options": [
+          "cook meals together",
+          "practise speaking Khmer",
+          "plan trips around Malaysia",
+          "prepare for exams together"
+        ],
+        "answer": 3,
+        "why": "Paragraph 3: the group “met every Friday <b>to prepare for exams together</b>” – <i>to</i> here gives the purpose → <b>D</b>. Cooking is not the group’s purpose (the kitchen is in paragraph 4); B and C are not stated."
+      },
+      {
+        "q": "At her partner university, students were expected to read articles before each class and discuss them, rather than",
+        "options": [
+          "only copy notes from the lecturer",
+          "discuss them with other students",
+          "ask questions in class",
+          "share a kitchen with other students"
+        ],
+        "answer": 0,
+        "why": "Paragraph 4: “… and discuss them, <b>rather than only copy notes from the lecturer</b>” → <b>A</b>. <i>Rather than</i> needs the thing that was <i>not</i> expected; B gives the expected action, so it is the wrong way round (Trap 1). C and D do not fit the text."
+      },
+      {
+        "q": "Sharing a kitchen with students from five countries taught Pisey",
+        "options": [
+          "to cook food from other countries",
+          "to be patient and to respect different habits and religions",
+          "to speak five languages",
+          "to prepare for every class"
+        ],
+        "answer": 1,
+        "why": "Paragraph 4: sharing a kitchen “taught her <b>to be patient and to respect different habits and religions</b>” → <b>B</b>. A and C are not stated; D is what she learned from the classes, not from the kitchen."
+      },
+      {
+        "q": "According to Pisey, unless more Cambodian students prepare early,",
+        "options": [
+          "the exchange programme will close",
+          "they will fail their exams",
+          "many good places will go to students from other countries",
+          "her club will stop meeting"
+        ],
+        "answer": 2,
+        "why": "Paragraph 5: “Unless more Cambodian students prepare early, she says, <b>many good places will go to students from other countries</b>” → <b>C</b>. <i>Unless</i> = if … not: if they do not prepare early, they lose places. A, B and D are not stated."
+      },
+      {
+        "q": "The passage is mainly about",
+        "options": [
+          "the cost of living in Kuala Lumpur",
+          "how to get a grant from a university",
+          "why Cambodian students should study only in Malaysia",
+          "how one student benefited from an ASEAN exchange semester and now helps other students to apply"
+        ],
+        "answer": 3,
+        "why": "The passage follows Pisey from the programme [1] and her application [2] to her experience abroad [3]–[4] and her new club [5] → <b>D</b>. B is one detail; A and C are not stated."
       }
     ]
   }
