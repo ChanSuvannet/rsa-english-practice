@@ -2597,6 +2597,189 @@
     ]
   },
   {
+    "id": "best-ending-2",
+    "title": "Students Who Clean the Canal",
+    "skill": "Best ending",
+    "goal": "Complete a sentence beginning with the ending that matches the passage and fits the sentence grammar.",
+    "goalKm": "បំពេញចុងប្រយោគដែលចាប់ផ្តើមហើយ ដោយជ្រើសចុងបញ្ចប់ដែលត្រូវនឹងអត្ថបទ និងស្របតាមវេយ្យាករណ៍។",
+    "learn": "<p>A <b>best ending</b> question gives the <b>beginning</b> of a sentence. You choose the option that finishes it so that the whole sentence is true according to the passage.</p>\n<p><b>How to choose:</b></p>\n<ul>\n<li><b>Locate</b> the part of the passage the beginning is about, using names and key words.</li>\n<li>Look at the <b>link word</b> at the end of the beginning: <i>because</i> asks for a reason, <i>so that</i> for a purpose, <i>as a result</i> for a result, <i>although</i> for a contrast, <i>by</i> for a method.</li>\n<li><b>Read the complete sentence</b> with each ending. Cross out any ending that is not in the passage <b>or</b> does not fit the link word.</li>\n<li>Check the <b>grammar</b>: after <i>because</i> a reason is needed; an ending that only repeats a fact does not answer it.</li>\n</ul>\n<p>Look at this text: <i>“The club buys books because the school library is small. As a result, students borrow them for free.”</i></p>",
+    "learnKm": "ស្វែងរកកន្លែងក្នុងអត្ថបទ រួចមើលពាក្យភ្ជាប់នៅចុងផ្នែកដើម (because = មូលហេតុ, so that = គោលបំណង, as a result = លទ្ធផល) ហើយអានប្រយោគទាំងមូល។",
+    "examples": [
+      [
+        "<i>The club buys books because</i> <b>the school library is small</b>.",
+        "because → a reason"
+      ],
+      [
+        "<i>As a result of the club’s work,</i> <b>students borrow books for free</b>.",
+        "as a result → a result"
+      ],
+      [
+        "<b>Wrong:</b> <i>The club buys books because students borrow them.</i>",
+        "this is a result, not the reason"
+      ],
+      [
+        "<b>Wrong:</b> <i>The club buys books because all schools are small.</i>",
+        "“all schools” is not in the text"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – a result instead of a reason.</b> The ending is a true fact, but it comes <i>after</i> the action; the beginning asks for what <i>caused</i> it.</p>\n<p><b class=\"t\">Trap 2 – words from a different paragraph.</b> The ending copies words from the passage but describes something else.</p>\n<p><b class=\"t\">Trap 3 – too strong or invented.</b> Words like <i>all, never, always</i> or new facts not in the passage make an ending wrong.</p>",
+    "passage": "<h3>Students Who Clean the Canal</h3>\n<p><span class=\"pn\">[1]</span> Every Saturday morning, a group of about twenty students from a teacher training college in Battambang give up their free time. They do not do it for money or for marks. They are volunteers in a programme called “Clean Canal”, which started last year after the students noticed rubbish blocking the water near their dormitory.</p>\n<p><span class=\"pn\">[2]</span> The volunteers work in teams. One team collects plastic bags and bottles, a second team sorts the rubbish into recyclable and non-recyclable, and a third visits nearby houses to talk about waste. Although the work is tiring and sometimes smelly, the students say they enjoy it because they can see a clear result after only a few hours.</p>\n<p><span class=\"pn\">[3]</span> The programme has also taught the students new skills. Team leaders learn how to plan, and the students who talk to families practise speaking clearly and politely. One student said that she used to be too shy to speak in public, but now she can explain the programme to a village leader without feeling nervous.</p>\n<p><span class=\"pn\">[4]</span> Still, the group has problems. It cannot buy gloves and sacks for everyone, because it has only a small amount of money from a local business. As a result, some volunteers have to share equipment, and they work slowly. The students hope that more sponsors will join so that they can expand to other canals in the city.</p>\n<p><span class=\"pn\">[5]</span> The college director supports the club by giving it a room for meetings, but he says the students manage everything themselves so that they learn responsibility.</p>",
+    "words": [
+      [
+        "volunteer",
+        "a person who works without being paid",
+        "អ្នកស្ម័គ្រចិត្ត"
+      ],
+      [
+        "canal",
+        "a long, narrow channel of water made by people",
+        "ប្រឡាយ"
+      ],
+      [
+        "dormitory",
+        "a building where students sleep",
+        "អន្តេវាសិកដ្ឋាន"
+      ],
+      [
+        "recyclable",
+        "able to be used again after processing",
+        "អាចកែច្នៃឡើងវិញបាន"
+      ],
+      [
+        "sponsor",
+        "a person or company that gives money to support something",
+        "អ្នកឧបត្ថម្ភ"
+      ],
+      [
+        "equipment",
+        "the tools and things needed for a job",
+        "ឧបករណ៍"
+      ],
+      [
+        "expand",
+        "to become bigger or reach more places",
+        "ពង្រីក"
+      ],
+      [
+        "responsibility",
+        "a duty to look after something",
+        "ការទទួលខុសត្រូវ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "The Clean Canal programme began because",
+        "options": [
+          "the college needed money",
+          "the teachers wanted to give marks",
+          "the director ordered it",
+          "the students noticed rubbish blocking the water near their dormitory"
+        ],
+        "answer": 3,
+        "why": "Paragraph 1: the programme “started last year after the students <b>noticed rubbish blocking the water near their dormitory</b>” → <b>D</b>. It is not done “for money or for marks”."
+      },
+      {
+        "q": "Although the work is tiring, the students enjoy it because",
+        "options": [
+          "they can see a clear result after a few hours",
+          "they are paid every Saturday",
+          "it is smelly",
+          "their teachers watch them"
+        ],
+        "answer": 0,
+        "why": "Paragraph 2: “they enjoy it because they can <b>see a clear result after only a few hours</b>” → <b>A</b>. They do not do it for money; “smelly” is a difficulty, not a reason to enjoy it."
+      },
+      {
+        "q": "The third team visits nearby houses to",
+        "options": [
+          "collect plastic bottles",
+          "sort the rubbish",
+          "talk about waste",
+          "repair the canal"
+        ],
+        "answer": 2,
+        "why": "Paragraph 2: “a third visits nearby houses <b>to talk about waste</b>” → <b>C</b>. Collecting is the first team’s job and sorting is the second team’s job."
+      },
+      {
+        "q": "The students who talk to families improve their speaking because they",
+        "options": [
+          "are paid to speak",
+          "practise speaking clearly and politely",
+          "read many books",
+          "join the sorting team"
+        ],
+        "answer": 1,
+        "why": "Paragraph 3: “the students who talk to families <b>practise speaking clearly and politely</b>” → <b>B</b>. Books and payment are not mentioned."
+      },
+      {
+        "q": "Some volunteers have to share equipment because",
+        "options": [
+          "they like sharing",
+          "the gloves are free",
+          "the director does not allow new equipment",
+          "the group cannot buy gloves and sacks for everyone"
+        ],
+        "answer": 3,
+        "why": "Paragraph 4: “It cannot buy gloves and sacks for everyone, because it has only a small amount of money” → <b>D</b>. The director’s opinion on equipment is not mentioned."
+      },
+      {
+        "q": "As a result of sharing equipment,",
+        "options": [
+          "the volunteers work slowly",
+          "the volunteers finish early",
+          "the canal becomes cleaner every day",
+          "the sponsors leave"
+        ],
+        "answer": 0,
+        "why": "Paragraph 4: “As a result, some volunteers have to share equipment, and <b>they work slowly</b>” → <b>A</b>. Finishing early is the opposite; nothing is said about sponsors leaving."
+      },
+      {
+        "q": "The students hope more sponsors will join so that they can",
+        "options": [
+          "be paid for their work",
+          "buy a new dormitory",
+          "expand to other canals in the city",
+          "stop working on Saturdays"
+        ],
+        "answer": 2,
+        "why": "Paragraph 4: “more sponsors will join <b>so that they can expand to other canals in the city</b>” → <b>C</b>. The volunteers are not paid."
+      },
+      {
+        "q": "The college director supports the club by",
+        "options": [
+          "paying for gloves and sacks",
+          "giving it a room for meetings",
+          "joining the sorting team",
+          "choosing the team leaders"
+        ],
+        "answer": 1,
+        "why": "Paragraph 5: “The college director supports the club by <b>giving it a room for meetings</b>” → <b>B</b>. The students “manage everything themselves”, so he does not choose the leaders."
+      },
+      {
+        "q": "The programme’s money comes from",
+        "options": [
+          "the national government",
+          "the students’ families",
+          "the college",
+          "a local business"
+        ],
+        "answer": 3,
+        "why": "Paragraph 4: it has “only a small amount of money <b>from a local business</b>” → <b>D</b>."
+      },
+      {
+        "q": "Volunteering in Clean Canal is good for the students because",
+        "options": [
+          "they learn new skills and can see results",
+          "they earn marks for their courses",
+          "it gives them free time",
+          "it makes them rich"
+        ],
+        "answer": 0,
+        "why": "Paragraph 2 says they see a clear result; paragraph 3 says “the programme has also taught the students new skills” → <b>A</b>. They do not do it for marks or money."
+      }
+    ]
+  },
+  {
     "id": "simple-inference-2",
     "title": "Safer Food at the Market",
     "skill": "Simple inference",
@@ -2776,6 +2959,1104 @@
         ],
         "answer": 0,
         "why": "The passage describes the problem [1], the training [2]–[3], the green signs [4] and the limits [5] of one market’s food safety project → <b>A</b>. The others are not the topic or only one detail."
+      }
+    ]
+  },
+  {
+    "id": "finding-details-3",
+    "title": "How One Commune Plans Its Budget",
+    "skill": "Finding details",
+    "goal": "Find specific facts (who, where, when, how many) by scanning the passage for key words.",
+    "goalKm": "រកព័ត៌មានជាក់លាក់ (អ្នកណា ទីណា ពេលណា ប៉ុន្មាន) ដោយស្កេនរកពាក្យគន្លឹះក្នុងអត្ថបទ។",
+    "learn": "<p>A <b>detail question</b> asks for one fact that is written in the passage: a place, a number, a name, a reason or a time.</p>\n<p><b>How to find the detail fast:</b></p>\n<ul>\n<li>Underline the <b>key word</b> in the question (for example <i>where</i>, <i>how many</i>, <i>which project</i>).</li>\n<li><b>Scan</b> the passage for that word or for a number, a place name or a date. You do not need to read everything again.</li>\n<li>Read the <b>whole sentence</b> around it. Then check each option against those exact words.</li>\n<li>Be careful with <b>similar numbers and names</b>: a passage may mention several, but only one answers the question.</li>\n</ul>\n<p>Look at this text: <i>“The meeting was held on Tuesday in the school hall. Sixty people came, and forty of them were women.”</i></p>",
+    "learnKm": "សំណួរព័ត៌មានលម្អិតសួររកអ្វីដែលសរសេរក្នុងអត្ថបទ។ សូមស្កេនរកពាក្យគន្លឹះ លេខ ឬឈ្មោះកន្លែង ហើយអានប្រយោគទាំងមូលមុនជ្រើសចម្លើយ។",
+    "examples": [
+      [
+        "<b>Where?</b> <i>in the school hall</i>",
+        "a place – look for “in”, “at”, “near”"
+      ],
+      [
+        "<b>How many came?</b> <i>Sixty people</i>",
+        "the number that answers the question"
+      ],
+      [
+        "<b>Wrong number:</b> <i>forty</i>",
+        "also in the text, but it counts only the women"
+      ],
+      [
+        "<b>Not in the text:</b> <i>The meeting lasted two hours.</i>",
+        "the passage gives no length of time"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – a similar number or name.</b> The passage mentions several numbers. Choose the one that answers <i>this</i> question, not the one you notice first.</p>\n<p><b class=\"t\">Trap 2 – the right words, the wrong fact.</b> An option copies words from the passage, but they describe something else.</p>\n<p><b class=\"t\">Trap 3 – detail not in the text.</b> The option sounds reasonable, but you cannot find it in the passage. Always find the words that prove your answer.</p>",
+    "passage": "<h3>How One Commune Plans Its Budget</h3>\n<p><span class=\"pn\">[1]</span> Every year, each commune council in Cambodia receives money from the national government. The council uses this money for small local projects that people in the commune need. In one commune in Siem Reap province, the council planned its yearly budget in the dry season, before the rains began.</p>\n<p><span class=\"pn\">[2]</span> First, the council held a public meeting in the pagoda hall. About eighty villagers came, and each village leader listed the needs of his or her village. People asked for a new bridge, a well near the school and repairs to a dirt road. The clerk wrote every request on a large sheet of paper so that everyone could see it.</p>\n<p><span class=\"pn\">[3]</span> Next, the councillors compared the requests. The money was not enough for everything, so they gave points to each project. A project received more points if it helped many families, if it was urgent and if it cost little. The well scored highest because forty families had no clean water nearby. The road repair came second, and the bridge was left for the following year.</p>\n<p><span class=\"pn\">[4]</span> The council then put the final plan on the notice board outside the commune office. The notice showed the name of each project and the month when work would start. The well would be built in March and the road would be repaired in May.</p>\n<p><span class=\"pn\">[5]</span> Every three months, the clerk tells the villagers how much money has been spent. Citizens who think the money is used badly can complain to the council chairperson or to the district office.</p>",
+    "words": [
+      [
+        "commune council",
+        "the group of elected people who manage a commune",
+        "ក្រុមប្រឹក្សាឃុំ"
+      ],
+      [
+        "budget",
+        "a plan for how money will be spent",
+        "ថវិកា"
+      ],
+      [
+        "clerk",
+        "an officer who writes and keeps records",
+        "ស្មៀន"
+      ],
+      [
+        "request",
+        "something people ask for",
+        "សំណើ"
+      ],
+      [
+        "urgent",
+        "needing action very soon",
+        "បន្ទាន់"
+      ],
+      [
+        "notice board",
+        "a board where public information is shown",
+        "ក្តារសេចក្តីជូនដំណឹង"
+      ],
+      [
+        "compare",
+        "to look at two or more things to see which is better",
+        "ប្រៀបធៀប"
+      ],
+      [
+        "complain",
+        "to say you are not satisfied",
+        "ត្អូញត្អែរ / ដាក់ពាក្យបណ្ដឹង"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Where did the council hold the public meeting?",
+        "options": [
+          "in the commune office",
+          "in the pagoda hall",
+          "at the school",
+          "at the district office"
+        ],
+        "answer": 1,
+        "why": "Paragraph 2: “the council held a public meeting <b>in the pagoda hall</b>” → <b>B</b>. The commune office is where the plan was displayed later; the school is only where the well was requested."
+      },
+      {
+        "q": "About how many villagers came to the meeting?",
+        "options": [
+          "twenty",
+          "forty",
+          "sixty",
+          "eighty"
+        ],
+        "answer": 3,
+        "why": "Paragraph 2: “<b>About eighty villagers</b> came” → <b>D</b>. Forty is the number of families without clean water in paragraph 3, not the number at the meeting."
+      },
+      {
+        "q": "What did the clerk do with every request?",
+        "options": [
+          "wrote it on a large sheet of paper",
+          "sent it to the district office",
+          "read it on the radio",
+          "put it in a box"
+        ],
+        "answer": 0,
+        "why": "Paragraph 2: “The clerk <b>wrote every request on a large sheet of paper</b> so that everyone could see it” → <b>A</b>. The other actions are not mentioned."
+      },
+      {
+        "q": "Which project received the highest score?",
+        "options": [
+          "the bridge",
+          "the road repair",
+          "the well",
+          "the school building"
+        ],
+        "answer": 2,
+        "why": "Paragraph 3: “The <b>well</b> scored highest” → <b>C</b>. The road came second and the bridge was left for the next year. A school building was never requested."
+      },
+      {
+        "q": "Why did the well score highest?",
+        "options": [
+          "It cost nothing to build.",
+          "Forty families had no clean water nearby.",
+          "The district office ordered it.",
+          "The first village leader asked for it."
+        ],
+        "answer": 1,
+        "why": "Paragraph 3: “The well scored highest because <b>forty families had no clean water nearby</b>” → <b>B</b>. The passage says projects with low cost get points, but it never says the well was free."
+      },
+      {
+        "q": "Which of these gave a project MORE points?",
+        "options": [
+          "It was asked for by the chairperson.",
+          "It was far from the commune office.",
+          "It was a project for the next year.",
+          "It was urgent."
+        ],
+        "answer": 3,
+        "why": "Paragraph 3: a project received more points “if it helped many families, <b>if it was urgent</b> and if it cost little” → <b>D</b>. The other options are not mentioned as reasons for points."
+      },
+      {
+        "q": "When would the road be repaired?",
+        "options": [
+          "in May",
+          "in March",
+          "in June",
+          "next year"
+        ],
+        "answer": 0,
+        "why": "Paragraph 4: “the well would be built in March and the road would be repaired <b>in May</b>” → <b>A</b>. March is the month for the well; “next year” is for the bridge."
+      },
+      {
+        "q": "Where was the final plan displayed?",
+        "options": [
+          "in the pagoda hall",
+          "in a newspaper",
+          "on the notice board outside the commune office",
+          "on the radio"
+        ],
+        "answer": 2,
+        "why": "Paragraph 4: “The council then put the final plan <b>on the notice board outside the commune office</b>” → <b>C</b>. The pagoda hall was only the meeting place."
+      },
+      {
+        "q": "How often does the clerk tell villagers how much money has been spent?",
+        "options": [
+          "every month",
+          "every six months",
+          "every year",
+          "every three months"
+        ],
+        "answer": 3,
+        "why": "Paragraph 5: “<b>Every three months</b>, the clerk tells the villagers how much money has been spent” → <b>D</b>."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "why roads are important in Siem Reap",
+          "how one commune council chooses projects and reports on its budget",
+          "the history of commune councils",
+          "how to dig a well"
+        ],
+        "answer": 1,
+        "why": "The passage follows the budget steps: meeting [2], scoring [3], notice board [4] and reports [5] → <b>B</b>. The other options are only one detail or not discussed."
+      }
+    ]
+  },
+  {
+    "id": "writers-purpose-3",
+    "title": "Our Forests Are Worth Protecting",
+    "skill": "Writer's purpose",
+    "goal": "Decide why the writer wrote the text or a part of it: to inform, to persuade, to describe or to explain.",
+    "goalKm": "សម្រេចថាហេតុអ្វីអ្នកនិពន្ធសរសេរអត្ថបទ ឬផ្នែកណាមួយ៖ ដើម្បីផ្តល់ព័ត៌មាន បញ្ចុះបញ្ចូល ពណ៌នា ឬពន្យល់។",
+    "learn": "<p>A <b>purpose question</b> asks <i>why</i> the writer wrote something, not <i>what</i> it says. The usual purposes are:</p>\n<ul>\n<li><b>to inform</b> – give facts and news;</li>\n<li><b>to persuade</b> – make readers agree or act; look for <i>should, must, we believe, it is time to</i>;</li>\n<li><b>to describe</b> – help readers see or imagine a person, place or event;</li>\n<li><b>to explain / instruct</b> – show how something works or what to do, step by step.</li>\n</ul>\n<p><b>How to decide:</b> look at the <b>verbs and tone</b>. Facts and numbers suggest informing; strong opinions and calls to action suggest persuading. A single paragraph can have a different purpose from the whole text, so ask: <i>Why did the writer put this here?</i></p>\n<p>Look at this text: <i>“Every school should plant ten trees this year. It costs little, and children learn to care for nature.”</i></p>",
+    "learnKm": "សំណួរគោលបំណងសួរថា “ហេតុអ្វី” អ្នកនិពន្ធសរសេរ មិនមែន “អ្វី” ទេ។ ពាក្យដូចជា should, must, we believe បង្ហាញថាអ្នកនិពន្ធចង់បញ្ចុះបញ្ចូលអ្នកអាន។",
+    "examples": [
+      [
+        "<b>Purpose: to persuade</b> – <i>Every school should plant ten trees.</i>",
+        "“should” is a call to act"
+      ],
+      [
+        "<b>Reason given:</b> <i>It costs little, and children learn to care.</i>",
+        "the writer gives reasons to make readers agree"
+      ],
+      [
+        "<b>Not to inform:</b> <i>The school has 300 students.</i>",
+        "this would be a plain fact, with no call to act"
+      ],
+      [
+        "<b>Not to describe:</b> <i>The tall green trees waved in the wind.</i>",
+        "this would help us picture a scene"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – a purpose that is only a detail.</b> An option names something the text mentions, but it is not the <i>reason</i> the writer wrote it.</p>\n<p><b class=\"t\">Trap 2 – inform or persuade?</b> Facts alone inform. When the writer gives an opinion or says what people should do, the purpose is to persuade.</p>\n<p><b class=\"t\">Trap 3 – the whole text or one paragraph?</b> Check what the question asks about: one paragraph, one sentence or the whole passage.</p>",
+    "passage": "<h3>Our Forests Are Worth Protecting</h3>\n<p><span class=\"pn\">[1]</span> Walk into a community forest in the early morning and you will hear birds, meet villagers collecting mushrooms and breathe fresh, clean air. Forests like this give nearby families food, firewood and medicine plants. They also hold water in the soil during the rainy season, which helps to protect fields from floods.</p>\n<p><span class=\"pn\">[2]</span> Yet forests are under pressure. Illegal cutting, land clearing for farms and fires started by careless visitors can destroy in one season what took many years to grow. When trees disappear, soil is washed into the rivers, wells dry up earlier in the year and wild animals lose their homes.</p>\n<p><span class=\"pn\">[3]</span> Some communities have decided to act. In one community forest, villagers have formed a patrol group. Members walk the boundary every week, report illegal cutting to the forestry officer and plant young trees in empty areas. The group also holds a meeting every month to decide who may collect firewood and how much.</p>\n<p><span class=\"pn\">[4]</span> These efforts work best when local people and officials cooperate. Officials can give training and legal support, but villagers see the forest every day and can notice problems quickly. We therefore believe that every commune near a forest should support a patrol group and teach children early why trees matter.</p>\n<p><span class=\"pn\">[5]</span> Protecting a forest takes time and effort, but losing one costs far more. The question is not whether we can afford to protect our forests. It is whether we can afford not to.</p>",
+    "words": [
+      [
+        "community forest",
+        "a forest looked after by the people who live near it",
+        "ព្រៃសហគមន៍"
+      ],
+      [
+        "illegal",
+        "against the law",
+        "ខុសច្បាប់"
+      ],
+      [
+        "patrol",
+        "a group that walks around an area to watch it",
+        "ល្បាត"
+      ],
+      [
+        "boundary",
+        "the line where an area ends",
+        "ព្រំដែន"
+      ],
+      [
+        "flood",
+        "too much water covering the land",
+        "ទឹកជំនន់"
+      ],
+      [
+        "pressure",
+        "a difficult force or problem",
+        "សម្ពាធ"
+      ],
+      [
+        "firewood",
+        "wood used for cooking fires",
+        "ឧស"
+      ],
+      [
+        "cooperate",
+        "to work together",
+        "សហការ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What is the writer’s main purpose in this passage?",
+        "options": [
+          "to give instructions for planting a tree",
+          "to describe a holiday in the countryside",
+          "to persuade readers that communities and officials should protect forests",
+          "to report a news event from last week"
+        ],
+        "answer": 2,
+        "why": "The writer gives reasons and opinions: “every commune near a forest should support a patrol group” and ends with a strong call to act → <b>C</b>. The passage is not a set of instructions, a holiday story or news."
+      },
+      {
+        "q": "Why does the writer begin paragraph 1 with a walk in a forest in the early morning?",
+        "options": [
+          "to help readers imagine what a forest gives to people",
+          "to explain how to find mushrooms",
+          "to say that forests are dangerous",
+          "to advertise a tour"
+        ],
+        "answer": 0,
+        "why": "The opening shows “birds … villagers collecting mushrooms … fresh, clean air”, which helps readers <b>picture the forest</b> before the writer lists what forests give → <b>A</b>."
+      },
+      {
+        "q": "What is the purpose of paragraph 2?",
+        "options": [
+          "to explain how to start a patrol group",
+          "to praise forestry officers",
+          "to describe a festival",
+          "to warn readers about threats to forests"
+        ],
+        "answer": 3,
+        "why": "Paragraph 2 lists illegal cutting, land clearing and fires and what happens when trees disappear – a <b>warning</b> → <b>D</b>. The patrol group appears only in paragraph 3."
+      },
+      {
+        "q": "Why does the writer describe the patrol group in paragraph 3?",
+        "options": [
+          "to show that villagers refuse to help",
+          "to give a real example of a community taking action",
+          "to compare two provinces",
+          "to complain about forestry officers"
+        ],
+        "answer": 1,
+        "why": "Paragraph 3 begins “Some communities have decided to act” and then gives a real example → <b>B</b>. Villagers are helping, not refusing; no provinces are compared."
+      },
+      {
+        "q": "Why does the writer say that “villagers see the forest every day”?",
+        "options": [
+          "to say that officials are not needed",
+          "to criticise villagers",
+          "to explain why local people are important in protecting the forest",
+          "to ask readers for money"
+        ],
+        "answer": 2,
+        "why": "The sentence says officials can give training, but villagers “can notice problems quickly” → <b>C</b>. The writer says the two <i>cooperate</i>, so officials are still needed."
+      },
+      {
+        "q": "The words “We therefore believe that …” show that the writer is",
+        "options": [
+          "giving an opinion and a recommendation",
+          "telling a story about the past",
+          "reporting a fact only",
+          "asking readers a question"
+        ],
+        "answer": 0,
+        "why": "“We believe” and “should support” express an <b>opinion</b> and a recommendation → <b>A</b>. A fact would not need “believe”."
+      },
+      {
+        "q": "What is the purpose of the last paragraph?",
+        "options": [
+          "to give a legal rule",
+          "to end a story about a patrol",
+          "to tell a joke",
+          "to make readers feel that protecting forests is worth the cost"
+        ],
+        "answer": 3,
+        "why": "“Losing one costs far more” and “whether we can afford not to” are used to <b>persuade</b> readers that protection is worth the effort → <b>D</b>."
+      },
+      {
+        "q": "Which sentence from the passage is an opinion, not a fact?",
+        "options": [
+          "“Members walk the boundary every week.”",
+          "“Every commune near a forest should support a patrol group.”",
+          "“The group also holds a meeting every month.”",
+          "“They also hold water in the soil during the rainy season.”"
+        ],
+        "answer": 1,
+        "why": "“<b>should support</b>” is what the writer thinks ought to happen → <b>B</b>. The other sentences describe things that happen."
+      },
+      {
+        "q": "Who is this passage most likely written for?",
+        "options": [
+          "people who live near forests and the officials who work with them",
+          "scientists who study soil",
+          "tourists planning a holiday",
+          "shop owners who want to buy wood"
+        ],
+        "answer": 0,
+        "why": "The text talks about communes, villagers and officials and asks them to cooperate → <b>A</b>. Nothing is written for scientists, tourists or wood buyers."
+      },
+      {
+        "q": "Which title best fits the writer’s purpose?",
+        "options": [
+          "A Day in the Life of a Forest Officer",
+          "How to Plant a Tree",
+          "Mushrooms of Cambodia",
+          "Protecting Our Forests Is Worth the Effort"
+        ],
+        "answer": 3,
+        "why": "The whole passage argues that forests should be protected, even though it takes effort → <b>D</b>. The other titles are about small details or topics not covered."
+      }
+    ]
+  },
+  {
+    "id": "true-or-not-stated-4",
+    "title": "Safe Medicines at the Local Pharmacy",
+    "skill": "True or not stated",
+    "goal": "Decide if a statement is true, false or not stated by checking the exact words of the passage.",
+    "goalKm": "សម្រេចថាសេចក្តីថ្លែងណាមួយពិត មិនពិត ឬមិនបានចែងក្នុងអត្ថបទ ដោយពិនិត្យពាក្យពិតប្រាកដនៅក្នុងអត្ថបទ។",
+    "learn": "<p>Some questions ask which statement is <b>true</b>, which is <b>false</b> or which is <b>not stated</b> (not mentioned). There are three possibilities for each statement:</p>\n<ul>\n<li><b>True</b> – the passage says it, or says it in other words.</li>\n<li><b>False</b> – the passage says the <b>opposite</b> or gives different facts.</li>\n<li><b>Not stated</b> – the passage says nothing about it, even if it sounds sensible.</li>\n</ul>\n<p><b>How to check:</b> find the sentence in the passage, then compare small words: <i>all / some</i>, <i>always / often</i>, <i>never / sometimes</i>, <i>must / should</i> and numbers. A tiny change can make a true statement false.</p>\n<p>Look at this text: <i>“Some medicines must be kept in a refrigerator. Staff check the expiry date on each box.”</i></p>",
+    "learnKm": "ពិនិត្យថាអត្ថបទនិយាយអ្វីពិតប្រាកដ។ ‘ពិត’ = មានក្នុងអត្ថបទ, ‘មិនពិត’ = អត្ថបទនិយាយផ្ទុយ, ‘មិនបានចែង’ = អត្ថបទមិននិយាយអំពីវាទេ។ សូមប្រយ័ត្នពាក្យ all, some, always, never។",
+    "examples": [
+      [
+        "<b>True:</b> <i>Some medicines need a refrigerator.</i>",
+        "matches “Some medicines must be kept in a refrigerator”"
+      ],
+      [
+        "<b>False:</b> <i>All medicines must be kept in a refrigerator.</i>",
+        "“all” changes “some” – the passage says only some"
+      ],
+      [
+        "<b>Not stated:</b> <i>Refrigerators cost a lot of money.</i>",
+        "the passage never talks about cost"
+      ],
+      [
+        "<b>True:</b> <i>Staff look at the expiry date on every box.</i>",
+        "same meaning in different words"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – a small word changes the meaning.</b> Watch <i>all, always, never, only, must</i>. If the passage says <i>some</i>, <i>often</i> or <i>should</i>, a stronger word makes the statement false.</p>\n<p><b class=\"t\">Trap 2 – it sounds true, but it is not stated.</b> Do not use your own knowledge. If you cannot find it in the passage, it is not stated.</p>\n<p><b class=\"t\">Trap 3 – false or not stated?</b> If the passage gives <i>different</i> information, it is false. If it gives <i>no</i> information, it is not stated.</p>",
+    "passage": "<h3>Safe Medicines at the Local Pharmacy</h3>\n<p><span class=\"pn\">[1]</span> A pharmacy is not an ordinary shop. People go there when they are sick, and they trust the staff to give them the right medicine. For this reason, pharmacies are expected to follow safety rules, and the health authorities check that they do.</p>\n<p><span class=\"pn\">[2]</span> A trustworthy pharmacy displays its licence on the wall, and a trained pharmacist is present when medicines are sold. The pharmacist can explain how and when to take a medicine and warn customers about side effects.</p>\n<p><span class=\"pn\">[3]</span> Storage is also important. Many medicines must be kept away from direct sunlight and heat. Some, such as certain vaccines and insulin, must be kept in a refrigerator. Staff should check the expiry date on every box, because an old medicine may not work or may even cause harm. Expired boxes must be removed from the shelves.</p>\n<p><span class=\"pn\">[4]</span> Customers can protect themselves, too. They should buy from licensed pharmacies, ask how to take the medicine and for how long, and never share their pills with other people. Antibiotics are a good example. If a patient stops taking them too early, or takes them without advice, the germs can become stronger and harder to treat. Fake medicines, sold at very low prices by street sellers, are another danger.</p>\n<p><span class=\"pn\">[5]</span> Health inspectors visit pharmacies from time to time to check licences, storage and records. A customer who sees an unsafe shop can report it to the local health office.</p>",
+    "words": [
+      [
+        "pharmacy",
+        "a shop where medicines are sold",
+        "ឱសថស្ថាន"
+      ],
+      [
+        "pharmacist",
+        "a trained person who prepares and sells medicines",
+        "ឱសថការី"
+      ],
+      [
+        "expiry date",
+        "the date after which a medicine should not be used",
+        "កាលបរិច្ឆេទផុតកំណត់"
+      ],
+      [
+        "antibiotic",
+        "a medicine that kills germs",
+        "ថ្នាំអង់ទីប៊ីយោទិច"
+      ],
+      [
+        "vaccine",
+        "a medicine that protects you from a disease",
+        "វ៉ាក់សាំង"
+      ],
+      [
+        "fake",
+        "not real, made to look real",
+        "ក្លែងក្លាយ"
+      ],
+      [
+        "side effect",
+        "an unwanted result of taking a medicine",
+        "ផលប៉ះពាល់"
+      ],
+      [
+        "inspector",
+        "an official who checks that rules are followed",
+        "អធិការ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which statement is TRUE according to the passage?",
+        "options": [
+          "A pharmacy may sell medicine without a licence.",
+          "All medicines must be kept in a refrigerator.",
+          "Customers should share their pills with family.",
+          "Staff should check the expiry date on every box."
+        ],
+        "answer": 3,
+        "why": "Paragraph 3: “Staff should check the expiry date on every box” → <b>D</b>. A and C are false or the opposite; B is false because only “some” medicines need a refrigerator."
+      },
+      {
+        "q": "Which of these is NOT mentioned in the passage?",
+        "options": [
+          "Some medicines need a refrigerator.",
+          "Pharmacies must be open all night.",
+          "Inspectors check records.",
+          "Street sellers may sell fake medicines."
+        ],
+        "answer": 1,
+        "why": "Nothing is said about opening hours → <b>B</b> is not stated. Refrigerators (paragraph 3), records (paragraph 5) and street sellers (paragraph 4) are all mentioned."
+      },
+      {
+        "q": "Which statement is FALSE according to the passage?",
+        "options": [
+          "Customers should buy from unlicensed shops if the price is lower.",
+          "A pharmacist should be present when medicines are sold.",
+          "Expired boxes must be removed from the shelves.",
+          "Customers should ask how long to take a medicine."
+        ],
+        "answer": 0,
+        "why": "Paragraph 4 says customers “should buy from licensed pharmacies”, so <b>A</b> is the opposite of the passage. B, C and D all agree with the text."
+      },
+      {
+        "q": "Which statement is NOT STATED in the passage?",
+        "options": [
+          "Medicines should be kept away from direct sunlight.",
+          "Customers can report an unsafe shop.",
+          "Inspectors visit every pharmacy once a month.",
+          "Inspectors check storage."
+        ],
+        "answer": 2,
+        "why": "Paragraph 5 says only “from time to time”; it never says <b>once a month</b> → <b>C</b>. The other statements are in paragraphs 3 and 5."
+      },
+      {
+        "q": "According to the passage, what can happen if a patient stops taking antibiotics too early?",
+        "options": [
+          "The pharmacy loses its licence.",
+          "The antibiotics become expired.",
+          "The medicine must be kept in a refrigerator.",
+          "The germs can become stronger and harder to treat."
+        ],
+        "answer": 3,
+        "why": "Paragraph 4: “the germs can become stronger and harder to treat” → <b>D</b>. The other results are not mentioned."
+      },
+      {
+        "q": "Which statement is TRUE according to the passage?",
+        "options": [
+          "Old medicines always cause harm.",
+          "An old medicine may not work.",
+          "Pharmacies are ordinary shops.",
+          "Vaccines can be left in direct sunlight."
+        ],
+        "answer": 1,
+        "why": "Paragraph 3: “an old medicine <b>may not work</b> or may even cause harm” → <b>B</b>. A uses “always”, but the text says “may”; C is the opposite of paragraph 1; D is the opposite of paragraph 3."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "how pharmacies and customers can help keep medicines safe",
+          "how to become a pharmacist",
+          "the history of antibiotics",
+          "why medicines are expensive"
+        ],
+        "answer": 0,
+        "why": "The passage covers pharmacy rules [1–2], storage [3], customer advice [4] and inspections [5] → <b>A</b>. The other topics are not discussed."
+      },
+      {
+        "q": "Which question does the passage NOT answer?",
+        "options": [
+          "Where should a pharmacy show its licence?",
+          "What should customers ask the pharmacist?",
+          "How much does a typical antibiotic cost?",
+          "Who can customers tell about an unsafe shop?"
+        ],
+        "answer": 2,
+        "why": "Prices of antibiotics are never given → <b>C</b>. The licence is on “the wall”, customers ask “how to take the medicine and for how long”, and unsafe shops are reported to “the local health office”."
+      },
+      {
+        "q": "Which statement is TRUE according to the passage?",
+        "options": [
+          "Sharing pills is a good way to save money.",
+          "Customers should not share their pills with other people.",
+          "Customers should buy medicines from street sellers.",
+          "Customers do not need to ask how to take a medicine."
+        ],
+        "answer": 1,
+        "why": "Paragraph 4: customers should “never share their pills with other people” → <b>B</b>. The other options are the opposite of what the passage advises."
+      },
+      {
+        "q": "Which statement is NOT STATED in the passage?",
+        "options": [
+          "Pharmacists in Cambodia study for six years.",
+          "A trained pharmacist should be present.",
+          "Health inspectors check records.",
+          "Some medicines need a refrigerator."
+        ],
+        "answer": 0,
+        "why": "The length of a pharmacist’s study is never mentioned → <b>A</b>. The others appear in paragraphs 2, 5 and 3."
+      }
+    ]
+  },
+  {
+    "id": "simple-inference-4",
+    "title": "A New Chief in the Planning Office",
+    "skill": "Simple inference",
+    "goal": "Work out ideas the writer does not say directly, using clues that clearly point to them.",
+    "goalKm": "ទាញសន្និដ្ឋានអំពីអ្វីដែលអ្នកនិពន្ធមិននិយាយត្រង់ៗ ដោយប្រើតម្រុយដែលបង្ហាញយ៉ាងច្បាស់។",
+    "learn": "<p>An <b>inference</b> is an idea that the writer does not state but that you can <b>work out from clues</b>. Questions often say <i>suggests, implies, probably, most likely, we can conclude</i>.</p>\n<p><b>A three-step method:</b></p>\n<ul>\n<li><b>Collect clues:</b> what people do, say and feel, and what happens afterwards.</li>\n<li><b>Join the clues:</b> ask <i>What must be true if this happened?</i></li>\n<li><b>Test the option:</b> can you point to words in the passage that support it? If you must invent extra facts, it is a trap.</li>\n</ul>\n<p>Look at this text: <i>“After the new timetable began, the officers arrived on time every morning, and the queue at the counter was shorter.”</i></p>",
+    "learnKm": "ប្រមូលតម្រុយ ភ្ជាប់វាជាមួយគ្នា ហើយសួរថា “តើអ្វីត្រូវតែពិត?” ចម្លើយល្អ ត្រូវមានពាក្យក្នុងអត្ថបទគាំទ្រ។ កុំបន្ថែមព័ត៌មានដែលអ្នកគិតខ្លួនឯង។",
+    "examples": [
+      [
+        "<b>Safe inference:</b> <i>The new timetable helped the office work better.</i>",
+        "clues: on time every morning, shorter queue"
+      ],
+      [
+        "<b>Stated, not inferred:</b> <i>The queue was shorter.</i>",
+        "the text says this directly"
+      ],
+      [
+        "<b>Too far:</b> <i>The officers were afraid of their manager.</i>",
+        "no clue about fear"
+      ],
+      [
+        "<b>Opposite:</b> <i>The timetable made the work slower.</i>",
+        "the clues show the opposite"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – going too far.</b> The option may be possible in real life, but the clues in the passage are not strong enough.</p>\n<p><b class=\"t\">Trap 2 – a stated fact, not an inference.</b> If the passage says it directly, it is a detail, not an inference. Inference questions ask for what is <i>not</i> said.</p>\n<p><b class=\"t\">Trap 3 – your own opinion.</b> Choose what the <i>passage</i> shows, not what you believe. Always point to the clue words.</p>",
+    "passage": "<h3>A New Chief in the Planning Office</h3>\n<p><span class=\"pn\">[1]</span> When Sophea was chosen as chief of her district’s planning office, some of her colleagues were surprised. She was thirty-four, younger than most department heads, and she was one of only two women in the management meetings. On her first day she arrived early, read every file on her desk and asked each team to explain its work in five minutes.</p>\n<p><span class=\"pn\">[2]</span> During the first month, she noticed that the meetings often lasted three hours because the same few people talked while the others stayed silent. She introduced a simple rule: each person may speak for two minutes at most, and everyone must give one idea. The meetings became shorter, and several junior staff members, who had never spoken before, began to offer useful suggestions.</p>\n<p><span class=\"pn\">[3]</span> Not everyone was pleased. One senior officer said that the old way had worked for twenty years. Sophea listened without interrupting, thanked him and asked him to help test the new rule for three months. At the end of the three months, he was the first to say that the meetings had improved.</p>\n<p><span class=\"pn\">[4]</span> Sophea also noticed that few women applied for promotion. She arranged short talks in which women from other offices explained how they had moved up. After the talks, more women asked about training courses.</p>\n<p><span class=\"pn\">[5]</span> Sophea says that leadership is not about being the loudest voice in the room. “My job is to make sure that the best ideas are heard, whoever they come from,” she says.</p>",
+    "words": [
+      [
+        "chief",
+        "the person in charge of an office",
+        "ប្រធាន"
+      ],
+      [
+        "junior staff",
+        "workers at a lower level",
+        "បុគ្គលិកថ្នាក់ក្រោម"
+      ],
+      [
+        "senior officer",
+        "an officer at a higher level",
+        "មន្ត្រីជាន់ខ្ពស់"
+      ],
+      [
+        "suggestion",
+        "an idea that you offer to others",
+        "សំណូមពរ / យោបល់"
+      ],
+      [
+        "promotion",
+        "a move to a higher job",
+        "ការដំឡើងឋានៈ"
+      ],
+      [
+        "interrupt",
+        "to speak while someone else is speaking",
+        "និយាយកាត់"
+      ],
+      [
+        "introduce",
+        "to start something new",
+        "ដាក់ឲ្យប្រើ"
+      ],
+      [
+        "improve",
+        "to become better",
+        "ធ្វើឲ្យប្រសើរឡើង"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What does paragraph 1 suggest about how Sophea began her new job?",
+        "options": [
+          "She wanted to understand the work before making changes.",
+          "She believed she already knew everything.",
+          "She did not like younger staff.",
+          "She wanted to finish quickly and go home."
+        ],
+        "answer": 0,
+        "why": "She “read every file” and “asked each team to explain its work” – clues that she first wanted to <b>understand</b> the work → <b>A</b>. Nothing shows she disliked anyone."
+      },
+      {
+        "q": "What can we infer about the junior staff before the new rule?",
+        "options": [
+          "They were not interested in their work.",
+          "They did not have enough training.",
+          "They disagreed with Sophea.",
+          "They had useful ideas but had not had a chance to share them."
+        ],
+        "answer": 3,
+        "why": "After the rule, junior staff “who had never spoken before” offered “useful suggestions” → they had ideas but little chance to speak → <b>D</b>. Useful suggestions do not fit B, and Sophea’s rule is what made them speak."
+      },
+      {
+        "q": "What does the senior officer’s final comment show?",
+        "options": [
+          "He changed his opinion after seeing the results.",
+          "He wanted to leave the office.",
+          "He still believed the old way was better.",
+          "He was angry with Sophea."
+        ],
+        "answer": 0,
+        "why": "He first said the old way had worked, but at the end “he was the first to say that the meetings had improved” → he <b>changed his opinion</b> → <b>A</b>."
+      },
+      {
+        "q": "Why did Sophea probably ask the senior officer to help test the rule?",
+        "options": [
+          "She wanted to punish him.",
+          "She wanted to move him to another office.",
+          "She wanted him to see the results himself.",
+          "She wanted to prove him wrong in public."
+        ],
+        "answer": 2,
+        "why": "She “listened without interrupting, thanked him” and asked him to help – a respectful way to let him <b>see the results himself</b> → <b>C</b>. Punishing or shaming him does not fit her polite behaviour."
+      },
+      {
+        "q": "What does paragraph 4 suggest about the talks by women from other offices?",
+        "options": [
+          "They were attended only by men.",
+          "They were a waste of time.",
+          "They encouraged more women to think about progress in their careers.",
+          "They caused the training courses to be cancelled."
+        ],
+        "answer": 2,
+        "why": "After the talks “more women asked about training courses” – they became more interested in moving up → <b>C</b>. The other options are contradicted by this clue."
+      },
+      {
+        "q": "Sophea says, “My job is to make sure that the best ideas are heard, whoever they come from.” This suggests that she believes",
+        "options": [
+          "only senior staff have good ideas",
+          "good ideas can come from any member of staff",
+          "leaders should do most of the talking",
+          "women’s ideas are always better"
+        ],
+        "answer": 1,
+        "why": "“Whoever they come from” shows that the source of an idea does not matter – even junior staff gave useful ideas → <b>B</b>. The other options are the opposite or go too far."
+      },
+      {
+        "q": "Why were some colleagues probably surprised when Sophea was chosen?",
+        "options": [
+          "She was young, and few women were in management at that level.",
+          "She had no work experience.",
+          "She came from another country.",
+          "She had worked in the office for twenty years."
+        ],
+        "answer": 0,
+        "why": "Paragraph 1 gives clues: she was thirty-four, “younger than most department heads”, and one of “only two women” in the meetings → <b>A</b>. Her experience and origin are not mentioned."
+      },
+      {
+        "q": "Why did the two-minute rule probably make the meetings shorter?",
+        "options": [
+          "Fewer people came to the meetings.",
+          "The chief did all the talking.",
+          "No one could talk for a long time.",
+          "The meetings began later."
+        ],
+        "answer": 2,
+        "why": "Before, “the same few people talked” for three hours. With “two minutes at most” each, <b>no one could talk for a long time</b> → <b>C</b>. Nothing says fewer people attended."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "why young people make better managers than older people",
+          "how a new chief improved her office by listening and giving everyone a voice",
+          "why meetings should never be longer than two minutes",
+          "how senior officers resist every change"
+        ],
+        "answer": 1,
+        "why": "The passage shows Sophea’s rule [2], her patience [3], her talks [4] and her view [5] – all about listening and giving everyone a voice → <b>B</b>. The other options go too far."
+      },
+      {
+        "q": "Which word best describes Sophea, based on the passage?",
+        "options": [
+          "impatient",
+          "careless",
+          "unfriendly",
+          "respectful and thoughtful"
+        ],
+        "answer": 3,
+        "why": "She listened without interrupting, thanked a critic and thought about how to include quiet staff and women → <b>D</b>. No clue shows impatience, carelessness or unfriendliness."
+      }
+    ]
+  },
+  {
+    "id": "words-from-context-5",
+    "title": "Handicraft Markets in Cambodian Towns",
+    "skill": "Words from context",
+    "goal": "Work out the meaning of a new word from the words and sentences around it.",
+    "goalKm": "ទាយន័យនៃពាក្យថ្មី ពីពាក្យ និងប្រយោគដែលនៅជុំវិញវា។",
+    "learn": "<p>You will often meet a word you do not know. Do not stop. The <b>context</b> (the words around it) usually gives you a clue.</p>\n<p><b>Four useful clues:</b></p>\n<ul>\n<li><b>Definition clue:</b> the writer explains the word: <i>“a cooperative, which is a group that shares costs”</i>.</li>\n<li><b>Contrast clue:</b> <i>but, however, unlike</i> show an opposite meaning.</li>\n<li><b>Example clue:</b> <i>such as, for example</i> give examples that show the meaning.</li>\n<li><b>Result clue:</b> what happens <b>because of</b> the word tells you what it means.</li>\n</ul>\n<p>Then <b>put each option into the sentence</b> in place of the word. The right one makes sense in the whole passage.</p>\n<p>Look at this text: <i>“The glass vase was so fragile that the shop owner wrapped it in three layers of paper before sending it.”</i></p>",
+    "learnKm": "កុំឈប់នៅពាក្យថ្មី។ សូមមើលពាក្យនៅជុំវិញ ដូចជាការពន្យល់ ឧទាហរណ៍ ពាក្យផ្ទុយ ឬលទ្ធផល ហើយសាកដាក់ចម្លើយនីមួយៗចូលក្នុងប្រយោគ។",
+    "examples": [
+      [
+        "<i>fragile</i> = <b>easily broken</b>",
+        "the meaning the clue points to"
+      ],
+      [
+        "<b>Clue:</b> <i>wrapped it in three layers of paper</i>",
+        "people protect only things that break easily"
+      ],
+      [
+        "<b>Wrong meaning:</b> <i>very heavy</i>",
+        "heavy things are not wrapped in paper for safety"
+      ],
+      [
+        "<b>Test it:</b> <i>The glass vase was so easily broken that …</i>",
+        "the sentence still makes sense"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – a meaning you already know.</b> A word may have a common meaning, but here it has a different one. Check that your meaning fits <i>this</i> sentence.</p>\n<p><b class=\"t\">Trap 2 – a word from the passage in the wrong place.</b> An option uses a word from the text, but it does not explain the underlined word.</p>\n<p><b class=\"t\">Trap 3 – the opposite meaning.</b> Look for <i>but</i> and <i>however</i>. They can turn the meaning around.</p>",
+    "passage": "<h3>Handicraft Markets in Cambodian Towns</h3>\n<p><span class=\"pn\">[1]</span> Handicraft markets are an important part of the local economy in many Cambodian towns. Visitors can buy silk scarves, palm-leaf baskets and wood carvings made by people from nearby villages. For many families, selling crafts is a <u>reliable</u> source of extra income, especially in the months after the rice harvest.</p>\n<p><span class=\"pn\">[2]</span> One reason these markets <u>thrive</u> is that tourists want <u>authentic</u> products. A scarf woven by hand in a village is different from a cheap copy made in a factory, and many visitors are happy to pay more for it. Some stalls display a small card with the weaver’s name and village, so buyers can see that the scarf is not a copy.</p>\n<p><span class=\"pn\">[3]</span> However, craft makers face difficulties. The price of <u>raw materials</u>, such as silk thread, can rise suddenly, and some products are <u>fragile</u> and break during transport. Many artisans also work alone and have no help in finding customers in other provinces. Because of this, several groups of women have formed a <u>cooperative</u>. Members buy thread together, which lowers the cost, and they share one stall in the town market.</p>\n<p><span class=\"pn\">[4]</span> Local officials can support these markets in simple ways. They can keep the market clean and safe, give <u>stallholders</u> clear rules about places and fees, and put up signs in English as well as Khmer. A few communes also organise short courses on pricing and packing, so that artisans learn how to protect delicate goods.</p>\n<p><span class=\"pn\">[5]</span> If the markets continue to grow, craft makers may be able to <u>hire</u> young people from the village. This would give them a reason to stay at home instead of moving to the city to find work.</p>",
+    "words": [
+      [
+        "handicraft",
+        "an object made by hand with traditional skill",
+        "សិប្បកម្ម"
+      ],
+      [
+        "tourist",
+        "a person who travels for pleasure",
+        "ភ្ញៀវទេសចរ"
+      ],
+      [
+        "artisan",
+        "a person who makes things by hand",
+        "សិប្បករ"
+      ],
+      [
+        "stall",
+        "a small table or shop in a market",
+        "តូបលក់ដូរ"
+      ],
+      [
+        "income",
+        "money you earn",
+        "ប្រាក់ចំណូល"
+      ],
+      [
+        "transport",
+        "carrying things from one place to another",
+        "ការដឹកជញ្ជូន"
+      ],
+      [
+        "pricing",
+        "deciding how much to charge",
+        "ការកំណត់តម្លៃ"
+      ],
+      [
+        "packing",
+        "putting things in boxes or paper for sending",
+        "ការវេចខ្ចប់"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "In paragraph 1, the word <u>reliable</u> means",
+        "options": [
+          "dependable, something you can count on",
+          "short-lived",
+          "illegal",
+          "unexpected"
+        ],
+        "answer": 0,
+        "why": "The crafts give families income “especially in the months after the rice harvest”, so it is a regular, <b>dependable</b> income → <b>A</b>. “Illegal” and “unexpected” do not fit selling crafts; “short-lived” is the opposite."
+      },
+      {
+        "q": "In paragraph 2, the word <u>thrive</u> means",
+        "options": [
+          "close down",
+          "grow and do well",
+          "change places",
+          "become more expensive"
+        ],
+        "answer": 1,
+        "why": "Tourists want authentic products and “are happy to pay more”, so the markets are doing well → <b>B</b> (<i>grow and do well</i>). “Close down” is the opposite."
+      },
+      {
+        "q": "In paragraph 2, the word <u>authentic</u> means",
+        "options": [
+          "very cheap",
+          "brightly coloured",
+          "real and original, not copied",
+          "made in a factory"
+        ],
+        "answer": 2,
+        "why": "The text contrasts a hand-woven scarf with “a cheap copy made in a factory” and says buyers can see the scarf “is not a copy” → <b>C</b>. A and D describe the copy, not the authentic scarf."
+      },
+      {
+        "q": "In paragraph 3, the word <u>fragile</u> means",
+        "options": [
+          "very heavy",
+          "very old",
+          "very expensive",
+          "easily broken"
+        ],
+        "answer": 3,
+        "why": "Fragile products “break during transport”, so they are <b>easily broken</b> → <b>D</b>. Heavy, old or expensive things do not necessarily break in transport."
+      },
+      {
+        "q": "In paragraph 3, <u>raw materials</u> are",
+        "options": [
+          "finished products ready for sale",
+          "the basic things used to make a product",
+          "the tools of the artisan",
+          "money paid to the town market"
+        ],
+        "answer": 1,
+        "why": "“Raw materials, such as silk thread” – thread is what you use to weave a scarf → <b>B</b>. A finished product is not a raw material, and thread is not a tool or money."
+      },
+      {
+        "q": "In paragraph 3, a <u>cooperative</u> is",
+        "options": [
+          "a government office",
+          "a shop owned by one rich person",
+          "a group of people who work together and share costs",
+          "a type of market stall"
+        ],
+        "answer": 2,
+        "why": "The text explains it: members “buy thread together, which lowers the cost, and they share one stall” → <b>C</b>. It is a group of women, not an office or a single owner."
+      },
+      {
+        "q": "In paragraph 4, <u>stallholders</u> are",
+        "options": [
+          "people who run a stall in the market",
+          "tourists who visit the market",
+          "officials who clean the market",
+          "children who help at home"
+        ],
+        "answer": 0,
+        "why": "Officials give stallholders “rules about places and fees” – the people who rent a place and sell there → <b>A</b>. Tourists, officials and children are not given rules about places and fees."
+      },
+      {
+        "q": "In paragraph 5, the word <u>hire</u> means",
+        "options": [
+          "teach",
+          "ask to leave",
+          "thank",
+          "give a job to"
+        ],
+        "answer": 3,
+        "why": "Craft makers may “hire young people” and this “would give them a reason to stay at home instead of moving to the city to find work” – so they give them work → <b>D</b>."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "How to weave a silk scarf",
+          "Why tourists visit Cambodia",
+          "Handicraft markets help village families earn money, but the makers need support.",
+          "How factories make cheap copies"
+        ],
+        "answer": 2,
+        "why": "The passage describes the markets [1–2], the problems [3] and the support officials can give [4–5] → <b>C</b>. The other options are not the focus of the passage."
+      },
+      {
+        "q": "Why have some groups of women formed a cooperative?",
+        "options": [
+          "to sell goods only to other provinces",
+          "to buy thread together and share one stall",
+          "to learn English",
+          "to open a factory"
+        ],
+        "answer": 1,
+        "why": "Paragraph 3: “Members buy thread together, which lowers the cost, and they share one stall” → <b>B</b>. English signs are suggested for the market, not as a reason for the cooperative."
+      }
+    ]
+  },
+  {
+    "id": "order-of-events-5",
+    "title": "From Preparation to Count: Election Day Step by Step",
+    "skill": "Order of events",
+    "goal": "Put the steps of a process in the correct order using time words and sequence clues.",
+    "goalKm": "តម្រៀបជំហាននៃដំណើរការតាមលំដាប់ត្រឹមត្រូវ ដោយប្រើពាក្យបង្ហាញពេលវេលា និងតម្រុយលំដាប់។",
+    "learn": "<p>When a passage describes a <b>process</b> (a series of steps), the exam asks what comes <b>first, next, last</b>, or what happens <b>before or after</b> another step.</p>\n<p><b>How to find the order:</b></p>\n<ul>\n<li>Mark the <b>sequence words</b>: <i>first, then, next, after that, when, finally, only after, until</i>.</li>\n<li>Mark <b>times and days</b>: <i>a week before, the day before, early in the morning, when the closing time comes</i>.</li>\n<li>Write a short <b>list of numbers</b> (1, 2, 3 …) beside the steps. Then check the options against your list.</li>\n<li>Notice <b>only after</b> and <b>before</b>: <i>“Only after the box is sealed can voting begin”</i> means sealing comes first.</li>\n</ul>\n<p>Look at this text: <i>“Staff first checked the list. When the doors opened, voters came in, and finally the staff locked the room.”</i></p>",
+    "learnKm": "សូមគូសពាក្យបង្ហាញលំដាប់ (first, then, after that, finally, only after) ហើយសរសេរលេខ 1, 2, 3 ក្បែរជំហាននីមួយៗ មុននឹងជ្រើសចម្លើយ។",
+    "examples": [
+      [
+        "<b>1st:</b> <i>Staff first checked the list.</i>",
+        "“first” starts the sequence"
+      ],
+      [
+        "<b>2nd:</b> <i>When the doors opened, voters came in.</i>",
+        "“when” links this to the doors opening"
+      ],
+      [
+        "<b>3rd:</b> <i>Finally, the staff locked the room.</i>",
+        "“finally” marks the last step"
+      ],
+      [
+        "<b>Wrong:</b> <i>Staff locked the room before voters came in.</i>",
+        "the locking came last, not before"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – “before” and “after” mixed up.</b> In <i>“Only after the box is sealed can voting begin”</i> the sealing comes first. Read the whole sentence slowly.</p>\n<p><b class=\"t\">Trap 2 – a step from a different stage.</b> An option mentions a real step, but the question asks about a different moment. Check which two steps the question compares.</p>\n<p><b class=\"t\">Trap 3 – a missing step.</b> An option may describe something the passage never mentions. Find words in the passage for every step.</p>",
+    "passage": "<h3>From Preparation to Count: Election Day Step by Step</h3>\n<p><span class=\"pn\">[1]</span> Running an election takes careful planning, and much of the work is done before the first voter arrives. A week before the vote, the election committee trains the polling staff. On the day before election day, trucks deliver ballot boxes, voting booths, forms and ballot papers to the polling stations, and staff arrange the classrooms or halls where voting will take place.</p>\n<p><span class=\"pn\">[2]</span> On election morning, the station chief and the staff arrive early. Before the polls open, they show the empty ballot box to the observers and voters who are present, and then they close and seal it. Only after this is done does the chief announce that voting can begin.</p>\n<p><span class=\"pn\">[3]</span> When a voter arrives, an officer first checks the voter’s identity document and finds the name on the list. The voter then receives a ballot paper, goes alone to a private booth and marks the paper. After that, the voter puts the paper into the box, and an officer marks the voter’s finger with ink so that the person cannot vote twice.</p>\n<p><span class=\"pn\">[4]</span> When the closing time comes, people who are already waiting in line are allowed to vote, but no new voters can join. Then the staff open the box in front of the observers and count the papers one by one. The result is written on an official form, signed by the staff and the observers, and a copy is displayed on the door so that everyone can read it.</p>\n<p><span class=\"pn\">[5]</span> Finally, the staff pack the ballot papers and forms into sealed bags and take them to the district election office. Only when all the materials have arrived does the station chief’s work end.</p>",
+    "words": [
+      [
+        "polling station",
+        "a place where people go to vote",
+        "ការិយាល័យបោះឆ្នោត"
+      ],
+      [
+        "ballot paper",
+        "the paper on which a voter marks a choice",
+        "សន្លឹកឆ្នោត"
+      ],
+      [
+        "ballot box",
+        "a box into which voters put their papers",
+        "ប្រអប់ឆ្នោត"
+      ],
+      [
+        "observer",
+        "a person who watches the process to check it is fair",
+        "អ្នកសង្កេតការណ៍"
+      ],
+      [
+        "booth",
+        "a small private space for voting",
+        "កន្លែងបោះឆ្នោតសម្ងាត់"
+      ],
+      [
+        "seal",
+        "to close something so that it cannot be opened secretly",
+        "ផ្សាភ្ជាប់"
+      ],
+      [
+        "identity document",
+        "an official paper that shows who you are",
+        "ឯកសារអត្តសញ្ញាណ"
+      ],
+      [
+        "count",
+        "to find out the total number",
+        "រាប់"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which of these events happened FIRST?",
+        "options": [
+          "The polling staff were trained.",
+          "Trucks delivered the ballot boxes.",
+          "The empty ballot box was sealed.",
+          "The voters marked their ballot papers."
+        ],
+        "answer": 0,
+        "why": "Paragraph 1: “<b>A week before the vote</b>, the election committee trains the polling staff”. Trucks came “on the day before election day”, so training is earliest → <b>A</b>."
+      },
+      {
+        "q": "What happened immediately before the chief announced that voting could begin?",
+        "options": [
+          "The first voter marked a ballot paper.",
+          "The observers signed the result form.",
+          "The staff closed and sealed the empty ballot box.",
+          "The ballot papers were taken to the district office."
+        ],
+        "answer": 2,
+        "why": "Paragraph 2: “Only after this is done does the chief announce that voting can begin” – “this” is showing and sealing the empty box → <b>C</b>. The other events came later."
+      },
+      {
+        "q": "What does the officer do first when a voter arrives?",
+        "options": [
+          "gives the voter a ballot paper",
+          "checks the identity document and finds the name on the list",
+          "marks the voter’s finger with ink",
+          "takes the voter to the booth"
+        ],
+        "answer": 1,
+        "why": "Paragraph 3: “an officer <b>first</b> checks the voter’s identity document and finds the name on the list” → <b>B</b>. The paper, the booth and the ink come after."
+      },
+      {
+        "q": "What does the voter do right after marking the ballot paper?",
+        "options": [
+          "asks for a new ballot paper",
+          "signs the result form",
+          "joins the line again",
+          "puts the paper into the ballot box"
+        ],
+        "answer": 3,
+        "why": "Paragraph 3: “After that, the voter <b>puts the paper into the box</b>” → <b>D</b>. The result form is signed later by the staff and observers."
+      },
+      {
+        "q": "At closing time, who is still allowed to vote?",
+        "options": [
+          "people who are already waiting in line",
+          "anyone who arrives within the next hour",
+          "only the observers",
+          "nobody"
+        ],
+        "answer": 0,
+        "why": "Paragraph 4: “people who are <b>already waiting in line</b> are allowed to vote, but no new voters can join” → <b>A</b>."
+      },
+      {
+        "q": "Which order is correct?",
+        "options": [
+          "The papers are counted – closing time comes – the materials are taken to the district office – a copy of the result is displayed.",
+          "A copy of the result is displayed – the papers are counted – closing time comes – the materials are taken to the district office.",
+          "Closing time comes – the papers are counted – a copy of the result is displayed – the materials are taken to the district office.",
+          "Closing time comes – the materials are taken to the district office – the papers are counted – a copy of the result is displayed."
+        ],
+        "answer": 2,
+        "why": "Paragraph 4 gives closing time, counting and displaying the copy; paragraph 5 says “<b>Finally</b>, the staff … take them to the district election office” → <b>C</b>."
+      },
+      {
+        "q": "What is the LAST step described in the passage?",
+        "options": [
+          "A copy of the result is displayed on the door.",
+          "The staff take the sealed bags to the district election office.",
+          "The observers sign the form.",
+          "The papers are counted."
+        ],
+        "answer": 1,
+        "why": "Paragraph 5 begins “<b>Finally</b>” and describes taking the sealed bags to the district election office → <b>B</b>. Counting, signing and displaying come earlier in paragraph 4."
+      },
+      {
+        "q": "What happens BEFORE the staff open the ballot box to count the papers?",
+        "options": [
+          "A copy of the result is displayed.",
+          "The materials are taken to the district office.",
+          "The staff sign the result form.",
+          "People who are already in line are allowed to vote."
+        ],
+        "answer": 3,
+        "why": "Paragraph 4: closing time comes and people in line vote; “<b>Then</b> the staff open the box” → <b>D</b>. Displaying the result, signing and the district office are all after the count."
+      },
+      {
+        "q": "When is the result form signed?",
+        "options": [
+          "before the voters arrive",
+          "before the box is sealed",
+          "after the papers have been counted",
+          "after the materials reach the district office"
+        ],
+        "answer": 2,
+        "why": "Paragraph 4: the staff count the papers, and “<b>the result is written</b> on an official form, signed …” – so signing follows the count → <b>C</b>."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "why every citizen must vote",
+          "the series of steps on election day, from preparation to delivering the materials",
+          "the history of elections in Cambodia",
+          "the rules for observers from other countries"
+        ],
+        "answer": 1,
+        "why": "The passage lists the steps in order: preparation [1], opening [2], voting [3], count [4] and delivery [5] → <b>B</b>. It does not discuss the other topics."
       }
     ]
   }
