@@ -1,0 +1,21 @@
+.intro { background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
+.intro ul { padding-left: 1.2em; }
+.preview { background: var(--gold-soft); border-left: 4px solid var(--gold); border-radius: 6px; padding: 10px 12px; color: var(--ink); }
+.bar { position: sticky; top: 56px; z-index: 3; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; background: var(--sheet); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; margin: 12px 0; }
+.clock { font-weight: 700; font-size: 1.2rem; font-variant-numeric: tabular-nums; }
+.low { color: var(--wrong); }
+.h2 { font-size: 1.35rem; margin: 30px 0 6px; border-bottom: 2px solid var(--ink); padding-bottom: 6px; }
+.passage { background: var(--sheet); border: 1px solid var(--line); border-radius: 8px; padding: 18px 22px; font-family: var(--serif); line-height: 1.8; margin: 14px 0; }
+.result { text-align: center; background: var(--sheet); border: 2px solid var(--mark); border-radius: 12px; padding: 24px 18px; }
+.big { font-family: var(--serif); font-size: 3.2rem; font-weight: 700; line-height: 1; color: var(--mark); }
+.big span { font-size: 1.4rem; color: var(--pencil); }
+.pct { margin: 6px 0 0; color: var(--pencil); font-weight: 700; }
+.pass { color: var(--mark); font-weight: 700; font-size: 1.1rem; }
+.fail { color: var(--wrong); font-weight: 600; }
+.secs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 16px 0; text-align: left; }
+.secs div { border-top: 3px solid var(--line); padding-top: 6px; color: var(--pencil); }
+.secs b { display: block; font-size: 1.25rem; color: var(--ink); }
+.weak { text-align: left; background: var(--paper); border-radius: 8px; padding: 10px 14px; margin: 0 0 16px; }
+.weak h3 { margin: 0 0 6px; font-size: 1rem; }
+.weak p { margin: 4px 0; }
+@media (max-width: 620px) { .secs { grid-template-columns: 1fr; } }

@@ -1,0 +1,6 @@
+.hero { padding: 40px 0 8px; }
+.hero h1 { font-size: clamp(1.8rem, 5vw, 2.8rem); line-height: 1.12; margin: 0 0 12px; max-width: 20ch; }
+.hero p { margin: 0; color: var(--pencil); max-width: 60ch; font-size: 1.05rem; }
+.hero p[lang="km"] { margin-top: 6px; font-size: .98rem; }
+.h2 { font-size: 1.6rem; margin: 44px 0 4px; }
+.sub { margin: 0 0 18px; color: var(--pencil); }

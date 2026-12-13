@@ -9,6 +9,9 @@ import { QuestionCard } from "./QuestionCard";
 import { ProgressBar } from "./ProgressBar";
 import styles from "./PracticeList.module.css";
 
+/** Time of an answer; only called from click handlers. */
+const timestamp = () => Date.now();
+
 type Props = {
   questions: Question[];
   storageKey: string;
@@ -28,7 +31,6 @@ export function PracticeList({ questions, storageKey, passScore = 0, nextHref, n
   useEffect(() => {
     if (!storeRef.current) storeRef.current = localStore();
     const r = storeRef.current.get<UnitRecord>(storageKey);
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- load saved progress once the browser store is available
     setRec(r ? { ...r, answers: r.answers && typeof r.answers === "object" ? r.answers : {} } : { answers: {} });
   }, [storageKey]);
 
@@ -37,24 +39,33 @@ export function PracticeList({ questions, storageKey, passScore = 0, nextHref, n
   const score = questions.reduce((s, q, i) => s + (answers[i + 1] === q.answer ? 1 : 0), 0);
   const finished = answered === questions.length;
 
+  // merge with what is stored now, so fields written by other parts of the page (e.g. "known" words) are kept
+  const persist = (next: UnitRecord) => {
+    const cur = storeRef.current?.get<UnitRecord>(storageKey) ?? {};
+    storeRef.current?.set(storageKey, { ...cur, ...next });
+  };
   const save = (next: UnitRecord) => {
     setRec(next);
-    storeRef.current?.set(storageKey, next);
+    persist(next);
   };
 
-  const choose = (i: number, k: number) => {
-    if (answers[i + 1] !== undefined) return;
-    const nextAnswers: Record<string, number> = { ...answers, [i + 1]: k };
-    const next: UnitRecord = { ...rec, answers: nextAnswers };
-    if (questions.every((_, j) => nextAnswers[j + 1] !== undefined)) {
-      const sc = questions.reduce((s, q, j) => s + (nextAnswers[j + 1] === q.answer ? 1 : 0), 0);
-      next.last = sc;
-      next.best = Math.max(rec.best ?? 0, sc);
-      next.done = rec.done === true || sc >= passScore;
-      next.at = Date.now();
-    }
-    save(next);
-  };
+  // Built on the latest state, so quick clicks on several questions are all kept.
+  const choose = (i: number, k: number) =>
+    setRec((prev) => {
+      const prevAnswers: Record<string, number> = prev.answers ?? {};
+      if (prevAnswers[i + 1] !== undefined) return prev;
+      const nextAnswers: Record<string, number> = { ...prevAnswers, [i + 1]: k };
+      const next: UnitRecord = { ...prev, answers: nextAnswers };
+      if (questions.every((_, j) => nextAnswers[j + 1] !== undefined)) {
+        const sc = questions.reduce((s, q, j) => s + (nextAnswers[j + 1] === q.answer ? 1 : 0), 0);
+        next.last = sc;
+        next.best = Math.max(prev.best ?? 0, sc);
+        next.done = prev.done === true || sc >= passScore;
+        next.at = timestamp();
+      }
+      persist(next);
+      return next;
+    });
 
   const retry = () => {
     if (!armed) {
