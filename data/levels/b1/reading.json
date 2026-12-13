@@ -2973,6 +2973,189 @@
     ]
   },
   {
+    "id": "summary-matching-2",
+    "title": "A Good Start for Young Children",
+    "skill": "Summary matching",
+    "goal": "Match summaries to paragraphs and to the whole passage, and reject options that are too narrow, too wide or that change the writer’s view.",
+    "goalKm": "ផ្គូផ្គងសេចក្ដីសង្ខេបជាមួយកថាខណ្ឌ និងអត្ថបទទាំងមូល ហើយបដិសេធចម្លើយដែលតូចពេក ទូលាយពេក ឬប្ដូរទស្សនៈរបស់អ្នកនិពន្ធ។",
+    "learn": "<p>A summary gives the main point in a few words. You already know that it must cover the <b>whole</b> paragraph and that it often uses <b>paraphrase</b>. Here are three more tools.</p>\n<ul>\n<li><b>Look for the general word.</b> A summary turns examples into one general idea: <i>songs, drawing and counting stones</i> → <i>learning through play</i>; <i>a small payment and few books</i> → <i>a lack of money and materials</i>.</li>\n<li><b>Name the paragraph’s job.</b> Does it describe a <b>problem</b>, a <b>cause</b>, a <b>solution</b>, a <b>result</b> or a <b>remaining difficulty</b>? The right summary usually does the same job.</li>\n<li><b>Summary of the whole passage.</b> It must cover the beginning, the middle and the end. Read the first and the last paragraphs again: together they often give the writer’s full message.</li>\n</ul>\n<p><b>The three-question test:</b> (1) Is every part of the summary in the text? (2) Is it the main point, not one detail? (3) Does it keep the writer’s view – no stronger and no weaker?</p>",
+    "learnKm": "សេចក្ដីសង្ខេបប្ដូរឧទាហរណ៍ទៅជាគំនិតទូទៅ។ ចូរសួរថា កថាខណ្ឌនេះបង្ហាញពីបញ្ហា មូលហេតុ ដំណោះស្រាយ ឬលទ្ធផល ហើយចម្លើយត្រឹមត្រូវគួរតែមានតួនាទីដូចគ្នា។",
+    "examples": [
+      [
+        "<b>Text:</b> <i>The clinic now opens at 7 a.m., stays open at lunchtime and has a weekend service.</i>",
+        "<b>Good summary:</b> <i>The clinic has made its opening hours more convenient.</i> – one general idea from three examples"
+      ],
+      [
+        "<b>Too narrow:</b> <i>The clinic opens at 7 a.m.</i>",
+        "only one of the three examples"
+      ],
+      [
+        "<b>Too wide:</b> <i>Health services in Cambodia have improved.</i>",
+        "the paragraph is about one clinic, not the whole country"
+      ],
+      [
+        "<b>Changes the view:</b> <i>The clinic has solved all its problems.</i>",
+        "the text talks only about opening hours – the summary claims much more"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – one example as the whole.</b> The option is true, but it gives only one example (for example, “they sing songs”), not the general idea.</p>\n<p><b class=\"t\">Trap 2 – too wide.</b> The option talks about much more than the paragraph: <i>all children</i>, <i>every province</i>, <i>education in general</i>.</p>\n<p><b class=\"t\">Trap 3 – a changed view.</b> The writer says the results are <i>encouraging</i> but problems remain; the option says the problem is <i>solved</i>. A summary must keep the writer’s view.</p>",
+    "passage": "<h3>A Good Start for Young Children</h3>\n<p><span class=\"pn\">[1]</span> The first five years of a child’s life are a time of very fast growth. During these years the brain develops quickly, and children learn to speak, to play with others and to control their feelings. Experts say that good food, safe care and simple learning activities at this age help children to do better at school and even later in their working lives.</p>\n<p><span class=\"pn\">[2]</span> In many villages, however, young children spend the day with little attention. Parents often leave early to work in the fields or travel to jobs in factories, and grandparents look after several children at once. These grandparents love the children, but they are often tired, and some do not know which games and activities help a young child to learn.</p>\n<p><span class=\"pn\">[3]</span> To help such families, one village in Prey Veng province opened a community preschool three years ago. It meets every morning in a room next to the pagoda. A young woman from the village, who was trained by the district education office, teaches about twenty children aged three to five. They sing songs, draw pictures, count stones and listen to stories in Khmer. Parents take turns to bring a simple snack of fruit or rice porridge.</p>\n<p><span class=\"pn\">[4]</span> The results have been encouraging. Teachers at the primary school say that children who attended the preschool are more confident in their first year. They can hold a pencil, follow instructions and sit quietly while the teacher speaks. Some grandparents have also changed their habits after visiting the class; they now tell stories at home and talk more with the children.</p>\n<p><span class=\"pn\">[5]</span> Still, the preschool faces problems. The teacher receives only a small payment, and the room has few books and toys. When it rains heavily, some children cannot come because the road floods. The village chief hopes that the commune council will include the preschool in next year’s budget, so that the teacher can be paid better and more materials can be bought.</p>",
+    "words": [
+      [
+        "growth",
+        "the process of getting bigger and developing",
+        "ការលូតលាស់"
+      ],
+      [
+        "develop",
+        "to grow and become stronger or more advanced",
+        "អភិវឌ្ឍ"
+      ],
+      [
+        "preschool",
+        "a school for young children before primary school",
+        "សាលាមត្តេយ្យ"
+      ],
+      [
+        "community",
+        "the people who live in one area",
+        "សហគមន៍"
+      ],
+      [
+        "take turns",
+        "to do something one after another",
+        "ផ្លាស់វេនគ្នា"
+      ],
+      [
+        "porridge",
+        "soft food made by boiling rice in a lot of water",
+        "បបរ"
+      ],
+      [
+        "habit",
+        "something that you do regularly",
+        "ទម្លាប់"
+      ],
+      [
+        "materials",
+        "things used for teaching and learning, such as books and toys",
+        "សម្ភារៈ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which sentence best summarises paragraph 1?",
+        "options": [
+          "Children learn to speak at the age of five.",
+          "Good food is more important than school.",
+          "The early years are very important for a child’s growth and later life.",
+          "Grandparents should look after young children."
+        ],
+        "answer": 2,
+        "why": "Paragraph 1 explains that the first five years are a time of fast growth and that good care then helps children later → <b>C</b>. A changes a detail; B is not stated; D is about paragraph 2 and is not the writer’s advice."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 2?",
+        "options": [
+          "Young children in villages often get little attention and learning support while their parents work.",
+          "Grandparents do not love their grandchildren.",
+          "Many parents work in factories.",
+          "One village opened a preschool for young children."
+        ],
+        "answer": 0,
+        "why": "Paragraph 2 describes a <b>problem</b>: parents are away, and tired grandparents may not know how to help children learn → <b>A</b>. B is the opposite (“These grandparents love the children”); C is too narrow; D is paragraph 3."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 3?",
+        "options": [
+          "Parents bring rice porridge to the class every morning.",
+          "The district education office built a new school.",
+          "Every child in Prey Veng province now goes to preschool.",
+          "One village set up a preschool where a trained local woman teaches young children through play and stories."
+        ],
+        "answer": 3,
+        "why": "Paragraph 3 describes the <b>solution</b>: a community preschool with a trained village teacher and activities such as songs, drawing and stories → <b>D</b>. A is one changed detail (parents <i>take turns</i>); B is not stated; C is too wide."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 4?",
+        "options": [
+          "Children from the preschool get the highest marks in primary school.",
+          "The preschool has helped children get ready for school and has changed some carers’ habits.",
+          "Some grandparents now tell stories at home.",
+          "The preschool has solved every problem that young children in the village face."
+        ],
+        "answer": 1,
+        "why": "Paragraph 4 gives the <b>results</b>: confident children who are ready for school, and grandparents with new habits → <b>B</b>. A is not stated; C is too narrow; D changes the writer’s view – paragraph 5 shows problems remain."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 5?",
+        "options": [
+          "The preschool still lacks money and materials, and the village hopes the commune will help.",
+          "The road to the preschool floods when it rains heavily.",
+          "The teacher wants to leave her job.",
+          "The commune council has already paid for new books and toys."
+        ],
+        "answer": 0,
+        "why": "Paragraph 5 describes a <b>remaining difficulty</b> and a hope: a small payment, few books and toys, and a request for the commune budget → <b>A</b>. B is one detail; C is not stated; D is only a hope, not a fact."
+      },
+      {
+        "q": "“Some grandparents now tell stories at home and talk more with the children.” This is a poor summary of paragraph 4 because it",
+        "options": [
+          "comes from another paragraph",
+          "is not stated in the passage",
+          "is too narrow – it gives only one of the results",
+          "is the opposite of what the paragraph says"
+        ],
+        "answer": 2,
+        "why": "The sentence is true (paragraph 4), but it leaves out the main result – the children’s readiness for primary school. It is <b>too narrow</b> (Trap 1)."
+      },
+      {
+        "q": "Which paragraph does this summary match best? “Busy parents and tired carers mean that many small children receive little attention.”",
+        "options": [
+          "Paragraph 1",
+          "Paragraph 2",
+          "Paragraph 3",
+          "Paragraph 4"
+        ],
+        "answer": 1,
+        "why": "“Busy parents” = parents who leave early for the fields or factories; “tired carers” = grandparents who are often tired. Both are in <b>paragraph 2</b>."
+      },
+      {
+        "q": "“Education in Cambodia has improved in every province.” This is a poor summary of paragraph 4 because it",
+        "options": [
+          "gives only one small detail",
+          "comes from paragraph 5",
+          "uses the writer’s exact words",
+          "is too wide – the paragraph is about one village’s preschool, not every province"
+        ],
+        "answer": 3,
+        "why": "Paragraph 4 reports results from <b>one</b> village preschool. A sentence about “every province” talks about much more than the paragraph – it is <b>too wide</b> (Trap 2)."
+      },
+      {
+        "q": "According to paragraph 3, who teaches the children at the preschool?",
+        "options": [
+          "a young woman from the village who was trained by the district education office",
+          "the teachers from the primary school",
+          "the children’s grandparents",
+          "the village chief"
+        ],
+        "answer": 0,
+        "why": "Paragraph 3: “<b>A young woman from the village, who was trained by the district education office</b>, teaches about twenty children.” Primary school teachers only comment on results [4]."
+      },
+      {
+        "q": "Which sentence is the best summary of the whole passage?",
+        "options": [
+          "Grandparents are the best teachers for young children.",
+          "Every village in Cambodia has opened a preschool.",
+          "Early childhood care matters, and one village’s preschool shows how a community can help, although it still needs more support.",
+          "The preschool has solved all of the village’s childcare problems."
+        ],
+        "answer": 2,
+        "why": "C covers the beginning (why the early years matter [1]), the middle (the problem, the preschool and its results [2]–[4]) and the end (it still needs support [5]). B is too wide; D changes the writer’s view; A is not stated."
+      }
+    ]
+  },
+  {
     "id": "best-ending-2",
     "title": "Students Who Clean the Canal",
     "skill": "Best ending",
@@ -3893,6 +4076,189 @@
     ]
   },
   {
+    "id": "reference-words-3",
+    "title": "Opening the Door to Everyone",
+    "skill": "Reference words",
+    "goal": "Follow reference words that point to a whole situation, to part of a group, or to a moment in a story.",
+    "goalKm": "យល់ពីពាក្យយោងដែលសំដៅទៅលើស្ថានភាពទាំងមូល ផ្នែកមួយនៃក្រុម ឬពេលណាមួយក្នុងរឿង។",
+    "learn": "<p>You know the common reference words: <i>it, they, this, which, one, do so</i>. Exam passages also use other kinds.</p>\n<ul>\n<li><b>Summary nouns</b> – <i>the situation, the problem, these changes, this step, the idea</i>. They sum up a whole action or situation in one noun. Look back for <b>everything</b> they cover, not just one word.</li>\n<li><b>Group words</b> – <i>both, each, neither, some of them, the others, the rest</i>. First find the group (two officers? twenty students?), then decide which part of it the word means. <i>Both</i> = the two just named; <i>the others</i> = the members not yet mentioned.</li>\n<li><b>Place and time words</b> – <i>there, here, then, at that point</i>. They can point to a place or to a <b>moment in a story</b>: “She did not stop <i>there</i>” = she did not stop at that point.</li>\n<li><b>Across paragraphs</b> – a reference word at the start of a paragraph often points to the <b>end of the paragraph before</b>.</li>\n</ul>\n<p><b>Always test your answer:</b> put it in place of the reference word and read the sentence again. It must make sense and agree with the passage.</p>",
+    "learnKm": "នាមសង្ខេប ដូចជា the situation ឬ these changes សំដៅទៅលើស្ថានភាព ឬសកម្មភាពទាំងមូល។ ពាក្យ both, the others, the rest សំដៅទៅលើផ្នែកមួយនៃក្រុម ដូច្នេះត្រូវរកក្រុមនោះជាមុនសិន។",
+    "examples": [
+      [
+        "<i>The lift broke, and staff had to carry files up six floors. <u>The problem</u> lasted a week.</i>",
+        "<b>the problem</b> = the broken lift and carrying files upstairs – a whole situation"
+      ],
+      [
+        "<i>Two officers went to the training: Dara and Sophea. <u>Both</u> passed the test.</i>",
+        "<b>both</b> = Dara and Sophea – the two just named"
+      ],
+      [
+        "<i>Five staff work at the counter. Two speak English; <u>the others</u> speak only Khmer.</i>",
+        "<b>the others</b> = the other three staff, not all five"
+      ],
+      [
+        "<i>The office added a ramp. It did not stop <u>there</u>: it also trained its staff.</i>",
+        "<b>there</b> = at that point (after adding the ramp), not a place"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – half the situation.</b> A summary noun such as <i>these changes</i> covers everything listed. An option with only one of the changes – or with changes from another paragraph – is wrong.</p>\n<p><b class=\"t\">Trap 2 – the whole group instead of a part.</b> <i>Some of them</i> and <i>the others</i> mean <b>part</b> of a group. Check which group, and which part.</p>\n<p><b class=\"t\">Trap 3 – <i>there</i> as a place.</b> <i>There</i> and <i>then</i> can point to a moment or a stage, not a place on a map. Choose the meaning that makes the sentence true.</p>",
+    "passage": "<h3>Opening the Door to Everyone</h3>\n<p><span class=\"pn\">[1]</span> Sok Vanna lost the use of his legs in a road accident when he was twenty. After years of study, he passed the exam to join a provincial department of planning. On his first day, however, he faced a problem that had nothing to do with his skills: his office was on the second floor, and the building had no lift. His new colleagues carried him and his wheelchair up the stairs. They were kind, but he did not want to depend on them every morning.</p>\n<p><span class=\"pn\">[2]</span> Mr Vanna spoke to the director, Ms Keo Malis. She listened carefully and agreed that the situation was not fair. Within three months, the department moved its public counter and Mr Vanna’s team to the ground floor and built a ramp at the main entrance. It also changed one toilet so that a wheelchair could fit inside. These changes cost much less than many people expected.</p>\n<p><span class=\"pn\">[3]</span> The director did not stop there. She asked all staff to attend a half-day workshop on disability, which was led by a local organisation of people with disabilities. Many participants said that it changed the way they think. Before, some of them had believed that a person in a wheelchair could not do office work. Now they understand that the real barriers are often steps, narrow doors and old attitudes, not a person’s ability.</p>\n<p><span class=\"pn\">[4]</span> The department has also thought about its visitors. Two officers have learned basic sign language, and forms are now printed in larger letters for people who cannot see well. Both are small steps, but citizens with disabilities say that they make a big difference. One visitor, who is deaf, said it was the first time an officer had spoken to her in her own language.</p>\n<p><span class=\"pn\">[5]</span> Today Mr Vanna leads a team of five officers. He believes that other offices can do the same without spending a lot of money. “Making a building accessible is not a favour,” he says. “It is simply how a public service should work.”</p>",
+    "words": [
+      [
+        "wheelchair",
+        "a chair with wheels for a person who cannot walk",
+        "កៅអីរុញ"
+      ],
+      [
+        "depend on",
+        "to need help from someone",
+        "ពឹងផ្អែកលើ"
+      ],
+      [
+        "ramp",
+        "a sloping path that you can use instead of steps",
+        "ផ្លូវជម្រាល"
+      ],
+      [
+        "workshop",
+        "a short training meeting where people learn and discuss",
+        "សិក្ខាសាលា"
+      ],
+      [
+        "barrier",
+        "something that stops you from doing something",
+        "ឧបសគ្គ"
+      ],
+      [
+        "attitude",
+        "the way you think and feel about something",
+        "ឥរិយាបថ"
+      ],
+      [
+        "sign language",
+        "a language that uses hand movements, used by deaf people",
+        "ភាសាសញ្ញា"
+      ],
+      [
+        "accessible",
+        "easy for everyone, including people with disabilities, to enter and use",
+        "ងាយស្រួលចូលប្រើ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "In paragraph 1, the word <u>them</u> in “depend on them every morning” refers to",
+        "options": [
+          "his new colleagues",
+          "the stairs",
+          "his legs",
+          "his skills"
+        ],
+        "answer": 0,
+        "why": "The sentence before says “His new colleagues carried him … up the stairs.” He did not want to depend on <b>his colleagues</b>. You do not “depend on” stairs or skills to carry you."
+      },
+      {
+        "q": "In paragraph 2, <u>the situation</u> refers to",
+        "options": [
+          "the road accident that injured him",
+          "having to be carried by colleagues to a second-floor office with no lift",
+          "the director’s busy timetable",
+          "the exam that he passed"
+        ],
+        "answer": 1,
+        "why": "<i>The situation</i> is a summary noun for the problem in paragraph 1: an office on the second floor, no lift, colleagues carrying him → <b>B</b>. The director could not change the accident, so A is not what she agreed was “not fair”."
+      },
+      {
+        "q": "In paragraph 2, the word <u>It</u> in “It also changed one toilet” refers to",
+        "options": [
+          "the ramp",
+          "the department",
+          "the main entrance",
+          "the ground floor"
+        ],
+        "answer": 1,
+        "why": "Put each option in: only “<b>the department</b> also changed one toilet” makes sense – the department is doing all the work in this paragraph. “The main entrance” is the nearest noun, but an entrance cannot change a toilet – the nearest-noun trap."
+      },
+      {
+        "q": "In paragraph 2, <u>These changes</u> are",
+        "options": [
+          "moving the counter and his team downstairs, building a ramp and changing a toilet",
+          "building a ramp only",
+          "the workshop and the sign-language lessons",
+          "printing forms in larger letters"
+        ],
+        "answer": 0,
+        "why": "<i>These changes</i> covers <b>everything</b> listed just before: the move to the ground floor, the ramp and the toilet → <b>A</b>. B is only half the situation; C and D are changes from later paragraphs."
+      },
+      {
+        "q": "In paragraph 3, the word <u>there</u> in “The director did not stop there” means",
+        "options": [
+          "on the ground floor",
+          "at the main entrance",
+          "at that point, after making the changes to the building",
+          "at the workshop"
+        ],
+        "answer": 2,
+        "why": "Here <i>there</i> points to a stage, not a place: after changing the building, the director <b>went further</b> and organised a workshop → <b>C</b>. A and B treat <i>there</i> as a place (Trap 3)."
+      },
+      {
+        "q": "In paragraph 3, the word <u>which</u> in “which was led by a local organisation” refers to",
+        "options": [
+          "disability",
+          "all staff",
+          "the director",
+          "the half-day workshop"
+        ],
+        "answer": 3,
+        "why": "Replace <i>which</i>: “<b>the half-day workshop</b> was led by a local organisation” – this makes sense. A topic like “disability” cannot be led, and <i>which</i> is not used for people (all staff, the director)."
+      },
+      {
+        "q": "In paragraph 3, the words <u>some of them</u> refer to some of",
+        "options": [
+          "the people in wheelchairs",
+          "the participants in the workshop",
+          "the narrow doors",
+          "the members of the local organisation"
+        ],
+        "answer": 1,
+        "why": "The sentence before is about “Many <b>participants</b>”. Some of these participants had believed that a person in a wheelchair could not do office work → <b>B</b>. It is part of the group of staff who attended, not people in wheelchairs."
+      },
+      {
+        "q": "In paragraph 4, the word <u>Both</u> in “Both are small steps” refers to",
+        "options": [
+          "the two officers",
+          "Mr Vanna and Ms Malis",
+          "the ramp and the toilet",
+          "officers learning sign language and forms printed in larger letters"
+        ],
+        "answer": 3,
+        "why": "<i>Both</i> = the two things just named in the sentence before: sign language and forms in larger letters → <b>D</b>. They are called “steps”, so they are actions, not the two officers. The ramp and toilet are from paragraph 2."
+      },
+      {
+        "q": "In paragraph 5, the words <u>do the same</u> mean",
+        "options": [
+          "lead a team of five officers",
+          "lose the use of their legs",
+          "make their buildings and services accessible",
+          "spend a lot of money"
+        ],
+        "answer": 2,
+        "why": "<i>Do the same</i> replaces the action described in the passage: making the office accessible, as the department did → <b>C</b>. The next sentences confirm it: “Making a building accessible …”. D is the opposite – “without spending a lot of money”."
+      },
+      {
+        "q": "According to paragraph 3, what are often the real barriers for people with disabilities?",
+        "options": [
+          "a lack of money",
+          "a person’s ability",
+          "the exam for new officials",
+          "steps, narrow doors and old attitudes"
+        ],
+        "answer": 3,
+        "why": "Paragraph 3: “the real barriers are often <b>steps, narrow doors and old attitudes</b>, not a person’s ability.” B is the opposite; money is said to be less of a problem than people expected [2]."
+      }
+    ]
+  },
+  {
     "id": "writers-purpose-3",
     "title": "Our Forests Are Worth Protecting",
     "skill": "Writer's purpose",
@@ -4447,6 +4813,189 @@
     ]
   },
   {
+    "id": "best-ending-3",
+    "title": "Looking After an Old Temple",
+    "skill": "Best ending",
+    "goal": "Choose endings that fit both the passage and the sentence beginning, including beginnings with before, until, unless and instead of.",
+    "goalKm": "ជ្រើសរើសចុងបញ្ចប់ដែលស្របទាំងនឹងអត្ថបទ និងផ្នែកដើមនៃប្រយោគ រួមទាំងផ្នែកដើមដែលមាន before, until, unless និង instead of។",
+    "learn": "<p>You know how link words such as <i>because, although</i> and <i>so that</i> tell you what kind of ending you need. Here are four more ways to choose the best ending.</p>\n<ul>\n<li><b>Predict first.</b> Cover the options. Find the place in the passage and finish the sentence in your own words. Then choose the option closest to your prediction.</li>\n<li><b>Time and condition words.</b> <i>Before</i> asks what happened <b>earlier</b>; <i>until</i> asks what happens <b>up to</b> a certain time. <i>Unless</i> means <i>if … not</i>: “Unless an expert is present, they …” = “If no expert is present, they …”.</li>\n<li><b>Contrast words.</b> <i>Instead of</i> and <i>unlike</i> need an ending that is <b>different</b> from the beginning, not the same idea again.</li>\n<li><b>Grammar fit.</b> The ending must also fit the grammar: <i>in order to</i> needs a base verb (<i>in order to pay</i>); <i>is used for</i> needs a noun or an <i>-ing</i> form. An ending with the right idea but the wrong grammar is wrong.</li>\n</ul>",
+    "learnKm": "មុនពេលមើលចម្លើយ ចូរព្យាករណ៍ចុងបញ្ចប់ដោយពាក្យរបស់ខ្លួនឯង។ unless មានន័យថា “បើមិន…ទេ” ហើយ before និង until ទាមទារលំដាប់ពេលវេលាត្រឹមត្រូវ។",
+    "examples": [
+      [
+        "<i><u>Before</u> the meeting started, the chief</i> <b>checked the list of names</b>.",
+        "<i>before</i> → an action that happened earlier"
+      ],
+      [
+        "<i><u>Unless</u> it rains, the team</i> <b>works outside</b>.",
+        "<i>unless</i> = if it does not rain"
+      ],
+      [
+        "<i><u>Instead of</u> buying new chairs, the office</i> <b>repaired the old ones</b>.",
+        "<i>instead of</i> → a different action"
+      ],
+      [
+        "<b>Wrong:</b> <i>The group collects money in order to</i> <b>buying tools</b>.",
+        "<i>in order to</i> needs a base verb: <i>in order to <b>buy</b> tools</i>"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the wrong time.</b> The ending describes something that happened <i>later</i>, but the beginning says <i>before</i> (or the opposite).</p>\n<p><b class=\"t\">Trap 2 – the same or the opposite action.</b> After <i>instead of</i> or <i>unless</i>, an option that repeats the action in the beginning, or says the opposite of the text, is wrong.</p>\n<p><b class=\"t\">Trap 3 – too strong.</b> The ending is close to the passage but adds <i>all, never, completely</i> or an action that nobody took (for example, “closed the temple to all visitors”).</p>",
+    "passage": "<h3>Looking After an Old Temple</h3>\n<p><span class=\"pn\">[1]</span> Near a village in Kampong Thom province stands a small brick temple that is more than a thousand years old. For many years few visitors came, and the temple was slowly disappearing under trees and grass. Some of its carved stones had fallen to the ground, and two small statues had been stolen.</p>\n<p><span class=\"pn\">[2]</span> Five years ago, the provincial department of culture started a project with the villagers to protect the temple. Before any work began, experts from the department photographed every wall and drew a map of the site, so that they would have a record if more pieces went missing. Then they explained to the villagers that it is against the law to take stones or statues from an ancient temple, even pieces that are lying on the ground.</p>\n<p><span class=\"pn\">[3]</span> The villagers formed a heritage group of twelve volunteers. Instead of cutting down the large trees near the walls, which could damage the bricks if they fell the wrong way, the group removes only small plants, by hand. Unless an expert is present, the volunteers do not move any fallen stones. Two of them also walk around the site every evening and report anything unusual to the commune police.</p>\n<p><span class=\"pn\">[4]</span> Since the project began, nothing more has been stolen, and the temple is cleaner and safer. Because the site now looks cared for, more visitors stop there. Several families sell drinks and handmade baskets near the entrance, and the group asks every visitor for a small donation to pay for tools.</p>\n<p><span class=\"pn\">[5]</span> There are still worries. Heavy rain is making one wall lean, and the group does not have the skills or the money to repair it. The department has asked national experts for help, but until they arrive, the volunteers have put up a rope to keep visitors away from the wall. The group’s leader says, “This temple belonged to our ancestors. If we do not look after it, nobody will.”</p>",
+    "words": [
+      [
+        "brick",
+        "a hard block of baked clay used for building",
+        "ឥដ្ឋ"
+      ],
+      [
+        "carved",
+        "cut into a shape or a picture",
+        "ឆ្លាក់"
+      ],
+      [
+        "statue",
+        "a figure of a person or a god made of stone or metal",
+        "រូបចម្លាក់"
+      ],
+      [
+        "ancient",
+        "very old; from a time long ago",
+        "បុរាណ"
+      ],
+      [
+        "heritage",
+        "old buildings, objects and traditions that a country values",
+        "បេតិកភណ្ឌ"
+      ],
+      [
+        "donation",
+        "money that you give to help",
+        "ការបរិច្ចាគ"
+      ],
+      [
+        "lean",
+        "to bend to one side; not to stand straight",
+        "ទ្រេត"
+      ],
+      [
+        "ancestors",
+        "family members who lived long ago",
+        "ដូនតា"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Before any work began, experts from the department",
+        "options": [
+          "removed small plants by hand",
+          "photographed every wall and drew a map of the site",
+          "put up a rope near the leaning wall",
+          "asked every visitor for a donation"
+        ],
+        "answer": 1,
+        "why": "Paragraph 2: “<b>Before any work began</b>, experts … photographed every wall and drew a map of the site” → <b>B</b>. Removing plants, the rope and the donations all came later and were done by the volunteers (Trap 1)."
+      },
+      {
+        "q": "The experts made a record of the site so that",
+        "options": [
+          "visitors could buy maps of the temple",
+          "the villagers could take the fallen stones home",
+          "the national experts would not need to come",
+          "they would have a record of it if more pieces went missing"
+        ],
+        "answer": 3,
+        "why": "<i>So that</i> needs a purpose. Paragraph 2: “so that they would have a record if more pieces went missing” → <b>D</b>. B is the opposite of the law they explained; A and C are not in the passage."
+      },
+      {
+        "q": "The experts told the villagers that taking stones or statues from an ancient temple is",
+        "options": [
+          "against the law, even if the pieces are lying on the ground",
+          "allowed if the stones have already fallen",
+          "a good way to pay for tools",
+          "allowed only for the commune police"
+        ],
+        "answer": 0,
+        "why": "Paragraph 2: “it is <b>against the law</b> to take stones or statues from an ancient temple, <b>even pieces that are lying on the ground</b>” → <b>A</b>. B says the opposite; C and D are invented."
+      },
+      {
+        "q": "Instead of cutting down the large trees near the walls, the group",
+        "options": [
+          "plants more large trees",
+          "asks the commune police to cut them down",
+          "removes only small plants by hand",
+          "moves the fallen stones away from the trees"
+        ],
+        "answer": 2,
+        "why": "<i>Instead of</i> needs a different action. Paragraph 3: “the group <b>removes only small plants, by hand</b>” → <b>C</b>. B is still cutting the trees down; D is the opposite of the rule about stones."
+      },
+      {
+        "q": "The group does not cut down the large trees near the walls because",
+        "options": [
+          "the trees give shade to visitors",
+          "the trees could damage the bricks if they fell the wrong way",
+          "the law does not allow anyone to cut trees",
+          "the volunteers do not have any tools"
+        ],
+        "answer": 1,
+        "why": "<i>Because</i> needs a reason. Paragraph 3: the trees “<b>could damage the bricks if they fell the wrong way</b>” → <b>B</b>. Shade and a law about trees are not mentioned; the passage does not say the group has no tools."
+      },
+      {
+        "q": "Unless an expert is present, the volunteers",
+        "options": [
+          "do not move any fallen stones",
+          "move the fallen stones back into the walls",
+          "repair the leaning wall themselves",
+          "close the temple to visitors"
+        ],
+        "answer": 0,
+        "why": "Paragraph 3: “Unless an expert is present, the volunteers <b>do not move any fallen stones</b>” = if no expert is there, they leave the stones → <b>A</b>. B is the opposite; C is wrong because they lack the skills [5]."
+      },
+      {
+        "q": "Because the site now looks cared for,",
+        "options": [
+          "the department asked national experts for help",
+          "one wall has started to lean",
+          "two small statues were stolen",
+          "more visitors stop there"
+        ],
+        "answer": 3,
+        "why": "Paragraph 4: “Because the site now looks cared for, <b>more visitors stop there</b>” → <b>D</b>. The statues were stolen <i>before</i> the project [1]; the leaning wall is caused by heavy rain [5]."
+      },
+      {
+        "q": "The group asks every visitor for a small donation in order to",
+        "options": [
+          "sell drinks and handmade baskets",
+          "paying for tools",
+          "pay for tools",
+          "repair the leaning wall"
+        ],
+        "answer": 2,
+        "why": "Paragraph 4: a donation “<b>to pay for tools</b>” → <b>C</b>. B has the right idea but the wrong grammar: <i>in order to</i> needs a base verb (<i>pay</i>), not <i>paying</i>. Families sell drinks; the group has no money to repair the wall [5]."
+      },
+      {
+        "q": "Until the national experts arrive, the volunteers",
+        "options": [
+          "are repairing the wall themselves",
+          "have put up a rope to keep visitors away from the leaning wall",
+          "have closed the temple to all visitors",
+          "have taken down the leaning wall"
+        ],
+        "answer": 1,
+        "why": "Paragraph 5: “until they arrive, the volunteers <b>have put up a rope to keep visitors away from the wall</b>” → <b>B</b>. A is wrong – they lack the skills; C is too strong – only the wall area is closed off."
+      },
+      {
+        "q": "The passage is mainly about",
+        "options": [
+          "the history of temples in Kampong Thom province",
+          "how to sell handmade baskets to tourists",
+          "why statues are stolen from temples",
+          "how villagers and the provincial department work together to protect an old temple"
+        ],
+        "answer": 3,
+        "why": "The passage follows the project from its start [2] through the volunteers’ work [3] and the results [4] to the remaining worries [5] → <b>D</b>. The other options are single details or not discussed."
+      }
+    ]
+  },
+  {
     "id": "main-idea-4",
     "title": "Selling Cambodian Rice to the World",
     "skill": "Main idea",
@@ -4635,6 +5184,189 @@
     ]
   },
   {
+    "id": "finding-details-4",
+    "title": "A Day at a Border Checkpoint",
+    "skill": "Finding details",
+    "goal": "Find details about reasons, methods, times and amounts, and keep the facts about different groups apart.",
+    "goalKm": "ស្វែងរកព័ត៌មានលម្អិតអំពីមូលហេតុ វិធី ពេលវេលា និងចំនួន ហើយបែងចែកព័ត៌មានរបស់ក្រុមផ្សេងៗគ្នាឲ្យដាច់ពីគ្នា។",
+    "learn": "<p>You already know how to <b>scan</b> for names, numbers and dates. This lesson adds four more tips for detail questions.</p>\n<ul>\n<li><b>Tip 1 – <i>Why</i> and <i>how</i> questions are detail questions too.</b> For <i>why</i>, look for <i>because, so, for this reason, so that</i>. For <i>how</i>, look for <i>by + -ing, through, with</i> or a list of steps.</li>\n<li><b>Tip 2 – Numbers hide in words.</b> <i>Twice a week, half, one in ten, a quarter of an hour</i> are all numbers. Check the <b>unit</b> too: <i>minutes</i> or <i>hours</i>, <i>per day</i> or <i>per month</i>.</li>\n<li><b>Tip 3 – Make a quick table.</b> When the text describes two or three groups (two lanes, three teams), note <i>who – what – when</i> for each one, so that you do not mix them up.</li>\n<li><b>Tip 4 – Use the paragraph number.</b> If the question says <i>“According to paragraph 3”</i>, the answer is inside that paragraph. Do not choose a fact from another one.</li>\n</ul>\n<p>Look at this text: <i>“The day team checks the trucks every hour; the night team checks them twice a night. Officers record each check by scanning a code.”</i></p>",
+    "learnKm": "សំណួរព័ត៌មានលម្អិតក៏អាចសួរ why ឬ how ដែរ – ចូររកពាក្យ because, so that ឬ by + -ing។ ចំនួនអាចសរសេរជាពាក្យ (twice, half, one in ten) ហើយត្រូវពិនិត្យខ្នាតផង (នាទី ឬម៉ោង)។",
+    "examples": [
+      [
+        "<b>How often does the night team check the trucks?</b> <i>twice a night</i>",
+        "a number hidden in words – not “every hour”, which is the day team (Tip 3)"
+      ],
+      [
+        "<b>How do officers record each check?</b> <i>by scanning a code</i>",
+        "<i>how</i> → look for <i>by + -ing</i>"
+      ],
+      [
+        "<b>Wrong:</b> <i>every hour during the night</i>",
+        "this mixes the two teams – keep each group’s facts apart"
+      ],
+      [
+        "<b>Question:</b> <i>Why was the lane closed?</i> → <b>Text:</b> <i>The lane was closed <u>because</u> the scanner was broken.</i>",
+        "<i>why</i> → the words after <i>because</i> give the answer"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the wrong group.</b> The fact is in the text, but it belongs to another lane, team or person. Check your quick table.</p>\n<p><b class=\"t\">Trap 2 – the wrong unit or amount.</b> <i>Twenty minutes</i> is not <i>two hours</i>; <i>by half</i> is not <i>about half</i>; <i>one in ten</i> is not <i>every one</i>.</p>\n<p><b class=\"t\">Trap 3 – a reason for something else.</b> In a <i>why</i> question, the option gives a real reason from the text, but it explains a different action.</p>",
+    "passage": "<h3>A Day at a Border Checkpoint</h3>\n<p><span class=\"pn\">[1]</span> At one land border checkpoint in the north-west of Cambodia, the gates open at 6:00 a.m. and close at 10:00 p.m. every day. By 7:00 a.m., a long line of trucks is usually waiting on the road. Customs officer Chea Rithy, who has worked at the checkpoint for eleven years, says that the busiest days are Mondays and the days before a public holiday.</p>\n<p><span class=\"pn\">[2]</span> The checkpoint has two lanes for goods. The green lane is for trucks whose papers were sent online the day before and whose goods are low-risk, such as rice or fruit. These trucks usually pass in about twenty minutes. The red lane is for trucks that have no online papers or that carry goods which need a closer look, such as medicines, machines or electronic equipment. In the red lane, officers open each truck and compare the goods with the documents. This can take up to two hours.</p>\n<p><span class=\"pn\">[3]</span> Travellers on foot or by bus use a separate hall. Each traveller fills in a short form and says whether he or she is carrying goods to sell. Officers do not check every bag. Instead, they choose about one bag in ten, and they also open any bag that looks unusual on the scanner. Goods for sale must be declared, even when the amount is small.</p>\n<p><span class=\"pn\">[4]</span> Last year the checkpoint started a new system. Companies can now send their documents through a website and pay their taxes by bank transfer. Before, drivers had to carry paper forms to three different windows. Mr Rithy says that the new system has cut the average waiting time for trucks by half. It has also reduced mistakes, because every step is recorded.</p>\n<p><span class=\"pn\">[5]</span> Not everything is easy, however. The internet connection sometimes fails during heavy rain, and then officers must go back to paper forms. Many small traders also find the website difficult to use. For this reason, the checkpoint holds a free training session for traders on the first Saturday of every month.</p>",
+    "words": [
+      [
+        "checkpoint",
+        "a place, often at a border, where people and goods are checked",
+        "ច្រកត្រួតពិនិត្យ"
+      ],
+      [
+        "customs",
+        "the office that checks goods entering or leaving a country and collects taxes on them",
+        "គយ"
+      ],
+      [
+        "lane",
+        "a separate line or path for vehicles",
+        "គន្លងផ្លូវ"
+      ],
+      [
+        "low-risk",
+        "not likely to cause danger or problems",
+        "ហានិភ័យទាប"
+      ],
+      [
+        "scanner",
+        "a machine that shows what is inside a bag or box",
+        "ម៉ាស៊ីនស្កេន"
+      ],
+      [
+        "declare",
+        "to tell officials about goods that you are carrying",
+        "ប្រកាស (ទំនិញ)"
+      ],
+      [
+        "bank transfer",
+        "sending money from one bank account to another",
+        "ការផ្ទេរប្រាក់តាមធនាគារ"
+      ],
+      [
+        "trader",
+        "a person who buys and sells goods",
+        "ពាណិជ្ជករ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "When does the checkpoint close each day?",
+        "options": [
+          "at 6:00 a.m.",
+          "at 7:00 a.m.",
+          "at 10:00 p.m.",
+          "on the first Saturday of every month"
+        ],
+        "answer": 2,
+        "why": "Paragraph 1: “the gates open at 6:00 a.m. and <b>close at 10:00 p.m.</b>” 6:00 a.m. is the opening time, and 7:00 a.m. is when trucks are already waiting. The first Saturday is the day of the training."
+      },
+      {
+        "q": "According to paragraph 1, which days are the busiest?",
+        "options": [
+          "Saturdays",
+          "Mondays and the days before a public holiday",
+          "every day before 7:00 a.m.",
+          "days with heavy rain"
+        ],
+        "answer": 1,
+        "why": "Paragraph 1: “the busiest days are <b>Mondays and the days before a public holiday</b>.” Saturday is the training day [5], and heavy rain is when the internet fails [5] – facts from another paragraph."
+      },
+      {
+        "q": "Which trucks can use the green lane?",
+        "options": [
+          "trucks that carry medicines or machines",
+          "trucks that have no online papers",
+          "trucks with low-risk goods whose papers were sent online the day before",
+          "all trucks that arrive before 7:00 a.m."
+        ],
+        "answer": 2,
+        "why": "Paragraph 2: the green lane is for trucks “whose papers were sent online the day before and whose goods are low-risk” → <b>C</b>. Medicines, machines and trucks with no online papers belong to the <i>red</i> lane – the wrong group."
+      },
+      {
+        "q": "Why are some trucks sent to the red lane?",
+        "options": [
+          "because they arrive late in the day",
+          "because they have no online papers or carry goods that need a closer look",
+          "because they carry rice or fruit",
+          "because their drivers did not attend the training"
+        ],
+        "answer": 1,
+        "why": "Paragraph 2: the red lane is for trucks “that have no online papers or that carry goods which need a closer look” → <b>B</b>. Rice and fruit are low-risk goods for the green lane; time of arrival and the training are not reasons given."
+      },
+      {
+        "q": "How long can a check in the red lane take?",
+        "options": [
+          "about twenty minutes",
+          "about ten minutes",
+          "a whole day",
+          "up to two hours"
+        ],
+        "answer": 3,
+        "why": "Paragraph 2: “This can take <b>up to two hours</b>.” Twenty minutes is the time for the green lane – check the unit and the group."
+      },
+      {
+        "q": "In the travellers’ hall, which bags do officers check?",
+        "options": [
+          "about one bag in ten, and any bag that looks unusual on the scanner",
+          "every bag",
+          "only bags that contain goods for sale",
+          "about half of the bags"
+        ],
+        "answer": 0,
+        "why": "Paragraph 3: “Officers do not check every bag. Instead, they choose <b>about one bag in ten</b>, and they also open <b>any bag that looks unusual on the scanner</b>.” B is the opposite; “half” comes from paragraph 4, where it describes waiting time."
+      },
+      {
+        "q": "Before the new system started, drivers had to",
+        "options": [
+          "send their documents through a website",
+          "pay their taxes by bank transfer",
+          "wait at the checkpoint for two days",
+          "carry paper forms to three different windows"
+        ],
+        "answer": 3,
+        "why": "Paragraph 4: “Before, drivers had to <b>carry paper forms to three different windows</b>.” Using the website and paying by bank transfer are part of the <i>new</i> system."
+      },
+      {
+        "q": "According to Mr Rithy, how has the new system changed the average waiting time for trucks?",
+        "options": [
+          "It has cut it by half.",
+          "It has cut it to twenty minutes for every truck.",
+          "It has doubled it.",
+          "It has not changed it."
+        ],
+        "answer": 0,
+        "why": "Paragraph 4: the new system “has <b>cut the average waiting time for trucks by half</b>.” Twenty minutes is only for green-lane trucks, not for every truck."
+      },
+      {
+        "q": "What do officers do when the internet connection fails?",
+        "options": [
+          "They close the gates.",
+          "They go back to paper forms.",
+          "They send every truck to the red lane.",
+          "They hold a training session for traders."
+        ],
+        "answer": 1,
+        "why": "Paragraph 5: when the connection fails, “officers must <b>go back to paper forms</b>.” The training session is for traders who find the website difficult – a different reason."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "why small traders do not like websites",
+          "the history of trade at Cambodia’s borders",
+          "how one checkpoint checks goods and travellers, and how a new online system has changed its work",
+          "how to become a customs officer"
+        ],
+        "answer": 2,
+        "why": "The passage describes the checkpoint’s lanes [2], the travellers’ hall [3], the new online system [4] and its problems [5] → <b>C</b>. A is only one detail from [5]; B and D are not discussed."
+      }
+    ]
+  },
+  {
     "id": "reference-words-4",
     "title": "Breakfast at School",
     "skill": "Reference words",
@@ -4819,6 +5551,189 @@
         ],
         "answer": 1,
         "why": "The passage explains the breakfasts [1], why they started [2], local farmers [3], mothers who cook [4] and better attendance [5] → <b>B</b>. A is background in [2]; C is not stated; D goes far beyond the hope in [5]."
+      }
+    ]
+  },
+  {
+    "id": "writers-purpose-4",
+    "title": "Dengue Starts at Home",
+    "skill": "Writer's purpose",
+    "goal": "Explain why a writer includes a part of a text – to correct a belief, to give steps or to answer an objection – and tell the topic apart from the purpose.",
+    "goalKm": "ពន្យល់ថាហេតុអ្វីអ្នកនិពន្ធដាក់ផ្នែកណាមួយក្នុងអត្ថបទ ដូចជា ដើម្បីកែជំនឿខុស ផ្ដល់ជំហាន ឬឆ្លើយតបនឹងការជំទាស់ ហើយបែងចែកប្រធានបទពីគោលបំណង។",
+    "learn": "<p>A purpose question asks <b>why</b> the writer wrote something. Here are three new ways to find the answer.</p>\n<ul>\n<li><b>Look at the kind of text.</b> A notice or a news report usually informs; a health leaflet advises and warns; a letter to a newspaper often persuades or complains.</li>\n<li><b>Look at what each part does.</b> Signal words show the job of a sentence or a paragraph:\n<i>Many people believe … In fact …</i> → to <b>correct a wrong belief</b>;\n<i>First … Second … Finally …</i> → to <b>give steps</b>;\n<i>Some people say … but …</i> → to <b>answer an objection</b>;\na short story at the start → to <b>catch the reader’s attention</b>.</li>\n<li><b>Topic + action.</b> A good purpose answer has a topic (<i>dengue</i>) <b>and</b> an action verb (<i>to persuade families to …</i>). An option with the right topic but the wrong verb is wrong.</li>\n</ul>\n<p>Look at this text: <i>“Many people think that a dog bite is not serious if it is small. In fact, even a small bite can pass on rabies. First, wash the bite with soap and water. Second, go to a health centre the same day.”</i></p>",
+    "learnKm": "សញ្ញា “Many people believe … In fact …” បង្ហាញថាអ្នកនិពន្ធចង់កែជំនឿខុស។ ចម្លើយគោលបំណងល្អ ត្រូវមានទាំងប្រធានបទ និងកិរិយាសព្ទបង្ហាញសកម្មភាព ដូចជា to warn ឬ to persuade។",
+    "examples": [
+      [
+        "<i>Many people think that a dog bite is not serious if it is small. <u>In fact</u>, …</i>",
+        "purpose: to <b>correct a wrong belief</b>"
+      ],
+      [
+        "<i><u>First</u>, wash the bite with soap and water. <u>Second</u>, go to a health centre the same day.</i>",
+        "purpose: to <b>give practical steps</b>"
+      ],
+      [
+        "<b>Right:</b> <i>to warn readers that even small bites can be dangerous</i>",
+        "topic (bites) + action (to warn)"
+      ],
+      [
+        "<b>Wrong:</b> <i>to describe different kinds of dogs</i>",
+        "the text mentions dogs, but this is not why it was written"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the right topic, the wrong action.</b> “To explain the history of dengue” and “to persuade families to act against dengue” have the same topic. Only one shows the writer’s real aim.</p>\n<p><b class=\"t\">Trap 2 – the belief, not the writer’s view.</b> When a writer says <i>“Many people believe …”</i>, he or she usually wants to show that the belief is <b>wrong</b>. Do not choose an option that agrees with it.</p>\n<p><b class=\"t\">Trap 3 – too strong.</b> A writer who says that something “helps, but cannot do everything” is not attacking it. Do not choose <i>to criticise</i> or <i>to complain</i> when the tone is calm.</p>",
+    "passage": "<h3>Dengue Starts at Home</h3>\n<p><span class=\"pn\">[1]</span> Every rainy season, the health centre in our commune sees children arrive with a high fever, a strong headache and pain behind the eyes. Many of them have dengue fever. Most recover after rest and plenty of drinks, but some become seriously ill and must go to hospital. The sad truth is that many of these cases could be prevented by simple actions at home.</p>\n<p><span class=\"pn\">[2]</span> Dengue is spread by a mosquito called <i>Aedes</i>, which lays its eggs in clean, still water. Many people believe that mosquitoes come only from dirty canals and piles of rubbish. In fact, this mosquito prefers the water in and around our own homes: water jars, flower vases, old tyres, plastic boxes and even a bottle cap full of rain. In only a week or so, its eggs can become adult mosquitoes.</p>\n<p><span class=\"pn\">[3]</span> Another common belief is that we are safe during the day. This is also wrong. Unlike many other mosquitoes, the <i>Aedes</i> mosquito bites mainly in the daytime, especially in the early morning and late afternoon. Children who sleep under a net at night can still be bitten while they play or study.</p>\n<p><span class=\"pn\">[4]</span> So what can every family do? First, cover all water jars with a tight lid. Second, once a week, empty and scrub flower vases, pet bowls and any other container that holds water. Third, throw away old tyres, cans and plastic boxes, or turn them upside down so that rain cannot collect in them. Finally, if a child has a high fever, take him or her to the health centre quickly instead of waiting at home.</p>\n<p><span class=\"pn\">[5]</span> Some families say that spraying by the authorities is enough. Spraying does help, but it cannot reach every small container behind every house. Only families can do that. Ten minutes a week is a small price to pay for a child’s health. Let us all start this Sunday.</p>",
+    "words": [
+      [
+        "fever",
+        "a high body temperature when you are ill",
+        "គ្រុនក្ដៅ"
+      ],
+      [
+        "dengue fever",
+        "an illness spread by mosquitoes that causes a high fever and pain",
+        "ជំងឺគ្រុនឈាម"
+      ],
+      [
+        "mosquito",
+        "a small flying insect that bites people and animals",
+        "មូស"
+      ],
+      [
+        "lay eggs",
+        "(of an insect or bird) to produce eggs",
+        "ពង (ដាក់ពង)"
+      ],
+      [
+        "still water",
+        "water that does not move",
+        "ទឹកដក់"
+      ],
+      [
+        "container",
+        "a box, jar or bottle that holds something",
+        "ធុង ឬភាជនៈ"
+      ],
+      [
+        "scrub",
+        "to clean something hard, often with a brush",
+        "ដុសខាត់"
+      ],
+      [
+        "spraying",
+        "putting a chemical into the air to kill insects",
+        "ការបាញ់ថ្នាំ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What is the writer’s main purpose in the passage?",
+        "options": [
+          "to explain the history of dengue in Cambodia",
+          "to persuade families to take simple actions at home against dengue",
+          "to describe the work of a hospital",
+          "to complain that the authorities do not spray enough"
+        ],
+        "answer": 1,
+        "why": "The writer says cases “could be prevented by simple actions at home”, gives steps [4] and ends “Let us all start this Sunday” → <b>B</b>. A has the right topic but the wrong action; D is too strong – the writer says spraying “does help”."
+      },
+      {
+        "q": "Why does the writer begin with children arriving at the health centre with a high fever?",
+        "options": [
+          "to show that dengue is a real and serious problem in the community",
+          "to report how many children died last year",
+          "to advertise the health centre’s services",
+          "to explain how doctors treat a fever"
+        ],
+        "answer": 0,
+        "why": "The short scene from “our commune” catches the reader’s attention and shows that dengue is <b>a real, local and serious problem</b>. No numbers of deaths are given, and the passage does not advertise or explain treatment."
+      },
+      {
+        "q": "Why does the writer mention that “Many people believe that mosquitoes come only from dirty canals and piles of rubbish”?",
+        "options": [
+          "to agree that canals are the main danger",
+          "to ask the authorities to clean the canals",
+          "to show that this common belief is wrong",
+          "to describe the canals in the commune"
+        ],
+        "answer": 2,
+        "why": "The next words are “<b>In fact</b>, this mosquito prefers the water in and around our own homes” – the writer mentions the belief <b>to correct it</b>. A agrees with the belief (Trap 2)."
+      },
+      {
+        "q": "Why does the writer list “water jars, flower vases, old tyres, plastic boxes and even a bottle cap full of rain”?",
+        "options": [
+          "to give advice on buying a water jar",
+          "to describe a typical Cambodian kitchen",
+          "to explain how tyres are made",
+          "to show that the mosquito can lay its eggs in many ordinary containers, even very small ones"
+        ],
+        "answer": 3,
+        "why": "The list gives examples of places “in and around our own homes” where the mosquito lays its eggs; “<i>even</i> a bottle cap” shows that <b>even a tiny amount of water</b> is enough → <b>D</b>."
+      },
+      {
+        "q": "The main purpose of paragraph 3 is to",
+        "options": [
+          "warn readers that children can be bitten in the daytime, not only at night",
+          "explain how to hang a mosquito net",
+          "describe all the different kinds of mosquitoes",
+          "tell parents to keep their children at home all day"
+        ],
+        "answer": 0,
+        "why": "Paragraph 3 corrects another belief (“we are safe during the day”) and <b>warns</b> that children “can still be bitten while they play or study” → <b>A</b>. D goes much further than the writer’s advice."
+      },
+      {
+        "q": "The main purpose of paragraph 4 is to",
+        "options": [
+          "report what the health centre has already done",
+          "compare dengue with other illnesses",
+          "give practical steps that every family can follow",
+          "warn that old tyres are dangerous for children to play with"
+        ],
+        "answer": 2,
+        "why": "“First … Second … Third … Finally …” signals <b>steps</b> for families → <b>C</b>. Tyres are mentioned only as places where water collects, not as toys."
+      },
+      {
+        "q": "Why does the writer say “Some families say that spraying by the authorities is enough”?",
+        "options": [
+          "to agree that families do not need to do anything",
+          "to thank the authorities for their hard work",
+          "to complain that spraying costs too much",
+          "to answer an objection and explain why families must still act"
+        ],
+        "answer": 3,
+        "why": "“Some people say … but …” answers an objection: spraying “cannot reach every small container … Only families can do that” → <b>D</b>. A agrees with the objection; nothing is said about cost."
+      },
+      {
+        "q": "The sentence “Ten minutes a week is a small price to pay for a child’s health” is used to",
+        "options": [
+          "tell readers how much spraying costs",
+          "show that the effort is small compared with what it protects",
+          "report the result of a medical study",
+          "explain how long the eggs take to grow"
+        ],
+        "answer": 1,
+        "why": "The writer compares a small effort (<i>ten minutes a week</i>) with something very valuable (<i>a child’s health</i>) <b>to persuade</b> readers → <b>B</b>. “Price” here does not mean money, and the eggs take about a week, not ten minutes."
+      },
+      {
+        "q": "According to paragraph 2, where does the <i>Aedes</i> mosquito lay its eggs?",
+        "options": [
+          "only in dirty canals",
+          "in piles of rubbish",
+          "in clean, still water",
+          "in fast-moving river water"
+        ],
+        "answer": 2,
+        "why": "Paragraph 2: the mosquito “lays its eggs in <b>clean, still water</b>.” A and B are the wrong belief that the writer corrects; still water does not move, so D is wrong."
+      },
+      {
+        "q": "Who is the passage mainly written for?",
+        "options": [
+          "doctors at the provincial hospital",
+          "families in the writer’s commune",
+          "scientists who study mosquitoes",
+          "the officials who spray chemicals"
+        ],
+        "answer": 1,
+        "why": "The writer speaks about “the health centre in <b>our commune</b>”, asks “what can every family do?” and ends “Let us all start this Sunday” → <b>families in the commune</b>."
       }
     ]
   },
@@ -6297,6 +7212,189 @@
     ]
   },
   {
+    "id": "true-or-not-stated-5",
+    "title": "Public Services on Your Phone",
+    "skill": "True or not stated",
+    "goal": "Decide whether a statement is true, false or not stated, paying special attention to plans, possibilities and added reasons.",
+    "goalKm": "សម្រេចថាសេចក្ដីថ្លែងមួយពិត មិនពិត ឬមិនបានបញ្ជាក់ ដោយប្រយ័ត្នចំពោះផែនការ លទ្ធភាព និងមូលហេតុដែលគេបន្ថែម។",
+    "learn": "<p>You know the three answers: <b>true</b> (the passage says it), <b>false</b> (the passage says the opposite) and <b>not stated</b> (the passage says nothing about it). This lesson shows three places where students often make mistakes.</p>\n<ul>\n<li><b>Plan or fact?</b> <i>The hall <u>plans to</u> add more services</i> is not the same as <i>The hall <u>has added</u> more services</i>. Compare <i>plans to, hopes to, will, is going to</i> with <i>has, did, now</i>.</li>\n<li><b>Possible or certain?</b> <i>Can, may</i> and <i>sometimes</i> show a possibility. A statement with <i>must, always</i> or <i>every</i> is stronger and may be false.</li>\n<li><b>An added reason.</b> The fact in the statement may be true, but a reason joined with <i>because</i> or <i>so</i> may be invented. Check <b>both halves</b> of the statement.</li>\n</ul>\n<p><b>Read the question twice.</b> <i>Which is TRUE?</i>, <i>Which is NOT STATED?</i> and <i>Which question does the passage NOT answer?</i> ask for different things. Underline <i>NOT</i>.</p>",
+    "learnKm": "ប្រយ័ត្នភាពខុសគ្នារវាងផែនការ (plans to, will) និងការពិតដែលបានកើតឡើងហើយ (has, did)។ បើសេចក្ដីថ្លែងមានមូលហេតុ (because) ត្រូវពិនិត្យថាអត្ថបទក៏និយាយពីមូលហេតុនោះដែរ។",
+    "examples": [
+      [
+        "<b>Text:</b> <i>The office <u>plans to</u> open on Saturdays next year.</i>",
+        "<b>FALSE:</b> <i>The office is now open on Saturdays.</i> – a plan is not a fact"
+      ],
+      [
+        "<b>Text:</b> <i>Staff <u>can</u> help citizens to fill in the form.</i>",
+        "<b>FALSE:</b> <i>Citizens <u>must</u> ask staff to fill in the form.</i> – <i>can</i> ≠ <i>must</i>"
+      ],
+      [
+        "<b>Text:</b> <i>Fewer people wait at the counter now.</i>",
+        "<b>NOT STATED:</b> <i>Fewer people wait <u>because</u> the office hired more staff.</i> – the fact is true, but the reason is invented"
+      ],
+      [
+        "<b>Question:</b> <i>Which question does the passage NOT answer?</i>",
+        "find the answers to three of the questions in the text; the fourth has no answer"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – a plan as a fact.</b> The passage says something <i>is planned</i> or <i>will</i> happen; the statement says it has <i>already</i> happened. That statement is false.</p>\n<p><b class=\"t\">Trap 2 – a stronger word.</b> The passage says <i>some</i>, <i>can</i> or <i>sometimes</i>; the statement says <i>all</i>, <i>must</i> or <i>always</i>.</p>\n<p><b class=\"t\">Trap 3 – a true fact with an invented reason.</b> The first half is in the passage, but the <i>because</i> part is not. The whole statement is then not stated – not true.</p>",
+    "passage": "<h3>Public Services on Your Phone</h3>\n<p><span class=\"pn\">[1]</span> Not long ago, a citizen who needed a public service often had to take a day off work, travel to a government office and wait in a queue. In recent years, more and more services have moved online. Today people can complete some forms on a website or a mobile app, upload their documents and pay fees by bank transfer without leaving home.</p>\n<p><span class=\"pn\">[2]</span> One provincial hall started its own online service eighteen months ago. Citizens can use it to apply for a licence for a small business, to request a copy of a birth certificate and to book an appointment with an officer. The website is in Khmer, and an English version is planned for next year. Copies of birth certificates are free of charge; the other services cost the same as at the counter.</p>\n<p><span class=\"pn\">[3]</span> Mrs Chan Dany, who owns a small grocery shop, used the website to renew her business licence. “Before, I had to close my shop for a whole morning,” she says. “This time I filled in the form at night, and the licence was ready to collect four days later.” Officers at the hall say that fewer people now wait at the counters, so they can spend more time on difficult cases.</p>\n<p><span class=\"pn\">[4]</span> However, the change has not been easy for everyone. Some older citizens do not have a smartphone, and others are not confident using one. In some villages the internet connection is weak. For these reasons, the hall has kept its service counters open, and staff at commune offices can help citizens to fill in the online forms.</p>\n<p><span class=\"pn\">[5]</span> Officials also remind users to protect their personal information. They advise citizens to use only the official website, never to share their password and to be careful of messages that ask for payment through unknown links. The hall plans to add more services, such as requests for a copy of a marriage certificate, if the first services continue to work well.</p>",
+    "words": [
+      [
+        "online",
+        "on the internet",
+        "តាមអនឡាញ"
+      ],
+      [
+        "upload",
+        "to send a file from your phone or computer to a website",
+        "បង្ហោះ (ឯកសារ)"
+      ],
+      [
+        "licence",
+        "an official paper that allows you to do something, such as run a business",
+        "អាជ្ញាប័ណ្ណ"
+      ],
+      [
+        "renew",
+        "to make a document valid for a longer time",
+        "បន្តសុពលភាព"
+      ],
+      [
+        "free of charge",
+        "costing nothing",
+        "ឥតគិតថ្លៃ"
+      ],
+      [
+        "confident",
+        "sure that you can do something well",
+        "មានទំនុកចិត្ត"
+      ],
+      [
+        "personal information",
+        "facts about you, such as your name, address and ID number",
+        "ព័ត៌មានផ្ទាល់ខ្លួន"
+      ],
+      [
+        "password",
+        "a secret word that you use to open an account",
+        "ពាក្យសម្ងាត់"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which statement is TRUE according to paragraph 1?",
+        "options": [
+          "Some forms can now be completed without going to a government office.",
+          "All public services are now available online.",
+          "Online services are cheaper than services at an office.",
+          "Citizens never need to take a day off work for a public service now."
+        ],
+        "answer": 0,
+        "why": "Paragraph 1: “people can complete <b>some forms</b> on a website or a mobile app … without leaving home” → <b>A</b>. B and D are too strong (“more and more”, “some”); C is not stated in paragraph 1."
+      },
+      {
+        "q": "“The provincial hall’s website is already available in English.” According to the passage, this statement is",
+        "options": [
+          "true – paragraph 2 says so",
+          "false – an English version is only planned for next year",
+          "not stated – the passage does not mention languages",
+          "true – but only for business licences"
+        ],
+        "answer": 1,
+        "why": "Paragraph 2: “The website is in Khmer, and an English version <b>is planned for next year</b>.” A plan is not a fact, so the statement is <b>false</b> (Trap 1). Languages are mentioned, so C is wrong."
+      },
+      {
+        "q": "“Every online service at the provincial hall is free.” According to the passage, this statement is",
+        "options": [
+          "true – the services are online, so they cost nothing",
+          "not stated – the passage says nothing about fees",
+          "false – copies of birth certificates are free, but the other services cost the same as at the counter",
+          "true – paragraph 1 says so"
+        ],
+        "answer": 2,
+        "why": "Paragraph 2: “Copies of birth certificates are free of charge; <b>the other services cost the same as at the counter</b>.” So not every service is free → <b>false</b> (C). Fees are mentioned, so B is wrong."
+      },
+      {
+        "q": "The passage does NOT state that",
+        "options": [
+          "citizens can book an appointment online",
+          "the online service started eighteen months ago",
+          "citizens can apply for a business licence online",
+          "a private company built the website"
+        ],
+        "answer": 3,
+        "why": "A, B and C are all in paragraph 2. Nobody in the passage says who built the website → <b>D</b> is not stated."
+      },
+      {
+        "q": "“Fewer people wait at the hall’s counters because the hall has hired more staff.” According to the passage, this statement is",
+        "options": [
+          "true – officers say so in paragraph 3",
+          "false – the passage says that more people wait now",
+          "true – that is why officers have more time",
+          "not stated – fewer people wait, but the passage says nothing about new staff"
+        ],
+        "answer": 3,
+        "why": "Paragraph 3 says “fewer people now wait at the counters”, but it never mentions hiring staff. The fact is true, the reason is invented, so the whole statement is <b>not stated</b> (Trap 3). B is the opposite of the text."
+      },
+      {
+        "q": "“The hall closed its service counters when the online service started.” According to the passage, this statement is",
+        "options": [
+          "not stated – the passage does not mention the counters",
+          "true – all services are now online",
+          "false – the hall has kept its service counters open",
+          "true – but only in some villages"
+        ],
+        "answer": 2,
+        "why": "Paragraph 4: “the hall <b>has kept its service counters open</b>.” The passage says the opposite of the statement, so it is <b>false</b>, not “not stated”."
+      },
+      {
+        "q": "“Citizens must go to a commune office to fill in the online forms.” According to the passage, this statement is",
+        "options": [
+          "true – paragraph 4 says so",
+          "false – citizens can fill them in at home; commune staff can help those who need it",
+          "not stated – commune offices are not mentioned",
+          "true – because the internet is weak everywhere"
+        ],
+        "answer": 1,
+        "why": "Paragraph 4 says staff at commune offices <b>can</b> help – a possibility, not a rule. Paragraphs 1 and 3 show people filling in forms at home (Mrs Dany did it at night). <i>Must</i> makes the statement <b>false</b> (Trap 2)."
+      },
+      {
+        "q": "“The hall has already added requests for copies of marriage certificates.” According to the passage, this statement is",
+        "options": [
+          "true – paragraph 5 says so",
+          "not stated – marriage certificates are not mentioned",
+          "false – the hall only plans to add them",
+          "true – they were added eighteen months ago"
+        ],
+        "answer": 2,
+        "why": "Paragraph 5: “The hall <b>plans to add</b> more services, such as requests for a copy of a marriage certificate, <i>if</i> the first services continue to work well.” It has not happened yet → <b>false</b>."
+      },
+      {
+        "q": "Which question does the passage NOT answer?",
+        "options": [
+          "What should users never share?",
+          "How many people have used the website so far?",
+          "Why did the hall keep its counters open?",
+          "Which services can citizens use online at the hall?"
+        ],
+        "answer": 1,
+        "why": "A: their password [5]. C: older citizens without smartphones and weak internet [4]. D: licences, birth certificates, appointments [2]. The passage never gives the <b>number of users</b> → <b>B</b>."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "how one provincial hall moved some services online, and the benefits and problems this has brought",
+          "how to apply for a business licence",
+          "why older citizens do not like smartphones",
+          "the history of birth certificates in Cambodia"
+        ],
+        "answer": 0,
+        "why": "The passage describes the online service [2], its benefits [3], its difficulties [4] and safety advice and plans [5] → <b>A</b>. B and C are single details; D is not discussed."
+      }
+    ]
+  },
+  {
     "id": "order-of-events-5",
     "title": "From Preparation to Count: Election Day Step by Step",
     "skill": "Order of events",
@@ -6664,6 +7762,189 @@
         ],
         "answer": 3,
         "why": "The passage follows Pisey from the programme [1] and her application [2] to her experience abroad [3]–[4] and her new club [5] → <b>D</b>. B is one detail; A and C are not stated."
+      }
+    ]
+  },
+  {
+    "id": "simple-inference-5",
+    "title": "From the Sewing Line to Supervisor",
+    "skill": "Simple inference",
+    "goal": "Make safe inferences from focus words such as even, only and at first, from what people say, and about what will probably happen next.",
+    "goalKm": "ធ្វើការសន្និដ្ឋានឲ្យបានត្រឹមត្រូវ ពីពាក្យសំខាន់ៗដូចជា even, only, at first ពីសម្ដីរបស់មនុស្ស និងអំពីអ្វីដែលទំនងជានឹងកើតឡើងបន្ទាប់។",
+    "learn": "<p>You know that an inference is a small step from clues in the text. This lesson shows three more kinds of clue.</p>\n<ul>\n<li><b>Focus words.</b> Small words carry big meaning. <i>Even</i> shows that something is surprising; <i>only</i> shows that a number is small; <i>at first</i> suggests that things changed <b>later</b>; <i>even so</i> shows that someone continued in spite of a difficulty.</li>\n<li><b>What people say.</b> A quotation shows a person’s feelings or beliefs. Ask: <i>Why would she say this? What does it show about what she thinks?</i></li>\n<li><b>What will probably happen next.</b> Some questions ask about the future or about someone’s plan. Choose the option that follows <b>directly</b> from the plans and changes in the text, not a big jump.</li>\n</ul>\n<p>Look at this text: <i>“At first, only three officers used the new software. Even the director asked for help. Six months later, the old paper forms were removed.”</i></p>",
+    "learnKm": "ពាក្យតូចៗដូចជា even, only, at first ផ្ដល់តម្រុយសំខាន់។ ឧទាហរណ៍ at first បង្ហាញថាក្រោយមកស្ថានភាពបានផ្លាស់ប្ដូរ។ ការសន្និដ្ឋានត្រឹមត្រូវ ត្រូវតែជាជំហានតូចពីអត្ថបទ មិនមែនលោតឆ្ងាយពេកទេ។",
+    "examples": [
+      [
+        "<i><u>At first</u>, <u>only</u> three officers used the new software.</i>",
+        "<b>at first</b> → later, more officers used it; <b>only</b> → three was a small number"
+      ],
+      [
+        "<i><u>Even</u> the director asked for help.</i>",
+        "<b>even</b> → the software was not easy, not even for senior staff"
+      ],
+      [
+        "<b>Safe prediction:</b> <i>Staff will now do most of their work with the software.</i>",
+        "the paper forms were removed – a small step"
+      ],
+      [
+        "<b>Too far:</b> <i>The director will soon lose his job.</i>",
+        "nothing in the text leads to this"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – missing the focus word.</b> The option ignores <i>only</i>, <i>even</i> or <i>at first</i> and so reverses the meaning (for example, “most workers passed easily” when the text says <i>only</i> eight passed).</p>\n<p><b class=\"t\">Trap 2 – a big jump into the future.</b> The option predicts something much bigger than the clues show, such as “every factory will copy the course”.</p>\n<p><b class=\"t\">Trap 3 – the wrong person’s view.</b> The option gives the opinion of another person in the text, or your own opinion, not the view of the person the question asks about.</p>",
+    "passage": "<h3>From the Sewing Line to Supervisor</h3>\n<p><span class=\"pn\">[1]</span> Srey Pov started work at a garment factory near Phnom Penh when she was nineteen. For six years she sewed the same part of a shirt – the collar – hundreds of times a day. She was fast and careful, but she knew only one job. When orders fell and the factory closed one of its sewing lines, she was moved to the packing section, where her pay was lower.</p>\n<p><span class=\"pn\">[2]</span> Last year the factory, together with a vocational training centre, offered a free evening course in sewing skills and quality control. Classes were held three evenings a week after work, for four months. Pov signed up on the first day. Her husband worried that she would be too tired, and at first he was right: in the first month she often fell asleep on the bus home. Even so, she did not miss a single class.</p>\n<p><span class=\"pn\">[3]</span> The course taught workers to use different machines, to read simple pattern instructions and to check finished clothes for mistakes. Pov found the quality-control lessons the hardest, because she had to take measurements and write short reports. “I had not written anything since I left school,” she says. Her trainer, Mr Kong Sambath, noticed that she often stayed after class to ask questions.</p>\n<p><span class=\"pn\">[4]</span> When the course ended, only eight of the twenty-five workers who started had passed the final test. Pov was one of them. Two months later, the factory needed a new line supervisor, and the manager chose her. She now checks the work of thirty sewers and explains problems to them. “They listen to me because I did their job for years,” she says.</p>\n<p><span class=\"pn\">[5]</span> The factory is now planning a second course. This time, the manager has asked Pov to speak to the new trainees on the first evening. Many of them are young women, just as she was when she started.</p>",
+    "words": [
+      [
+        "garment factory",
+        "a factory that makes clothes",
+        "រោងចក្រកាត់ដេរ"
+      ],
+      [
+        "collar",
+        "the part of a shirt that goes around the neck",
+        "កអាវ"
+      ],
+      [
+        "packing",
+        "putting goods into boxes so that they can be sent",
+        "ការវេចខ្ចប់"
+      ],
+      [
+        "vocational training",
+        "training for a job or a practical skill",
+        "ការបណ្ដុះបណ្ដាលវិជ្ជាជីវៈ"
+      ],
+      [
+        "quality control",
+        "checking that products are made correctly",
+        "ការត្រួតពិនិត្យគុណភាព"
+      ],
+      [
+        "measurement",
+        "the size or length of something, found by measuring",
+        "រង្វាស់"
+      ],
+      [
+        "supervisor",
+        "a person who checks and leads the work of others",
+        "អ្នកត្រួតពិនិត្យការងារ"
+      ],
+      [
+        "trainee",
+        "a person who is being trained for a job",
+        "សិក្ខាកាម"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What does paragraph 1 suggest about Pov’s situation before the course?",
+        "options": [
+          "Because she had only one skill, changes at the factory could easily reduce her income.",
+          "She was a slow and careless worker.",
+          "She wanted to leave the factory and go back to school.",
+          "She preferred working in the packing section."
+        ],
+        "answer": 0,
+        "why": "Clues: “she knew <b>only</b> one job”, and when a line closed she was moved to packing, “where her pay was lower” → <b>A</b>. B is the opposite (“fast and careful”); C and D have no clues."
+      },
+      {
+        "q": "Why did Pov probably sign up for the course on the first day?",
+        "options": [
+          "The manager ordered all workers to join.",
+          "The course paid workers extra money.",
+          "She was keen to learn new skills and improve her situation.",
+          "Her husband told her to join."
+        ],
+        "answer": 2,
+        "why": "Her sewing line was closed and she was moved to packing at lower pay [1]; she signed up at once and never missed a class → she was <b>keen to improve her situation</b>. D goes against the clue – her husband was <i>worried</i>; nothing says the course paid workers."
+      },
+      {
+        "q": "The words “<u>at first</u> he was right” suggest that",
+        "options": [
+          "Pov stopped going to the classes after a month",
+          "later Pov got used to the evening classes and was less tired",
+          "her husband was never worried about her",
+          "Pov failed the final test"
+        ],
+        "answer": 1,
+        "why": "<i>At first</i> suggests that things changed later: after the first month, she was no longer so tired → <b>B</b>. A and D are the opposite of the text (she “did not miss a single class” and passed); C contradicts “Her husband worried”."
+      },
+      {
+        "q": "The words “Even so, she did not miss a single class” suggest that Pov",
+        "options": [
+          "found the classes very easy",
+          "was often late for work",
+          "did not really want the certificate",
+          "was very determined, even though she was tired"
+        ],
+        "answer": 3,
+        "why": "<i>Even so</i> = in spite of falling asleep on the bus, she came to every class → she was <b>very determined</b>. A is the opposite – the course was tiring and some lessons were hard."
+      },
+      {
+        "q": "According to paragraph 2, when were the classes held?",
+        "options": [
+          "three evenings a week after work, for four months",
+          "every morning before work, for six years",
+          "at weekends, for one year",
+          "three evenings a week, for only two months"
+        ],
+        "answer": 0,
+        "why": "Paragraph 2: “Classes were held <b>three evenings a week after work, for four months</b>.” Six years is how long she sewed collars; two months is the time before she became supervisor [4]."
+      },
+      {
+        "q": "Why did Pov probably find the quality-control lessons the hardest?",
+        "options": [
+          "She did not like her trainer.",
+          "She had never used a sewing machine before.",
+          "She had not practised writing for many years.",
+          "The lessons were taught in English."
+        ],
+        "answer": 2,
+        "why": "The lessons needed short reports, and she says, “I had not written anything since I left school” → she was <b>out of practice with writing</b>. B is wrong – she sewed for six years; A and D have no clues."
+      },
+      {
+        "q": "What can we infer from the words “<u>only</u> eight of the twenty-five workers who started had passed the final test”?",
+        "options": [
+          "Most of the workers who started the course passed easily.",
+          "Finishing the course and passing the test was not easy for most workers.",
+          "The trainer did not want any workers to pass.",
+          "Pov got the highest score in the test."
+        ],
+        "answer": 1,
+        "why": "<i>Only</i> eight out of twenty-five – fewer than one in three – shows that <b>completing the course was hard for most</b> → <b>B</b>. A ignores the focus word <i>only</i> (Trap 1); nothing tells us Pov’s score or the trainer’s wishes."
+      },
+      {
+        "q": "Why did the manager probably choose Pov as the new line supervisor?",
+        "options": [
+          "She was the oldest worker in the factory.",
+          "Her husband asked the manager to choose her.",
+          "She was the only worker who took the course.",
+          "She had passed the course and had years of experience on the sewing line."
+        ],
+        "answer": 3,
+        "why": "Clues: she was one of the eight who passed [4], and she had sewed for six years [1] → <b>D</b>. C is false – twenty-five workers started the course; A and B have no clues."
+      },
+      {
+        "q": "Pov says, “They listen to me because I did their job for years.” This suggests that she believes",
+        "options": [
+          "her own experience helps the sewers to respect her",
+          "the sewers are afraid of her",
+          "the sewers do not need any training",
+          "supervisors should never sew"
+        ],
+        "answer": 0,
+        "why": "She links the sewers’ listening to her <b>own years of doing their job</b> → <b>A</b>. Nothing suggests fear, and she “explains problems to them”, so they do need guidance."
+      },
+      {
+        "q": "Why has the manager probably asked Pov to speak to the new trainees?",
+        "options": [
+          "She will now be the course trainer instead of Mr Sambath.",
+          "Her story may encourage them, because many of them are young women, as she once was.",
+          "She wants the second course to be cancelled.",
+          "The new trainees already know how to use every machine."
+        ],
+        "answer": 1,
+        "why": "The last sentence points to the reason: “Many of them are young women, <b>just as she was</b> when she started” – her success can encourage them → <b>B</b>. A is a big jump (Trap 2); she is only asked to speak on the first evening."
       }
     ]
   }
