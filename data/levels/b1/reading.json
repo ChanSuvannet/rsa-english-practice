@@ -183,6 +183,931 @@
     ]
   },
   {
+    "id": "finding-details",
+    "title": "A Training Course for New Officials",
+    "skill": "Finding details",
+    "goal": "Scan a passage quickly to find facts such as numbers, dates, times, names and places, and check the exact words before you answer.",
+    "goalKm": "អានរំលងអត្ថបទយ៉ាងរហ័ស ដើម្បីរកព័ត៌មានលម្អិត ដូចជា លេខ កាលបរិច្ឆេទ ម៉ោង ឈ្មោះ និងទីកន្លែង ហើយពិនិត្យពាក្យពិតប្រាកដក្នុងអត្ថបទមុននឹងឆ្លើយ។",
+    "learn": "<p>Many reading questions ask for one <b>fact</b>: a number, a date, a time, a name or a place. You do not need to read every word slowly to find it. You can <b>scan</b>: move your eyes quickly over the text and look only for the information you need.</p>\n<p><b>How to scan:</b></p>\n<ul>\n<li>Read the <b>question first</b> and find its <b>key words</b> (for example <i>When</i>, <i>How many</i>, <i>Who</i>, a name or a subject).</li>\n<li>Decide what the answer will look like: a <b>number</b>, a <b>date or time</b>, or a word with a <b>capital letter</b> for a name or place.</li>\n<li>Find the key word in the text, then read the <b>whole sentence</b> around it carefully.</li>\n<li>Check that the fact answers <b>exactly</b> the question. Texts often contain several numbers or dates, and only one is right.</li>\n</ul>\n<p>Look at this sentence: <i>“The meeting will start at 9:00 a.m. on Tuesday, and reports must be sent by Friday.”</i></p>",
+    "learnKm": "ការអានរំលង (scanning) គឺផ្លាស់ទីភ្នែកយ៉ាងលឿនលើអត្ថបទ ដើម្បីរកតែព័ត៌មានដែលត្រូវការ។ អានសំណួរមុន រកពាក្យគន្លឹះក្នុងអត្ថបទ ហើយអានប្រយោគទាំងមូលដោយប្រុងប្រយ័ត្ន។",
+    "examples": [
+      [
+        "<b>Question:</b> <i>When will the meeting start?</i>",
+        "key words <i>when</i> and <i>start</i> → look for a time or a day"
+      ],
+      [
+        "<b>Answer:</b> <i>at 9:00 a.m. on Tuesday</i>",
+        "the words next to <i>start</i> in the sentence"
+      ],
+      [
+        "<b>Trap:</b> <i>on Friday</i>",
+        "a day in the same sentence, but it is the deadline for reports"
+      ],
+      [
+        "<b>Question:</b> <i>What must be sent by Friday?</i>",
+        "now <i>Friday</i> is the key word → answer: <i>reports</i>"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the wrong number.</b> The text has several numbers or dates. The option uses one of them, but for a different thing (for example the total number of places, not the number for each department).</p>\n<p><b class=\"t\">Trap 2 – the right name, the wrong action.</b> The option uses a name from the text but connects it with the wrong job or action. Check carefully who does what.</p>\n<p><b class=\"t\">Trap 3 – almost the same.</b> The option changes one small word: <i>free</i> → <i>cheap</i>, <i>some</i> → <i>all</i>, <i>more than</i> → <i>less than</i>. Compare it with the exact words in the text.</p>",
+    "passage": "<h3>A Training Course for New Officials</h3>\n<p><span class=\"pn\">[1]</span> Every year, the provincial training centre in Kampong Cham organises a course for newly appointed civil servants. This year’s course will begin on Monday 3 March and will last for ten working days. It is open to officials who started work in a provincial department during the past twelve months. A total of 60 places are available, and each department may send no more than four people.</p>\n<p><span class=\"pn\">[2]</span> The course covers five main subjects: the structure of the state, writing official letters, managing public money, serving citizens, and basic computer skills. Lessons start at 8:00 a.m. and finish at 4:30 p.m., with a lunch break from 11:30 a.m. to 1:30 p.m. On the last Friday, all participants must take a written test. Those who score 60 percent or more receive a certificate signed by the provincial governor.</p>\n<p><span class=\"pn\">[3]</span> The trainers come from different backgrounds. Mr Sok Dara, the director of the centre, will teach the session on the structure of the state. Ms Chan Sreymom, an accountant with fifteen years of experience in the provincial treasury, will lead the lessons on public money. Two teachers from a local university will run the computer classes.</p>\n<p><span class=\"pn\">[4]</span> Departments must send the names of their participants to the centre by Friday 14 February. Registration forms can be collected from the centre’s office or downloaded from the provincial website. There is no fee for the course, and lunch is provided free of charge. However, participants who live more than 30 kilometres away must arrange their own accommodation. The centre can give them a list of guesthouses nearby.</p>\n<p><span class=\"pn\">[5]</span> Last year, 52 officials completed the course, and most of them said that the lessons on writing official letters were the most useful. For this reason, the centre has added one extra day of practice in letter writing this year.</p>",
+    "words": [
+      [
+        "appointed",
+        "officially chosen for a job",
+        "ត្រូវបានតែងតាំង"
+      ],
+      [
+        "participant",
+        "a person who takes part in a course or an event",
+        "អ្នកចូលរួម"
+      ],
+      [
+        "certificate",
+        "an official paper that shows you have finished or passed a course",
+        "វិញ្ញាបនបត្រ"
+      ],
+      [
+        "treasury",
+        "the office that manages public money",
+        "រតនាគារ"
+      ],
+      [
+        "registration form",
+        "a paper you fill in to join something",
+        "ទម្រង់ចុះឈ្មោះ"
+      ],
+      [
+        "accommodation",
+        "a place to stay and sleep",
+        "កន្លែងស្នាក់នៅ"
+      ],
+      [
+        "guesthouse",
+        "a small, simple hotel",
+        "ផ្ទះសំណាក់"
+      ],
+      [
+        "scan",
+        "to look quickly through a text to find one piece of information",
+        "អានរំលងរកព័ត៌មាន"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "When will this year’s course begin?",
+        "options": [
+          "on Friday 14 February",
+          "on Monday 3 March",
+          "on the last Friday of the course",
+          "twelve months after the officials start work"
+        ],
+        "answer": 1,
+        "why": "Paragraph 1: “This year’s course will begin on <b>Monday 3 March</b>.” Friday 14 February is the deadline for sending names (paragraph 4), and the last Friday is the day of the test."
+      },
+      {
+        "q": "What is the largest number of people that one department can send?",
+        "options": [
+          "60",
+          "52",
+          "ten",
+          "four"
+        ],
+        "answer": 3,
+        "why": "Paragraph 1: “each department may send no more than <b>four</b> people.” 60 is the total number of places, 52 is the number who finished last year, and ten is the number of working days."
+      },
+      {
+        "q": "At what time does the lunch break end?",
+        "options": [
+          "1:30 p.m.",
+          "11:30 a.m.",
+          "4:30 p.m.",
+          "8:00 a.m."
+        ],
+        "answer": 0,
+        "why": "Paragraph 2: “a lunch break from 11:30 a.m. to <b>1:30 p.m.</b>” 11:30 a.m. is when lunch starts; 8:00 a.m. and 4:30 p.m. are the start and end of the lessons."
+      },
+      {
+        "q": "What score must participants get to receive a certificate?",
+        "options": [
+          "50 percent",
+          "the highest score in the group",
+          "60 percent or more",
+          "100 percent"
+        ],
+        "answer": 2,
+        "why": "Paragraph 2: “Those who score <b>60 percent or more</b> receive a certificate.” The other scores are not mentioned."
+      },
+      {
+        "q": "Who will teach the lessons on managing public money?",
+        "options": [
+          "Mr Sok Dara",
+          "Ms Chan Sreymom",
+          "the provincial governor",
+          "two teachers from a local university"
+        ],
+        "answer": 1,
+        "why": "Paragraph 3: “<b>Ms Chan Sreymom</b>, an accountant … will lead the lessons on public money.” Mr Sok Dara teaches the structure of the state; the university teachers run the computer classes; the governor signs the certificates."
+      },
+      {
+        "q": "Which subject will the teachers from the local university teach?",
+        "options": [
+          "basic computer skills",
+          "the structure of the state",
+          "managing public money",
+          "writing official letters"
+        ],
+        "answer": 0,
+        "why": "Paragraph 3: “Two teachers from a local university will run the <b>computer classes</b>.” The structure of the state and public money are taught by Mr Sok Dara and Ms Chan Sreymom."
+      },
+      {
+        "q": "By what date must departments send the names of their participants?",
+        "options": [
+          "Monday 3 March",
+          "the last Friday of the course",
+          "the end of the twelve months",
+          "Friday 14 February"
+        ],
+        "answer": 3,
+        "why": "Paragraph 4: “Departments must send the names … by <b>Friday 14 February</b>.” 3 March is the start of the course, and the last Friday is the test day."
+      },
+      {
+        "q": "Which statement about money is correct?",
+        "options": [
+          "Participants pay a small fee for lunch.",
+          "Accommodation is free for everyone.",
+          "The course and the lunch are both free.",
+          "Only participants who live far away pay the course fee."
+        ],
+        "answer": 2,
+        "why": "Paragraph 4: “There is no fee for the course, and lunch is provided free of charge” → <b>C</b>. A is the opposite. B is wrong: people who live more than 30 km away “must arrange their own accommodation”. D is wrong because nobody pays a course fee."
+      },
+      {
+        "q": "Why has the centre added an extra day of letter writing this year?",
+        "options": [
+          "Last year’s participants found the letter-writing lessons the most useful.",
+          "The provincial governor asked for more practice.",
+          "Many participants failed the test last year.",
+          "There are fewer participants this year."
+        ],
+        "answer": 0,
+        "why": "Paragraph 5: most of last year’s officials “said that the lessons on writing official letters were the most useful. <b>For this reason</b>, the centre has added one extra day.” The other reasons are not in the passage."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "the history of the training centre in Kampong Cham",
+          "the details of a course for new civil servants",
+          "how to write official letters",
+          "the work of accountants in the provincial treasury"
+        ],
+        "answer": 1,
+        "why": "Every paragraph gives facts about one course for newly appointed officials: dates, subjects, trainers, registration and changes → <b>B</b>. C and D are only small details, and the centre’s history is not described."
+      }
+    ]
+  },
+  {
+    "id": "words-from-context",
+    "title": "Saving Water for the Dry Season",
+    "skill": "Words from context",
+    "goal": "Guess the meaning of a new word from the words and sentences around it, without using a dictionary.",
+    "goalKm": "ទាយអត្ថន័យនៃពាក្យថ្មីពីពាក្យ និងប្រយោគនៅជុំវិញវា ដោយមិនប្រើវចនានុក្រម។",
+    "learn": "<p>In the exam you cannot use a dictionary, but the text itself often tells you what a new word means. The helpful words around it are called <b>context clues</b>.</p>\n<p><b>Four common clues:</b></p>\n<ul>\n<li><b>Definition:</b> the writer explains the word, often after a comma, a dash (–) or the words <i>that is</i>, <i>or</i>, <i>which means</i>.</li>\n<li><b>Example:</b> the writer gives examples after <i>such as</i>, <i>for example</i>, <i>like</i>.</li>\n<li><b>Contrast:</b> words such as <i>but</i>, <i>however</i>, <i>not … but</i>, <i>at first … later</i> show an opposite meaning.</li>\n<li><b>Cause or result:</b> what happens because of the word, or why it happens, shows its meaning.</li>\n</ul>\n<p>Then <b>test your answer</b>: put the option into the sentence in place of the word. If the sentence still makes sense and keeps the same meaning, your answer is probably correct.</p>",
+    "learnKm": "តម្រុយបរិបទ (context clues) គឺជាពាក្យនៅជុំវិញពាក្យថ្មី ដែលជួយឲ្យយើងយល់អត្ថន័យរបស់វា។ បន្ទាប់ពីជ្រើសចម្លើយ សូមដាក់វាជំនួសពាក្យនោះក្នុងប្រយោគ ដើម្បីពិនិត្យថាអត្ថន័យនៅដដែល។",
+    "examples": [
+      [
+        "<i>The office keeps its <u>archives</u> – old records and documents – in the basement.</i>",
+        "definition after a dash: archives = old records"
+      ],
+      [
+        "<i>Please bring <u>identification</u>, such as your ID card or passport.</i>",
+        "example clue: identification = a document that shows who you are"
+      ],
+      [
+        "<i>The first manager was <u>generous</u>, but the second one never shared anything.</i>",
+        "contrast with <i>but</i>: generous = happy to give and share"
+      ],
+      [
+        "<i>The road was <u>blocked</u>, so the ambulance had to go another way.</i>",
+        "result clue: blocked = closed, impossible to pass"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – another meaning of the word.</b> Many words have more than one meaning. The option gives a real meaning of the word, but not the meaning <b>in this sentence</b> (for example, <i>modest</i> can mean “not proud” about a person, or “not large” about money).</p>\n<p><b class=\"t\">Trap 2 – a word from the same paragraph.</b> The option repeats another word from the text, so it looks familiar, but it does not fit the sentence when you test it.</p>\n<p><b class=\"t\">Trap 3 – the opposite.</b> Contrast clues are easy to misread. If the sentence has <i>but</i>, <i>however</i> or <i>at first</i>, check that you have not chosen the opposite meaning.</p>",
+    "passage": "<h3>Saving Water for the Dry Season</h3>\n<p><span class=\"pn\">[1]</span> In many parts of Cambodia, the rainy season brings more water than farmers can use, but the dry season brings the opposite problem. From about December to April, water becomes scarce: wells go dry, ponds shrink, and some families have to buy water from trucks. For rice farmers, this shortage can mean only one harvest a year instead of two.</p>\n<p><span class=\"pn\">[2]</span> One commune in Takeo province decided to tackle the problem together. With support from the district office, villagers repaired an old reservoir, a large man-made lake that stores rainwater for later use. They also dug new canals so that water could flow from the reservoir to the fields. Before the repairs, the reservoir leaked badly and was almost empty by January. Now it holds water until the end of the dry season.</p>\n<p><span class=\"pn\">[3]</span> Of course, a reservoir is only useful if the water is shared fairly. The commune council formed a water users’ committee, made up of farmers chosen by the villagers. The committee decides how to allocate the water, that is, how much each village receives and on which days. Families pay a small fee each season, and the money is used for maintenance – regular work such as cleaning the canals and fixing broken gates – so that the system keeps working.</p>\n<p><span class=\"pn\">[4]</span> At first, some farmers were reluctant to join. They did not want to pay the fee, and they doubted that the committee would treat everyone equally. However, after the first dry-season harvest, their attitude changed. Farmers who irrigated their fields with water from the canals harvested much more rice than before, and the committee published its decisions on a board outside the commune hall so that everyone could check them.</p>\n<p><span class=\"pn\">[5]</span> The project shows that people do not always need expensive new technology. When a community works together and manages its resources carefully, even a modest investment can make a big difference. Other communes in the province now plan to copy the model.</p>",
+    "words": [
+      [
+        "dry season",
+        "the months of the year with little or no rain",
+        "រដូវប្រាំង"
+      ],
+      [
+        "harvest",
+        "the time when crops are collected; the crops that are collected",
+        "ការប្រមូលផល"
+      ],
+      [
+        "canal",
+        "a long channel dug in the ground to carry water",
+        "ប្រឡាយ"
+      ],
+      [
+        "commune council",
+        "the elected local government of a commune",
+        "ក្រុមប្រឹក្សាឃុំ"
+      ],
+      [
+        "committee",
+        "a small group chosen to make decisions for a larger group",
+        "គណៈកម្មការ"
+      ],
+      [
+        "gate",
+        "here: a door in a canal that opens and closes to control water",
+        "ទ្វារទឹក"
+      ],
+      [
+        "investment",
+        "money or effort put into something to get a benefit later",
+        "ការវិនិយោគ"
+      ],
+      [
+        "context clue",
+        "words near a new word that help you guess its meaning",
+        "តម្រុយបរិបទ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "In paragraph 1, the word <u>scarce</u> is closest in meaning to",
+        "options": [
+          "cheap",
+          "dirty",
+          "not enough; hard to find",
+          "warm"
+        ],
+        "answer": 2,
+        "why": "The clues after the colon – “wells go dry, ponds shrink, and some families have to buy water” – and the words “this shortage” show that there is <b>not enough</b> water. Nothing in the text is about price, dirt or temperature."
+      },
+      {
+        "q": "In paragraph 1, the word <u>shrink</u> means",
+        "options": [
+          "become smaller",
+          "become dirtier",
+          "become deeper",
+          "become more popular"
+        ],
+        "answer": 0,
+        "why": "In the dry season there is less water, and “wells go dry”, so ponds <b>become smaller</b>. “Deeper” is the opposite of what happens."
+      },
+      {
+        "q": "In paragraph 2, <u>tackle</u> the problem means",
+        "options": [
+          "avoid the problem",
+          "forget the problem",
+          "report the problem",
+          "deal with the problem"
+        ],
+        "answer": 3,
+        "why": "After deciding to tackle the problem, the villagers “repaired an old reservoir” and “dug new canals” – they took action to <b>deal with</b> it. Avoiding or forgetting it is the opposite, and they did more than report it."
+      },
+      {
+        "q": "What is a <u>reservoir</u>, according to paragraph 2?",
+        "options": [
+          "a type of rice field",
+          "a large man-made lake that stores water",
+          "a district office building",
+          "a deep well for one family"
+        ],
+        "answer": 1,
+        "why": "Definition clue after the comma: “a reservoir, <b>a large man-made lake that stores rainwater</b> for later use.”"
+      },
+      {
+        "q": "In paragraph 3, the word <u>allocate</u> is closest in meaning to",
+        "options": [
+          "sell to other provinces",
+          "clean",
+          "share out among people",
+          "measure the quality of"
+        ],
+        "answer": 2,
+        "why": "Definition clue with <i>that is</i>: “how to allocate the water, that is, how much each village receives and on which days” → <b>share out</b>. Nothing is sold, cleaned or measured for quality here."
+      },
+      {
+        "q": "In paragraph 3, <u>maintenance</u> means",
+        "options": [
+          "regular work to keep something in good condition",
+          "a new building project",
+          "a fee for joining a committee",
+          "a meeting of the commune council"
+        ],
+        "answer": 0,
+        "why": "Definition clue between the dashes: “maintenance – regular work such as cleaning the canals and fixing broken gates – so that the system keeps working” → <b>A</b>. The fee pays <i>for</i> maintenance; it is not maintenance itself (trap: a word from the same sentence)."
+      },
+      {
+        "q": "In paragraph 4, the word <u>reluctant</u> is closest in meaning to",
+        "options": [
+          "happy and eager",
+          "too poor",
+          "able",
+          "not willing"
+        ],
+        "answer": 3,
+        "why": "The next sentence explains: “They did not want to pay the fee, and they doubted …” → <b>not willing</b>. <i>At first … However … changed</i> is a contrast: later they joined. “Happy and eager” is the opposite."
+      },
+      {
+        "q": "In paragraph 4, farmers who <u>irrigated</u> their fields",
+        "options": [
+          "sold their fields",
+          "supplied their fields with water",
+          "measured their fields",
+          "left their fields empty"
+        ],
+        "answer": 1,
+        "why": "They did it “with water from the canals” and then “harvested much more rice”, so they <b>supplied water</b> to their fields."
+      },
+      {
+        "q": "In paragraph 5, a <u>modest</u> investment is",
+        "options": [
+          "small",
+          "expensive",
+          "humble and quiet",
+          "foreign"
+        ],
+        "answer": 0,
+        "why": "Contrast clue: people “do not always need <i>expensive</i> new technology … even a modest investment can make a big difference” → <b>small</b>. “Humble and quiet” is a real meaning of <i>modest</i>, but only for people, not for money (Trap 1)."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "why rice prices rise in the dry season",
+          "new technology for Cambodian farmers",
+          "how one commune worked together to manage water for the dry season",
+          "how commune councils are elected"
+        ],
+        "answer": 2,
+        "why": "The passage describes the dry-season problem, how one commune repaired its reservoir and shared the water, and the results → <b>C</b>. Paragraph 5 says they did <i>not</i> need expensive new technology; prices and elections are not discussed."
+      }
+    ]
+  },
+  {
+    "id": "reference-words",
+    "title": "Paying by Phone at the Market",
+    "skill": "Reference words",
+    "goal": "Understand what reference words such as it, they, this, these, those, which and who point back to.",
+    "goalKm": "យល់ថាពាក្យយោង ដូចជា it, they, this, these, those, which និង who សំដៅទៅលើអ្វី ឬនរណា។",
+    "learn": "<p>Writers do not like to repeat the same noun again and again. Instead, they use <b>reference words</b> that point back to something already mentioned.</p>\n<ul>\n<li><b>it / its</b> → one thing; <b>they / them / their</b> → people or things (plural)</li>\n<li><b>he, she, him, her</b> → one person</li>\n<li><b>this / that</b> → one thing <i>or a whole idea</i> in the sentence before; <b>these / those</b> → plural</li>\n<li><b>who</b> → people; <b>which</b> → things or a whole idea; <b>whose</b> → belonging to</li>\n<li><b>such + noun</b> → the kind of thing just described</li>\n</ul>\n<p><b>How to find the answer:</b> look <b>back</b> – usually in the same or the previous sentence – for a noun that agrees in <b>number</b> (singular or plural) and in kind (person or thing). Then put that noun in place of the reference word and read the sentence again. It must make sense.</p>",
+    "learnKm": "ពាក្យយោងសំដៅទៅលើនាម ឬគំនិតដែលបានលើកឡើងពីមុន។ រកនាមនៅក្នុងប្រយោគមុន ដែលត្រូវគ្នាលើចំនួន (ឯកវចនៈ ឬពហុវចនៈ) រួចដាក់វាជំនួសពាក្យយោង ដើម្បីពិនិត្យថាប្រយោគមានន័យ។",
+    "examples": [
+      [
+        "<i>The ministry opened a new website. <u>It</u> lets citizens download forms.</i>",
+        "<i>It</i> = the website – a website lets people download forms"
+      ],
+      [
+        "<i>Officers <u>who</u> finish the course receive a certificate.</i>",
+        "<i>who</i> = officers (people)"
+      ],
+      [
+        "<i>Many offices now close at 5 p.m. <u>This</u> gives staff time to travel home safely.</i>",
+        "<i>This</i> = a whole idea: the fact that offices close at 5 p.m."
+      ],
+      [
+        "<i>The officer sent the letters to the villages, and <u>they</u> arrived two days later.</i>",
+        "<i>they</i> = the letters – villages do not “arrive”, so check the meaning"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the nearest noun.</b> The noun just before the reference word is not always the answer. In “Staff send reports to the ministries. <i>They</i> are checked within a week,” <i>they</i> means the reports, because it is the reports that are checked.</p>\n<p><b class=\"t\">Trap 2 – the wrong number.</b> <i>It</i> and <i>this</i> point to one thing; <i>they</i> and <i>these</i> point to more than one. An option that does not agree in number is wrong.</p>\n<p><b class=\"t\">Trap 3 – a whole idea.</b> <i>This</i>, <i>that</i> and <i>which</i> can point to a whole action or situation, not one noun. If no single noun makes sense, look for the idea in the clause before.</p>",
+    "passage": "<h3>Paying by Phone at the Market</h3>\n<p><span class=\"pn\">[1]</span> Ten years ago, almost every purchase at a Cambodian market was paid in cash. Today, more and more sellers display a small card with a QR code at their stalls. Customers simply scan it with a mobile phone, and the money moves from their bank account to the seller’s account in a few seconds.</p>\n<p><span class=\"pn\">[2]</span> Mrs Kim Lina sells vegetables at a market in Battambang. She started accepting phone payments two years ago, after her daughter showed her how the system worked. “At first I was worried that I would lose money,” she says. “Now I like it, because I do not need to keep so much cash in my bag.” Her banking app also records every sale, and this saves her time at the end of the day, when she used to count every note by hand.</p>\n<p><span class=\"pn\">[3]</span> Banks and the government support digital payments for several reasons. They are faster and safer than cash, and they leave a record that can be checked later. These records help small businesses to show their income when they apply for a loan. In addition, digital payments allow families to receive money from relatives who work in other provinces or abroad, without waiting for someone to carry it home.</p>\n<p><span class=\"pn\">[4]</span> However, not everyone has joined this change. Many older people, especially those living in rural areas, still prefer cash. Some of them do not own a smartphone, while others are afraid of making mistakes. There are also sellers who worry that their customers’ phones will run out of battery or that the internet connection will fail. For such sellers, cash is still the safer choice.</p>\n<p><span class=\"pn\">[5]</span> To reduce these concerns, some banks now send staff to markets to explain how the system works. The staff also give free training to sellers, which many of them have found helpful. Experts believe that, within a few years, paying by phone will be as normal as paying with a banknote.</p>",
+    "words": [
+      [
+        "purchase",
+        "something you buy; the act of buying",
+        "ការទិញ"
+      ],
+      [
+        "stall",
+        "a small table or shop in a market",
+        "តូប"
+      ],
+      [
+        "QR code",
+        "a square pattern that you scan with a phone to get information or to pay",
+        "កូដ QR"
+      ],
+      [
+        "digital payment",
+        "paying with a phone or a card instead of cash",
+        "ការទូទាត់តាមប្រព័ន្ធឌីជីថល"
+      ],
+      [
+        "loan",
+        "money borrowed from a bank that must be paid back",
+        "ប្រាក់កម្ចី"
+      ],
+      [
+        "relative",
+        "a member of your family",
+        "សាច់ញាតិ"
+      ],
+      [
+        "abroad",
+        "in another country",
+        "នៅបរទេស"
+      ],
+      [
+        "concern",
+        "a worry",
+        "ការព្រួយបារម្ភ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "In paragraph 1, the word <u>it</u> in “Customers simply scan it” refers to",
+        "options": [
+          "the card with a QR code",
+          "the market",
+          "the mobile phone",
+          "the bank account"
+        ],
+        "answer": 0,
+        "why": "Customers scan <b>the card with a QR code</b> “with a mobile phone”, so <i>it</i> cannot be the phone. You do not scan a market or a bank account."
+      },
+      {
+        "q": "In paragraph 2, the word <u>this</u> in “this saves her time” refers to",
+        "options": [
+          "her daughter’s help",
+          "keeping a lot of cash in her bag",
+          "the app recording every sale",
+          "counting every note by hand"
+        ],
+        "answer": 2,
+        "why": "<i>This</i> points to the idea just before it: “Her banking app also records every sale” → <b>C</b>. Counting notes by hand is what she <i>used to</i> do; it does not save time."
+      },
+      {
+        "q": "In paragraph 3, the word <u>They</u> in “They are faster and safer than cash” refers to",
+        "options": [
+          "banks",
+          "digital payments",
+          "the government",
+          "small businesses"
+        ],
+        "answer": 1,
+        "why": "Only a way of paying can be “faster and safer than cash”, so <i>They</i> = <b>digital payments</b>. “Banks and the government” come first in the sentence before, but they are not compared with cash (Trap 1)."
+      },
+      {
+        "q": "In paragraph 3, <u>These records</u> are",
+        "options": [
+          "loan papers from the bank",
+          "documents from the government",
+          "records of family members",
+          "the records left by digital payments"
+        ],
+        "answer": 3,
+        "why": "The sentence before says digital payments “leave a record that can be checked later”. <i>These records</i> = <b>the records left by digital payments</b>."
+      },
+      {
+        "q": "In paragraph 3, the word <u>who</u> in “relatives who work in other provinces” refers to",
+        "options": [
+          "relatives",
+          "families",
+          "small businesses",
+          "banks"
+        ],
+        "answer": 0,
+        "why": "<i>Who</i> comes directly after the noun it describes: the <b>relatives</b> work in other provinces or abroad and send money to the families."
+      },
+      {
+        "q": "In paragraph 4, the word <u>those</u> in “especially those living in rural areas” refers to",
+        "options": [
+          "sellers",
+          "older people",
+          "smartphones",
+          "markets"
+        ],
+        "answer": 1,
+        "why": "“Many older people, especially <b>those</b> living in rural areas” = especially older people living in rural areas. <i>Those</i> is plural and refers to people."
+      },
+      {
+        "q": "In paragraph 4, the word <u>their</u> in “their customers’ phones” refers to",
+        "options": [
+          "the older people",
+          "the banks",
+          "the sellers who worry",
+          "the relatives abroad"
+        ],
+        "answer": 2,
+        "why": "“There are also <b>sellers who worry</b> that their customers’ phones will run out of battery” – sellers have customers, so <i>their</i> = those sellers."
+      },
+      {
+        "q": "In paragraph 4, <u>such sellers</u> are",
+        "options": [
+          "sellers in Battambang only",
+          "sellers who accept phone payments",
+          "sellers who own smartphones",
+          "sellers who worry about batteries and internet connections"
+        ],
+        "answer": 3,
+        "why": "<i>Such + noun</i> points to the kind just described: sellers who worry that phones “will run out of battery or that the internet connection will fail” → <b>D</b>. For them, cash is still safer."
+      },
+      {
+        "q": "In paragraph 5, the word <u>which</u> in “which many of them have found helpful” refers to",
+        "options": [
+          "the internet connection",
+          "the free training given to sellers",
+          "the market",
+          "paying with a banknote"
+        ],
+        "answer": 1,
+        "why": "<i>Which</i> points back to the clause before it: “The staff also give <b>free training</b> to sellers” – the sellers found the training helpful."
+      },
+      {
+        "q": "According to paragraph 2, when did Mrs Kim Lina start accepting phone payments?",
+        "options": [
+          "two years ago, after her daughter showed her how the system worked",
+          "ten years ago",
+          "when bank staff came to her market",
+          "after she lost money at the market"
+        ],
+        "answer": 0,
+        "why": "Paragraph 2: “She started accepting phone payments <b>two years ago, after her daughter showed her how the system worked</b>.” Ten years ago almost everyone used cash; she was only <i>worried</i> about losing money."
+      }
+    ]
+  },
+  {
+    "id": "writers-purpose",
+    "title": "Helmets Save Lives",
+    "skill": "Writer's purpose",
+    "goal": "Decide why the writer wrote a passage or one part of it: to inform, explain, persuade, warn, advise or give an example.",
+    "goalKm": "កំណត់ថាហេតុអ្វីបានជាអ្នកនិពន្ធសរសេរអត្ថបទ ឬផ្នែកណាមួយរបស់វា៖ ដើម្បីផ្ដល់ព័ត៌មាន ពន្យល់ បញ្ចុះបញ្ចូល ព្រមាន ផ្ដល់ដំបូន្មាន ឬលើកឧទាហរណ៍។",
+    "learn": "<p>Every text has a <b>purpose</b> – the reason why the writer wrote it. Questions may ask about the whole passage (<i>“The writer’s main purpose is to …”</i>) or about one part (<i>“Why does the writer mention …?”</i>).</p>\n<p><b>Common purposes and their signals:</b></p>\n<ul>\n<li><b>to inform / explain:</b> facts, results of studies, <i>because</i>, <i>this is why</i></li>\n<li><b>to persuade:</b> <i>should</i>, <i>must</i>, <i>it is time to</i>, strong opinions</li>\n<li><b>to warn:</b> <i>danger</i>, <i>risk</i>, <i>be careful</i>, <i>can break</i>, <i>can cost</i></li>\n<li><b>to advise:</b> instructions such as <i>check that …</i>, <i>make sure …</i></li>\n<li><b>to give an example / support a point:</b> <i>for example</i>, a short story, a number</li>\n</ul>\n<p>For “Why does the writer mention X?”, find X and read the sentences <b>around</b> it. Ask: <i>Which bigger point does X help to show?</i> The answer usually begins with a verb of purpose: <i>to show, to explain, to warn, to persuade</i>.</p>",
+    "learnKm": "គោលបំណងរបស់អ្នកនិពន្ធ គឺជាហេតុផលដែលគាត់សរសេរ ដូចជា ផ្ដល់ព័ត៌មាន បញ្ចុះបញ្ចូល ព្រមាន ឬផ្ដល់ដំបូន្មាន។ សម្រាប់សំណួរ “Why does the writer mention…?” សូមសួរថា ព័ត៌មាននោះជួយបង្ហាញចំណុចធំអ្វី។",
+    "examples": [
+      [
+        "<i>Offices will be closed on Monday for the national holiday.</i>",
+        "to <b>inform</b> – a simple fact"
+      ],
+      [
+        "<i>Every officer should take the free first-aid course. It may save a life.</i>",
+        "to <b>persuade</b> – <i>should</i> + a strong reason"
+      ],
+      [
+        "<i>Do not open attachments from unknown senders: they can damage your computer.</i>",
+        "to <b>warn</b> – a danger"
+      ],
+      [
+        "<i>For example, one district office cut its paper use by half after it started sending reports by email.</i>",
+        "to <b>give an example</b> that supports a bigger point"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – what, not why.</b> The option repeats what the text <i>says</i>, but the question asks <i>why</i> the writer says it. Choose the answer that connects the detail with a bigger point.</p>\n<p><b class=\"t\">Trap 2 – too strong.</b> A text that gives advice calmly is not written “to attack” or “to complain”. Check the tone: is the writer angry, worried, neutral or encouraging?</p>\n<p><b class=\"t\">Trap 3 – one part, not the whole.</b> For the main purpose of the passage, the answer must fit <b>all</b> the paragraphs, not just the first story or one paragraph.</p>",
+    "passage": "<h3>Helmets Save Lives</h3>\n<p><span class=\"pn\">[1]</span> Imagine a young man riding home from work on his motorbike. A car turns suddenly in front of him, and he falls onto the road. Whether he goes home that evening, goes to hospital, or never goes home at all may depend on one simple thing: the helmet on his head.</p>\n<p><span class=\"pn\">[2]</span> Road accidents kill and injure many people in Cambodia every year, and most of the victims are motorbike riders. Doctors explain that the most serious injuries in these accidents are usually to the head. A good helmet spreads the force of a hit and protects the skull and the brain. Studies in many countries have found that wearing a helmet greatly reduces the risk of death in a crash.</p>\n<p><span class=\"pn\">[3]</span> Cambodian law requires both the driver and the passenger of a motorbike to wear a helmet, and the traffic police fine people who break this rule. Yet on almost any street you can still see passengers, especially children, riding without one. Some people say that helmets are too hot, or that they are only going a short distance. Unfortunately, many accidents happen close to home, on roads that people know well.</p>\n<p><span class=\"pn\">[4]</span> There is also the question of quality. A cheap helmet made of thin plastic may look like protection, but it can break easily in a crash. When you buy a helmet, check that it fits your head firmly, that the strap closes under your chin, and that it carries a recognised safety mark.</p>\n<p><span class=\"pn\">[5]</span> Government ministries and offices can set an example. Civil servants who ride to work should always wear a helmet and fasten the strap, and managers can remind their staff to do the same. If every family made one simple rule – no helmet, no ride – many serious injuries could be prevented. A helmet costs a few dollars; a head injury can cost a life.</p>",
+    "words": [
+      [
+        "victim",
+        "a person who is hurt or killed in an accident or a crime",
+        "ជនរងគ្រោះ"
+      ],
+      [
+        "injury",
+        "harm done to the body",
+        "របួស"
+      ],
+      [
+        "skull",
+        "the bone of the head",
+        "លលាដ៍ក្បាល"
+      ],
+      [
+        "passenger",
+        "a person who travels on a vehicle but does not drive it",
+        "អ្នកដំណើរ / អ្នកជិះពីក្រោយ"
+      ],
+      [
+        "fine",
+        "(verb) to make someone pay money as a punishment",
+        "ពិន័យ"
+      ],
+      [
+        "helmet",
+        "a hard hat that protects the head",
+        "មួកសុវត្ថិភាព"
+      ],
+      [
+        "strap",
+        "a narrow band that holds something in place",
+        "ខ្សែចង"
+      ],
+      [
+        "fasten",
+        "to close or tie something firmly",
+        "ចងឲ្យជាប់ / រឹត"
+      ],
+      [
+        "purpose",
+        "the reason why something is done or written",
+        "គោលបំណង"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What is the writer’s main purpose in the passage?",
+        "options": [
+          "to explain how the traffic police work",
+          "to persuade readers to wear good helmets",
+          "to advertise one helmet company",
+          "to report a real accident"
+        ],
+        "answer": 1,
+        "why": "The writer gives reasons (paragraphs 2–3), advice (paragraph 4) and a call to action (“no helmet, no ride”) → <b>to persuade</b>. No company is named, the police are mentioned only once, and the story in paragraph 1 is imagined."
+      },
+      {
+        "q": "Why does the writer begin with the story of a young man in paragraph 1?",
+        "options": [
+          "to report the news of a real accident",
+          "to complain about car drivers",
+          "to describe the writer’s own accident",
+          "to catch the reader’s attention and show why a helmet matters"
+        ],
+        "answer": 3,
+        "why": "The story begins with “<i>Imagine</i>”, so it is not a real news report or the writer’s own accident. It ends with “the helmet on his head” – it is used <b>to catch attention and show why helmets matter</b>."
+      },
+      {
+        "q": "The main purpose of paragraph 2 is to",
+        "options": [
+          "give facts that show how helmets protect riders",
+          "explain how to choose a helmet",
+          "describe the traffic law",
+          "tell the story of a crash"
+        ],
+        "answer": 0,
+        "why": "Paragraph 2 gives information from doctors and studies: head injuries are the most serious, and helmets “greatly reduce the risk of death” → <b>A</b>. Choosing a helmet is paragraph 4; the law is paragraph 3."
+      },
+      {
+        "q": "Why does the writer say that “many accidents happen close to home”?",
+        "options": [
+          "to show that city roads are the most dangerous",
+          "to explain why helmets feel hot",
+          "to answer people who say they are only going a short distance",
+          "to praise the traffic police"
+        ],
+        "answer": 2,
+        "why": "The sentence before gives an excuse: some people “are only going a short distance”. The writer replies that accidents happen close to home, so <b>the excuse is weak</b>. Cities and the police are not the point here."
+      },
+      {
+        "q": "The main purpose of paragraph 4 is to",
+        "options": [
+          "warn readers that helmets are expensive",
+          "give practical advice on choosing a good helmet",
+          "compare helmets from different countries",
+          "explain how the brain works"
+        ],
+        "answer": 1,
+        "why": "Paragraph 4 gives instructions: “check that it fits your head firmly, that the strap closes … and that it carries a recognised safety mark” → <b>advice</b>. It says cheap helmets can break, not that helmets are expensive."
+      },
+      {
+        "q": "Why does the writer mention civil servants in paragraph 5?",
+        "options": [
+          "to suggest that they can set a good example for others",
+          "to say that they cause most accidents",
+          "to report that they pay higher fines",
+          "to describe the work of ministries"
+        ],
+        "answer": 0,
+        "why": "Paragraph 5 starts: “Government ministries and offices can <b>set an example</b>,” and then says civil servants “should always wear a helmet”. Nothing is said about accidents caused by civil servants or higher fines."
+      },
+      {
+        "q": "The last sentence, “A helmet costs a few dollars; a head injury can cost a life,” is used to",
+        "options": [
+          "give the exact price of helmets",
+          "report the result of a medical study",
+          "explain the traffic law",
+          "end with a strong point by comparing a small cost with a terrible loss"
+        ],
+        "answer": 3,
+        "why": "The sentence puts “a few dollars” next to “a life” to make a <b>strong final point</b>. “A few dollars” is not an exact price, and no study or law is mentioned in this sentence."
+      },
+      {
+        "q": "Which word best describes the writer’s tone?",
+        "options": [
+          "angry",
+          "humorous",
+          "serious and concerned",
+          "uncertain"
+        ],
+        "answer": 2,
+        "why": "The writer talks about death and injury and gives careful advice, so the tone is <b>serious and concerned</b>. There are no jokes, no angry attacks, and the writer is sure of the message (Trap 2 – too strong)."
+      },
+      {
+        "q": "According to paragraph 3, who can often be seen riding without a helmet?",
+        "options": [
+          "car drivers",
+          "passengers, especially children",
+          "traffic police officers",
+          "doctors"
+        ],
+        "answer": 1,
+        "why": "Paragraph 3: “you can still see <b>passengers, especially children</b>, riding without one.”"
+      },
+      {
+        "q": "According to paragraph 4, a good helmet should",
+        "options": [
+          "fit firmly and have a strap that closes under the chin",
+          "be made of thin plastic",
+          "be as light and cheap as possible",
+          "cover the whole face"
+        ],
+        "answer": 0,
+        "why": "Paragraph 4: “check that it <b>fits your head firmly, that the strap closes under your chin</b>”. Thin plastic can “break easily”; the passage does not say a helmet must be cheap or cover the face."
+      }
+    ]
+  },
+  {
+    "id": "true-or-not-stated",
+    "title": "Cleaning Up a Riverside Town",
+    "skill": "True or not stated",
+    "goal": "Decide whether a statement is true (stated in the passage), false (the passage says the opposite) or not stated (the passage does not say).",
+    "goalKm": "សម្រេចថាសេចក្ដីថ្លែងមួយ ពិត (មានក្នុងអត្ថបទ) មិនពិត (អត្ថបទនិយាយផ្ទុយ) ឬមិនបានបញ្ជាក់ (អត្ថបទមិននិយាយ)។",
+    "learn": "<p>Some questions ask you to compare a statement with the passage. There are three possibilities:</p>\n<ul>\n<li><b>TRUE / stated:</b> the passage gives the same information, often in different words.</li>\n<li><b>FALSE / contradicted:</b> the passage says the <b>opposite</b>.</li>\n<li><b>NOT STATED / not given:</b> the passage says <b>nothing</b> about it, so we cannot know if it is true or false.</li>\n</ul>\n<p><b>How to decide:</b> find the part of the text about the same topic, then compare it with the statement <b>word by word</b>. Pay special attention to small words that change the meaning – <i>all / some / only</i>, <i>always / sometimes</i>, <i>more / less</i>, <i>never</i> – and to numbers.</p>\n<p>Use <b>only</b> the passage. Do not use your own knowledge: a sentence can be true in real life but still be “not stated” in the text. Questions may say: <i>Which statement is TRUE according to the passage?</i> or <i>The passage does NOT state that …</i></p>",
+    "learnKm": "ពិត = អត្ថបទនិយាយដូចគ្នា។ មិនពិត = អត្ថបទនិយាយផ្ទុយ។ មិនបានបញ្ជាក់ = អត្ថបទមិននិយាយអំពីរឿងនោះទាល់តែសោះ។ ត្រូវប្រើតែព័ត៌មានក្នុងអត្ថបទប៉ុណ្ណោះ មិនមែនចំណេះដឹងផ្ទាល់ខ្លួនទេ។",
+    "examples": [
+      [
+        "<b>Text:</b> <i>Some staff in the office work on Saturday mornings.</i>",
+        "the sentence we compare with"
+      ],
+      [
+        "<b>TRUE:</b> <i>A few members of staff work at the weekend.</i>",
+        "the same idea in different words"
+      ],
+      [
+        "<b>FALSE:</b> <i>All the staff work on Saturday mornings.</i>",
+        "<i>some</i> ≠ <i>all</i> – the text says something different"
+      ],
+      [
+        "<b>NOT STATED:</b> <i>Staff who work on Saturdays receive extra pay.</i>",
+        "the text says nothing about pay"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – false or not stated?</b> If the passage says the opposite, the statement is <b>false</b>. If the passage simply does not talk about it, it is <b>not stated</b>. Find the exact words before you choose.</p>\n<p><b class=\"t\">Trap 2 – one small word.</b> <i>All</i>, <i>only</i>, <i>always</i>, <i>no longer</i> and <i>at all</i> often turn a true idea into a false one (“fewer accidents” → “no accidents at all”).</p>\n<p><b class=\"t\">Trap 3 – it sounds sensible.</b> The option is a logical guess (for example, “so prices went down”), but the writer never says it. A good guess is still not stated.</p>",
+    "passage": "<h3>Cleaning Up a Riverside Town</h3>\n<p><span class=\"pn\">[1]</span> Like many fast-growing towns, a small riverside town in Kampong Thom province had a serious waste problem. Plastic bags, bottles and food containers were thrown into the river or burned at the roadside. The smoke made people cough, and during the rainy season the rubbish blocked the drains, so the streets near the market flooded after heavy rain.</p>\n<p><span class=\"pn\">[2]</span> Three years ago, the town hall started a new plan. A private company was hired to collect rubbish from homes and shops twice a week. Each household pays a monthly fee, while market sellers pay a little more because they produce more waste. The town hall also placed large bins at the market and along the main road.</p>\n<p><span class=\"pn\">[3]</span> Collecting rubbish was only part of the solution. The town also wanted people to throw away less. Teachers at the town’s two secondary schools started a project in which students collect plastic bottles and sell them to a recycling business. The money pays for books for the school libraries. Some restaurants have stopped giving free plastic bags and now ask customers to bring their own containers.</p>\n<p><span class=\"pn\">[4]</span> The results have been encouraging. The river near the market is cleaner, and the streets flooded less often during the last rainy season. Tourists who stop in the town have also noticed the change. However, not every household pays the fee on time, and the company says that it sometimes cannot collect rubbish from villages outside the town because the roads are too narrow for its truck.</p>\n<p><span class=\"pn\">[5]</span> The town hall now plans to open a small composting site, where food and garden waste will be turned into fertiliser for local farmers. Officials hope that this will reduce the amount of rubbish that has to be taken to the landfill.</p>",
+    "words": [
+      [
+        "waste",
+        "things that people throw away because they no longer need them",
+        "កាកសំណល់"
+      ],
+      [
+        "drain",
+        "a pipe or channel that carries away rainwater",
+        "លូ"
+      ],
+      [
+        "household",
+        "all the people who live together in one home",
+        "គ្រួសារ"
+      ],
+      [
+        "recycling",
+        "making used things, such as bottles, into new products",
+        "ការកែច្នៃឡើងវិញ"
+      ],
+      [
+        "container",
+        "a box, bottle or bag used to hold something",
+        "ប្រអប់ ឬវត្ថុសម្រាប់ដាក់របស់"
+      ],
+      [
+        "encouraging",
+        "giving hope that things will get better",
+        "គួរឲ្យលើកទឹកចិត្ត"
+      ],
+      [
+        "compost",
+        "old food and plants that break down and become fertiliser",
+        "ជីកំប៉ុស"
+      ],
+      [
+        "fertiliser",
+        "something added to soil to help plants grow",
+        "ជី"
+      ],
+      [
+        "landfill",
+        "a large place where rubbish is buried in the ground",
+        "ទីលានចាក់សំរាម"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which statement is TRUE according to paragraph 1?",
+        "options": [
+          "The town did not have a market.",
+          "Rubbish was a problem only in the dry season.",
+          "Blocked drains caused flooding near the market.",
+          "The smoke came from factories."
+        ],
+        "answer": 2,
+        "why": "Paragraph 1: “the rubbish blocked the drains, so the streets near the market flooded” → <b>C</b>. A is false (there was a market). B is false: the passage says the rubbish blocked the drains “during the rainy season”, so the problem was not only in the dry season. D is false: the smoke came from rubbish “burned at the roadside”."
+      },
+      {
+        "q": "Which statement is TRUE according to paragraph 2?",
+        "options": [
+          "Market sellers pay a higher fee than households.",
+          "Rubbish is collected every day.",
+          "The town hall collects the rubbish itself.",
+          "Households do not pay anything."
+        ],
+        "answer": 0,
+        "why": "Paragraph 2: “market sellers pay <b>a little more</b> because they produce more waste.” B is false (“twice a week”), C is false (“a private company was hired”), and D is false (“Each household pays a monthly fee”)."
+      },
+      {
+        "q": "The passage does NOT state that",
+        "options": [
+          "a private company collects the rubbish",
+          "students sell plastic bottles to a recycling business",
+          "some restaurants ask customers to bring their own containers",
+          "each household pays 5,000 riel a month"
+        ],
+        "answer": 3,
+        "why": "The passage says each household pays “a monthly fee” but never gives the amount, so <b>D is not stated</b>. A is in paragraph 2; B and C are in paragraph 3."
+      },
+      {
+        "q": "According to paragraph 3, what is the money from the plastic bottles used for?",
+        "options": [
+          "paying the rubbish company",
+          "buying books for the school libraries",
+          "building a new school",
+          "giving prizes to students"
+        ],
+        "answer": 1,
+        "why": "Paragraph 3: “The money pays for <b>books for the school libraries</b>.” The other uses are not mentioned."
+      },
+      {
+        "q": "“The town has only one secondary school.” According to the passage, this statement is",
+        "options": [
+          "false – the passage mentions the town’s two secondary schools",
+          "true – paragraph 3 says so",
+          "not stated – schools are not mentioned",
+          "true – but only for the last three years"
+        ],
+        "answer": 0,
+        "why": "Paragraph 3 talks about “the town’s <b>two</b> secondary schools”, so the statement is the opposite of the text: <b>false</b>, not “not stated”."
+      },
+      {
+        "q": "“All restaurants in the town have stopped giving plastic bags.” According to the passage, this statement is",
+        "options": [
+          "true – paragraph 3 says so",
+          "not stated – the passage says nothing about restaurants",
+          "false – the passage says only some restaurants have stopped",
+          "true – because the river is cleaner"
+        ],
+        "answer": 2,
+        "why": "Paragraph 3 says “<b>Some</b> restaurants have stopped giving free plastic bags.” <i>Some</i> ≠ <i>all</i>, so the statement is <b>false</b>. Restaurants are mentioned, so it is not “not stated”."
+      },
+      {
+        "q": "“Tourists have noticed that the town has changed.” According to the passage, this statement is",
+        "options": [
+          "false",
+          "true",
+          "not stated",
+          "true, but only for foreign tourists"
+        ],
+        "answer": 1,
+        "why": "Paragraph 4: “Tourists who stop in the town have also <b>noticed the change</b>” → <b>true</b>. The passage does not say anything about foreign tourists only."
+      },
+      {
+        "q": "“More tourists now visit the town than before.” According to the passage, this statement is",
+        "options": [
+          "true – paragraph 4 says so",
+          "false – the number of tourists has fallen",
+          "true – because tourists noticed the change",
+          "not stated – the passage says tourists noticed the change, not that their number grew"
+        ],
+        "answer": 3,
+        "why": "Paragraph 4 only says tourists “noticed the change”. It says nothing about the <i>number</i> of tourists, so the statement is <b>not stated</b>. C is a sensible guess, but a guess (Trap 3)."
+      },
+      {
+        "q": "Which statement is TRUE according to paragraph 4?",
+        "options": [
+          "Every household now pays the fee on time.",
+          "The company collects rubbish from all the villages.",
+          "Some roads outside the town are too narrow for the company’s truck.",
+          "The streets near the market no longer flood at all."
+        ],
+        "answer": 2,
+        "why": "Paragraph 4: the company “sometimes cannot collect rubbish from villages outside the town because <b>the roads are too narrow for its truck</b>.” A is false (“not every household pays the fee on time”), B is false, and D is false: the streets “flooded <i>less often</i>”."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "how one town reduced its waste problem and what it still needs to do",
+          "how to make fertiliser at home",
+          "why tourists visit Kampong Thom province",
+          "the history of recycling in Cambodia"
+        ],
+        "answer": 0,
+        "why": "The passage describes the problem [1], the collection plan [2], ways to reduce waste [3], the results and remaining problems [4] and the next plan [5] → <b>A</b>. The other options are too narrow or not discussed."
+      }
+    ]
+  },
+  {
     "id": "order-of-events",
     "title": "A Flood in One Commune",
     "skill": "Order of events",
@@ -1109,6 +2034,748 @@
         ],
         "answer": 0,
         "why": "The scene (“almost any market … you will see the same thing”) shows the problem in a way every reader knows, before paragraph 2 explains why it matters → <b>A</b>. The scene is not an advert, a cooking tip or history."
+      }
+    ]
+  },
+  {
+    "id": "finding-details-2",
+    "title": "Getting Ready Before the Flood",
+    "skill": "Finding details",
+    "goal": "Find exact facts quickly, even when the question uses different words from the passage, and check small words that change the meaning.",
+    "goalKm": "ស្វែងរកព័ត៌មានលម្អិតក្នុងអត្ថបទឲ្យបានរហ័ស និងត្រឹមត្រូវ ទោះបីសំណួរប្រើពាក្យខុសពីអត្ថបទក៏ដោយ។",
+    "learn": "<p>Detail questions ask about one fact: <i>who, what, when, where, how many</i>. You already know how to <b>scan</b> for key words. This lesson adds four tips that help in the real exam.</p>\n<ul>\n<li><b>Tip 1 – Look for the same idea in different words.</b> The question often uses a <b>paraphrase</b>. If the question says <i>look after</i>, the passage may say <i>is responsible for</i>. Scan for the <b>idea</b> and for the type of answer you need (a number, a month, a place), not only for the exact word.</li>\n<li><b>Tip 2 – Questions usually follow the order of the passage.</b> If the answer to question 3 is in paragraph 2, the answer to question 4 is probably in paragraph 2 or 3. This saves time.</li>\n<li><b>Tip 3 – Read the whole sentence, then check the small words.</b> Words such as <i>not, only, all, some, before, after, about</i> can change the answer completely.</li>\n<li><b>Tip 4 – NOT / EXCEPT questions.</b> Three options <b>are</b> in the text. Find each one and cross it out. The option that is left is the answer.</li>\n</ul>\n<p>Before you choose, put your finger on the words in the passage that prove your answer. If you cannot find them, do not choose that option.</p>",
+    "learnKm": "សំណួរច្រើនតែប្រើពាក្យផ្សេង (ពាក្យមានន័យដូច) ពីពាក្យក្នុងអត្ថបទ។ ចូរអានប្រយោគទាំងមូល ហើយប្រុងប្រយ័ត្នពាក្យតូចៗដូចជា not, only, all ដែលអាចប្ដូរអត្ថន័យ។",
+    "examples": [
+      [
+        "<b>Question:</b> <i>When does the office start serving the public?</i> → <b>Text:</b> <i>Staff open the counters to citizens at 7:30 a.m.</i>",
+        "same idea, different words: scan for a time, not for the word “start”"
+      ],
+      [
+        "<b>Question:</b> <i>How many officers are at work today?</i> → <b>Text:</b> <i>Twelve officers are at work today; three more are on leave.</i>",
+        "read the whole sentence: the answer is 12, not 15"
+      ],
+      [
+        "<b>Small word:</b> <i><u>Only</u> the director can sign the letter.</i>",
+        "“only” means nobody else can – an option saying “any officer can sign” is wrong"
+      ],
+      [
+        "<b>NOT question:</b> <i>Which document is NOT needed?</i>",
+        "find the three documents the text lists and cross them out – the one left is the answer"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – right words, wrong place.</b> The option copies words from the passage, but from a different sentence or about a different person. Check that the words answer <i>this</i> question.</p>\n<p><b class=\"t\">Trap 2 – a small word changes everything.</b> The passage says <i>not</i>, <i>only</i> or <i>about</i>, but the option ignores it (for example, the text says the hardest part is <i>not</i> the flood itself).</p>\n<p><b class=\"t\">Trap 3 – sensible but not in the text.</b> The option is something that is true in real life (for example, “families should keep a radio”), but the passage never says it.</p>",
+    "passage": "<h3>Getting Ready Before the Flood</h3>\n<p><span class=\"pn\">[1]</span> Every year, from about July to November, heavy rain and rising rivers bring floods to many parts of Cambodia. In one low-lying commune in Prey Veng province, floods used to catch families by surprise. Rice stores were ruined, animals were lost, and children could not reach school for weeks.</p>\n<p><span class=\"pn\">[2]</span> Three years ago, the commune council decided to prepare before the water arrived, not after. With help from the provincial disaster management committee, it formed a volunteer team of twenty-four people, half of them women. Each volunteer is responsible for about thirty households. In May, before the rainy season begins, the volunteers visit every house and update a list of elderly people, people with disabilities and pregnant women, because these groups need help first.</p>\n<p><span class=\"pn\">[3]</span> The commune also chose two safe places on higher ground: the grounds of the pagoda and a primary school built on raised land. Volunteers painted arrows on walls and trees to show the way to them. Families were asked to keep a “flood bag” ready, with drinking water, dried food, medicine, a torch and copies of important papers, such as birth certificates and land titles, wrapped in plastic.</p>\n<p><span class=\"pn\">[4]</span> Warnings now travel faster. When the water level at the river station rises quickly, the district office sends a message to the commune chief, who passes it to all the volunteers by phone. The volunteers then use loudspeakers and go from house to house. In the last flood, every family in the commune received the warning within three hours.</p>\n<p><span class=\"pn\">[5]</span> The results have been encouraging. Fewer animals were lost last year, and school classes moved to the pagoda instead of stopping. Volunteers say the hardest part is not the flood itself but persuading some families to leave their homes early. To deal with this, the council now holds a practice day every June, when everyone walks to the safe places together.</p>",
+    "words": [
+      [
+        "low-lying",
+        "lower than the land around it, so water collects there",
+        "ទំនាប"
+      ],
+      [
+        "volunteer",
+        "a person who works without pay because they want to help",
+        "អ្នកស្ម័គ្រចិត្ត"
+      ],
+      [
+        "household",
+        "all the people who live together in one home",
+        "ខ្នងផ្ទះ"
+      ],
+      [
+        "disability",
+        "a condition that makes some daily activities difficult, e.g. walking or seeing",
+        "ពិការភាព"
+      ],
+      [
+        "raised",
+        "built higher than the ground around it",
+        "ដែលលើកខ្ពស់"
+      ],
+      [
+        "torch",
+        "a small electric light that you carry in your hand",
+        "ពិល"
+      ],
+      [
+        "land title",
+        "an official paper that shows who owns a piece of land",
+        "ប្លង់កម្មសិទ្ធិដីធ្លី"
+      ],
+      [
+        "loudspeaker",
+        "a machine that makes a voice much louder",
+        "ឧបករណ៍បំពងសំឡេង"
+      ],
+      [
+        "persuade",
+        "to make someone agree to do something by giving reasons",
+        "បញ្ចុះបញ្ចូល"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "When do the volunteers visit every house to update their list?",
+        "options": [
+          "In June",
+          "In May",
+          "In July",
+          "In November"
+        ],
+        "answer": 1,
+        "why": "Paragraph 2: “<i>In May</i>, before the rainy season begins, the volunteers visit every house” → <b>In May</b>. June is the practice day [5]; July to November is the flood season [1]."
+      },
+      {
+        "q": "How many households does each volunteer look after?",
+        "options": [
+          "twelve",
+          "twenty-four",
+          "about thirty",
+          "about half of the commune"
+        ],
+        "answer": 2,
+        "why": "<i>Look after</i> = <i>is responsible for</i>: “Each volunteer is responsible for <i>about thirty households</i>” → <b>about thirty</b>. Twenty-four is the number of volunteers, and twelve (half) is the number of women – right numbers, wrong place."
+      },
+      {
+        "q": "Which group is NOT mentioned on the volunteers’ list?",
+        "options": [
+          "elderly people",
+          "pregnant women",
+          "people with disabilities",
+          "young children"
+        ],
+        "answer": 3,
+        "why": "The list has “elderly people, people with disabilities and pregnant women” [2]. Cross out A, B and C; <b>young children</b> are not on the list."
+      },
+      {
+        "q": "What are the two safe places chosen by the commune?",
+        "options": [
+          "the pagoda grounds and a primary school on raised land",
+          "the commune office and the pagoda",
+          "the district office and the health centre",
+          "the river station and the market"
+        ],
+        "answer": 0,
+        "why": "Paragraph 3: “two safe places on higher ground: <i>the grounds of the pagoda and a primary school built on raised land</i>” → <b>A</b>. The other places are not named as safe places."
+      },
+      {
+        "q": "According to paragraph 3, which of these should be in a family’s “flood bag”?",
+        "options": [
+          "a radio and blankets",
+          "seeds for the next rice crop",
+          "medicine and copies of important papers",
+          "cash and a spare phone"
+        ],
+        "answer": 2,
+        "why": "The flood bag has “drinking water, dried food, <i>medicine</i>, a torch and <i>copies of important papers</i>” → <b>C</b>. Radios, blankets, seeds and cash may be useful in real life, but the passage does not list them."
+      },
+      {
+        "q": "Who receives the warning message first from the district office?",
+        "options": [
+          "the volunteers",
+          "the families",
+          "the school director",
+          "the commune chief"
+        ],
+        "answer": 3,
+        "why": "Paragraph 4: “the district office sends a message to <i>the commune chief</i>, who passes it to all the volunteers” → <b>the commune chief</b>. The volunteers get it second, and then the families."
+      },
+      {
+        "q": "In the last flood, how long did it take for every family to receive the warning?",
+        "options": [
+          "less than one hour",
+          "no more than three hours",
+          "one full day",
+          "three days"
+        ],
+        "answer": 1,
+        "why": "“Every family in the commune received the warning <i>within three hours</i>” [4]. <i>Within</i> three hours = <b>no more than three hours</b>."
+      },
+      {
+        "q": "According to the volunteers, what is the hardest part of their work?",
+        "options": [
+          "persuading some families to leave their homes early",
+          "finding enough volunteers",
+          "the flood itself",
+          "buying food for the safe places"
+        ],
+        "answer": 0,
+        "why": "Paragraph 5: “the hardest part is <i>not</i> the flood itself <i>but persuading some families to leave their homes early</i>” → <b>A</b>. C ignores the small word “not”."
+      },
+      {
+        "q": "According to paragraph 5, what happened to school classes during the last flood season?",
+        "options": [
+          "They stopped for several weeks.",
+          "They moved to the pagoda.",
+          "They were taught by phone.",
+          "They moved to the commune office."
+        ],
+        "answer": 1,
+        "why": "“School classes <i>moved to the pagoda</i> instead of stopping” [5] → <b>B</b>. A describes the past, before the project (“children could not reach school for weeks” [1])."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "how one commune prepares for floods before they arrive",
+          "why floods happen in Cambodia",
+          "the work of the provincial disaster management committee",
+          "how to pack a flood bag"
+        ],
+        "answer": 0,
+        "why": "The passage explains the volunteer team [2], safe places and flood bags [3], warnings [4] and results [5]: <b>how one commune prepares before floods arrive</b>. D is only one detail; B is not explained."
+      }
+    ]
+  },
+  {
+    "id": "words-from-context-2",
+    "title": "Citizens Have Their Say",
+    "skill": "Words from context",
+    "goal": "Guess the meaning of a new word from clues in the sentence and paragraph: definitions, contrasts, examples and causes.",
+    "goalKm": "ទាយអត្ថន័យនៃពាក្យថ្មី ដោយប្រើតម្រុយពីប្រយោគ និងកថាខណ្ឌជុំវិញ។",
+    "learn": "<p>In the exam you will meet words you have never seen. You do not need a dictionary: the writer usually leaves <b>clues</b> near the word. This lesson shows four kinds of clue.</p>\n<ul>\n<li><b>Definition clue</b> – the writer explains the word. Look for <i>or</i>, <i>that is</i>, <i>in other words</i>, <i>which means</i>, or a dash (–) or commas after the word.</li>\n<li><b>Contrast clue</b> – the word is the <b>opposite</b> of something nearby. Look for <i>but</i>, <i>however</i>, <i>unlike</i>, <i>instead of</i>.</li>\n<li><b>Example clue</b> – examples show what the word means. Look for <i>such as</i>, <i>for example</i>, <i>including</i>.</li>\n<li><b>Cause and result clue</b> – the reason or the result helps you guess. Look for <i>because</i>, <i>so</i>, <i>as a result</i>.</li>\n</ul>\n<p><b>Then check:</b> put each option in place of the word and read the sentence again. The right answer fits the sentence <b>and</b> the clue. Be careful: a word can have several meanings, and the exam often tests the meaning that is <b>less common</b>.</p>",
+    "learnKm": "រកតម្រុយ៖ ការពន្យល់ (or, that is, សញ្ញា –), ការផ្ទុយគ្នា (but, however), ឧទាហរណ៍ (such as) និងហេតុផល (because, so)។ បន្ទាប់មក ដាក់ចម្លើយនីមួយៗជំនួសពាក្យនោះ ហើយអានប្រយោគម្ដងទៀត។",
+    "examples": [
+      [
+        "<b>Definition clue:</b> <i>The ministry will <u>audit</u> – that is, officially check – the accounts.</i>",
+        "<i>that is</i>, <i>or</i> and dashes often give the meaning"
+      ],
+      [
+        "<b>Contrast clue:</b> <i>The old director was strict, but the new one is <u>lenient</u>.</i>",
+        "<i>but</i> shows the opposite: lenient = not strict"
+      ],
+      [
+        "<b>Example clue:</b> <i><u>Livestock</u>, such as cows, pigs and chickens, were moved to high ground.</i>",
+        "the examples show that livestock = farm animals"
+      ],
+      [
+        "<b>Cause and result clue:</b> <i>The road was <u>impassable</u>, so the truck had to turn back.</i>",
+        "<i>so</i> shows the result: nobody could go along the road"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the common meaning that does not fit.</b> The option gives the meaning you know best, but not the meaning in this sentence (for example, <i>sharp</i> = “able to cut” in “a sharp rise in prices”).</p>\n<p><b class=\"t\">Trap 2 – word parts that mislead.</b> Splitting a word can give a wrong meaning. <i>Understand</i> does not mean “stand under”.</p>\n<p><b class=\"t\">Trap 3 – fits the grammar, not the clue.</b> The option makes a correct sentence, but it goes against the clue, for example an option meaning “happy” when the next sentence says the people were worried.</p>",
+    "passage": "<h3>Citizens Have Their Say</h3>\n<p><span class=\"pn\">[1]</span> Every year, each commune in Cambodia receives a budget for local projects, and the elected commune council decides how to spend it. In one commune in Takeo province, the council used to make these decisions in a small meeting room with only its own members. Many villagers felt that their needs were overlooked: the council repaired roads near the market, but nobody noticed the broken well in the poorest village.</p>\n<p><span class=\"pn\">[2]</span> Two years ago, the council decided to hold an open meeting, or public forum, before planning its budget. Notices were put up at the pagoda, the health centre and the school, and village chiefs announced the date. To make sure that farmers could attend, the meeting was held on a Sunday afternoon, after the morning work in the fields.</p>\n<p><span class=\"pn\">[3]</span> More than two hundred people came. At first, many of them were reluctant to speak. They had never talked in front of officials before, and they worried that their ideas would sound foolish. However, when the commune chief divided them into small groups, each led by a young volunteer, the discussion became lively. People who had been silent in the large hall were soon eager to share their ideas.</p>\n<p><span class=\"pn\">[4]</span> Each group listed its most urgent needs – the problems that needed action first. Clean water, a safer bridge for schoolchildren and better street lights came near the top of most lists. The council then had to prioritize, that is, decide which projects were most important, because the budget was too small to pay for everything.</p>\n<p><span class=\"pn\">[5]</span> The forum did not solve every problem, but it changed the relationship between the council and the people. Villagers could see how decisions were made, and the council gained their trust. The process was so transparent – open and easy for everyone to see – that rumours about wasted money almost disappeared. The commune now plans to hold a forum every year.</p>",
+    "words": [
+      [
+        "budget",
+        "the money that is planned for a period of time",
+        "ថវិកា"
+      ],
+      [
+        "commune council",
+        "the elected group of people who manage a commune",
+        "ក្រុមប្រឹក្សាឃុំ"
+      ],
+      [
+        "well",
+        "a deep hole in the ground from which people take water",
+        "អណ្ដូង"
+      ],
+      [
+        "notice",
+        "a short written message put up for the public to read",
+        "សេចក្ដីជូនដំណឹង"
+      ],
+      [
+        "village chief",
+        "the person who leads a village",
+        "មេភូមិ"
+      ],
+      [
+        "rumour",
+        "a story that people pass on but that may not be true",
+        "ពាក្យចចាមអារ៉ាម"
+      ],
+      [
+        "trust",
+        "the belief that someone is honest and will do the right thing",
+        "ទំនុកចិត្ត"
+      ],
+      [
+        "context clue",
+        "words near a new word that help you guess its meaning",
+        "តម្រុយបរិបទ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "In paragraph 1, the word <u>overlooked</u> is closest in meaning to",
+        "options": [
+          "carefully checked",
+          "not noticed or not given attention",
+          "paid for by the council",
+          "looked at from above"
+        ],
+        "answer": 1,
+        "why": "The example after the colon is the clue: “<i>nobody noticed</i> the broken well” → <b>not noticed</b>. D is the word-parts trap (over + look); A is almost the opposite."
+      },
+      {
+        "q": "In paragraph 2, a <u>public forum</u> is",
+        "options": [
+          "a notice at the pagoda",
+          "a group of village chiefs",
+          "a plan for spending money",
+          "a meeting that the public can attend"
+        ],
+        "answer": 3,
+        "why": "Definition clue with <i>or</i>: “an <i>open meeting, or public forum</i>” → <b>a meeting that the public can attend</b>. Notices and village chiefs were only used to announce it."
+      },
+      {
+        "q": "In paragraph 3, the word <u>reluctant</u> is closest in meaning to",
+        "options": [
+          "not willing",
+          "very happy",
+          "too busy",
+          "unable to hear"
+        ],
+        "answer": 0,
+        "why": "The next sentence gives the reason: they “had never talked in front of officials” and “worried that their ideas would sound foolish”. So they were <b>not willing</b> to speak. B goes against this clue."
+      },
+      {
+        "q": "In paragraph 3, the word <u>lively</u> is closest in meaning to",
+        "options": [
+          "quiet and slow",
+          "full of energy and interest",
+          "angry and loud",
+          "short and simple"
+        ],
+        "answer": 1,
+        "why": "<i>However</i> shows a contrast with the people who were reluctant at first, and the next sentence says they became “eager to share their ideas”. So the discussion was <b>full of energy and interest</b>. A is the situation before the change; nothing suggests anger."
+      },
+      {
+        "q": "In paragraph 3, the word <u>eager</u> is closest in meaning to",
+        "options": [
+          "afraid",
+          "not allowed",
+          "wanting very much",
+          "told by officials"
+        ],
+        "answer": 2,
+        "why": "Contrast clue: people “who had been <i>silent</i>” were soon eager to share → they <b>wanted very much</b> to share. “Afraid” describes how they felt before, not after."
+      },
+      {
+        "q": "In paragraph 4, the word <u>urgent</u> is closest in meaning to",
+        "options": [
+          "expensive",
+          "old",
+          "small",
+          "needing action quickly"
+        ],
+        "answer": 3,
+        "why": "Definition clue with a dash: “urgent needs <i>– the problems that needed action first</i>” → <b>needing action quickly</b>. Cost, age and size are not mentioned."
+      },
+      {
+        "q": "In paragraph 4, the word <u>prioritize</u> means",
+        "options": [
+          "to decide which things are most important",
+          "to pay for everything",
+          "to finish projects quickly",
+          "to ask the province for more money"
+        ],
+        "answer": 0,
+        "why": "Definition clue with <i>that is</i>: “prioritize, <i>that is, decide which projects were most important</i>” → <b>A</b>. B is wrong because “the budget was too small to pay for everything”."
+      },
+      {
+        "q": "In paragraph 5, the word <u>transparent</u> is closest in meaning to",
+        "options": [
+          "difficult to understand",
+          "kept secret",
+          "open and easy for everyone to see",
+          "made of glass"
+        ],
+        "answer": 2,
+        "why": "Definition clue between dashes: “transparent <i>– open and easy for everyone to see –</i>” → <b>C</b>. D is the common meaning of the word (like clear glass), but it does not fit a process. A and B are the opposite."
+      },
+      {
+        "q": "Why was the meeting held on a Sunday afternoon?",
+        "options": [
+          "so that children could come",
+          "so that farmers could attend",
+          "because the pagoda was free on Sundays",
+          "because officials worked in the morning"
+        ],
+        "answer": 1,
+        "why": "Paragraph 2: “<i>To make sure that farmers could attend</i>, the meeting was held on a Sunday afternoon, after the morning work in the fields” → <b>B</b>. The other reasons are not stated."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "why commune budgets are always too small",
+          "how to repair a broken well",
+          "the work of young volunteers in Takeo",
+          "how a commune council began to plan its budget together with villagers"
+        ],
+        "answer": 3,
+        "why": "The passage describes the old way [1], the public forum [2]–[4] and its results [5] → <b>D</b>. The well and the volunteers are single details; the passage does not say budgets are <i>always</i> too small."
+      }
+    ]
+  },
+  {
+    "id": "reference-words-2",
+    "title": "More Women in Public Leadership",
+    "skill": "Reference words",
+    "goal": "Work out what reference words point to – including words that refer to a whole idea, such as this, which, one, do so, the former and the latter.",
+    "goalKm": "ស្វែងយល់ថាពាក្យយោង (this, which, one, do so, the former, the latter) សំដៅទៅលើអ្វីក្នុងអត្ថបទ។",
+    "learn": "<p>Writers do not like to repeat the same words, so they use <b>reference words</b>. You already know <i>he, she, it, they</i>. The exam also tests harder ones:</p>\n<ul>\n<li><b>this / that / these</b> – often point to a <b>whole idea</b> in the sentence before, not just one noun.</li>\n<li><b>which</b> after a comma – can point to the noun just before it or to the whole action.</li>\n<li><b>one / ones</b> – replace a noun that was used just before (<i>an old office and a new <u>one</u></i> = a new office).</li>\n<li><b>do so / did so / do the same</b> – replace a <b>verb phrase</b> (an action).</li>\n<li><b>the former / the latter</b> – the first / the second of two things just mentioned.</li>\n<li><b>those who</b> = the people who; <b>there</b> = in that place; <b>then</b> / <b>at that time</b> = at that time.</li>\n</ul>\n<p><b>How to check:</b> replace the reference word with your answer and read the sentence again. If the sentence is true to the passage and makes sense, your answer is right. The <b>nearest noun is not always the answer</b> – meaning decides.</p>",
+    "learnKm": "ពាក្យយោងខ្លះសំដៅលើគំនិតទាំងមូល មិនមែនត្រឹមតែនាមមួយទេ។ នាមដែលនៅជិតបំផុតមិនតែងតែជាចម្លើយត្រឹមត្រូវទេ – ចូរដាក់ចម្លើយជំនួស ហើយពិនិត្យថាវាមានន័យឬទេ។",
+    "examples": [
+      [
+        "<i>Prices rose sharply last year. <u>This</u> worried many families.</i>",
+        "<b>this</b> = the whole idea “prices rose sharply”, not one noun"
+      ],
+      [
+        "<i>The office bought a new printer because the old <u>one</u> was broken.</i>",
+        "<b>one</b> = printer – it replaces a noun already used"
+      ],
+      [
+        "<i>The director asked staff to arrive on time, and most of them <u>did so</u>.</i>",
+        "<b>did so</b> = arrived on time – it replaces an action"
+      ],
+      [
+        "<i>Rice and rubber are important crops. <u>The former</u> is eaten every day; <u>the latter</u> is mostly exported.</i>",
+        "<b>the former</b> = rice (the first); <b>the latter</b> = rubber (the second)"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the nearest noun.</b> The option is the noun closest to the reference word, but it does not make sense when you put it in the sentence.</p>\n<p><b class=\"t\">Trap 2 – wrong number or type.</b> <i>It</i> and <i>one</i> need a singular noun; <i>they</i> and <i>them</i> need a plural; <i>do so</i> needs an action, not a thing.</p>\n<p><b class=\"t\">Trap 3 – only half the idea.</b> When <i>this</i> refers to a whole situation, an option with only one part of it is wrong.</p>",
+    "passage": "<h3>More Women in Public Leadership</h3>\n<p><span class=\"pn\">[1]</span> In many countries, including Cambodia, women make up a large part of the workforce, but fewer of them hold senior positions. The government has said that it wants to change this, and ministries have been asked to give women more chances to lead. Those who support the idea say that teams make better decisions when both men and women sit at the table.</p>\n<p><span class=\"pn\">[2]</span> Take the example of Sophea, a civil servant in Kampot province. She joined the provincial department of education as a clerk fifteen years ago. At that time, she did not imagine that she would one day manage a team of forty people. Her director noticed her careful work and encouraged her to apply for a training course in leadership, which changed her career. “He believed in me before I believed in myself,” she says.</p>\n<p><span class=\"pn\">[3]</span> Sophea’s path was not easy. Like many working women, she had two jobs: one at the office and another at home. Her husband and her mother helped to care for the children, and without them, she says, she could not have continued her studies. She also faced doubts from some colleagues. A few of them questioned whether a woman could give orders to older men. She answered these doubts with results rather than arguments.</p>\n<p><span class=\"pn\">[4]</span> Today, Sophea runs a mentoring programme for young female staff. Each new officer is paired with an experienced one, who meets her once a month to discuss problems and goals. Several members of the programme have already been promoted. Sophea has invited other departments to set up their own mentoring programmes, and two have already done so.</p>\n<p><span class=\"pn\">[5]</span> Experts say that two kinds of support matter most: support at home and support at work. The former gives women time to study and grow; the latter gives them the confidence and the chances they need. When both are present, more women are ready to step forward, and the public service as a whole benefits.</p>",
+    "words": [
+      [
+        "workforce",
+        "all the people who work in a country or an organisation",
+        "កម្លាំងពលកម្ម"
+      ],
+      [
+        "senior position",
+        "a high and important job",
+        "មុខតំណែងជាន់ខ្ពស់"
+      ],
+      [
+        "clerk",
+        "an office worker who keeps records and does paperwork",
+        "ស្មៀន"
+      ],
+      [
+        "colleague",
+        "a person you work with",
+        "សហការី"
+      ],
+      [
+        "doubt",
+        "a feeling of not being sure about something",
+        "ការសង្ស័យ"
+      ],
+      [
+        "mentoring",
+        "when an experienced person regularly guides a less experienced one",
+        "ការណែនាំបង្ហាត់បង្ហាញ"
+      ],
+      [
+        "promote",
+        "to move someone to a higher position at work",
+        "ដំឡើងតំណែង"
+      ],
+      [
+        "confidence",
+        "the feeling that you can do something well",
+        "ទំនុកចិត្តលើខ្លួនឯង"
+      ],
+      [
+        "reference word",
+        "a word such as it, this or which that points to something already mentioned",
+        "ពាក្យយោង"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "In paragraph 1, the word <u>this</u> in “wants to change this” refers to",
+        "options": [
+          "women making up a large part of the workforce",
+          "the fact that fewer women hold senior positions",
+          "the government’s plan",
+          "the ministries"
+        ],
+        "answer": 1,
+        "why": "<i>This</i> points to the problem in the sentence before: “fewer of them hold senior positions” → <b>B</b>. The government does not want to change A – only half the idea, and the wrong half."
+      },
+      {
+        "q": "In paragraph 1, <u>the idea</u> refers to",
+        "options": [
+          "giving women more chances to lead",
+          "making better decisions",
+          "joining the workforce",
+          "sitting at the table"
+        ],
+        "answer": 0,
+        "why": "The idea is the one just mentioned: ministries “give women more chances to lead” → <b>A</b>. Better decisions are the <i>result</i> its supporters expect, not the idea itself."
+      },
+      {
+        "q": "In paragraph 2, <u>At that time</u> means",
+        "options": [
+          "today",
+          "when she took the training course",
+          "when her director retired",
+          "fifteen years ago, when she joined as a clerk"
+        ],
+        "answer": 3,
+        "why": "The sentence before says she “joined … as a clerk fifteen years ago”. <i>At that time</i> = <b>then, when she joined</b>, and she did not imagine leading forty people. Her director’s retirement is never mentioned."
+      },
+      {
+        "q": "In paragraph 2, the word <u>which</u> in “which changed her career” refers to",
+        "options": [
+          "her director",
+          "her careful work",
+          "the training course in leadership",
+          "the provincial department"
+        ],
+        "answer": 2,
+        "why": "<i>Which</i> follows “apply for a training course in leadership”. Replace it: “<b>the training course</b> changed her career” – this makes sense. “Which” is not used for a person, so A is wrong."
+      },
+      {
+        "q": "In paragraph 3, the word <u>them</u> in “without them” refers to",
+        "options": [
+          "her husband and her mother",
+          "the children",
+          "her colleagues",
+          "her two jobs"
+        ],
+        "answer": 0,
+        "why": "The nearest noun is “the children”, but “without the children she could not have continued her studies” makes no sense. The people who <i>helped</i> made her studies possible: <b>her husband and her mother</b>."
+      },
+      {
+        "q": "In paragraph 3, the word <u>them</u> in “A few of them” refers to",
+        "options": [
+          "the children",
+          "older men",
+          "these doubts",
+          "some colleagues"
+        ],
+        "answer": 3,
+        "why": "The sentence before: “She also faced doubts from <i>some colleagues</i>. A few of them questioned …” → <b>some colleagues</b>. “Older men” comes later in the same sentence, so it cannot be what “them” points back to."
+      },
+      {
+        "q": "In paragraph 4, the word <u>one</u> in “an experienced one” means an experienced",
+        "options": [
+          "programme",
+          "officer",
+          "month",
+          "goal"
+        ],
+        "answer": 1,
+        "why": "<i>One</i> replaces a noun just used: “Each new <i>officer</i> is paired with an experienced one” = an experienced <b>officer</b>."
+      },
+      {
+        "q": "In paragraph 4, <u>done so</u> in “two have already done so” means",
+        "options": [
+          "been promoted",
+          "met once a month",
+          "set up their own mentoring programmes",
+          "invited other departments"
+        ],
+        "answer": 2,
+        "why": "<i>Done so</i> replaces an action. Sophea invited departments “to <i>set up their own mentoring programmes</i>, and two have already done so” → <b>C</b>. A is the nearest verb, but departments cannot be promoted."
+      },
+      {
+        "q": "In paragraph 5, <u>the latter</u> refers to",
+        "options": [
+          "support at work",
+          "support at home",
+          "time to study",
+          "the public service"
+        ],
+        "answer": 0,
+        "why": "Two things are listed: “support at home and support at work”. <i>The former</i> = the first (support at home); <i>the latter</i> = the second → <b>support at work</b>."
+      },
+      {
+        "q": "What is the main idea of the passage?",
+        "options": [
+          "Women in Cambodia do not want senior positions.",
+          "Sophea’s director was the most important person in her life.",
+          "Leadership training courses are too expensive.",
+          "With support at home and at work, more women like Sophea can become leaders."
+        ],
+        "answer": 3,
+        "why": "The passage uses Sophea’s story [2]–[4] to show what helps women lead, and [5] sums up: support at home and at work → <b>D</b>. A goes against the passage; B and C are not stated."
+      }
+    ]
+  },
+  {
+    "id": "simple-inference-2",
+    "title": "Safer Food at the Market",
+    "skill": "Simple inference",
+    "goal": "Understand what a passage suggests but does not say directly, using clues such as feelings, changes over time and linking words.",
+    "goalKm": "សន្និដ្ឋានអ្វីដែលអត្ថបទបង្កប់ន័យ ដោយផ្អែកលើតម្រុយក្នុងអត្ថបទ មិនមែនលើការស្មានរបស់ខ្លួនឯង។",
+    "learn": "<p>An <b>inference</b> is a conclusion that you make from clues in the text. Questions often say <i>suggests</i>, <i>can be inferred</i>, <i>probably</i> or <i>most likely</i>. This lesson shows where the clues hide.</p>\n<ul>\n<li><b>Feeling words</b> such as <i>shocked, proud, worried, relieved</i> tell you how a person sees a situation – and often why.</li>\n<li><b>Time words</b> such as <i>now, at first, within six months</i> show a change. “<i>Now</i> I check every document” suggests that <b>before</b>, the speaker did not.</li>\n<li><b>Linking words</b> such as <i>still, however, even so</i> show the writer’s attitude. “It is not perfect. <i>Still</i>, …” means “but it is worth doing”.</li>\n<li><b>Actions</b> tell you about reasons: if many people suddenly come after they hear about a free gift, the gift probably brought them.</li>\n</ul>\n<p><b>Test your answer:</b> a good inference is a <b>small step</b> from the words in the passage. If you need to imagine extra facts to make the option true, it goes too far.</p>",
+    "learnKm": "ការសន្និដ្ឋានល្អ គឺជាជំហានតូចមួយពីពាក្យក្នុងអត្ថបទ។ ប្រើតម្រុយដូចជា ពាក្យបង្ហាញអារម្មណ៍ ពាក្យបង្ហាញពេលវេលា និងពាក្យភ្ជាប់។ បើអ្នកត្រូវបង្កើតរឿងបន្ថែម ចម្លើយនោះទៅឆ្ងាយពេក។",
+    "examples": [
+      [
+        "<i>The waiting room was full by 7 a.m.</i>",
+        "inference: many people need this service – a small step from the text"
+      ],
+      [
+        "<i>“<u>Now</u> I always check the date on my documents.”</i>",
+        "<b>now</b> suggests that before, the speaker did not always check"
+      ],
+      [
+        "<i>The project is not perfect. <u>Still</u>, the team wants to continue it.</i>",
+        "<b>still</b> suggests the team thinks the project is worth it despite the problems"
+      ],
+      [
+        "<i>The officer smiled and shook the visitor’s hand.</i>",
+        "safe inference: the meeting was friendly. Too far: “they are old friends”"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – too far.</b> The option goes much further than the clues, for example “food in every market is dangerous” from a story about one market.</p>\n<p><b class=\"t\">Trap 2 – the opposite of the clue.</b> The option says the reverse of what the feeling or time words suggest (for example, “her beans were safe” when she was <i>shocked</i> by the test).</p>\n<p><b class=\"t\">Trap 3 – true in life, not from the text.</b> The option may be true in the real world, but nothing in the passage leads to it.</p>",
+    "passage": "<h3>Safer Food at the Market</h3>\n<p><span class=\"pn\">[1]</span> Every morning, thousands of people buy fresh meat, fish and vegetables at local markets. Most of them choose food by looking at it and smelling it, and they buy from sellers they have known for years. But some dangers cannot be seen: harmful chemicals sprayed on vegetables, or bacteria on meat that has been left in the sun for hours.</p>\n<p><span class=\"pn\">[2]</span> In one market in Kampong Thom province, health officers and the market managers started a food safety project last year. First, they invited all the stallholders to a free two-day training course. Only about half of them came on the first day. On the second day, after word spread that the course included a free cutting board and a cool box for every participant, nearly every seat was taken.</p>\n<p><span class=\"pn\">[3]</span> The course taught simple habits: wash hands with soap, keep raw meat away from cooked food, cover food to keep flies off, and keep fish on ice. Officers also showed the sellers a small test kit that can check vegetables for certain chemicals in a few minutes. Mrs Srey, who has sold vegetables at the market for twenty years, tested her own beans and was shocked. “I bought those beans from a trader I trusted,” she said. “Now I ask every supplier where the vegetables come from.”</p>\n<p><span class=\"pn\">[4]</span> The market now gives a green sign to stalls that pass a monthly check. At first, few sellers cared about the sign. Within six months, however, stalls without one were finding it harder to attract customers, and many of them asked the officers for a second check.</p>\n<p><span class=\"pn\">[5]</span> The officers admit that the project is not perfect. They can visit each stall only once a month, and the test kits are too expensive to give to every seller. Still, they hope that the idea will spread to other markets in the province.</p>",
+    "words": [
+      [
+        "stall",
+        "a small table or shop in a market where things are sold",
+        "តូប"
+      ],
+      [
+        "stallholder",
+        "a person who owns or runs a market stall",
+        "ម្ចាស់តូប"
+      ],
+      [
+        "bacteria",
+        "very small living things, some of which cause illness",
+        "បាក់តេរី"
+      ],
+      [
+        "raw",
+        "not cooked",
+        "ឆៅ"
+      ],
+      [
+        "cool box",
+        "a box that keeps food cold",
+        "ធុងទឹកកក"
+      ],
+      [
+        "supplier",
+        "a person or company that sells goods to a shop or seller",
+        "អ្នកផ្គត់ផ្គង់"
+      ],
+      [
+        "test kit",
+        "a small set of tools used to check something quickly",
+        "ឧបករណ៍តេស្ត"
+      ],
+      [
+        "inference",
+        "a conclusion you make from clues in a text",
+        "ការសន្និដ្ឋាន"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "From paragraph 1, we can infer that most shoppers",
+        "options": [
+          "test their food with special tools",
+          "buy food only from supermarkets",
+          "cannot always tell whether food is safe just by looking at it and smelling it",
+          "never trust market sellers"
+        ],
+        "answer": 2,
+        "why": "Shoppers “choose food by looking at it and smelling it”, but “some dangers <i>cannot be seen</i>” → <b>C</b>. D is the opposite: they buy from “sellers they have known for years”."
+      },
+      {
+        "q": "Why did more stallholders probably come on the second day?",
+        "options": [
+          "The first day had been cancelled.",
+          "The police ordered them to come.",
+          "They heard that every participant would receive free equipment.",
+          "The course was moved to a bigger room."
+        ],
+        "answer": 2,
+        "why": "Paragraph 2: “<i>after word spread</i> that the course included a free cutting board and a cool box for every participant, nearly every seat was taken” → <b>C</b>. The other reasons are not mentioned."
+      },
+      {
+        "q": "What can we infer about the result of Mrs Srey’s test?",
+        "options": [
+          "It showed that her beans were completely safe.",
+          "It showed that she had grown the beans herself.",
+          "It showed that her meat was old.",
+          "It found chemicals on her beans."
+        ],
+        "answer": 3,
+        "why": "She “was <i>shocked</i>”, said she bought the beans from a trader she <i>trusted</i>, and now checks every supplier. This suggests the test <b>found chemicals</b>. A is the opposite of the clue; B is wrong because she <i>bought</i> them."
+      },
+      {
+        "q": "Mrs Srey says, “<i>Now</i> I ask every supplier where the vegetables come from.” This suggests that before the course she",
+        "options": [
+          "checked every supplier very carefully",
+          "usually did not ask where her vegetables came from",
+          "grew all her own vegetables",
+          "sold only meat and fish"
+        ],
+        "answer": 1,
+        "why": "The time word <i>now</i> shows a change: today she asks every supplier, so before, she <b>usually did not ask</b>. A is the opposite; C and D go against “bought those beans” and “has sold vegetables”."
+      },
+      {
+        "q": "What can we infer about customers from paragraph 4?",
+        "options": [
+          "Many of them began to choose stalls with a green sign.",
+          "They did not notice the green signs.",
+          "They stopped buying vegetables.",
+          "They asked the officers for test kits."
+        ],
+        "answer": 0,
+        "why": "Stalls <i>without</i> a sign “were finding it harder to attract customers”, so customers were <b>choosing stalls with a sign</b>. B is the opposite; C and D are not suggested."
+      },
+      {
+        "q": "The word <i>Still</i> at the start of the last sentence suggests that the officers",
+        "options": [
+          "plan to stop the project",
+          "think the test kits are cheap",
+          "will visit every stall every day",
+          "believe the project is useful even though it has problems"
+        ],
+        "answer": 3,
+        "why": "After listing problems, the writer says “<i>Still</i>, they hope that the idea will spread” – the problems do not change their view → <b>D</b>. B and C contradict “too expensive” and “only once a month”."
+      },
+      {
+        "q": "Which statement can be inferred from paragraph 5?",
+        "options": [
+          "Every seller has been given a test kit.",
+          "Not every seller has a test kit of their own.",
+          "Officers check each stall every week.",
+          "The project has already spread to all markets in the province."
+        ],
+        "answer": 1,
+        "why": "The kits are “too expensive to give to every seller”, so <b>not every seller has one</b>. C contradicts “only once a month”; D contradicts “they hope that the idea will spread”."
+      },
+      {
+        "q": "Which statement would the health officers most probably agree with?",
+        "options": [
+          "Food safety is only the job of the government.",
+          "Market food in Cambodia is never safe.",
+          "Simple daily habits can make market food safer.",
+          "Training courses for sellers are a waste of money."
+        ],
+        "answer": 2,
+        "why": "The officers ran a course that “taught simple habits” [3] and want the idea to spread [5] → <b>C</b>. A and D go against their decision to train sellers; B goes much too far."
+      },
+      {
+        "q": "What do stalls receive when they pass the monthly check?",
+        "options": [
+          "a free cool box",
+          "a test kit",
+          "a cutting board",
+          "a green sign"
+        ],
+        "answer": 3,
+        "why": "Paragraph 4: “The market now gives <i>a green sign</i> to stalls that pass a monthly check” → <b>D</b>. The cool box and cutting board were given at the training course [2]."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "a project that is helping one market to sell safer food",
+          "the dangers of chemicals in rice fields",
+          "how to cook fish safely at home",
+          "why test kits are so expensive"
+        ],
+        "answer": 0,
+        "why": "The passage describes the problem [1], the training [2]–[3], the green signs [4] and the limits [5] of one market’s food safety project → <b>A</b>. The others are not the topic or only one detail."
       }
     ]
   }

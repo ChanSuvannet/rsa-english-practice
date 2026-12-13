@@ -2371,6 +2371,648 @@
   ],
   "reading": [
     {
+      "id": "r-01",
+      "title": "English in the ASEAN Workplace",
+      "skill": "Main idea",
+      "passage": "<h3>English in the ASEAN Workplace</h3>\n<p><span class=\"pn\">[1]</span> When ASEAN officials from different member states meet, they need a common language. The ASEAN Charter, which came into force in 2008, states that the working language of ASEAN is English. As a result, meetings, reports and emails between member states are usually in English, even though it is the first language of very few people in the region.</p>\n<p><span class=\"pn\">[2]</span> For Cambodian civil servants, this means that English is no longer a skill only for diplomats. Officers in ministries such as commerce, labour, tourism and the environment regularly read regional documents, take part in online meetings with neighbouring countries, and write short reports for ASEAN working groups. An officer who cannot understand these documents has to wait for a translation, and important work is delayed.</p>\n<p><span class=\"pn\">[3]</span> Good English also opens doors for individual officers. Many training courses and scholarships offered by ASEAN partners require applicants to pass an English test. Officers who join these programmes bring back new ideas and build friendships with colleagues across the region, which can make future cooperation easier.</p>\n<p><span class=\"pn\">[4]</span> This is why entrance examinations such as the one at the Royal School of Administration include an English section. The aim is not to produce perfect speakers, but to make sure that future senior officials can read clearly, write simple official texts and follow discussions. Practising a little every day – reading a news article, learning ten new words or writing a short email – is the most reliable way to reach that level.</p>",
+      "questions": [
+        {
+          "q": "What is the main idea of the passage?",
+          "options": [
+            "ASEAN has many member states.",
+            "English is an important work skill for Cambodian civil servants because it is ASEAN’s working language.",
+            "Only diplomats need to speak perfect English.",
+            "Scholarships are only for officers who live abroad."
+          ],
+          "answer": 1,
+          "why": "Each paragraph explains why English matters for Cambodian officials: ASEAN’s working language [1], daily work [2], personal opportunities [3] and the entrance exam [4] → <b>B</b>. A is too narrow; C is contradicted (“no longer a skill only for diplomats”); D is not stated."
+        },
+        {
+          "q": "What is the main idea of paragraph 2?",
+          "options": [
+            "Officers in many ministries, not only diplomats, now need English.",
+            "Translations are always slow and expensive.",
+            "The Ministry of Tourism is the busiest ministry.",
+            "Online meetings are better than face-to-face meetings."
+          ],
+          "answer": 0,
+          "why": "The topic sentence says “English is no longer a skill only for diplomats”, and the rest lists officers in many ministries who use it → <b>A</b>. Cost, the busiest ministry and the comparison of meetings are not stated."
+        },
+        {
+          "q": "Paragraph 3 is mainly about",
+          "options": [
+            "how to pass an English test",
+            "the history of ASEAN partners",
+            "how good English can benefit individual officers",
+            "the friendships between ASEAN countries"
+          ],
+          "answer": 2,
+          "why": "Topic sentence: “Good English also opens doors for individual officers,” followed by scholarships, new ideas and friendships → <b>C</b>. D is only one detail (too narrow)."
+        },
+        {
+          "q": "Which is the best title for the passage?",
+          "options": [
+            "The ASEAN Charter of 2008",
+            "How to Write a Good Email",
+            "Training Courses Abroad",
+            "Why Civil Servants Need English"
+          ],
+          "answer": 3,
+          "why": "The whole passage gives reasons why Cambodian officials need English → <b>D</b>. The Charter, emails and training courses are each mentioned in only one paragraph."
+        },
+        {
+          "q": "According to paragraph 1, when did the ASEAN Charter come into force?",
+          "options": [
+            "1967",
+            "2008",
+            "2015",
+            "2018"
+          ],
+          "answer": 1,
+          "why": "Paragraph 1: “The ASEAN Charter, which came into force in <b>2008</b>.” The other years are not in the passage."
+        },
+        {
+          "q": "What is the main idea of paragraph 4?",
+          "options": [
+            "The English section of the entrance exam helps make sure future officials can use English at work.",
+            "Learning ten new words a day is easy.",
+            "Senior officials must speak perfect English.",
+            "Reading the news is the only way to learn English."
+          ],
+          "answer": 0,
+          "why": "Paragraph 4 explains that the exam’s English section makes sure “future senior officials can read clearly, write simple official texts and follow discussions” → <b>A</b>. B is one small detail; C is contradicted (“not to produce perfect speakers”); D is not stated – news is only one example."
+        },
+        {
+          "q": "According to paragraph 2, what happens when an officer cannot understand regional documents?",
+          "options": [
+            "The officer loses the job.",
+            "The meeting is cancelled.",
+            "The officer must wait for a translation, and work is delayed.",
+            "A diplomat writes the report instead."
+          ],
+          "answer": 2,
+          "why": "Paragraph 2: “An officer who cannot understand these documents <b>has to wait for a translation, and important work is delayed</b>.” The other results are not mentioned."
+        },
+        {
+          "q": "In paragraph 3, the phrase <u>opens doors</u> is closest in meaning to",
+          "options": [
+            "causes problems",
+            "makes rules",
+            "unlocks buildings",
+            "creates opportunities"
+          ],
+          "answer": 3,
+          "why": "The examples that follow – training courses, scholarships, new ideas – are chances for officers, so “opens doors” means <b>creates opportunities</b>. It is not about real doors."
+        },
+        {
+          "q": "Why does the writer mention “reading a news article, learning ten new words or writing a short email”?",
+          "options": [
+            "to show that the exam is very difficult",
+            "to give examples of small daily practice",
+            "to describe the work of diplomats",
+            "to list the rules of ASEAN"
+          ],
+          "answer": 1,
+          "why": "They follow the words “Practising a little every day – …”. They are <b>examples of daily practice</b>, not rules or descriptions of diplomats’ work."
+        }
+      ]
+    },
+    {
+      "id": "r-02",
+      "title": "A New Health Centre",
+      "skill": "Finding details",
+      "passage": "<h3>A New Health Centre</h3>\n<p><span class=\"pn\">[1]</span> Last June, a new health centre opened in a rural commune in Pursat province. The building replaced an old wooden clinic that had only two rooms. The new centre has eight rooms, including a delivery room for mothers giving birth, a small laboratory, and a waiting area with space for 40 people.</p>\n<p><span class=\"pn\">[2]</span> The centre serves about 12,000 people living in nine villages. It is open every day from 7:00 a.m. to 5:00 p.m., and a nurse and a midwife stay at the centre at night for emergencies. Patients with serious problems are sent by ambulance to the referral hospital in the provincial town, which is 35 kilometres away.</p>\n<p><span class=\"pn\">[3]</span> Seven staff work at the centre: one doctor, three nurses, two midwives and a pharmacist. The head of the centre, Dr Mao Sophea, says that the number of women who give birth at the centre has nearly doubled since it opened. “Before, many mothers gave birth at home because the old clinic was too small,” she explains.</p>\n<p><span class=\"pn\">[4]</span> Basic services, such as check-ups for children, vaccinations and advice for pregnant women, are free. Other treatments have small fees, which are written on a board at the entrance. Poor families who hold an equity card – a card given by the government to identify poor households – do not have to pay for most services.</p>\n<p><span class=\"pn\">[5]</span> Every Wednesday morning, the staff visit one of the nine villages to give vaccinations and to check the weight of young children. The commune council hopes to build a small house next to the centre next year, so that the families of patients from distant villages have somewhere to stay.</p>",
+      "questions": [
+        {
+          "q": "How many rooms did the old clinic have?",
+          "options": [
+            "eight",
+            "nine",
+            "two",
+            "seven"
+          ],
+          "answer": 2,
+          "why": "Paragraph 1: “an old wooden clinic that had only <b>two</b> rooms.” Eight is the number of rooms in the <i>new</i> centre; nine is the number of villages; seven is the number of staff."
+        },
+        {
+          "q": "How far is the referral hospital from the centre?",
+          "options": [
+            "35 kilometres",
+            "12 kilometres",
+            "9 kilometres",
+            "40 kilometres"
+          ],
+          "answer": 0,
+          "why": "Paragraph 2: the referral hospital “is <b>35 kilometres</b> away.” 40 is the number of people the waiting area can hold."
+        },
+        {
+          "q": "Who stays at the centre at night?",
+          "options": [
+            "the doctor and the pharmacist",
+            "all seven members of staff",
+            "nobody",
+            "a nurse and a midwife"
+          ],
+          "answer": 3,
+          "why": "Paragraph 2: “<b>a nurse and a midwife</b> stay at the centre at night for emergencies.”"
+        },
+        {
+          "q": "What is the passage mainly about?",
+          "options": [
+            "the history of Pursat province",
+            "a new health centre and the services it offers",
+            "how to become a midwife",
+            "problems at the referral hospital"
+          ],
+          "answer": 1,
+          "why": "Every paragraph describes the new centre: its rooms, opening hours, staff, fees and village visits → <b>B</b>. The other topics are not discussed."
+        },
+        {
+          "q": "According to Dr Mao Sophea, why did many mothers give birth at home before?",
+          "options": [
+            "The centre was closed at night.",
+            "The fees were too high.",
+            "The old clinic was too small.",
+            "The hospital was too far away."
+          ],
+          "answer": 2,
+          "why": "Paragraph 3: “many mothers gave birth at home because <b>the old clinic was too small</b>.” Fees and distance are mentioned elsewhere, but not as the reason."
+        },
+        {
+          "q": "Which service is free for everyone?",
+          "options": [
+            "check-ups for children",
+            "all treatments",
+            "a room in the patients’ house",
+            "laboratory tests"
+          ],
+          "answer": 0,
+          "why": "Paragraph 4: “Basic services, such as <b>check-ups for children</b>, vaccinations and advice for pregnant women, are free.” B is false: “Other treatments have small fees.” The house is only a plan, and laboratory tests are not said to be free."
+        },
+        {
+          "q": "Where can patients find the fees for treatments?",
+          "options": [
+            "on the commune website",
+            "in a letter from the commune council",
+            "from the doctor only",
+            "on a board at the entrance"
+          ],
+          "answer": 3,
+          "why": "Paragraph 4: the fees “are written on <b>a board at the entrance</b>.”"
+        },
+        {
+          "q": "On which day do the staff visit the villages?",
+          "options": [
+            "Monday",
+            "Wednesday",
+            "Friday",
+            "every day"
+          ],
+          "answer": 1,
+          "why": "Paragraph 5: “Every <b>Wednesday</b> morning, the staff visit one of the nine villages.” “Every day” describes the centre’s opening days."
+        },
+        {
+          "q": "What does the commune council hope to build next year?",
+          "options": [
+            "a small house for the families of patients",
+            "a new laboratory",
+            "a road to the referral hospital",
+            "a second delivery room"
+          ],
+          "answer": 0,
+          "why": "Paragraph 5: the council “hopes to build <b>a small house next to the centre</b> … so that the families of patients from distant villages have somewhere to stay.”"
+        }
+      ]
+    },
+    {
+      "id": "r-03",
+      "title": "Protecting the Temples of Angkor",
+      "skill": "Words from context",
+      "passage": "<h3>Protecting the Temples of Angkor</h3>\n<p><span class=\"pn\">[1]</span> The temples of Angkor, in Siem Reap province, are a source of great national pride. Angkor Wat appears on the Cambodian flag, and the Angkor site was added to UNESCO’s World Heritage List in 1992. Every year, large numbers of visitors from Cambodia and abroad come to admire the temples. However, this popularity also brings risks to the ancient stones.</p>\n<p><span class=\"pn\">[2]</span> Many of the temples are almost a thousand years old, and their stone surfaces are fragile. When thousands of people climb the same steps or touch the same carvings every day, the stone slowly wears away. For this reason, some steep stairs are now closed, and wooden steps have been built over others to protect the original stone underneath.</p>\n<p><span class=\"pn\">[3]</span> Water is another threat. The temples stand on sandy soil, and their foundations depend on a stable level of water under the ground. If too much groundwater is pumped out for hotels and homes, the soil can sink and walls may crack. Officials therefore encourage businesses in the area to conserve water – to use only what they need – and to connect to the public water supply instead of digging private wells.</p>\n<p><span class=\"pn\">[4]</span> The authority that manages the site has also introduced rules for visitors. Tourists are asked to dress respectfully, covering their shoulders and knees, and they are prohibited from climbing on fragile structures; anyone who breaks these rules may be asked to leave. Guides play an important role, too, because they explain to their groups why the rules matter.</p>\n<p><span class=\"pn\">[5]</span> Protecting Angkor is not only the job of the government. When visitors follow the rules and local people value their heritage, the temples can be preserved for future generations, who deserve to see them as we do today.</p>",
+      "questions": [
+        {
+          "q": "In paragraph 1, the word <u>admire</u> is closest in meaning to",
+          "options": [
+            "damage",
+            "count",
+            "build",
+            "look at with pleasure and respect"
+          ],
+          "answer": 3,
+          "why": "The temples are “a source of great national pride”, and visitors come from far away to see them → they <b>look at them with pleasure and respect</b>. Damage is a risk mentioned later, not the reason people come."
+        },
+        {
+          "q": "In paragraph 2, the word <u>fragile</u> is closest in meaning to",
+          "options": [
+            "very strong",
+            "easily damaged",
+            "newly built",
+            "very colourful"
+          ],
+          "answer": 1,
+          "why": "The next sentence says that when people climb and touch it, “the stone slowly wears away” → <b>easily damaged</b>. “Newly built” is wrong because the temples are “almost a thousand years old”."
+        },
+        {
+          "q": "In paragraph 2, the stone <u>wears away</u> means that it",
+          "options": [
+            "slowly becomes thinner and damaged through use",
+            "becomes cleaner",
+            "grows bigger",
+            "changes colour"
+          ],
+          "answer": 0,
+          "why": "It happens “when thousands of people climb the same steps or touch the same carvings”, and wooden steps are built to protect the stone → it <b>is slowly damaged by use</b>."
+        },
+        {
+          "q": "In paragraph 3, the word <u>threat</u> is closest in meaning to",
+          "options": [
+            "a gift",
+            "a rule",
+            "something that may cause harm",
+            "a type of soil"
+          ],
+          "answer": 2,
+          "why": "The paragraph explains how water problems can make “the soil … sink and walls may crack”. <i>Another</i> links it to the risks in paragraph 2 → <b>something that may cause harm</b>."
+        },
+        {
+          "q": "In paragraph 3, the word <u>conserve</u> is closest in meaning to",
+          "options": [
+            "sell",
+            "pump out",
+            "waste",
+            "save; use carefully"
+          ],
+          "answer": 3,
+          "why": "Definition clue between the dashes: “to conserve water – to use only what they need” → <b>save; use carefully</b>. “Pump out” and “waste” are what officials want to stop."
+        },
+        {
+          "q": "In paragraph 3, a <u>stable</u> level of water is a level that",
+          "options": [
+            "changes quickly",
+            "stays about the same",
+            "is very deep",
+            "is dirty"
+          ],
+          "answer": 1,
+          "why": "The text warns that if too much water is pumped out (the level falls), “the soil can sink”. So the foundations need a level that <b>stays the same</b>. “Changes quickly” is the opposite."
+        },
+        {
+          "q": "In paragraph 4, the word <u>prohibited</u> is closest in meaning to",
+          "options": [
+            "encouraged",
+            "not allowed",
+            "paid",
+            "trained"
+          ],
+          "answer": 1,
+          "why": "It is one of the “rules for visitors”, and “anyone who breaks these rules may be asked to leave” → <b>not allowed</b>. “Encouraged” is the opposite."
+        },
+        {
+          "q": "In paragraph 5, the word <u>preserved</u> is closest in meaning to",
+          "options": [
+            "kept in good condition",
+            "sold",
+            "rebuilt in a modern style",
+            "hidden"
+          ],
+          "answer": 0,
+          "why": "The temples are preserved “for future generations, who deserve to see them as we do today” → <b>kept in good condition</b>. Rebuilding them in a new style would change them."
+        },
+        {
+          "q": "What is the passage mainly about?",
+          "options": [
+            "the history of the Khmer Empire",
+            "how to become a tour guide",
+            "the risks to the Angkor temples and how they are being protected",
+            "the meaning of the Cambodian flag"
+          ],
+          "answer": 2,
+          "why": "The passage describes risks from visitors [2] and water [3], the rules [4] and everyone’s role [5] → <b>C</b>. Guides and the flag are only small details; the history of the empire is not discussed."
+        }
+      ]
+    },
+    {
+      "id": "r-04",
+      "title": "Why Birth Registration Matters",
+      "skill": "Reference words",
+      "passage": "<h3>Why Birth Registration Matters</h3>\n<p><span class=\"pn\">[1]</span> When a baby is born, one of the first things the parents should do is register the birth at the commune office. This simple step gives the child a birth certificate. It is the first official document of his or her life, and it records the child’s name, the date and place of birth, and the names of the parents.</p>\n<p><span class=\"pn\">[2]</span> Many parents do not realise how important this paper is. Without it, a child may have problems enrolling in school or taking national examinations. Adults who were never registered often find it hard to get an identity card, open a bank account or apply for a passport. Some of them must go through a long and difficult process to prove who they are.</p>\n<p><span class=\"pn\">[3]</span> Commune officials play a key role in solving this problem. They keep the civil registration books, and they are often the first public servants that new parents meet. In one commune in Kampot province, the clerk visits the villages every month with a village chief. Together they find families whose babies have not been registered and help them to fill in the forms on the spot.</p>\n<p><span class=\"pn\">[4]</span> Registration also helps the government. When births are recorded correctly, planners know how many children will need school places, vaccinations and health services in the coming years. This information is used to decide where new schools and health centres should be built.</p>\n<p><span class=\"pn\">[5]</span> Today, some provinces are testing an online system which links commune offices to a national database. If the test is successful, records will become safer and easier to find, and lost certificates will be simpler to replace.</p>",
+      "questions": [
+        {
+          "q": "In paragraph 1, the word <u>It</u> in “It is the first official document” refers to",
+          "options": [
+            "the birth certificate",
+            "the commune office",
+            "the baby",
+            "the date of birth"
+          ],
+          "answer": 0,
+          "why": "The sentence before mentions “a birth certificate”, and only a certificate can be an “official document” that “records the child’s name” → <b>A</b>."
+        },
+        {
+          "q": "In paragraph 2, <u>this paper</u> refers to",
+          "options": [
+            "a passport",
+            "an identity card",
+            "the birth certificate",
+            "a school report"
+          ],
+          "answer": 2,
+          "why": "Paragraph 2 continues the idea of paragraph 1: <i>this paper</i> = <b>the birth certificate</b>. Passports and identity cards are things that are hard to get <i>without</i> it."
+        },
+        {
+          "q": "In paragraph 2, the word <u>them</u> in “Some of them must go through” refers to",
+          "options": [
+            "children",
+            "adults who were never registered",
+            "bank accounts",
+            "parents"
+          ],
+          "answer": 1,
+          "why": "The sentence before is about “<b>Adults who were never registered</b>”; some of them must prove who they are. <i>Them</i> refers to people, so it cannot be bank accounts."
+        },
+        {
+          "q": "In paragraph 3, the word <u>They</u> in “They keep the civil registration books” refers to",
+          "options": [
+            "new parents",
+            "village chiefs",
+            "babies",
+            "commune officials"
+          ],
+          "answer": 3,
+          "why": "The sentence before begins “<b>Commune officials</b> play a key role”. It is officials, not parents, who keep the registration books and whom “new parents meet”."
+        },
+        {
+          "q": "In paragraph 3, <u>they</u> in “Together they find families” refers to",
+          "options": [
+            "the clerk and the village chief",
+            "the parents and their babies",
+            "the commune officials and the planners",
+            "the families and the schools"
+          ],
+          "answer": 0,
+          "why": "The sentence before says “the clerk visits the villages every month with a village chief”. <i>Together they</i> = <b>the clerk and the village chief</b>."
+        },
+        {
+          "q": "In paragraph 3, the word <u>whose</u> in “families whose babies have not been registered” refers to",
+          "options": [
+            "the villages",
+            "the clerks",
+            "the families",
+            "the forms"
+          ],
+          "answer": 2,
+          "why": "<i>Whose</i> shows belonging: the babies belong to <b>the families</b>."
+        },
+        {
+          "q": "In paragraph 4, <u>This information</u> refers to",
+          "options": [
+            "the names of the parents",
+            "a list of new schools",
+            "the forms filled in on the spot",
+            "information about how many children will need school places and health services"
+          ],
+          "answer": 3,
+          "why": "The sentence before: planners know “how many children will need school places, vaccinations and health services” → <b>D</b>. This information is then used to plan new schools, so B is the result, not the information."
+        },
+        {
+          "q": "In paragraph 5, the word <u>which</u> in “an online system which links commune offices” refers to",
+          "options": [
+            "some provinces",
+            "an online system",
+            "commune offices",
+            "lost certificates"
+          ],
+          "answer": 1,
+          "why": "<i>Which</i> comes directly after the noun it describes: <b>an online system</b> links the offices to the database. Provinces are testing it; offices are what it links."
+        },
+        {
+          "q": "What is the main idea of the passage?",
+          "options": [
+            "Commune offices are open every day.",
+            "Online systems are expensive to build.",
+            "Registering a birth is important for children, adults and the government.",
+            "Only children need birth certificates."
+          ],
+          "answer": 2,
+          "why": "The passage explains why registration matters for children and adults [1–2], how officials help [3] and how it helps the government [4–5] → <b>C</b>. D is contradicted by paragraph 2 (adults need it too); A and B are not stated."
+        }
+      ]
+    },
+    {
+      "id": "r-05",
+      "title": "Write So That Citizens Understand",
+      "skill": "Writer's purpose",
+      "passage": "<h3>Write So That Citizens Understand</h3>\n<p><span class=\"pn\">[1]</span> Every day, public offices send letters, notices and forms to citizens. These documents tell people what\nthey must do, what they can receive and what will happen if they miss a date. Yet many of them are so difficult to read that people\ngive up before the end.</p>\n<p><span class=\"pn\">[2]</span> The problem is usually not the information but the language. Writers in government often use long\nsentences, legal words and many abbreviations because they believe this sounds official. But a farmer who receives a letter about\nland registration does not need it to sound official. He needs to know which papers to bring, where to go and by what date.</p>\n<p><span class=\"pn\">[3]</span> Writing in plain language is not difficult. Put the most important information first. Use short sentences\nand everyday words. If a technical word is necessary, explain it. Divide long instructions into numbered steps, and always give a\ntelephone number or an office where people can ask questions.</p>\n<p><span class=\"pn\">[4]</span> Clear writing also helps the office itself. When people understand a letter, they bring the right documents\nthe first time, so staff spend less time answering the same questions and correcting mistakes. In one district office, officers\nrewrote a confusing notice about birth registration, and in the following months far fewer people came back with missing papers.</p>\n<p><span class=\"pn\">[5]</span> Every civil servant who writes to the public should therefore ask one simple question before sending a\ndocument: “Will the person who reads this understand exactly what to do?” If the answer is no, the document is not finished yet.</p>",
+      "questions": [
+        {
+          "q": "What is the writer’s main purpose in this passage?",
+          "options": [
+            "to persuade civil servants to write in clear, simple language",
+            "to explain the history of government letters",
+            "to complain about farmers who do not read letters",
+            "to teach the rules of land registration"
+          ],
+          "answer": 0,
+          "why": "The writer describes the problem, gives advice and ends with “Every civil servant … <i>should</i> …” → the purpose is <b>to persuade civil servants to write clearly</b>. History, farmers’ reading and land rules are not the purpose."
+        },
+        {
+          "q": "Why does the writer mention “a farmer who receives a letter about land registration”?",
+          "options": [
+            "to show that farmers need more education",
+            "to give an example of a reader who needs practical information, not official-sounding language",
+            "to explain how to register land",
+            "to criticise the land office"
+          ],
+          "answer": 1,
+          "why": "The farmer “does not need it to sound official. He needs to know which papers to bring, where to go and by what date” → <b>B</b>. The writer does not discuss farmers’ education or the steps for registering land."
+        },
+        {
+          "q": "What is the purpose of paragraph 3?",
+          "options": [
+            "to describe a problem",
+            "to tell a story about one district",
+            "to give practical advice on how to write clearly",
+            "to compare Cambodia with other countries"
+          ],
+          "answer": 2,
+          "why": "Paragraph 3 is a list of instructions: “Put the most important information first. Use short sentences …” → <b>C</b>. The problem is in paragraph 2 and the district story is in paragraph 4."
+        },
+        {
+          "q": "Why does the writer include the example of the district office in paragraph 4?",
+          "options": [
+            "to show that clear writing can reduce work and problems for the office too",
+            "to show that birth registration is difficult",
+            "to show that the officers made many mistakes",
+            "to explain why the district office closed"
+          ],
+          "answer": 0,
+          "why": "The paragraph begins “Clear writing also helps the office itself”, and the example shows “far fewer people came back with missing papers” → <b>A</b>. B, C and D are not the point of the example."
+        },
+        {
+          "q": "The writer ends the passage with a question so that civil servants will",
+          "options": [
+            "send fewer letters",
+            "telephone the district office",
+            "stop using technical words completely",
+            "check their documents from the reader’s point of view"
+          ],
+          "answer": 3,
+          "why": "The question is “Will the person who reads this understand exactly what to do?” – a test from the <b>reader’s point of view</b> → <b>D</b>. C is too strong: paragraph 3 says to <i>explain</i> a necessary technical word."
+        },
+        {
+          "q": "According to paragraph 2, why do government writers often use long sentences and legal words?",
+          "options": [
+            "because the law requires it",
+            "because readers ask for it",
+            "because they believe it sounds official",
+            "because it saves paper"
+          ],
+          "answer": 2,
+          "why": "“Writers in government often use long sentences, legal words and many abbreviations <b>because they believe this sounds official</b>” → <b>C</b>. The other reasons are not stated."
+        },
+        {
+          "q": "Which piece of advice is NOT given in paragraph 3?",
+          "options": [
+            "Put the most important information first.",
+            "Explain any technical word that is necessary.",
+            "Divide long instructions into numbered steps.",
+            "Translate every letter into English."
+          ],
+          "answer": 3,
+          "why": "A, B and C are all in paragraph 3. Translating letters into English is <b>never mentioned</b> → <b>D</b>."
+        },
+        {
+          "q": "The tone of the passage is best described as",
+          "options": [
+            "angry and hopeless",
+            "practical and encouraging",
+            "funny and relaxed",
+            "uncertain and confused"
+          ],
+          "answer": 1,
+          "why": "The writer gives simple steps and says “Writing in plain language is not difficult” → <b>practical and encouraging</b>. The writer is not angry, joking or unsure."
+        },
+        {
+          "q": "In paragraph 5, what does the writer mean by “the document is not finished yet”?",
+          "options": [
+            "It still needs to be rewritten until the reader can understand it.",
+            "The printer has not finished printing it.",
+            "The writer has forgotten to sign it.",
+            "The office has not paid for it."
+          ],
+          "answer": 0,
+          "why": "If the reader will not understand what to do, the writer must keep working on it → <b>A</b>. Printing, signing and paying are not discussed."
+        }
+      ]
+    },
+    {
+      "id": "r-06",
+      "title": "The Lake That Changes Direction",
+      "skill": "True or not stated",
+      "passage": "<h3>The Lake That Changes Direction</h3>\n<p><span class=\"pn\">[1]</span> The Tonle Sap is the largest freshwater lake in Southeast Asia, and it lies in the middle of Cambodia.\nIt is connected to the Mekong River by a channel, also called the Tonle Sap River, which meets the Mekong at Phnom Penh.</p>\n<p><span class=\"pn\">[2]</span> For most of the year, water flows from the lake down the river into the Mekong. But during the rainy\nseason, something unusual happens. The Mekong becomes so full that it pushes water back up the Tonle Sap River, and the river\nchanges direction. Water flows into the lake, which grows several times larger than its dry-season size and covers nearby forests\nand fields.</p>\n<p><span class=\"pn\">[3]</span> This yearly flood is very important for people. When the water spreads into the forests, fish find food\nand safe places to lay their eggs. As a result, the lake is one of the richest fishing areas in the world, and fish is a main\nsource of protein for many Cambodian families. Farmers also benefit, because the flood leaves fertile soil on the fields when\nit goes down.</p>\n<p><span class=\"pn\">[4]</span> Around the end of the rainy season, when the water starts to flow out of the lake again, Cambodians\ncelebrate the Water Festival. Boat races are held in Phnom Penh, and many people travel from the provinces to watch them.</p>\n<p><span class=\"pn\">[5]</span> Today, the lake faces new pressures. Some scientists are concerned that dams on the Mekong, changes in\nrainfall and too much fishing could reduce the flood and the number of fish. Protecting the lake will need cooperation between\ncommunities, the government and neighbouring countries.</p>",
+      "questions": [
+        {
+          "q": "Which statement is TRUE according to the passage?",
+          "options": [
+            "The Tonle Sap Lake is in the north of Cambodia.",
+            "The Tonle Sap River meets the Mekong at Phnom Penh.",
+            "The Tonle Sap is the largest lake in the world.",
+            "The lake is connected to the sea by a channel."
+          ],
+          "answer": 1,
+          "why": "Paragraph 1: the Tonle Sap River “<b>meets the Mekong at Phnom Penh</b>” → <b>B</b>. A is false (“in the middle of Cambodia”); C is false (largest in <i>Southeast Asia</i>); D is false (it is connected to the Mekong River)."
+        },
+        {
+          "q": "Which statement is NOT STATED in the passage?",
+          "options": [
+            "Water flows into the lake during the rainy season.",
+            "The lake covers nearby forests and fields when it grows.",
+            "The lake becomes several times larger in the rainy season.",
+            "The lake is deepest in the month of October."
+          ],
+          "answer": 3,
+          "why": "A, B and C are all in paragraph 2. The passage never names a month or says when the lake is deepest → <b>D</b> is not stated."
+        },
+        {
+          "q": "According to paragraph 2, for most of the year water flows",
+          "options": [
+            "from the Mekong into the lake",
+            "from the lake into the Mekong",
+            "from the sea into the lake",
+            "in no direction, because the lake is still"
+          ],
+          "answer": 1,
+          "why": "“For most of the year, water flows <b>from the lake down the river into the Mekong</b>” → <b>B</b>. A happens only in the rainy season; C and D are not in the passage."
+        },
+        {
+          "q": "Which statement about fish is TRUE according to the passage?",
+          "options": [
+            "Fish lay their eggs in the flooded forests.",
+            "Fish is the only source of protein for Cambodian families.",
+            "Most of the fish from the lake are sold to other countries.",
+            "Fish cannot find food when the lake floods."
+          ],
+          "answer": 0,
+          "why": "“When the water spreads into the forests, fish find food and <b>safe places to lay their eggs</b>” → <b>A</b>. B is false (“<i>a main</i> source”); C is not stated; D is the opposite of the text."
+        },
+        {
+          "q": "“Farmers near the lake grow two rice crops every year.” This statement is",
+          "options": [
+            "true – it is in paragraph 3",
+            "false – the passage says farmers grow only one crop",
+            "not stated – the passage only says the flood leaves fertile soil",
+            "true – it is in paragraph 5"
+          ],
+          "answer": 2,
+          "why": "Paragraph 3 only says “the flood leaves fertile soil on the fields”. The number of crops is never mentioned, so it is <b>not stated</b> → <b>C</b>."
+        },
+        {
+          "q": "“The Water Festival takes place when the water starts to flow out of the lake again.” This statement is",
+          "options": [
+            "not stated – the passage does not say when the festival is",
+            "false – it takes place at the start of the rainy season",
+            "true – paragraph 1 says so",
+            "true – paragraph 4 says so"
+          ],
+          "answer": 3,
+          "why": "Paragraph 4: “Around the end of the rainy season, <b>when the water starts to flow out of the lake again</b>, Cambodians celebrate the Water Festival” → <b>D</b>. Paragraph 1 does not mention the festival."
+        },
+        {
+          "q": "Which statement is NOT STATED in the passage?",
+          "options": [
+            "Boat races are held in Phnom Penh during the Water Festival.",
+            "Many people travel from the provinces to watch the boat races.",
+            "Boat racing is the oldest sport in Cambodia.",
+            "Cambodians celebrate the Water Festival."
+          ],
+          "answer": 2,
+          "why": "A, B and D are in paragraph 4. The passage says nothing about boat racing being the oldest sport → <b>C</b> is not stated."
+        },
+        {
+          "q": "According to paragraph 5, what are some scientists worried about?",
+          "options": [
+            "Dams, changes in rainfall and too much fishing could reduce the flood and the fish.",
+            "The lake will disappear completely within ten years.",
+            "Neighbouring countries have stopped all cooperation.",
+            "Too many tourists visit the lake."
+          ],
+          "answer": 0,
+          "why": "“Some scientists are concerned that <b>dams on the Mekong, changes in rainfall and too much fishing</b> could reduce the flood and the number of fish” → <b>A</b>. B, C and D are not stated."
+        },
+        {
+          "q": "What is the passage mainly about?",
+          "options": [
+            "boat races in Phnom Penh",
+            "dams on the Mekong River",
+            "how the Tonle Sap Lake changes each year and why this matters to people",
+            "all the rivers of Southeast Asia"
+          ],
+          "answer": 2,
+          "why": "The passage explains the change of direction [2], why the flood is important [3]–[4] and threats to it [5] → <b>C</b>. A and B are single details; D is too broad."
+        }
+      ]
+    },
+    {
       "id": "r-07",
       "title": "Vaccination Day",
       "skill": "Order of events",
@@ -2474,6 +3116,327 @@
           ],
           "answer": 0,
           "why": "The nurses used the pagoda “<b>because it was easier for families to reach than the health centre</b>” → <b>A</b>. B is false – Ms Chanthy checked that the refrigerator “was working properly”; C and D are not stated."
+        }
+      ]
+    },
+    {
+      "id": "r-08",
+      "title": "Less Plastic, Cleaner Streets",
+      "skill": "Summary matching",
+      "passage": "<h3>Less Plastic, Cleaner Streets</h3>\n<p><span class=\"pn\">[1]</span> Walk through any market in a Cambodian town and you will see plastic bags everywhere. Sellers give them away for free, and shoppers often take several for one small purchase. After use, many bags are burned, thrown into rivers or left by the roadside, where they block drains and cause flooding in the rainy season.</p>\n<p><span class=\"pn\">[2]</span> In one town in Pursat province, the town hall decided to act. Instead of banning bags at once, officials began with education. Teachers explained the problem to pupils, and the pupils took the message home to their parents. Monks spoke about keeping the town clean during ceremonies at the pagoda, and short videos were shared on social media.</p>\n<p><span class=\"pn\">[3]</span> Next, the town hall worked with the largest market. Sellers who agreed to charge a small fee for each plastic bag received a free supply of cloth bags to sell at a low price. Some sellers worried that customers would go elsewhere. In fact, most shoppers accepted the change after a few weeks, and many began to bring their own baskets, as their grandparents once did.</p>\n<p><span class=\"pn\">[4]</span> The town also improved its waste collection. Rubbish trucks now come on fixed days, and households are asked to keep plastic bottles and cans separate. Local collectors buy these and sell them for recycling, which gives poor families a small extra income.</p>\n<p><span class=\"pn\">[5]</span> Problems remain. Food sellers still use plastic boxes, and some villages outside the town have no collection service at all. Even so, the town hall reports that drains in the town centre were blocked less often during the last rainy season, and officials from other towns have come to learn from the project.</p>",
+      "questions": [
+        {
+          "q": "Which sentence best summarises paragraph 1?",
+          "options": [
+            "Shoppers in Cambodian towns prefer to use baskets.",
+            "Plastic bags are given away freely and cause problems after they are thrown away.",
+            "Plastic bags are the main cause of all floods in Cambodia.",
+            "Market sellers in Cambodian towns earn too little money."
+          ],
+          "answer": 1,
+          "why": "Paragraph 1 says sellers “give them away for free” and the bags later “block drains and cause flooding” → <b>B</b>. C goes too far (“all floods”); A and D are not in the paragraph."
+        },
+        {
+          "q": "Which sentence best summarises paragraph 2?",
+          "options": [
+            "The town began by teaching people about the problem through schools, monks and social media.",
+            "The town banned plastic bags immediately.",
+            "Pupils made short videos about plastic for social media.",
+            "Monks asked the town hall to stop ceremonies at the pagoda."
+          ],
+          "answer": 0,
+          "why": "“Instead of banning bags at once, officials <i>began with education</i>” – through teachers, monks and videos → <b>A</b>. B is the opposite; the passage does not say who made the videos."
+        },
+        {
+          "q": "Which sentence best summarises paragraph 3?",
+          "options": [
+            "Sellers lost most of their customers after charging for bags.",
+            "Grandparents taught shoppers how to make baskets.",
+            "The town hall gave free cloth bags to every shopper.",
+            "Sellers started charging for plastic bags, and most shoppers soon accepted the change."
+          ],
+          "answer": 3,
+          "why": "Sellers agreed “to charge a small fee for each plastic bag”, and “most shoppers accepted the change after a few weeks” → <b>D</b>. A is the opposite; the cloth bags went to <i>sellers</i>, not shoppers (C)."
+        },
+        {
+          "q": "Which sentence best summarises paragraph 4?",
+          "options": [
+            "Rubbish trucks now come every day.",
+            "Households must sell their bottles and cans to factories.",
+            "Waste collection has improved, and recycling gives poor families a small income.",
+            "The town hall pays poor families to collect rubbish."
+          ],
+          "answer": 2,
+          "why": "The paragraph covers better collection (“trucks now come on fixed days”) and recycling that “gives poor families a small extra income” → <b>C</b>. A is wrong (“fixed days”, not every day); B and D are not stated."
+        },
+        {
+          "q": "Which sentence best summarises paragraph 5?",
+          "options": [
+            "The project has failed because food sellers still use plastic boxes.",
+            "Some problems remain, but the project has already had good results.",
+            "All villages now have a waste collection service.",
+            "Other towns have refused to copy the project."
+          ],
+          "answer": 1,
+          "why": "“Problems remain … <i>Even so</i>, … drains … were blocked less often” and other towns came to learn → <b>B</b>. A ignores the good results; C and D contradict the paragraph."
+        },
+        {
+          "q": "Which sentence best summarises the whole passage?",
+          "options": [
+            "Plastic bags should be banned in every country.",
+            "Monks play an important role in Cambodian towns.",
+            "Rubbish trucks in Pursat come on fixed days.",
+            "A town in Pursat reduced plastic waste step by step through education, market changes and better collection."
+          ],
+          "answer": 3,
+          "why": "The passage moves from the problem [1] through three steps [2]–[4] to the results [5] → <b>D</b>. A is too broad and not the writer’s claim; B and C are single details."
+        },
+        {
+          "q": "What did sellers who agreed to charge a fee for each plastic bag receive?",
+          "options": [
+            "a free supply of cloth bags to sell at a low price",
+            "money from the town hall",
+            "free baskets for their customers",
+            "a new place in the market"
+          ],
+          "answer": 0,
+          "why": "Paragraph 3: they “received <i>a free supply of cloth bags to sell at a low price</i>” → <b>A</b>. The baskets belonged to shoppers, not the town hall."
+        },
+        {
+          "q": "Which sentence should NOT be in a summary of the passage, because the passage does not say it?",
+          "options": [
+            "Education was the first step of the project.",
+            "Most shoppers accepted paying for bags after a few weeks.",
+            "The town hall banned plastic bags at the start of the project.",
+            "Drains in the town centre were blocked less often last rainy season."
+          ],
+          "answer": 2,
+          "why": "The passage says “<i>Instead of</i> banning bags at once, officials began with education”, so <b>C</b> is false. A, B and D are all stated in paragraphs 2, 3 and 5."
+        },
+        {
+          "q": "Paragraphs 2, 3 and 4 together describe",
+          "options": [
+            "three steps the town took to reduce plastic waste",
+            "three problems that the project could not solve",
+            "the history of the largest market",
+            "three reasons why shoppers like plastic bags"
+          ],
+          "answer": 0,
+          "why": "Paragraph 2 begins the project (education), 3 starts with “<i>Next</i>” (market fees) and 4 with “<i>also</i>” (waste collection): <b>three steps</b>. The unsolved problems are in paragraph 5 (B)."
+        }
+      ]
+    },
+    {
+      "id": "r-09",
+      "title": "Helmets for Children",
+      "skill": "Best ending",
+      "passage": "<h3>Helmets for Children</h3>\n<p><span class=\"pn\">[1]</span> Motorbikes are the most common way to travel in Cambodia. They are cheap, quick and easy to park, and one motorbike often carries a whole family to the market or to school. However, riders and passengers have very little protection in a crash, and road accidents injure and kill many people every year.</p>\n<p><span class=\"pn\">[2]</span> Doctors say that many of the most serious injuries in motorbike crashes are injuries to the head. A good helmet that is worn correctly greatly reduces this danger, and Cambodia’s traffic law requires motorbike riders to wear one.</p>\n<p><span class=\"pn\">[3]</span> Yet many people still ride without a helmet, especially on short trips and on quiet village roads. Some say a helmet is too hot; others say they are only going a short distance. Children are often the least protected of all. Many parents wear a helmet themselves but do not buy one for their child, partly because children grow quickly and partly because small helmets can be hard to find in rural shops.</p>\n<p><span class=\"pn\">[4]</span> In one district of Kandal province, the district police and the health office tried a new approach. Instead of only fining adults, they invited families to a short talk on road safety at the local school. Every family that attended received a free helmet in the right size for each child. Teachers then recorded every morning which pupils arrived wearing a helmet, and each month the class with the best record received books for its classroom library.</p>\n<p><span class=\"pn\">[5]</span> After one year, teachers reported that far more pupils were wearing helmets. Something else also happened. Parents said that once their children had helmets of their own, the children began to remind them to wear theirs too. The district now plans to repeat the project for each new group of first-year pupils.</p>",
+      "questions": [
+        {
+          "q": "Motorbikes are popular in Cambodia because they ______",
+          "options": [
+            "are cheap, quick and easy to park",
+            "are safer than cars",
+            "never need to be repaired",
+            "protect riders well in a crash"
+          ],
+          "answer": 0,
+          "why": "Paragraph 1: “They are <i>cheap, quick and easy to park</i>” → <b>A</b>. D is the opposite: riders “have very little protection in a crash”."
+        },
+        {
+          "q": "According to doctors, a good helmet that is worn correctly ______",
+          "options": [
+            "is only needed on long trips",
+            "prevents all road accidents",
+            "greatly reduces the danger of head injuries",
+            "is more important for passengers than for riders"
+          ],
+          "answer": 2,
+          "why": "Paragraph 2: a good helmet “<i>greatly reduces this danger</i>” – the danger of head injuries → <b>C</b>. A helmet cannot prevent accidents (B), and A and D are not stated."
+        },
+        {
+          "q": "Many parents do not buy helmets for their children partly because ______",
+          "options": [
+            "children refuse to wear them",
+            "children grow quickly and small helmets can be hard to find",
+            "the law does not allow children on motorbikes",
+            "helmets for children are free"
+          ],
+          "answer": 1,
+          "why": "Paragraph 3: “partly because <i>children grow quickly</i> and partly because <i>small helmets can be hard to find</i> in rural shops” → <b>B</b>. The other reasons are not given."
+        },
+        {
+          "q": "Instead of only fining adults, the district police and health office ______",
+          "options": [
+            "closed the roads near the school",
+            "stopped children from riding on motorbikes",
+            "sold cheap helmets at the market",
+            "gave free child helmets to families who attended a road safety talk"
+          ],
+          "answer": 3,
+          "why": "Paragraph 4: families came to “a short talk on road safety”, and each family that attended “received a free helmet in the right size for each child” → <b>D</b>. The helmets were free, not sold (C)."
+        },
+        {
+          "q": "Teachers recorded every morning which pupils wore helmets, and each month ______",
+          "options": [
+            "the class with the best record received books for its library",
+            "pupils without helmets had to pay a fine",
+            "the police visited every class",
+            "parents received a free helmet"
+          ],
+          "answer": 0,
+          "why": "Paragraph 4: “each month the class with the best record <i>received books for its classroom library</i>” → <b>A</b>. Nothing says pupils were fined or that the police visited classes."
+        },
+        {
+          "q": "The project also changed some parents’ behaviour, because ______",
+          "options": [
+            "the police fined them more often",
+            "teachers gave them books",
+            "their children reminded them to wear their own helmets",
+            "they were given new motorbikes"
+          ],
+          "answer": 2,
+          "why": "Paragraph 5: “the children began to <i>remind them to wear theirs too</i>” → <b>C</b>. The books went to classroom libraries, not to parents (B)."
+        },
+        {
+          "q": "The district plans to repeat the project for each new group of first-year pupils, so in the future ______",
+          "options": [
+            "the police will stop fining riders",
+            "more young children in the district will probably receive helmets",
+            "older pupils will have to return their helmets",
+            "the school libraries will close"
+          ],
+          "answer": 1,
+          "why": "If the project is repeated for every new first-year group, <b>more young children will probably receive helmets</b>. Nothing suggests that fines will stop or helmets will be returned."
+        },
+        {
+          "q": "The passage is mainly about ______",
+          "options": [
+            "the history of motorbikes in Cambodia",
+            "how doctors treat head injuries",
+            "the price of helmets in rural shops",
+            "a district project that helped more children to wear helmets"
+          ],
+          "answer": 3,
+          "why": "Paragraphs 1–3 explain the problem and paragraphs 4–5 describe the Kandal project and its results → <b>D</b>. A, B and C are not the topic or only small details."
+        },
+        {
+          "q": "According to paragraph 3, many people ride without a helmet especially ______",
+          "options": [
+            "on long journeys at night",
+            "on short trips and quiet village roads",
+            "when it is raining",
+            "in the centre of Phnom Penh"
+          ],
+          "answer": 1,
+          "why": "Paragraph 3: “especially <i>on short trips and on quiet village roads</i>” → <b>B</b>. Night, rain and Phnom Penh are not mentioned."
+        }
+      ]
+    },
+    {
+      "id": "r-10",
+      "title": "Lessons from a Study Visit",
+      "skill": "Simple inference",
+      "passage": "<h3>Lessons from a Study Visit</h3>\n<p><span class=\"pn\">[1]</span> Last year, Dara, a young planning officer from a provincial department in Cambodia, was chosen for a two-week study visit to a city government in another ASEAN country. He had never travelled by plane before. The night before he left, he checked his passport three times and hardly slept.</p>\n<p><span class=\"pn\">[2]</span> On the first morning, his group visited a city service centre. Dara noticed that there were no long queues. Each citizen took a number from a machine, sat down and waited for the number to appear on a screen. The officers at the counters wore name badges, and a small screen at each counter asked citizens to press a happy or a sad face after they were served. Dara took many photographs and filled half of his notebook on that first day.</p>\n<p><span class=\"pn\">[3]</span> Not everything was new to him. In a meeting about planning, the host officers described the same problems that Dara faced at home: too little money, too many projects and data that was often out of date. “I thought they had solved everything,” he wrote to his director. “They are just a few steps ahead of us.”</p>\n<p><span class=\"pn\">[4]</span> What impressed him most was not the technology but the way staff shared information. Every Friday afternoon, each team spent thirty minutes telling the other teams what it had learned that week, including its mistakes. Junior officers spoke as freely as their managers.</p>\n<p><span class=\"pn\">[5]</span> When Dara returned, he did not ask his department for screens or machines. Instead, he suggested a short weekly meeting where each team would share one success and one problem. His director agreed to try it for three months. Some older colleagues were silent at first, but by the third month they were bringing ideas of their own.</p>",
+      "questions": [
+        {
+          "q": "Why did Dara probably check his passport three times and hardly sleep the night before he left?",
+          "options": [
+            "He was nervous about the trip, his first journey by plane.",
+            "He had lost his passport before.",
+            "He did not want to go on the visit.",
+            "His flight left in the middle of the night."
+          ],
+          "answer": 0,
+          "why": "The sentence before says “He had <i>never travelled by plane before</i>”. Checking three times and not sleeping suggest he was <b>nervous</b>. B, C and D have no support in the text."
+        },
+        {
+          "q": "Dara “filled half of his notebook on that first day.” This suggests that",
+          "options": [
+            "he was bored and had nothing else to do",
+            "he had to write a report for the host officers",
+            "he found many ideas he wanted to remember",
+            "he could not understand the officers"
+          ],
+          "answer": 2,
+          "why": "He also “took many photographs” of what he noticed, so he <b>found many things worth remembering</b>. Nothing suggests boredom, a report for the hosts or a language problem."
+        },
+        {
+          "q": "The small screen with a happy or a sad face was probably used to",
+          "options": [
+            "show the next waiting number",
+            "find out whether citizens were satisfied with the service",
+            "check the officers’ name badges",
+            "take photographs of citizens"
+          ],
+          "answer": 1,
+          "why": "Citizens pressed a face “<i>after they were served</i>”, so the screen probably <b>collected their opinion of the service</b>. The waiting number appeared on a different screen (A)."
+        },
+        {
+          "q": "When Dara wrote, “They are just a few steps ahead of us,” he meant that",
+          "options": [
+            "the host city had solved all its problems",
+            "his own department was ahead of the host city",
+            "the host officers walked faster than Cambodian officers",
+            "the host city was not as far ahead as he had first thought"
+          ],
+          "answer": 3,
+          "why": "He wrote “<i>I thought they had solved everything</i>” after hearing that they had “the same problems”. So he now saw that the host city was <b>not as far ahead as he had thought</b>. A is what he believed before; C takes “steps” literally."
+        },
+        {
+          "q": "What can be inferred about the Friday afternoon meetings in the host city?",
+          "options": [
+            "Only managers were allowed to speak.",
+            "Staff felt safe to talk openly, even about mistakes.",
+            "They lasted the whole afternoon.",
+            "They were mainly about new technology."
+          ],
+          "answer": 1,
+          "why": "Teams shared “<i>including its mistakes</i>”, and “junior officers spoke as freely as their managers” → staff <b>felt safe to talk openly</b>. A is the opposite; C contradicts “thirty minutes”."
+        },
+        {
+          "q": "Why did Dara probably not ask his department for screens or machines?",
+          "options": [
+            "He did not like technology.",
+            "His director had already bought them.",
+            "He believed that sharing information was the most useful lesson, and it costs little.",
+            "The host city asked him not to copy its system."
+          ],
+          "answer": 2,
+          "why": "“What impressed him most was <i>not the technology but the way staff shared information</i>” [4], and his department had “too little money” [3] → <b>C</b>. Not choosing machines does not mean he disliked technology (A – too far)."
+        },
+        {
+          "q": "The last sentence of the passage suggests that",
+          "options": [
+            "the weekly meeting was slowly being accepted by staff",
+            "the director stopped the meeting after one month",
+            "the older colleagues never took part",
+            "only young officers liked the idea"
+          ],
+          "answer": 0,
+          "why": "Older colleagues “were silent <i>at first</i>, but <i>by the third month</i> they were bringing ideas” – a change over time showing <b>growing acceptance</b>. C and D contradict this; B is not stated (the trial was for three months)."
+        },
+        {
+          "q": "In the host city, how long did each team spend sharing what it had learned every Friday?",
+          "options": [
+            "about two hours",
+            "the whole afternoon",
+            "ten minutes",
+            "thirty minutes"
+          ],
+          "answer": 3,
+          "why": "Paragraph 4: “each team spent <i>thirty minutes</i> telling the other teams what it had learned” → <b>D</b>."
+        },
+        {
+          "q": "What is the passage mainly about?",
+          "options": [
+            "the history of ASEAN",
+            "what a young officer learned on a study visit and how he used it at home",
+            "how to apply for a passport",
+            "why citizens dislike long queues"
+          ],
+          "answer": 1,
+          "why": "The passage follows Dara before [1], during [2]–[4] and after [5] his visit → <b>B</b>. The other options are not discussed or are very small details."
         }
       ]
     }
