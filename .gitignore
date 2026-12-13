@@ -7,3 +7,10 @@ __pycache__/
 *.pyc
 # Local editor/extension runtime files (contain paths from this PC)
 .github/modernize/
+/node_modules
+/.next/
+/out/
+/coverage
+*.tsbuildinfo
+next-env.d.ts
+.env*

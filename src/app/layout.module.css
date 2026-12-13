@@ -1,0 +1,11 @@
+.top { position: sticky; top: 0; z-index: 10; background: var(--sheet); border-bottom: 1px solid var(--line); }
+.topIn { display: flex; align-items: center; gap: 18px; height: 56px; }
+.brand { font-family: var(--serif); font-weight: 700; font-size: 1.15rem; color: var(--ink); text-decoration: none; margin-right: auto; }
+.brand span { color: var(--mark); }
+.nav { display: flex; gap: 16px; }
+.nav a { font-weight: 600; font-size: .92rem; text-decoration: none; color: var(--pencil); }
+.nav a:hover { color: var(--mark); }
+.foot { margin-top: 56px; border-top: 1px solid var(--line); padding: 22px 0 40px; color: var(--pencil); font-size: .9rem; }
+.footIn { display: flex; gap: 12px 24px; flex-wrap: wrap; align-items: center; }
+.sp { flex: 1; }
+@media (max-width: 520px) { .hideS { display: none; } }

@@ -1,5 +1,5 @@
 // Validate one paper: JS parses, 100 questions numbered 1-100, 4 options each.
-// Usage: node scripts/check.js papers/day-09.html
+// Usage: node scripts/check.js public/papers/day-09.html
 const fs = require("fs");
 const f = process.argv[2];
 const h = fs.readFileSync(f, "utf8");
