@@ -5,7 +5,7 @@
     "name": "Intermediate",
     "order": 1,
     "passMark": 0.7,
-    "examReady": false
+    "examReady": true
   },
   {
     "id": "B2",

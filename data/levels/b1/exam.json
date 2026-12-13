@@ -131,6 +131,526 @@
       "why": "<i>in 2018</i> is a finished time → past simple <b>finished</b>."
     },
     {
+      "id": "g-011",
+      "tag": "present-simple-continuous",
+      "q": "Ms Bopha ______ to work by motorbike every day.",
+      "options": [
+        "goes",
+        "is going",
+        "go",
+        "going"
+      ],
+      "answer": 0,
+      "why": "<i>every day</i> = a routine → present simple <b>goes</b> (singular subject, so -es)."
+    },
+    {
+      "id": "g-012",
+      "tag": "present-simple-continuous",
+      "q": "Look! The workers ______ the national flag in front of the provincial hall.",
+      "options": [
+        "raise",
+        "are raising",
+        "raises",
+        "raised"
+      ],
+      "answer": 1,
+      "why": "<i>Look!</i> shows the action is happening now → present continuous <b>are raising</b>."
+    },
+    {
+      "id": "g-013",
+      "tag": "present-simple-continuous",
+      "q": "This box ______ important documents, so please keep it safe.",
+      "options": [
+        "is containing",
+        "contain",
+        "contains",
+        "containing"
+      ],
+      "answer": 2,
+      "why": "<i>contain</i> is a state verb, so no -ing → <b>contains</b> (singular subject)."
+    },
+    {
+      "id": "g-014",
+      "tag": "present-simple-continuous",
+      "q": "Mr Dara is not in the office today. He ______ a training course in Bangkok this week.",
+      "options": [
+        "attends",
+        "attend",
+        "attending",
+        "is attending"
+      ],
+      "answer": 3,
+      "why": "<i>this week</i> + a temporary situation happening now → present continuous <b>is attending</b>."
+    },
+    {
+      "id": "g-015",
+      "tag": "present-simple-continuous",
+      "q": "The Tonle Sap River ______ direction twice a year.",
+      "options": [
+        "changes",
+        "is changing",
+        "change",
+        "changing"
+      ],
+      "answer": 0,
+      "why": "<i>twice a year</i> = a regular natural fact → present simple <b>changes</b>."
+    },
+    {
+      "id": "g-016",
+      "tag": "present-simple-continuous",
+      "q": "______ you agree with the new plan?",
+      "options": [
+        "Are",
+        "Do",
+        "Does",
+        "Is"
+      ],
+      "answer": 1,
+      "why": "<i>agree</i> is a state verb and a normal verb, so the question uses <b>Do</b> + base verb. <i>Are you agree</i> is a common mistake."
+    },
+    {
+      "id": "g-017",
+      "tag": "present-simple-continuous",
+      "q": "The prices of building materials ______ at the moment because demand is high.",
+      "options": [
+        "go up",
+        "goes up",
+        "are going up",
+        "is going up"
+      ],
+      "answer": 2,
+      "why": "<i>at the moment</i> + a changing situation → present continuous. The subject <i>prices</i> is plural → <b>are going up</b>."
+    },
+    {
+      "id": "g-018",
+      "tag": "present-simple-continuous",
+      "q": "My manager ______ coffee; she always drinks tea.",
+      "options": [
+        "isn’t liking",
+        "not like",
+        "don’t like",
+        "doesn’t like"
+      ],
+      "answer": 3,
+      "why": "<i>like</i> is a state verb → present simple. The subject <i>My manager</i> is singular → <b>doesn’t like</b>."
+    },
+    {
+      "id": "g-019",
+      "tag": "past-simple-continuous",
+      "q": "Ms Kanha ______ dinner when her manager phoned, so she stopped eating to answer.",
+      "options": [
+        "had",
+        "was having",
+        "has",
+        "were having"
+      ],
+      "answer": 1,
+      "why": "She was in the middle of dinner when the phone call came (<i>she stopped eating</i>) → <b>was having</b>."
+    },
+    {
+      "id": "g-020",
+      "tag": "past-simple-continuous",
+      "q": "What ______ at ten o’clock yesterday morning? I called you twice.",
+      "options": [
+        "were you doing",
+        "are you doing",
+        "do you do",
+        "was you doing"
+      ],
+      "answer": 0,
+      "why": "An action in progress at a past moment → past continuous question <b>were you doing</b>. <i>was you</i> is wrong agreement."
+    },
+    {
+      "id": "g-021",
+      "tag": "past-simple-continuous",
+      "q": "The officials ______ the votes when the lights went out, so they had to stop.",
+      "options": [
+        "count",
+        "was counting",
+        "were counting",
+        "have counted"
+      ],
+      "answer": 2,
+      "why": "Long action interrupted by a short one (<i>the lights went out</i>) → past continuous; plural subject → <b>were counting</b>."
+    },
+    {
+      "id": "g-022",
+      "tag": "past-simple-continuous",
+      "q": "While the delegation was visiting Siem Reap, the weather suddenly ______.",
+      "options": [
+        "was changing",
+        "changes",
+        "were changing",
+        "changed"
+      ],
+      "answer": 3,
+      "why": "<i>suddenly</i> = a short event that happened during the long action → past simple <b>changed</b>."
+    },
+    {
+      "id": "g-023",
+      "tag": "past-simple-continuous",
+      "q": "Last Monday the minister ______ the new hospital and met the staff.",
+      "options": [
+        "opened",
+        "was opening",
+        "opens",
+        "were opening"
+      ],
+      "answer": 0,
+      "why": "Two complete actions one after the other on a finished day → past simple <b>opened</b>, matching <i>met</i>."
+    },
+    {
+      "id": "g-024",
+      "tag": "past-simple-continuous",
+      "q": "Sorry, I ______ when you were explaining the new rules. Could you repeat them?",
+      "options": [
+        "not listen",
+        "wasn’t listening",
+        "weren’t listening",
+        "don’t listen"
+      ],
+      "answer": 1,
+      "why": "Two actions in progress at the same time → past continuous <b>wasn’t listening</b> (<i>I</i> takes <i>was</i>)."
+    },
+    {
+      "id": "g-025",
+      "tag": "past-simple-continuous",
+      "q": "I ______ my ID card while I was queuing at the passport office.",
+      "options": [
+        "was losing",
+        "lose",
+        "lost",
+        "were losing"
+      ],
+      "answer": 2,
+      "why": "Losing a card is a short event that happened during the long action (<i>was queuing</i>) → past simple <b>lost</b>."
+    },
+    {
+      "id": "g-026",
+      "tag": "past-simple-continuous",
+      "q": "At midnight, the election officers were still ______ the votes.",
+      "options": [
+        "count",
+        "counted",
+        "counts",
+        "counting"
+      ],
+      "answer": 3,
+      "why": "Past continuous = <i>were</i> + -ing → <b>counting</b>."
+    },
+    {
+      "id": "g-027",
+      "tag": "future-forms",
+      "q": "I’m sure the new hospital ______ many lives.",
+      "options": [
+        "will save",
+        "saves",
+        "saving",
+        "saved"
+      ],
+      "answer": 0,
+      "why": "<i>I’m sure</i> + a prediction → <b>will save</b>."
+    },
+    {
+      "id": "g-028",
+      "tag": "future-forms",
+      "q": "Before you ______ the office tonight, please turn off the air conditioner.",
+      "options": [
+        "will leave",
+        "leave",
+        "are going to leave",
+        "left"
+      ],
+      "answer": 1,
+      "why": "After <i>before</i> in a future sentence → present simple <b>leave</b>, not <i>will leave</i>."
+    },
+    {
+      "id": "g-029",
+      "tag": "future-forms",
+      "q": "My sister ______ married in December; the wedding hall is already booked.",
+      "options": [
+        "got",
+        "get",
+        "is getting",
+        "will getting"
+      ],
+      "answer": 2,
+      "why": "A fixed arrangement (the hall is booked) → present continuous <b>is getting</b> married. <i>will getting</i> is a wrong form."
+    },
+    {
+      "id": "g-030",
+      "tag": "future-forms",
+      "q": "I don’t have a pen. – That’s OK, I ______ you mine.",
+      "options": [
+        "lend",
+        "am lending",
+        "lent",
+        "’ll lend"
+      ],
+      "answer": 3,
+      "why": "A spontaneous offer made at the moment of speaking → <b>’ll lend</b>."
+    },
+    {
+      "id": "g-031",
+      "tag": "future-forms",
+      "q": "The ASEAN Summit ______ on 10 May, according to the official calendar.",
+      "options": [
+        "starts",
+        "start",
+        "starting",
+        "is start"
+      ],
+      "answer": 0,
+      "why": "An official schedule → present simple; singular subject → <b>starts</b>."
+    },
+    {
+      "id": "g-032",
+      "tag": "future-forms",
+      "q": "We will wait here until the director ______ back.",
+      "options": [
+        "will come",
+        "comes",
+        "is going to come",
+        "came"
+      ],
+      "answer": 1,
+      "why": "After <i>until</i> in a future sentence → present simple <b>comes</b>."
+    },
+    {
+      "id": "g-033",
+      "tag": "future-forms",
+      "q": "That truck is going much too fast. It ______ crash!",
+      "options": [
+        "going to",
+        "will to",
+        "is going to",
+        "is going"
+      ],
+      "answer": 2,
+      "why": "A prediction from what we can see now → <b>is going to</b> crash (be + going + to)."
+    },
+    {
+      "id": "g-034",
+      "tag": "future-forms",
+      "q": "I have already bought the tickets. We ______ to Bangkok on Friday.",
+      "options": [
+        "flying",
+        "flew",
+        "are fly",
+        "are flying"
+      ],
+      "answer": 3,
+      "why": "A fixed arrangement (tickets bought) → present continuous <b>are flying</b>."
+    },
+    {
+      "id": "g-035",
+      "tag": "subject-verb-agreement",
+      "q": "The price of vegetables ______ gone up this month.",
+      "options": [
+        "has",
+        "have",
+        "are",
+        "were"
+      ],
+      "answer": 0,
+      "why": "The subject is <i>The price</i> (singular), not <i>vegetables</i> → <b>has</b>."
+    },
+    {
+      "id": "g-036",
+      "tag": "subject-verb-agreement",
+      "q": "Most of the students in this class ______ from Kandal province.",
+      "options": [
+        "comes",
+        "come",
+        "is coming",
+        "has come"
+      ],
+      "answer": 1,
+      "why": "<i>Most of</i> + a plural noun takes a plural verb → <b>come</b>."
+    },
+    {
+      "id": "g-037",
+      "tag": "subject-verb-agreement",
+      "q": "Each applicant ______ to bring two photos and a copy of his or her ID card.",
+      "options": [
+        "need",
+        "have",
+        "needs",
+        "are needing"
+      ],
+      "answer": 2,
+      "why": "<i>Each</i> + singular noun → singular verb <b>needs</b>."
+    },
+    {
+      "id": "g-038",
+      "tag": "subject-verb-agreement",
+      "q": "There ______ an important message for you on your desk.",
+      "options": [
+        "are",
+        "were",
+        "have",
+        "is"
+      ],
+      "answer": 3,
+      "why": "After <i>There</i>, the verb agrees with <i>an important message</i> (singular) → <b>is</b>."
+    },
+    {
+      "id": "g-039",
+      "tag": "subject-verb-agreement",
+      "q": "The advice that the consultants gave us ______ very helpful.",
+      "options": [
+        "was",
+        "were",
+        "are",
+        "have been"
+      ],
+      "answer": 0,
+      "why": "<i>advice</i> is uncountable and singular; <i>the consultants</i> is not the subject → <b>was</b>."
+    },
+    {
+      "id": "g-040",
+      "tag": "subject-verb-agreement",
+      "q": "The documents on my desk ______ to be signed today.",
+      "options": [
+        "needs",
+        "need",
+        "is needing",
+        "has needed"
+      ],
+      "answer": 1,
+      "why": "The subject is <i>The documents</i> (plural), not <i>my desk</i> → <b>need</b>."
+    },
+    {
+      "id": "g-041",
+      "tag": "subject-verb-agreement",
+      "q": "Neither the report nor the photos ______ ready yet.",
+      "options": [
+        "is",
+        "was",
+        "are",
+        "has"
+      ],
+      "answer": 2,
+      "why": "With <i>neither … nor</i>, the verb agrees with the nearer subject, <i>the photos</i> (plural) → <b>are</b>."
+    },
+    {
+      "id": "g-042",
+      "tag": "subject-verb-agreement",
+      "q": "One of the cars in the ministry’s car park ______ broken.",
+      "options": [
+        "are",
+        "were",
+        "have",
+        "is"
+      ],
+      "answer": 3,
+      "why": "The subject is <i>One</i> (singular), not <i>cars</i> → <b>is</b>."
+    },
+    {
+      "id": "g-043",
+      "tag": "articles",
+      "q": "Mr Pheap works as ______ accountant in a provincial office.",
+      "options": [
+        "an",
+        "a",
+        "the",
+        "(no article)"
+      ],
+      "answer": 0,
+      "why": "A job + a word beginning with a vowel sound → <b>an</b> accountant."
+    },
+    {
+      "id": "g-044",
+      "tag": "articles",
+      "q": "______ Gulf of Thailand lies to the south of Cambodia.",
+      "options": [
+        "A",
+        "The",
+        "An",
+        "(no article)"
+      ],
+      "answer": 1,
+      "why": "Names of seas, gulfs and oceans take <b>The</b>: <i>the Gulf of Thailand</i>, <i>the Pacific Ocean</i>."
+    },
+    {
+      "id": "g-045",
+      "tag": "articles",
+      "q": "Ms Dany usually goes to ______ work by bus.",
+      "options": [
+        "a",
+        "the",
+        "(no article)",
+        "an"
+      ],
+      "answer": 2,
+      "why": "<i>go to work</i> takes no article → <b>(no article)</b>."
+    },
+    {
+      "id": "g-046",
+      "tag": "articles",
+      "q": "The ministry has hired ______ new IT expert. ______ expert will start on Monday.",
+      "options": [
+        "a / An",
+        "the / A",
+        "a / A",
+        "a / The"
+      ],
+      "answer": 3,
+      "why": "First mention → <i>a</i>; second mention (we now know which expert) → <i>The</i>. Answer: <b>a / The</b>."
+    },
+    {
+      "id": "g-047",
+      "tag": "articles",
+      "q": "This is ______ biggest project in the province.",
+      "options": [
+        "the",
+        "a",
+        "an",
+        "(no article)"
+      ],
+      "answer": 0,
+      "why": "Superlatives (<i>biggest</i>) take <b>the</b>."
+    },
+    {
+      "id": "g-048",
+      "tag": "articles",
+      "q": "______ Vietnam and ______ Laos share a border with Cambodia.",
+      "options": [
+        "The / the",
+        "(no article) / (no article)",
+        "A / a",
+        "The / (no article)"
+      ],
+      "answer": 1,
+      "why": "Most country names take no article → <b>(no article) / (no article)</b>: <i>Vietnam and Laos</i>."
+    },
+    {
+      "id": "g-049",
+      "tag": "articles",
+      "q": "We waited for nearly ______ hour before the minister arrived.",
+      "options": [
+        "a",
+        "the",
+        "an",
+        "(no article)"
+      ],
+      "answer": 2,
+      "why": "<i>hour</i> begins with a silent h (a vowel sound) → <b>an</b> hour."
+    },
+    {
+      "id": "g-050",
+      "tag": "articles",
+      "q": "______ Mekong River flows through ______ Phnom Penh.",
+      "options": [
+        "A / the",
+        "(no article) / the",
+        "The / the",
+        "The / (no article)"
+      ],
+      "answer": 3,
+      "why": "Rivers take <i>the</i>; city names take no article → <b>The / (no article)</b>."
+    },
+    {
       "id": "g-051",
       "tag": "quantifiers",
       "q": "How ______ money does the province need for the new hospital?",

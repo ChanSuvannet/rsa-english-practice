@@ -1,5 +1,575 @@
 [
   {
+    "id": "present-simple-continuous",
+    "title": "Present simple or present continuous?",
+    "goal": "Choose correctly between ‘works’ and ‘is working’ by looking at the time words and the type of verb.",
+    "goalKm": "ជ្រើសរើសឲ្យបានត្រឹមត្រូវរវាង ‘works’ និង ‘is working’ ដោយមើលពាក្យបង្ហាញពេលវេលា និងប្រភេទកិរិយាស័ព្ទ។",
+    "learn": "<p>Use the <b>present simple</b> (works, does, goes) for <b>habits, routines, facts</b> and things that are\n<b>always or generally true</b>: <i>The office opens at 7:30. The Mekong flows into the sea.</i></p>\n<p>Use the <b>present continuous</b> (<b>am/is/are + -ing</b>: is working, are writing) for an action <b>happening now</b>,\na <b>temporary</b> situation, or a situation that is <b>changing</b>.</p>\n<table><thead><tr><th>Present simple – habit / fact</th><th>Present continuous – now / temporary</th></tr></thead><tbody>\n<tr><td>always, usually, often, never</td><td>now, right now, at the moment</td></tr>\n<tr><td>every day / week / year</td><td>Look! Listen! Be quiet!</td></tr>\n<tr><td>once a month, twice a year</td><td>this week / this month (only for a short time)</td></tr>\n<tr><td>How often …?</td><td>currently, at present, these days (changing)</td></tr>\n</tbody></table>\n<p><b>State verbs</b> are normally <b>not</b> used in the continuous: <i>know, understand, believe, need, want,\nbelong, own, contain, consist of, prefer, mean, seem</i>.</p>",
+    "learnKm": "ប្រើ Present simple សម្រាប់ទម្លាប់ ការពិតទូទៅ និងកាលវិភាគ (always, usually, every day)។\nប្រើ Present continuous (am/is/are + V-ing) សម្រាប់សកម្មភាពកំពុងកើតឡើងឥឡូវ ឬស្ថានភាពបណ្ដោះអាសន្ន (now, at the moment, this week)។ កិរិយាស័ព្ទស្ថានភាព ដូចជា know, believe, belong មិនប្រើក្នុងទម្រង់ continuous ទេ។",
+    "examples": [
+      [
+        "The Ministry of Planning <b>publishes</b> a statistics report every year.",
+        "every year = a routine → present simple"
+      ],
+      [
+        "Please be quiet. The officers <b>are counting</b> the ballot papers now.",
+        "now = happening at this moment → present continuous"
+      ],
+      [
+        "Mr Rithy usually works in Phnom Penh, but this month he <b>is working</b> in Kep.",
+        "usually = habit; this month = temporary → present continuous"
+      ],
+      [
+        "This land <b>belongs</b> to the state.",
+        "belong is a state verb → never ‘is belonging’"
+      ],
+      [
+        "The number of people who pay their taxes online <b>is rising</b> quickly.",
+        "a situation that is changing → present continuous"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – state verbs.</b> <i>know, understand, believe, need, want, belong, contain, consist of</i>\ndo not take -ing: “I <u>am not understanding</u> the rule” is wrong → <i>I don’t understand the rule</i>.</p>\n<p><b class=\"t\">Trap 2 – the clue is in another sentence.</b> “Where is Ms Chanthy? – She ______ to the governor on the phone.”\nThe question <i>Where is …?</i> shows the action is happening now → <i>is talking</i>.</p>\n<p><b class=\"t\">Trap 3 – he / she / it + -s.</b> In the present simple, a singular subject needs <i>-s</i>:\n<i>The director usually <b>arrives</b> at 7:00</i>, not <i>arrive</i>. Questions and negatives use <i>does / doesn’t</i> + base verb.</p>\n<p><b class=\"t\">Trap 4 – What do you do? / What are you doing?</b> <i>What do you do?</i> asks about your job;\n<i>What are you doing?</i> asks about this moment.</p>",
+    "words": [
+      [
+        "routine",
+        "something you do regularly, in the same way",
+        "ទម្លាប់ប្រចាំ"
+      ],
+      [
+        "temporary",
+        "lasting only for a short time",
+        "បណ្ដោះអាសន្ន"
+      ],
+      [
+        "regulation",
+        "an official rule",
+        "បទប្បញ្ញត្តិ"
+      ],
+      [
+        "belong to",
+        "to be owned by",
+        "ជាកម្មសិទ្ធិរបស់"
+      ],
+      [
+        "minutes",
+        "the written record of what was said in a meeting",
+        "កំណត់ហេតុប្រជុំ"
+      ],
+      [
+        "ballot paper",
+        "the paper on which a person votes",
+        "សន្លឹកឆ្នោត"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "The provincial council usually ______ once a month to discuss the budget.",
+        "options": [
+          "is meeting",
+          "meets",
+          "meeting",
+          "are meeting"
+        ],
+        "answer": 1,
+        "why": "<i>usually</i> and <i>once a month</i> show a routine → present simple <b>meets</b>. The subject <i>council</i> is singular, so it needs <i>-s</i>; <i>is meeting</i> is for an action happening now; <i>meeting</i> has no auxiliary verb."
+      },
+      {
+        "q": "Please be quiet. The committee ______ candidates for the new posts in the next room at the moment.",
+        "options": [
+          "interviews",
+          "interviewed",
+          "is interviewing",
+          "interview"
+        ],
+        "answer": 2,
+        "why": "<i>Please be quiet</i> and <i>at the moment</i> show the action is happening now → present continuous <b>is interviewing</b>. <i>interviews</i> is for habits; <i>interviewed</i> is past."
+      },
+      {
+        "q": "The Mekong River ______ through six countries, including Cambodia.",
+        "options": [
+          "flows",
+          "is flowing",
+          "flow",
+          "are flowing"
+        ],
+        "answer": 0,
+        "why": "This is a permanent fact of geography → present simple <b>flows</b>. The continuous is for temporary actions, and <i>flow</i> does not agree with the singular subject <i>The Mekong River</i>."
+      },
+      {
+        "q": "I ______ what this new regulation means. Can you explain it to me?",
+        "options": [
+          "am not understanding",
+          "not understand",
+          "doesn’t understand",
+          "don’t understand"
+        ],
+        "answer": 3,
+        "why": "<i>understand</i> is a state verb, so it is not used in the continuous → <b>don’t understand</b>. <i>doesn’t</i> does not agree with <i>I</i>, and <i>not understand</i> has no auxiliary."
+      },
+      {
+        "q": "Mr Sovann normally works at the head office, but this month he ______ at the branch in Siem Reap.",
+        "options": [
+          "works",
+          "work",
+          "worked",
+          "is working"
+        ],
+        "answer": 3,
+        "why": "<i>normally</i> describes his usual job, but <i>this month</i> describes a temporary situation → present continuous <b>is working</b>."
+      },
+      {
+        "q": "This building ______ to the Ministry of Culture and Fine Arts.",
+        "options": [
+          "belongs",
+          "is belonging",
+          "belong",
+          "are belonging"
+        ],
+        "answer": 0,
+        "why": "<i>belong</i> is a state verb and is not used with -ing → <b>belongs</b>. The subject <i>This building</i> is singular, so <i>belong</i> without -s is wrong."
+      },
+      {
+        "q": "According to this week’s report, the price of rice ______ steadily at the moment.",
+        "options": [
+          "rises",
+          "rise",
+          "rising",
+          "is rising"
+        ],
+        "answer": 3,
+        "why": "<i>at the moment</i> + a situation that is changing → present continuous <b>is rising</b>. <i>rising</i> alone has no auxiliary, and <i>rise</i> does not agree with <i>the price</i>."
+      },
+      {
+        "q": "How often ______ the director visit the district offices?",
+        "options": [
+          "is",
+          "does",
+          "do",
+          "are"
+        ],
+        "answer": 1,
+        "why": "<i>How often</i> asks about a habit → present simple question <b>does</b> + base verb (<i>visit</i>). <i>do</i> does not agree with <i>the director</i>; <i>is … visit</i> is not a correct form."
+      },
+      {
+        "q": "At present, the ministry ______ a new law on food safety; it will be ready next year.",
+        "options": [
+          "prepares",
+          "prepare",
+          "is preparing",
+          "prepared"
+        ],
+        "answer": 2,
+        "why": "<i>At present</i> + an unfinished job that will end next year = an action in progress now → <b>is preparing</b>. <i>prepares</i> would describe a habit, and <i>prepared</i> is past."
+      },
+      {
+        "q": "In many ministries, civil servants ______ work at 7:30 every morning.",
+        "options": [
+          "are starting",
+          "starts",
+          "start",
+          "starting"
+        ],
+        "answer": 2,
+        "why": "<i>every morning</i> shows a routine → present simple. The subject <i>civil servants</i> is plural, so <b>start</b> with no -s. <i>are starting</i> is for now; <i>starting</i> has no auxiliary."
+      },
+      {
+        "q": "Where is Ms Chanthy? – She ______ to the governor on the phone. Please wait a moment.",
+        "options": [
+          "is talking",
+          "talks",
+          "talk",
+          "was talk"
+        ],
+        "answer": 0,
+        "why": "<i>Where is …?</i> and <i>Please wait a moment</i> show the action is happening now → <b>is talking</b>. <i>talks</i> is for a habit; <i>was talk</i> is not a correct form."
+      },
+      {
+        "q": "This report ______ three parts: an introduction, the main findings and the recommendations.",
+        "options": [
+          "is consisting of",
+          "consist of",
+          "consists of",
+          "consisting of"
+        ],
+        "answer": 2,
+        "why": "<i>consist of</i> is a state verb, so no -ing → <b>consists of</b>. The subject <i>This report</i> is singular, so it needs <i>-s</i>."
+      },
+      {
+        "q": "We ______ two more officers to deal with all the applications.",
+        "options": [
+          "need",
+          "are needing",
+          "needs",
+          "needing"
+        ],
+        "answer": 0,
+        "why": "<i>need</i> is a state verb and is not normally used in the continuous → <b>need</b>. <i>needs</i> does not agree with <i>We</i>; <i>needing</i> has no auxiliary."
+      },
+      {
+        "q": "Every year, thousands of foreign tourists ______ Angkor Wat.",
+        "options": [
+          "are visiting",
+          "visits",
+          "is visiting",
+          "visit"
+        ],
+        "answer": 3,
+        "why": "<i>Every year</i> shows something that happens regularly → present simple. The subject <i>thousands of tourists</i> is plural → <b>visit</b>."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "She is knowing the answer.",
+          "She knows the answer now.",
+          "She know the answer.",
+          "She is know the answer."
+        ],
+        "answer": 1,
+        "why": "<i>know</i> is a state verb, so we say <b>She knows the answer now</b> even with <i>now</i>. <i>is knowing</i> is wrong; <i>She know</i> has no -s; <i>is know</i> mixes two forms."
+      },
+      {
+        "q": "At the moment, the government ______ new roads in the north-eastern provinces.",
+        "options": [
+          "is building",
+          "builds",
+          "build",
+          "built"
+        ],
+        "answer": 0,
+        "why": "<i>At the moment</i> = now, and the work is not finished → present continuous <b>is building</b>. <i>built</i> is past; <i>build</i> does not agree with <i>the government</i>."
+      },
+      {
+        "q": "The deputy governor never ______ meat, so please order a vegetarian meal for her.",
+        "options": [
+          "is eating",
+          "eating",
+          "eats",
+          "eat"
+        ],
+        "answer": 2,
+        "why": "<i>never</i> describes a habit → present simple <b>eats</b> (singular subject, so -s). <i>never is eating</i> is not used for habits; <i>eat</i> needs -s here."
+      },
+      {
+        "q": "I ______ that the new online system will save everyone a lot of time.",
+        "options": [
+          "am believing",
+          "believes",
+          "believing",
+          "believe"
+        ],
+        "answer": 3,
+        "why": "<i>believe</i> is a state verb (an opinion), so it is not used with -ing → <b>believe</b>. <i>believes</i> does not agree with <i>I</i>."
+      },
+      {
+        "q": "Sorry, I can’t join you now because I ______ the minutes of this morning’s meeting.",
+        "options": [
+          "write",
+          "am writing",
+          "writes",
+          "wrote"
+        ],
+        "answer": 1,
+        "why": "<i>now</i> + an action in progress that stops me joining → present continuous <b>am writing</b>. <i>write</i> would be a habit; <i>wrote</i> is finished and past."
+      },
+      {
+        "q": "What ______? – I’m an accountant at the Ministry of Economy and Finance.",
+        "options": [
+          "are you doing",
+          "do you do",
+          "you do",
+          "does you do"
+        ],
+        "answer": 1,
+        "why": "The answer gives a job, so the question is <b>What do you do?</b> (present simple for a permanent situation). <i>What are you doing?</i> asks about this moment; <i>does you</i> is wrong agreement."
+      }
+    ]
+  },
+  {
+    "id": "past-simple-continuous",
+    "title": "Past simple or past continuous?",
+    "goal": "Use ‘was doing’ for an action in progress in the past and ‘did’ for a short, finished action, especially with when and while.",
+    "goalKm": "ប្រើ ‘was doing’ សម្រាប់សកម្មភាពកំពុងកើតឡើងក្នុងអតីតកាល និង ‘did’ សម្រាប់សកម្មភាពខ្លីដែលបានបញ្ចប់ ជាពិសេសជាមួយ when និង while។",
+    "learn": "<p>Use the <b>past simple</b> (worked, went, did) for a <b>finished action</b> in the past, and for actions that\nhappen <b>one after another</b>: <i>The minister arrived, gave a speech and left.</i></p>\n<p>Use the <b>past continuous</b> (<b>was/were + -ing</b>: was working, were talking) for an action that was\n<b>in progress</b> at a past moment – often a longer “background” action that a <b>short action interrupts</b>.</p>\n<table><thead><tr><th>Past continuous – in progress</th><th>Past simple – short / complete</th></tr></thead><tbody>\n<tr><td>While I <b>was typing</b>, …</td><td>… the power <b>went</b> off.</td></tr>\n<tr><td>at 9 a.m. yesterday, this time last week</td><td>yesterday, last year, in 1999, ago</td></tr>\n<tr><td>What <b>were</b> you <b>doing</b> when …?</td><td>What <b>did</b> you <b>do</b> when …? (your reaction)</td></tr>\n<tr><td>I / he / she / it <b>was</b>; we / you / they <b>were</b></td><td>suddenly, then, first, after that</td></tr>\n</tbody></table>\n<p>Two long actions at the same time: <i>While the minister <b>was speaking</b>, the journalists <b>were taking</b> photos.</i></p>",
+    "learnKm": "ប្រើ Past simple (V2) សម្រាប់សកម្មភាពខ្លី ឬដែលបានបញ្ចប់ក្នុងអតីតកាល។\nប្រើ Past continuous (was/were + V-ing) សម្រាប់សកម្មភាពដែលកំពុងកើតឡើងនៅពេលណាមួយក្នុងអតីតកាល ជាញឹកញាប់ត្រូវសកម្មភាពខ្លីមួយទៀតកាត់ផ្ដាច់។",
+    "examples": [
+      [
+        "At 10 a.m. yesterday, the director <b>was chairing</b> a meeting.",
+        "an action in progress at a past moment → past continuous"
+      ],
+      [
+        "While we <b>were checking</b> the documents, the power <b>went</b> off.",
+        "long background action + short interrupting action"
+      ],
+      [
+        "When the governor <b>arrived</b>, everyone <b>stood</b> up.",
+        "two short actions, one after the other → past simple + past simple"
+      ],
+      [
+        "The officers <b>were counting</b> the votes while the observers <b>were watching</b>.",
+        "two long actions at the same time → past continuous twice"
+      ],
+      [
+        "Cambodia <b>joined</b> ASEAN in 1999.",
+        "one finished event at a finished time → past simple"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – while vs when.</b> <i>while</i> usually introduces the <b>long</b> action (past continuous):\n“<u>While</u> I <i>was waiting</i>, …”. <i>when</i> often introduces the <b>short</b> action (past simple): “… <u>when</u> the phone <i>rang</i>.”</p>\n<p><b class=\"t\">Trap 2 – read the end of the sentence.</b> “He ______ his speech when the microphone stopped working, <u>so he had to start again</u>.”\nThe end shows he was in the middle of the speech → <i>was giving</i>.</p>\n<p><b class=\"t\">Trap 3 – state verbs.</b> <i>know, understand, want, need, believe</i> are not used in the continuous:\n<i>I <b>didn’t know</b> the answer</i>, not <i>I wasn’t knowing</i>.</p>\n<p><b class=\"t\">Trap 4 – was or were?</b> Plural subjects take <i>were</i>: <i>The officials <b>were</b> waiting</i>, not <i>was waiting</i>.</p>",
+    "words": [
+      [
+        "chair (a meeting)",
+        "to lead a meeting",
+        "ដឹកនាំកិច្ចប្រជុំ"
+      ],
+      [
+        "power cut",
+        "a time when the electricity supply stops",
+        "ការដាច់ចរន្តអគ្គិសនី"
+      ],
+      [
+        "delegation",
+        "a group of people sent to represent a country or organisation",
+        "គណៈប្រតិភូ"
+      ],
+      [
+        "inspect",
+        "to look at something carefully to check it",
+        "ត្រួតពិនិត្យ"
+      ],
+      [
+        "journalist",
+        "a person who writes news for newspapers, TV or websites",
+        "អ្នកសារព័ត៌មាន"
+      ],
+      [
+        "ballot box",
+        "the box where people put their votes",
+        "ហិបឆ្នោត"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "While the officials ______ the new bridge, it started to rain heavily.",
+        "options": [
+          "inspect",
+          "have inspected",
+          "were inspecting",
+          "was inspecting"
+        ],
+        "answer": 2,
+        "why": "<i>While</i> introduces the long background action → past continuous. The subject <i>the officials</i> is plural → <b>were inspecting</b>, not <i>was</i>."
+      },
+      {
+        "q": "The director ______ on the phone when the minister walked into the room, so he quickly ended the call.",
+        "options": [
+          "talked",
+          "was talking",
+          "talks",
+          "were talking"
+        ],
+        "answer": 1,
+        "why": "The call was in progress when the minister came in (he then <i>ended the call</i>) → past continuous <b>was talking</b>. <i>were</i> does not agree with <i>The director</i>."
+      },
+      {
+        "q": "Cambodia ______ ASEAN in 1999, becoming its tenth member.",
+        "options": [
+          "joined",
+          "was joining",
+          "joins",
+          "were joining"
+        ],
+        "answer": 0,
+        "why": "<i>in 1999</i> is a finished time and joining is one complete event → past simple <b>joined</b>."
+      },
+      {
+        "q": "When you called me at eight last night, I ______ the budget figures, so I couldn’t answer.",
+        "options": [
+          "checked",
+          "check",
+          "have checked",
+          "was checking"
+        ],
+        "answer": 3,
+        "why": "I was in the middle of the work when the short action (<i>you called</i>) happened → <b>was checking</b>. <i>checked</i> would mean I started checking after your call, which does not fit <i>so I couldn’t answer</i>."
+      },
+      {
+        "q": "When the governor arrived, the staff ______ up and welcomed him.",
+        "options": [
+          "stood",
+          "were standing",
+          "was standing",
+          "stand"
+        ],
+        "answer": 0,
+        "why": "Two short actions, one after the other (he arrived → they stood up → they welcomed him) → past simple <b>stood</b>, which also matches <i>welcomed</i>."
+      },
+      {
+        "q": "What ______ you doing when the power cut happened?",
+        "options": [
+          "did",
+          "was",
+          "were",
+          "are"
+        ],
+        "answer": 2,
+        "why": "<i>doing</i> needs a form of <i>be</i>: past continuous question <b>were you doing</b>. <i>was</i> does not go with <i>you</i>; <i>are</i> is present, but the power cut is past."
+      },
+      {
+        "q": "I ______ the answer to her question, so I asked my supervisor.",
+        "options": [
+          "wasn’t knowing",
+          "didn’t know",
+          "don’t know",
+          "not knew"
+        ],
+        "answer": 1,
+        "why": "<i>know</i> is a state verb, so no continuous → past simple <b>didn’t know</b>. <i>don’t know</i> is present, but <i>asked</i> is past; <i>not knew</i> is not a correct form."
+      },
+      {
+        "q": "While Mr Vanna was driving to Kampot, his car ______ down, so he arrived late.",
+        "options": [
+          "was breaking",
+          "breaks",
+          "were breaking",
+          "broke"
+        ],
+        "answer": 3,
+        "why": "The long action is <i>was driving</i>; the short action that interrupts it is past simple <b>broke</b> down."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "I was reading the report when my phone rang.",
+          "I was reading the report when my phone was ring.",
+          "I was read the report when my phone rang.",
+          "I reading the report when my phone rang."
+        ],
+        "answer": 0,
+        "why": "Long action = <i>was reading</i> (was + -ing); short action = <i>rang</i> (past simple) → <b>I was reading the report when my phone rang.</b> The other sentences use broken verb forms."
+      },
+      {
+        "q": "While the minister ______ to the audience, several journalists were taking photos.",
+        "options": [
+          "speak",
+          "has spoken",
+          "was speaking",
+          "were speaking"
+        ],
+        "answer": 2,
+        "why": "Two long actions at the same time in the past → past continuous. <i>the minister</i> is singular → <b>was speaking</b>."
+      },
+      {
+        "q": "Last year, the ministry ______ 300 new teachers for rural schools.",
+        "options": [
+          "is hiring",
+          "hire",
+          "hires",
+          "hired"
+        ],
+        "answer": 3,
+        "why": "<i>Last year</i> is a finished time and the action is complete → past simple <b>hired</b>."
+      },
+      {
+        "q": "The fire alarm suddenly ______ while the staff were having lunch.",
+        "options": [
+          "was going off",
+          "went off",
+          "goes off",
+          "were going off"
+        ],
+        "answer": 1,
+        "why": "<i>suddenly</i> shows a short single event that interrupts the long action (<i>were having lunch</i>) → past simple <b>went off</b>."
+      },
+      {
+        "q": "What did the minister do when he heard the news? – He ______ an emergency meeting.",
+        "options": [
+          "called",
+          "was calling",
+          "calls",
+          "were calling"
+        ],
+        "answer": 0,
+        "why": "<i>What did he do when …?</i> asks about his reaction, an action that came after the news → past simple <b>called</b>."
+      },
+      {
+        "q": "The secretary ______ a letter when the computer suddenly crashed, so she lost her work.",
+        "options": [
+          "typed",
+          "types",
+          "was typing",
+          "were typing"
+        ],
+        "answer": 2,
+        "why": "She was in the middle of typing when the computer crashed (so she lost her work) → <b>was typing</b>. <i>were</i> does not agree with <i>The secretary</i>."
+      },
+      {
+        "q": "Yesterday the director ______ the report, signed it and sent it to the minister.",
+        "options": [
+          "was reading",
+          "reads",
+          "were reading",
+          "read"
+        ],
+        "answer": 3,
+        "why": "Three complete actions one after another → past simple <b>read</b>, which matches <i>signed</i> and <i>sent</i>."
+      },
+      {
+        "q": "While I ______ through the old files, I found a letter from 1995.",
+        "options": [
+          "have looked",
+          "was looking",
+          "were looking",
+          "look"
+        ],
+        "answer": 1,
+        "why": "<i>While</i> + the long background action → past continuous. <i>I</i> takes <i>was</i> → <b>was looking</b>."
+      },
+      {
+        "q": "This time last week, we ______ the ASEAN workshop in Vientiane.",
+        "options": [
+          "attend",
+          "was attending",
+          "have attended",
+          "were attending"
+        ],
+        "answer": 3,
+        "why": "<i>This time last week</i> = an action in progress at a past moment → past continuous. <i>we</i> takes <i>were</i> → <b>were attending</b>."
+      },
+      {
+        "q": "The minister ______ his speech when the microphone stopped working, so he had to start again.",
+        "options": [
+          "was giving",
+          "gave",
+          "gives",
+          "were giving"
+        ],
+        "answer": 0,
+        "why": "He was in the middle of the speech when the microphone stopped → <b>was giving</b>. <i>gave</i> would mean the speech was complete, which does not fit <i>had to start again</i>."
+      },
+      {
+        "q": "The two officers ______ about the budget when we came in, but they stopped and smiled at us.",
+        "options": [
+          "talked",
+          "was talking",
+          "were talking",
+          "talk"
+        ],
+        "answer": 2,
+        "why": "They were in the middle of talking when we came in (<i>they stopped</i>) → past continuous. The subject is plural → <b>were talking</b>."
+      },
+      {
+        "q": "The phone rang several times while I ______ a shower, but I didn’t hear it.",
+        "options": [
+          "have",
+          "was having",
+          "were having",
+          "am having"
+        ],
+        "answer": 1,
+        "why": "<i>while</i> + the long action in the past → past continuous <b>was having</b>. <i>were</i> does not go with <i>I</i>; <i>am having</i> is present."
+      }
+    ]
+  },
+  {
     "id": "present-perfect",
     "title": "Present perfect or past simple?",
     "goal": "Choose correctly between ‘has done’ and ‘did’ in exam sentences.",
@@ -281,6 +851,861 @@
         ],
         "answer": 1,
         "why": "<i>Yesterday</i> is a finished time → past simple <b>left</b>. The present perfect never goes with <i>yesterday</i>."
+      }
+    ]
+  },
+  {
+    "id": "future-forms",
+    "title": "Future forms: will, going to, present continuous",
+    "goal": "Choose the right way to talk about the future, and use the present simple after when, as soon as, until and if.",
+    "goalKm": "ជ្រើសរើសទម្រង់អនាគតឲ្យត្រឹមត្រូវ ហើយប្រើ present simple បន្ទាប់ពី when, as soon as, until និង if។",
+    "learn": "<p>English has several ways to talk about the future. Each one has its own job.</p>\n<table><thead><tr><th>Form</th><th>Use</th><th>Example</th></tr></thead><tbody>\n<tr><td><b>will</b> + base verb</td><td>a decision made <b>now</b>, an offer, a promise, a prediction (I think / I’m sure)</td><td><i>The phone is ringing – I’ll answer it.</i></td></tr>\n<tr><td><b>am/is/are going to</b> + base verb</td><td>a plan <b>already decided</b>; a prediction from what we can see now</td><td><i>Look at those clouds! It’s going to rain.</i></td></tr>\n<tr><td><b>present continuous</b></td><td>a fixed <b>arrangement</b> with a time and place</td><td><i>I’m meeting the governor at 3 p.m. tomorrow.</i></td></tr>\n<tr><td><b>present simple</b></td><td>timetables and official schedules</td><td><i>The flight leaves at 6:40.</i></td></tr>\n</tbody></table>\n<p><b>Time clauses:</b> after <i>when, before, after, as soon as, until</i> and <i>if</i> we use the <b>present simple</b>,\nnot <i>will</i>: <i>When the minister <b>arrives</b>, the ceremony will begin.</i></p>",
+    "learnKm": "ប្រើ will សម្រាប់ការសម្រេចចិត្តភ្លាមៗ ការសន្យា និងការទស្សន៍ទាយ ហើយប្រើ be going to សម្រាប់គម្រោងដែលបានសម្រេចរួច។ ប្រើ present continuous សម្រាប់ការណាត់ជួបដែលបានរៀបចំរួច។\nបន្ទាប់ពី when, before, as soon as, until និង if ត្រូវប្រើ present simple មិនមែន will ទេ។",
+    "examples": [
+      [
+        "The printer is broken? Don’t worry, I<b>’ll call</b> the technician.",
+        "decision made at the moment of speaking → will"
+      ],
+      [
+        "The ministry <b>is going to open</b> a new office in Kratie next year; the plan was approved last month.",
+        "a plan already decided → going to"
+      ],
+      [
+        "I<b>’m meeting</b> the deputy governor at 3 p.m. tomorrow.",
+        "a fixed arrangement with a time → present continuous"
+      ],
+      [
+        "The bus to Battambang <b>leaves</b> at 7:00 every morning.",
+        "a timetable → present simple"
+      ],
+      [
+        "As soon as the results <b>arrive</b>, I <b>will send</b> them to you.",
+        "time clause (as soon as) → present simple, not will"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – will after when / if.</b> “I will call you when I <u>will arrive</u>” is wrong.\nAfter <i>when, before, after, as soon as, until, if</i> use the present simple: <i>when I <b>arrive</b></i>.</p>\n<p><b class=\"t\">Trap 2 – a new decision.</b> If the speaker has <u>just</u> learned the situation (“Oh, I didn’t know!”),\nthere was no plan before → <i>I’ll …</i>, not <i>I’m going to …</i>.</p>\n<p><b class=\"t\">Trap 3 – the form of going to.</b> You need all three parts: <b>be + going + to</b> + base verb.\n<i>She going to apply</i> and <i>She is going apply</i> are both wrong.</p>\n<p><b class=\"t\">Trap 4 – will + base verb.</b> Never <i>will to go</i> or <i>will going</i>; always <i>will go</i>.</p>",
+    "words": [
+      [
+        "arrangement",
+        "a plan made with other people for a fixed time",
+        "ការណាត់ជួប / ការរៀបចំ"
+      ],
+      [
+        "forecast",
+        "a statement about what will probably happen, e.g. the weather",
+        "ការព្យាករ"
+      ],
+      [
+        "register",
+        "to put your name on an official list",
+        "ចុះឈ្មោះ"
+      ],
+      [
+        "workshop",
+        "a meeting where people learn about and discuss a subject",
+        "សិក្ខាសាលា"
+      ],
+      [
+        "promise",
+        "to say that you will certainly do something",
+        "សន្យា"
+      ],
+      [
+        "timetable",
+        "a list of the times when buses, trains or flights leave and arrive",
+        "កាលវិភាគ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "The phone is ringing. – Don’t worry, I ______ it.",
+        "options": [
+          "’ll answer",
+          "am going to answer",
+          "answered",
+          "answering"
+        ],
+        "answer": 0,
+        "why": "The speaker decides at the moment of speaking and offers to help → <b>’ll answer</b>. <i>going to</i> is for a plan made before; <i>answered</i> is past."
+      },
+      {
+        "q": "The plan was approved last month: next year the ministry ______ two new offices in Kratie.",
+        "options": [
+          "is going open",
+          "is going to open",
+          "going to open",
+          "is going to opening"
+        ],
+        "answer": 1,
+        "why": "A decided plan → <b>is going to open</b> (be + going + to + verb). <i>is going open</i> has no <i>to</i>; <i>going to open</i> has no <i>is</i>; <i>is going to opening</i> is not a correct form."
+      },
+      {
+        "q": "When the minister ______, the ceremony will begin.",
+        "options": [
+          "will arrive",
+          "is going to arrive",
+          "arrives",
+          "arrived"
+        ],
+        "answer": 2,
+        "why": "After <i>when</i> in a sentence about the future we use the present simple → <b>arrives</b>, not <i>will arrive</i> or <i>is going to arrive</i>."
+      },
+      {
+        "q": "I ______ the governor at 3 p.m. tomorrow. The meeting is already in my diary.",
+        "options": [
+          "meet",
+          "met",
+          "am meet",
+          "am meeting"
+        ],
+        "answer": 3,
+        "why": "A fixed arrangement with a time → present continuous <b>am meeting</b>. <i>am meet</i> is not a correct form; <i>met</i> is past."
+      },
+      {
+        "q": "I promise I ______ you the report before Friday.",
+        "options": [
+          "will send",
+          "sent",
+          "am send",
+          "sending"
+        ],
+        "answer": 0,
+        "why": "A promise about the future → <b>will send</b>. <i>sent</i> is past; <i>am send</i> and <i>sending</i> are broken forms."
+      },
+      {
+        "q": "Look at those dark clouds! It ______ rain.",
+        "options": [
+          "going to",
+          "is going to",
+          "will to",
+          "is going"
+        ],
+        "answer": 1,
+        "why": "A prediction from what we can see now → <b>is going to</b> rain. <i>going to</i> needs <i>is</i>; <i>will to</i> and <i>is going</i> (without <i>to</i>) are wrong forms."
+      },
+      {
+        "q": "______ you help me carry these files to the meeting room, please?",
+        "options": [
+          "Are",
+          "Do",
+          "Will",
+          "Going to"
+        ],
+        "answer": 2,
+        "why": "A polite request about the near future → <b>Will you help …?</b> <i>Are you help</i> is not a correct form, and <i>Do you help</i> asks about a habit."
+      },
+      {
+        "q": "We will not make a decision until the committee ______ the report.",
+        "options": [
+          "will read",
+          "is going to read",
+          "reading",
+          "reads"
+        ],
+        "answer": 3,
+        "why": "After <i>until</i> in a future sentence we use the present simple → <b>reads</b>. <i>will read</i> and <i>is going to read</i> are not used after <i>until</i>."
+      },
+      {
+        "q": "I think the new road ______ travel times when it opens next year.",
+        "options": [
+          "will reduce",
+          "reduces",
+          "is reducing",
+          "reduced"
+        ],
+        "answer": 0,
+        "why": "<i>I think</i> + a prediction about next year → <b>will reduce</b>. <i>reduces</i> and <i>is reducing</i> describe now, and the road is not open yet; <i>reduced</i> is past."
+      },
+      {
+        "q": "Oh no, we have no printer paper left! – Really? I didn’t know. I ______ and buy some now.",
+        "options": [
+          "went",
+          "’ll go",
+          "am going to go",
+          "go"
+        ],
+        "answer": 1,
+        "why": "The speaker has just learned the problem (<i>I didn’t know</i>), so it is a new decision → <b>’ll go</b>. <i>going to</i> is for a plan made earlier."
+      },
+      {
+        "q": "Why are you studying so hard? – I ______ take the RSA entrance exam next month. I registered last week.",
+        "options": [
+          "going to",
+          "will to",
+          "am going to",
+          "am going"
+        ],
+        "answer": 2,
+        "why": "A plan already decided (<i>I registered last week</i>) → <b>am going to</b> take. <i>going to</i> has no <i>am</i>; <i>am going</i> has no <i>to</i>; <i>will to</i> is never correct."
+      },
+      {
+        "q": "As soon as I ______ the results, I will email them to you.",
+        "options": [
+          "will get",
+          "got",
+          "am going to get",
+          "get"
+        ],
+        "answer": 3,
+        "why": "After <i>as soon as</i> in a future sentence → present simple <b>get</b>. Future forms are not used in the time clause."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "I will call you when I will arrive in Phnom Penh.",
+          "I call you when I arrive in Phnom Penh.",
+          "I will call you when I arrive in Phnom Penh.",
+          "I am call you when I arrive in Phnom Penh."
+        ],
+        "answer": 2,
+        "why": "Main clause = future (<i>will call</i>); time clause after <i>when</i> = present simple (<i>arrive</i>) → <b>I will call you when I arrive in Phnom Penh.</b>"
+      },
+      {
+        "q": "According to the airline’s timetable, the flight to Singapore ______ at 6:40 tomorrow morning.",
+        "options": [
+          "leave",
+          "leaves",
+          "leaving",
+          "is leave"
+        ],
+        "answer": 1,
+        "why": "Timetables use the present simple, and <i>the flight</i> is singular → <b>leaves</b>. <i>is leave</i> and <i>leaving</i> are broken forms."
+      },
+      {
+        "q": "Don’t worry about the presentation. I’m sure you ______ fine.",
+        "options": [
+          "are being",
+          "be",
+          "were",
+          "will be"
+        ],
+        "answer": 3,
+        "why": "<i>I’m sure</i> + a prediction about the future → <b>will be</b>. <i>were</i> is past; <i>be</i> has no auxiliary."
+      },
+      {
+        "q": "What ______ this weekend? – I’m visiting my parents in Takeo.",
+        "options": [
+          "are you doing",
+          "do you do",
+          "will you doing",
+          "you are doing"
+        ],
+        "answer": 0,
+        "why": "The answer is an arrangement in the present continuous, so the question is <b>What are you doing this weekend?</b> <i>do you do</i> asks about a job; <i>will you doing</i> is a wrong form."
+      },
+      {
+        "q": "If it ______ tomorrow, the opening ceremony will move into the hall.",
+        "options": [
+          "will rain",
+          "rains",
+          "would rain",
+          "rained"
+        ],
+        "answer": 1,
+        "why": "After <i>if</i> in a sentence about the future we use the present simple → <b>rains</b>. <i>will rain</i> and <i>would rain</i> are not used in the <i>if</i> clause here; <i>rained</i> is past."
+      },
+      {
+        "q": "We ______ a workshop on digital government next Thursday. The room and the speakers are already booked.",
+        "options": [
+          "are holding",
+          "holding",
+          "are hold",
+          "were holding"
+        ],
+        "answer": 0,
+        "why": "A fixed arrangement (everything is booked) → present continuous <b>are holding</b>. <i>were holding</i> is past; <i>holding</i> and <i>are hold</i> are broken forms."
+      },
+      {
+        "q": "According to the weather forecast, temperatures in Cambodia ______ above 38°C next week.",
+        "options": [
+          "rise",
+          "rose",
+          "are rise",
+          "will rise"
+        ],
+        "answer": 3,
+        "why": "A prediction about next week → <b>will rise</b>. <i>rise</i> (present) does not fit <i>next week</i>; <i>rose</i> is past; <i>are rise</i> is a wrong form."
+      },
+      {
+        "q": "The guests look hot. ______ I open the windows?",
+        "options": [
+          "Will",
+          "Do",
+          "Shall",
+          "Am"
+        ],
+        "answer": 2,
+        "why": "To offer to do something we say <b>Shall I …?</b> <i>Will I open …?</i> asks about the future, not an offer; <i>Do I</i> and <i>Am I open</i> are wrong here."
+      }
+    ]
+  },
+  {
+    "id": "subject-verb-agreement",
+    "title": "Subject–verb agreement",
+    "goal": "Make the verb agree with its real subject (singular or plural), even when other words come between them.",
+    "goalKm": "ធ្វើឲ្យកិរិយាស័ព្ទស៊ីគ្នានឹងប្រធានពិត (ឯកវចនៈ ឬពហុវចនៈ) ទោះបីមានពាក្យផ្សេងនៅចន្លោះក៏ដោយ។",
+    "learn": "<p>A <b>singular</b> subject takes a singular verb (<i>is, was, has, works</i>); a <b>plural</b> subject takes a plural verb\n(<i>are, were, have, work</i>). First find the <b>real subject</b>: ignore phrases like <i>of the …, in the …,\nwith …, who …</i> that come between the subject and the verb.</p>\n<p><i>The list <u>of candidates</u> <b>is</b> on the board.</i> (subject = <i>list</i>, singular)</p>\n<table><thead><tr><th>Singular verb</th><th>Plural verb</th></tr></thead><tbody>\n<tr><td>each, every, everyone, everybody, nobody</td><td>both, many, several, a few</td></tr>\n<tr><td><b>The number of</b> + plural noun</td><td><b>A number of</b> + plural noun (= many)</td></tr>\n<tr><td><b>One of</b> the + plural noun</td><td><b>Most of / All of</b> the + plural noun</td></tr>\n<tr><td>information, advice, news, equipment</td><td>There <b>are</b> + plural noun</td></tr>\n<tr><td>an amount: <i>Ten thousand dollars <b>is</b> …</i></td><td>A <b>and</b> B: <i>The minister and her deputy <b>are</b> …</i></td></tr>\n</tbody></table>\n<p><b>either … or / neither … nor / not only … but also:</b> the verb agrees with the <b>nearer</b> subject:\n<i>Neither the director nor his deputies <b>are</b> here.</i></p>",
+    "learnKm": "ត្រូវរកប្រធានពិតរបស់ប្រយោគ ហើយកុំខ្វល់ពីពាក្យនៅចន្លោះ (ដូចជា of the …)។ ប្រធានឯកវចនៈប្រើ is/has/V-s ប្រធានពហុវចនៈប្រើ are/have/V។\nពាក្យ each, every, everyone, information, news និង equipment ប្រើជាមួយកិរិយាស័ព្ទឯកវចនៈជានិច្ច។",
+    "examples": [
+      [
+        "The list of successful candidates <b>has</b> been posted.",
+        "subject = list (singular); ignore ‘of successful candidates’"
+      ],
+      [
+        "<b>The number</b> of motorbikes in Phnom Penh <b>is</b> growing.",
+        "the number of … → singular verb"
+      ],
+      [
+        "<b>A number</b> of officials <b>were</b> absent.",
+        "a number of = many → plural verb"
+      ],
+      [
+        "<b>Each</b> of the provinces <b>has</b> its own plan.",
+        "each → singular verb"
+      ],
+      [
+        "Neither the director nor <b>his deputies are</b> in the office.",
+        "neither … nor → the verb agrees with the nearer subject (deputies)"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the noun next to the verb is not the subject.</b> “The rules on the use of government <u>car</u> ______ been changed.”\nThe subject is <i>rules</i> → <i>have</i>, even though <i>car</i> is next to the verb.</p>\n<p><b class=\"t\">Trap 2 – one of the + plural noun.</b> “One of the new regulations <b>is</b> unclear.” The subject is <i>One</i>, so the verb is singular.</p>\n<p><b class=\"t\">Trap 3 – uncountable nouns.</b> <i>information, advice, news, equipment</i> are singular and have no -s:\n<i>The equipment <b>has</b> arrived</i>, not <i>The equipments have arrived</i>.</p>\n<p><b class=\"t\">Trap 4 – together with / as well as.</b> These do not make the subject plural:\n<i>The minister, together with three advisers, <b>attends</b> the meeting.</i></p>",
+    "words": [
+      [
+        "equipment",
+        "the tools and machines needed for a job (uncountable)",
+        "បរិក្ខារ"
+      ],
+      [
+        "applicant",
+        "a person who applies for a job or a document",
+        "អ្នកដាក់ពាក្យ"
+      ],
+      [
+        "deputy",
+        "the person second in rank, who helps the head",
+        "រង (ឧ. អភិបាលរង)"
+      ],
+      [
+        "adviser",
+        "a person whose job is to give advice",
+        "ទីប្រឹក្សា"
+      ],
+      [
+        "absent",
+        "not present",
+        "អវត្តមាន"
+      ],
+      [
+        "notice board",
+        "a board on a wall where official notices are put",
+        "ក្ដារព័ត៌មាន"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "The list of successful candidates ______ been posted on the notice board.",
+        "options": [
+          "have",
+          "has",
+          "are",
+          "were"
+        ],
+        "answer": 1,
+        "why": "The subject is <i>The list</i> (singular), not <i>candidates</i> → <b>has</b> been posted. <i>are been</i> and <i>were been</i> are not correct forms."
+      },
+      {
+        "q": "Every civil servant ______ to wear an ID card at work.",
+        "options": [
+          "needs",
+          "need",
+          "are needing",
+          "have needed"
+        ],
+        "answer": 0,
+        "why": "<i>Every</i> + singular noun takes a singular verb → <b>needs</b>. <i>need</i> and <i>have needed</i> are plural forms."
+      },
+      {
+        "q": "The number of motorbikes in Phnom Penh ______ growing every year.",
+        "options": [
+          "are",
+          "were",
+          "is",
+          "be"
+        ],
+        "answer": 2,
+        "why": "<i>The number of</i> … takes a singular verb, because the subject is <i>number</i> → <b>is</b> growing."
+      },
+      {
+        "q": "A number of officials ______ absent from yesterday’s meeting.",
+        "options": [
+          "was",
+          "is",
+          "has",
+          "were"
+        ],
+        "answer": 3,
+        "why": "<i>A number of</i> = many, so the verb is plural; <i>yesterday</i> needs the past → <b>were</b>."
+      },
+      {
+        "q": "One of the new regulations ______ unclear to many businesses.",
+        "options": [
+          "is",
+          "are",
+          "seem",
+          "were"
+        ],
+        "answer": 0,
+        "why": "The subject is <i>One</i> (singular), not <i>regulations</i> → <b>is</b>. <i>are, seem, were</i> are plural forms."
+      },
+      {
+        "q": "There ______ many reasons for the delay in the project.",
+        "options": [
+          "is",
+          "are",
+          "was",
+          "has"
+        ],
+        "answer": 1,
+        "why": "After <i>There</i>, the verb agrees with the noun that follows: <i>many reasons</i> is plural → <b>are</b>."
+      },
+      {
+        "q": "Neither the director nor his deputies ______ at the office today.",
+        "options": [
+          "is",
+          "was",
+          "are",
+          "has"
+        ],
+        "answer": 2,
+        "why": "With <i>neither … nor</i>, the verb agrees with the nearer subject, <i>his deputies</i> (plural) → <b>are</b>. <i>today</i> needs the present."
+      },
+      {
+        "q": "The information in these reports ______ very useful for our planning.",
+        "options": [
+          "are",
+          "were",
+          "have been",
+          "is"
+        ],
+        "answer": 3,
+        "why": "<i>information</i> is uncountable and singular; <i>these reports</i> is not the subject → <b>is</b>."
+      },
+      {
+        "q": "The minister, together with three advisers, ______ the ASEAN meeting every month.",
+        "options": [
+          "attends",
+          "attend",
+          "are attending",
+          "have attended"
+        ],
+        "answer": 0,
+        "why": "<i>together with three advisers</i> does not change the subject <i>The minister</i> (singular) → <b>attends</b>. <i>every month</i> = habit."
+      },
+      {
+        "q": "Ten thousand dollars ______ a lot of money for a small village project.",
+        "options": [
+          "are",
+          "is",
+          "were",
+          "have been"
+        ],
+        "answer": 1,
+        "why": "An amount of money is treated as one sum → singular <b>is</b>."
+      },
+      {
+        "q": "The news about the floods in the north-west ______ very worrying.",
+        "options": [
+          "are",
+          "were",
+          "is",
+          "have been"
+        ],
+        "answer": 2,
+        "why": "<i>news</i> ends in -s but is uncountable and singular → <b>is</b>."
+      },
+      {
+        "q": "Each of the provinces ______ its own development plan.",
+        "options": [
+          "have",
+          "are having",
+          "are",
+          "has"
+        ],
+        "answer": 3,
+        "why": "The subject is <i>Each</i> (singular), not <i>provinces</i> → <b>has</b>. The word <i>its</i> also shows a singular subject."
+      },
+      {
+        "q": "The officers who work in the tax department ______ very busy in March.",
+        "options": [
+          "are",
+          "is",
+          "was",
+          "has"
+        ],
+        "answer": 0,
+        "why": "The subject is <i>The officers</i> (plural); <i>who work in the tax department</i> only describes them → <b>are</b>."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "The equipment for the new offices have arrived.",
+          "The equipment for the new offices has arrived.",
+          "The equipments for the new offices has arrived.",
+          "The equipments for the new offices have arrived."
+        ],
+        "answer": 1,
+        "why": "<i>equipment</i> is uncountable: no -s and a singular verb → <b>The equipment for the new offices has arrived.</b> <i>offices</i> is not the subject."
+      },
+      {
+        "q": "Everyone in the department ______ about the new rules.",
+        "options": [
+          "know",
+          "are knowing",
+          "knows",
+          "have known"
+        ],
+        "answer": 2,
+        "why": "<i>Everyone</i> takes a singular verb → <b>knows</b>. <i>know</i> and <i>have known</i> are plural; <i>know</i> is not used with -ing."
+      },
+      {
+        "q": "Either the governor or his deputy ______ the opening speech at every ceremony.",
+        "options": [
+          "give",
+          "are giving",
+          "have given",
+          "gives"
+        ],
+        "answer": 3,
+        "why": "With <i>either … or</i>, the verb agrees with the nearer subject, <i>his deputy</i> (singular); <i>at every ceremony</i> = habit → <b>gives</b>."
+      },
+      {
+        "q": "There ______ a lot of traffic on Monivong Boulevard yesterday morning.",
+        "options": [
+          "was",
+          "were",
+          "are",
+          "have been"
+        ],
+        "answer": 0,
+        "why": "<i>traffic</i> is uncountable (singular) and <i>yesterday morning</i> is past → <b>was</b>."
+      },
+      {
+        "q": "The houses along the river ______ damaged by the flood last year.",
+        "options": [
+          "was",
+          "were",
+          "is",
+          "has been"
+        ],
+        "answer": 1,
+        "why": "The subject is <i>The houses</i> (plural), not <i>the river</i>; <i>last year</i> needs the past → <b>were</b>."
+      },
+      {
+        "q": "Not only the teachers but also the principal ______ to attend the training.",
+        "options": [
+          "want",
+          "are wanting",
+          "wants",
+          "have wanted"
+        ],
+        "answer": 2,
+        "why": "With <i>not only … but also</i>, the verb agrees with the nearer subject, <i>the principal</i> (singular) → <b>wants</b>."
+      },
+      {
+        "q": "The rules on the use of government cars ______ been changed several times.",
+        "options": [
+          "has",
+          "is",
+          "was",
+          "have"
+        ],
+        "answer": 3,
+        "why": "The subject is <i>The rules</i> (plural); <i>on the use of government cars</i> is only a description → <b>have</b> been changed."
+      }
+    ]
+  },
+  {
+    "id": "articles",
+    "title": "Articles: a, an, the, no article",
+    "goal": "Choose correctly between a, an, the and no article in exam sentences.",
+    "goalKm": "ជ្រើសរើសឲ្យបានត្រឹមត្រូវរវាង a, an, the និងការមិនប្រើ article ក្នុងប្រយោគប្រឡង។",
+    "learn": "<p>Use <b>a / an</b> with a <b>singular countable</b> noun when you mention it for the first time, when it is\n<b>one of many</b>, or to say someone’s <b>job</b>. Use <b>an</b> before a vowel <b>sound</b> (<i>an engineer, an hour</i>)\nand <b>a</b> before a consonant sound (<i>a university, a European country</i>).</p>\n<p>Use <b>the</b> when the listener knows <b>which one</b> you mean, or when there is <b>only one</b>.</p>\n<table><thead><tr><th>the</th><th>no article</th></tr></thead><tbody>\n<tr><td>something mentioned before: <i>I bought a printer. <b>The</b> printer is fast.</i></td><td>names of most countries and cities: <i>Cambodia, Phnom Penh</i></td></tr>\n<tr><td>superlatives and <i>first / last / only</i>: <i><b>the</b> largest, <b>the</b> first time</i></td><td>languages: <i>Khmer, English</i></td></tr>\n<tr><td>rivers, seas, oceans, gulfs like <i><b>the</b> Mekong, <b>the</b> Gulf of Thailand</i></td><td>general ideas: <i>Education is important.</i></td></tr>\n<tr><td>countries with plural or “of” names: <i><b>the</b> Philippines, <b>the</b> Kingdom of Cambodia</i></td><td>meals and transport: <i>have lunch, go by car</i></td></tr>\n<tr><td><b>the</b> + adjective for a group: <i><b>the</b> poor, <b>the</b> rich</i></td><td>plural or uncountable nouns in general: <i>We need new equipment.</i></td></tr>\n</tbody></table>",
+    "learnKm": "ប្រើ a/an ជាមួយនាមឯកវចនៈដែលរាប់បាន នៅពេលនិយាយដល់ជាលើកដំបូង ឬមិនជាក់លាក់ (an នៅមុខសំឡេងស្រៈ)។ ប្រើ the នៅពេលអ្នកស្ដាប់ដឹងរួចថាជារបស់មួយណា ឬមានតែមួយ។\nមិនប្រើ article ជាមួយឈ្មោះប្រទេសភាគច្រើន ទីក្រុង ភាសា និងនាមទូទៅដែលជាពហុវចនៈ ឬរាប់មិនបាន។",
+    "examples": [
+      [
+        "Ms Srey Leak is <b>an</b> engineer at the Ministry of Public Works.",
+        "a job; engineer begins with a vowel sound → an"
+      ],
+      [
+        "The government plans to build <b>a</b> university in every region.",
+        "university begins with a /j/ (consonant) sound → a"
+      ],
+      [
+        "<b>The</b> Mekong is the longest river in Southeast Asia.",
+        "names of rivers → the"
+      ],
+      [
+        "<b>Cambodia</b> and <b>the</b> Philippines are members of ASEAN.",
+        "most countries: no article; plural country names: the"
+      ],
+      [
+        "We usually have <b>lunch</b> at noon.",
+        "meals → no article"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – sound, not spelling.</b> <i>an hour, an honest official</i> (the h is silent);\n<i>a university, a European company</i> (they begin with a /j/ sound). <i>an ATM</i>: the letter A is said “ay”.</p>\n<p><b class=\"t\">Trap 2 – second mention.</b> First time: <i>a</i>; after that: <i>the</i>.\n“The ministry has hired a new expert. <u>The</u> expert will start on Monday.”</p>\n<p><b class=\"t\">Trap 3 – country names.</b> No article for most countries (<i>Cambodia, Laos, Vietnam</i>),\nbut <i>the</i> for plural names or names with <i>Kingdom, Republic, States</i>: <i>the Philippines, the United States</i>.</p>\n<p><b class=\"t\">Trap 4 – superlatives and first.</b> Always <i>the largest, the most important, the first time</i> – never <i>a largest</i>.</p>",
+    "words": [
+      [
+        "engineer",
+        "a person who designs and builds roads, bridges, machines, etc.",
+        "វិស្វករ"
+      ],
+      [
+        "accountant",
+        "a person who keeps and checks financial records",
+        "គណនេយ្យករ"
+      ],
+      [
+        "freshwater",
+        "water that is not salty",
+        "ទឹកសាប"
+      ],
+      [
+        "founding member",
+        "one of the first members of an organisation",
+        "សមាជិកស្ថាបនិក"
+      ],
+      [
+        "monument",
+        "a famous old building or structure",
+        "បូជនីយដ្ឋាន"
+      ],
+      [
+        "vowel sound",
+        "the sound at the start of words like ‘engineer’, ‘office’, ‘hour’",
+        "សំឡេងស្រៈ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Ms Srey Leak is ______ engineer at the Ministry of Public Works.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "(no article)"
+        ],
+        "answer": 1,
+        "why": "We use <i>a/an</i> to say someone’s job. <i>engineer</i> begins with a vowel sound → <b>an</b>."
+      },
+      {
+        "q": "The meeting lasted ______ hour and a half.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "(no article)"
+        ],
+        "answer": 0,
+        "why": "<i>hour</i> begins with a silent h, so the first sound is a vowel → <b>an</b> hour."
+      },
+      {
+        "q": "The government plans to build ______ university in every region.",
+        "options": [
+          "an",
+          "the",
+          "a",
+          "(no article)"
+        ],
+        "answer": 2,
+        "why": "<i>university</i> is singular countable and not a specific one (one in each region) → <i>a/an</i>. It begins with a /j/ sound (“you”), so <b>a</b>, not <i>an</i>."
+      },
+      {
+        "q": "______ Mekong is the longest river in Southeast Asia.",
+        "options": [
+          "A",
+          "An",
+          "The",
+          "(no article)"
+        ],
+        "answer": 2,
+        "why": "Names of rivers take <b>The</b>: <i>the Mekong, the Tonle Sap</i>."
+      },
+      {
+        "q": "______ Cambodia became a member of ASEAN in 1999.",
+        "options": [
+          "The",
+          "A",
+          "An",
+          "(no article)"
+        ],
+        "answer": 3,
+        "why": "Most country names take no article → <b>(no article)</b>: <i>Cambodia became …</i>"
+      },
+      {
+        "q": "Angkor Wat is ______ largest religious monument in the world.",
+        "options": [
+          "a",
+          "an",
+          "(no article)",
+          "the"
+        ],
+        "answer": 3,
+        "why": "Superlatives (<i>largest</i>) always take <b>the</b>."
+      },
+      {
+        "q": "______ education is the key to a country’s development.",
+        "options": [
+          "(no article)",
+          "The",
+          "A",
+          "These"
+        ],
+        "answer": 0,
+        "why": "<i>education</i> here is a general idea (uncountable), so no article → <b>(no article)</b>. <i>A education</i> is wrong (vowel sound), and <i>These</i> needs a plural noun."
+      },
+      {
+        "q": "I bought a new printer for the office last week. ______ printer is very fast.",
+        "options": [
+          "A",
+          "The",
+          "An",
+          "(no article)"
+        ],
+        "answer": 1,
+        "why": "The printer was mentioned before (<i>a new printer</i>), so now we know which one → <b>The</b>."
+      },
+      {
+        "q": "We usually have ______ lunch at noon in the staff canteen.",
+        "options": [
+          "a",
+          "the",
+          "an",
+          "(no article)"
+        ],
+        "answer": 3,
+        "why": "Names of meals (<i>breakfast, lunch, dinner</i>) normally take no article → <b>(no article)</b>: <i>have lunch</i>."
+      },
+      {
+        "q": "Thailand and ______ Philippines were founding members of ASEAN in 1967.",
+        "options": [
+          "a",
+          "the",
+          "(no article)",
+          "an"
+        ],
+        "answer": 1,
+        "why": "Country names in the plural take <b>the</b>: <i>the Philippines, the Netherlands</i>."
+      },
+      {
+        "q": "Mr Kosal speaks ______ Khmer, English and French.",
+        "options": [
+          "the",
+          "a",
+          "(no article)",
+          "an"
+        ],
+        "answer": 2,
+        "why": "Names of languages take no article → <b>(no article)</b>: <i>speaks Khmer</i>."
+      },
+      {
+        "q": "Mr Kosal is ______ honest official, so everyone trusts him.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "(no article)"
+        ],
+        "answer": 0,
+        "why": "<i>honest</i> begins with a silent h, so the first sound is a vowel → <b>an</b> honest official. A singular countable noun needs an article."
+      },
+      {
+        "q": "Phnom Penh is ______ capital of Cambodia.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "(no article)"
+        ],
+        "answer": 2,
+        "why": "A country has only one capital, so we use <b>the</b>."
+      },
+      {
+        "q": "The director usually goes to work by ______ car.",
+        "options": [
+          "a",
+          "the",
+          "an",
+          "(no article)"
+        ],
+        "answer": 3,
+        "why": "<i>by</i> + a means of transport takes no article → <b>(no article)</b>: <i>by car, by bus, by plane</i>."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "The Ministry of Health has opened a new clinic in the Kampot.",
+          "Ministry of Health has opened a new clinic in Kampot.",
+          "The Ministry of Health has opened a new clinic in Kampot.",
+          "The Ministry of Health has opened new clinic in Kampot."
+        ],
+        "answer": 2,
+        "why": "<i>The Ministry of Health</i> needs <i>the</i> (a name with <i>of</i>); <i>clinic</i> is singular countable and new → <i>a</i>; <i>Kampot</i> is a town name → no article. Only <b>C</b> is correct."
+      },
+      {
+        "q": "This is ______ first time that our province has hosted the national games.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "(no article)"
+        ],
+        "answer": 0,
+        "why": "<i>first, last, only</i> take <b>the</b>: <i>the first time</i>."
+      },
+      {
+        "q": "We need ______ new equipment for the training centre.",
+        "options": [
+          "a",
+          "(no article)",
+          "an",
+          "one"
+        ],
+        "answer": 1,
+        "why": "<i>equipment</i> is uncountable, so it cannot take <i>a, an</i> or <i>one</i> → <b>(no article)</b>."
+      },
+      {
+        "q": "Mr Vibol has ______ European passport because his mother is French.",
+        "options": [
+          "an",
+          "the",
+          "(no article)",
+          "a"
+        ],
+        "answer": 3,
+        "why": "<i>European</i> begins with a /j/ sound (“you”), so <b>a</b>, not <i>an</i>. <i>passport</i> is singular countable, so it needs an article."
+      },
+      {
+        "q": "______ rich should pay more tax to help ______ poor.",
+        "options": [
+          "The / the",
+          "A / a",
+          "(no article) / the",
+          "The / a"
+        ],
+        "answer": 0,
+        "why": "<i>the</i> + adjective means a whole group of people → <b>The rich … the poor</b>."
+      },
+      {
+        "q": "There is ______ ATM near ______ main gate of the ministry.",
+        "options": [
+          "a / the",
+          "an / the",
+          "an / a",
+          "a / a"
+        ],
+        "answer": 1,
+        "why": "<i>ATM</i> is said “ay-tee-em”, which begins with a vowel sound → <i>an</i>. The ministry has one main gate that we know → <i>the</i>. Answer: <b>an / the</b>."
       }
     ]
   },
