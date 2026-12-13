@@ -1,0 +1,7 @@
+{
+  "note": "Practice papers grouped by year. Every file in public/papers must be listed here once. Aim for 20-40 papers per year, with topics and words updated each year.",
+  "years": [
+    { "year": 2026, "papers": ["day-01", "day-02", "day-03", "day-04", "day-05", "day-06", "day-07", "day-08"] }
+  ],
+  "pastPapers": ["past-paper-2016"]
+}

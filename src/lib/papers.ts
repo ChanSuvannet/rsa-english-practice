@@ -1,19 +1,33 @@
-// The practice papers are static HTML files in public/papers (unchanged from the first site).
-import { readdirSync, readFileSync } from "node:fs";
+// The practice papers are static HTML files in public/papers (unchanged from the first site),
+// grouped by year in data/papers.json: the real past papers first, then each year, newest first.
+import { readFileSync } from "node:fs";
 import path from "node:path";
+import list from "@data/papers.json";
 
 export type Paper = { file: string; href: string; label: string; title: string; level: string; key: string; real: boolean };
+export type PaperGroup = { title: string; note: string; papers: Paper[] };
 
+function readPaper(name: string): Paper {
+  const file = `${name}.html`;
+  const html = readFileSync(path.join(process.cwd(), "public", "papers", file), "utf8");
+  const title = (html.match(/<title>(.*?)<\/title>/)?.[1] ?? file).split(" – ")[0];
+  const key = html.match(/const KEY = "([^"]+)"/)?.[1] ?? "";
+  const day = name.match(/day-(\d+)$/);
+  const real = name.includes("past-paper");
+  const level = real ? "Real past paper" : /Hard/.test(title) ? "Hard" : "Real-exam level";
+  return { file, href: `/papers/${file}`, label: day ? `Day ${parseInt(day[1], 10)}` : (name.match(/\d{4}/)?.[0] ?? name), title, level, key, real };
+}
+
+export function getPaperGroups(): PaperGroup[] {
+  const groups: PaperGroup[] = [];
+  if (list.pastPapers.length) groups.push({ title: "Real past papers", note: "Real RSA exams from earlier years, with a corrected answer key.", papers: list.pastPapers.map(readPaper) });
+  for (const y of [...list.years].sort((a, b) => b.year - a.year)) {
+    groups.push({ title: String(y.year), note: `Practice papers written in ${y.year}, with up-to-date topics and words.`, papers: y.papers.map(readPaper) });
+  }
+  return groups;
+}
+
+/** All papers, in display order. */
 export function getPapers(): Paper[] {
-  const dir = path.join(process.cwd(), "public", "papers");
-  const papers = readdirSync(dir).filter((f) => f.endsWith(".html")).map((file) => {
-    const html = readFileSync(path.join(dir, file), "utf8");
-    const title = (html.match(/<title>(.*?)<\/title>/)?.[1] ?? file).split(" – ")[0];
-    const key = html.match(/const KEY = "([^"]+)"/)?.[1] ?? "";
-    const day = file.match(/day-(\d+)/);
-    const real = file.includes("past-paper");
-    const level = real ? "Real past paper" : /Hard/.test(title) ? "Hard" : "Real-exam level";
-    return { file, href: `/papers/${file}`, label: day ? `Day ${parseInt(day[1], 10)}` : (file.match(/\d{4}/)?.[0] ?? file), title, level, key, real };
-  });
-  return papers.sort((a, b) => Number(b.real) - Number(a.real) || a.file.localeCompare(b.file, undefined, { numeric: true }));
+  return getPaperGroups().flatMap((g) => g.papers);
 }

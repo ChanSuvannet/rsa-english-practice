@@ -1795,7 +1795,7 @@
         "why": "Cards do not issue themselves → passive. <i>last month</i> + plural subject → <b>were issued</b>. <i>issued</i> and <i>have issued</i> are active; <i>are issued</i> is present, but the time is finished."
       },
       {
-        "q": "Angkor Wat ______ by more than a million foreign tourists every year.",
+        "q": "Angkor Wat ______ by millions of tourists every year.",
         "options": [
           "visits",
           "is visiting",
@@ -2433,13 +2433,13 @@
       {
         "q": "The delegation arrived ______ Vientiane late on Sunday evening.",
         "options": [
-          "at",
+          "by",
           "on",
           "to",
           "in"
         ],
         "answer": 3,
-        "why": "We <i>arrive <b>in</b></i> a city or country: <i>arrived in Vientiane</i>. <i>arrive at</i> is for a building or point (<i>at the airport</i>); <i>arrive to</i> is never correct; <i>on</i> is wrong for a city."
+        "why": "We <i>arrive <b>in</b></i> a city or country: <i>arrived in Vientiane</i>. (<i>arrive at</i> is for a building or point, e.g. <i>at the airport</i>.) <i>arrive to</i> is never correct, <i>on</i> is wrong for a city, and <i>by</i> does not go with <i>arrive</i> for a place."
       },
       {
         "q": "Please meet the visitors ______ the main gate of the ministry.",

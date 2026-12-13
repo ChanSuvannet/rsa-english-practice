@@ -1,5 +1,5 @@
 "use client";
-import type { Paper } from "@/lib/papers";
+import type { Paper, PaperGroup } from "@/lib/papers";
 import type { ProgressStore } from "@/lib/progress/store";
 import { useStore } from "@/lib/progress/useStore";
 import styles from "./home.module.css";
@@ -29,5 +29,23 @@ export function PapersGrid({ papers, store: injected }: { papers: Paper[]; store
         );
       })}
     </div>
+  );
+}
+
+/** Papers in groups: the real past papers first, then one group per year (newest first). */
+export function PapersByYear({ groups, store: injected }: { groups: PaperGroup[]; store?: ProgressStore }) {
+  const store = useStore(injected);
+  return (
+    <>
+      {groups.map((g) => (
+        <section key={g.title} className={styles.year}>
+          <h3 className={styles.yearHead}>
+            {g.title} <span className={styles.yearCount}>{g.papers.length} paper{g.papers.length === 1 ? "" : "s"}</span>
+          </h3>
+          <p className={styles.yearNote}>{g.note}</p>
+          <PapersGrid papers={g.papers} store={store ?? undefined} />
+        </section>
+      ))}
+    </>
   );
 }

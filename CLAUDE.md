@@ -37,7 +37,8 @@ All course content is JSON in the repo (no database):
 - `src/lib/progress/` – browser progress (storage keys, done/unlock/continue rules).
 - `src/lib/quiz.ts`, `src/lib/exam.ts` – vocabulary quiz builder, exam draw and scoring.
 - `src/app/` – pages. `src/components/` – shared UI.
-- `public/papers/` – the practice papers (static HTML). `data/day-08.example.js`,
+- `public/papers/` – the practice papers (static HTML), grouped by year in `data/papers.json`.
+  `data/day-08.example.js`,
   `template/head.html`, `template/tail.html`, `scripts/new_day.py`, `scripts/check.js` build them.
 - `tests/` – Vitest tests, including `tests/data.test.ts`, which checks every content rule.
 
@@ -82,11 +83,16 @@ npx eslint src tests
 When `exam.json` has ≥ 120 grammar, ≥ 90 vocabulary items and ≥ 10 reading passages, set
 `examReady: true` for B1 in `data/levels.json`. Until then the exam shows "Preview – not counted".
 
-## Task: "make Day N" (practice paper)
-1. Write `data/day-NN.js` following `data/day-08.example.js` exactly (Grammar 40, Vocabulary 30,
-   Reading 30; `G(...)`/`V(...)` explanations).
-2. `python3 scripts/new_day.py N` then `node scripts/check.js public/papers/day-NN.html` until OK.
-   The home page lists papers automatically.
+## Task: "make Day N" (practice paper, grouped by year)
+Practice papers are grouped by year on the home page (`data/papers.json`): the real past papers
+first, then each year, newest first. Aim for 20–40 papers per year, with topics and words updated
+each year.
+1. Write the data file following `data/day-08.example.js` exactly (Grammar 40, Vocabulary 30,
+   Reading 30; `G(...)`/`V(...)` explanations): `data/day-NN.js` for 2026, `data/YYYY-day-NN.js`
+   for later years.
+2. `python3 scripts/new_day.py N [YEAR]` (YEAR defaults to this year), then
+   `node scripts/check.js public/papers/<name>.html` until it prints OK.
+   The script also lists the paper under its year in `data/papers.json`.
 
 ## After every content task
 1. Run the checks above until they pass.

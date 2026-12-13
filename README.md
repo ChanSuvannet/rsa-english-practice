@@ -7,7 +7,8 @@ servant entrance exam in Cambodia – **https://rsa-english-practice.vercel.app*
   then a quiz), grammar topics (rule, exam trap, 20 practice questions) and reading passages
   (one reading skill each). A **level exam** of 150 questions closes each level: pass with 70% to
   open the next one – or take it early to skip ahead.
-- **Practice papers.** The full exam: 100 questions in 90 minutes, with Khmer explanations.
+- **Practice papers.** The full exam: 100 questions in 90 minutes, with Khmer explanations –
+  the real 2016 paper first, then new papers grouped by year (20–40 per year).
 - Progress and scores are saved in each student's own browser. No account needed.
 
 ## Run it on your computer
