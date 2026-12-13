@@ -1,80 +1,100 @@
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->
+
 # Instructions for an AI agent (Claude Code or similar)
 
-This repo is a static website for the Cambodian Royal School of Administration (RSA) senior
-civil servant entrance exam (English): full practice papers, and a B1 → C2 course of short lessons. Vercel deploys it automatically
-on every push to `main`. There is no build step on Vercel: the HTML files are served as they are.
+This repo is a free, open-source English course for the Cambodian Royal School of
+Administration (RSA) senior civil servant entrance exam: levels B1 → C2 (vocabulary sets,
+grammar topics, reading passages, a level exam per level) and full practice papers.
+It is a Next.js 16 app (TypeScript, App Router, Cache Components) deployed on Vercel on every
+push to `main`.
 
 ## Folder layout
-- `papers/day-NN.html` – one finished practice paper per day (self-contained HTML).
-- `papers/past-paper-2016.html` – the real 2016 RSA paper with a corrected key.
-- `data/day-NN.js` – the question data for a paper (only the data, no page code).
-- `data/day-08.example.js` – the reference example. Copy its exact structure.
-- `template/head.html`, `template/tail.html` – shared page code. Do not edit unless asked.
-- `scripts/new_day.py` – builds `papers/day-NN.html` from `data/day-NN.js`.
-- `scripts/check.js` – validates a paper. Must print OK.
-- `scripts/build_index.py` – regenerates `index.html` (home page: course + papers).
-- `data/course.json` – the course outline: all 48 planned lessons (B1, B2, C1, C2; per level
-  Grammar 5, Vocabulary 4, Reading 3). Lessons without a data file show as "Coming soon".
-- `data/lessons/<id>.js` – one lesson's data (ids like `b1-grammar-01`). Reference examples:
-  `b1-grammar-01.js`, `b1-vocabulary-01.js`, `b1-reading-01.js`.
-- `lessons/<id>.html` – built lesson pages. Do not edit by hand.
-- `template/lesson-head.html`, `template/lesson-tail.html`, `template/course-lib.js`,
-  `template/index.template.html` – shared lesson and home page code.
-- `scripts/new_lesson.py` – builds lesson pages. `scripts/check_lesson.js` – validates one; must print OK.
-- `tests/` – tool tests: `node --test "tests/*.test.js"`.
+- `data/levels/<lv>/vocabulary.ts` – the level's words (`Word[]`). **Append only.**
+- `data/levels/<lv>/grammar.ts` – grammar topics (`Topic[]`, 20 questions each).
+- `data/levels/<lv>/reading.ts` – reading passages (`Passage[]`, 8–10 questions each).
+- `data/levels/<lv>/exam.ts` – the level exam bank (`ExamBank`). **Append only, stable ids.**
+- `data/levels.ts` – the level list (`examReady` flag per level).
+- `src/types/content.ts` – the content types. Read it before writing content.
+- `src/lib/content/` – the content repository: pages get content only from here. It reads MongoDB
+  when `MONGODB_URI` is set, otherwise the files in `data/`.
+- `src/lib/progress/` – browser progress (storage keys, done/unlock/continue rules).
+- `src/lib/quiz.ts`, `src/lib/exam.ts` – vocabulary quiz builder, exam draw and scoring.
+- `src/app/` – pages. `src/components/` – shared UI.
+- `public/papers/` – the practice papers (static HTML). `data/day-08.example.js`,
+  `template/head.html`, `template/tail.html`, `scripts/new_day.py`, `scripts/check.js` build them.
+- `tests/` – Vitest tests, including `tests/data.test.ts`, which checks every content rule.
 
-## Task: "make Day N" (or "make Days N to M")
-For each day, one at a time:
-1. Write `data/day-NN.js` (two-digit NN) following `data/day-08.example.js` exactly:
-   - `const G` and `const V` helper lines first.
-   - Passages `P1`, `P2`, `P3` (P3 = 8 numbered paragraphs 89–96), `SUMM` (10 summary
-     sentences A–J: 8 correct + 2 distractors), `CLOZE` (8 gaps numbered 63–70).
-   - `GLOSS_CLOZE`, `GLOSS1`–`GLOSS4`: hard words as `[word, simple meaning, Khmer]`.
-   - `HW`: hard words for grammar questions, keyed by question number.
-   - `PARTS`: Grammar 40 (blocks 1–25 and 26–40), Vocabulary 30 (41–52 synonyms,
-     53–62 collocations, 63–70 cloze), Reading 30 (71–80, 81–88, 89–96 matching with
-     `letters:true`, 97–100 best ending).
-   - Each question: `[text, [4 options], correctIndex 0–3, explanation]`.
-     Grammar explanation = `G(form, keyClue, whatsMissing, why)`.
-     Vocabulary explanation = `V(word, meaning, khmer, wrongOptionsWithKhmer)`.
-     Reading explanation = a short string quoting the passage.
-2. Content rules: real-exam level (TOEFL Structure style, civil-service and Cambodia /
-   ASEAN topics), new topics and grammar patterns that earlier days have not used, exactly
-   one correct answer per question, correct answers spread across A–D, plain English
-   explanations, accurate Khmer.
-3. Run `python3 scripts/new_day.py N` then `node scripts/check.js papers/day-NN.html`.
-   Fix and repeat until it prints OK.
-4. Re-read every answer key entry once yourself before committing. A wrong key is worse
-   than a missing question.
-5. Run `python3 scripts/build_index.py`.
-6. Commit with message `Add Day N` and push to `main`. Vercel deploys automatically.
+## Checks (all must pass before every commit)
+```
+npm test          # unit, component and content-rule tests
+npm run build     # production build
+npx eslint src tests
+```
 
-## Task: "make lesson <id>" (or "make the next lesson", or "make B1 lessons")
-For each lesson, one at a time, in course order:
-1. Find the lesson in `data/course.json` (id, level, track, number, title).
-2. Write `data/lessons/<id>.js` following the reference lesson of the same track exactly
-   (`const LESSON = {...}`): `id, level, track, n` (must match course.json), `title`, `goal`,
-   `goalKm`, `learn` (HTML, simple English), optional `learnKm`, `examples`
-   (`[sentence, note]`; Vocabulary: one per word), `trap` (the exam trap), `words`
-   (`[word, simple meaning, Khmer]`), `passage` (Reading lessons: 250–400 words at the level),
-   and `qs`: exactly 10 questions `[text, [4 options], correctIndex 0–3, explanation]`.
-3. Content rules: the level's difficulty, RSA exam style, civil-service / Cambodia / ASEAN
-   topics, exactly one correct answer per question, each answer letter used at most 4 times,
-   explanations that say why the answer is right and why the traps are wrong.
-   Khmer stays short: word meanings, the one-line `goalKm`, and at most 2–3 sentences in
-   `learnKm`. Do not add Khmer to question explanations except single-word glosses.
-4. Run `python3 scripts/new_lesson.py <id>` then `node scripts/check_lesson.js lessons/<id>.html`.
-   Fix and repeat until it prints OK.
-5. Re-read every answer key once yourself. A wrong key is worse than a missing lesson.
-6. Run `python3 scripts/build_index.py` and `node --test "tests/*.test.js"`.
-7. Commit with message `Add lesson <id>` and push to `main`. Vercel deploys automatically.
+## Content rules (all tasks)
+- Real RSA exam style (TOEFL Structure style for grammar), at the level's difficulty
+  (B1 < B2 < C1 < C2), civil-service / Cambodia / ASEAN topics.
+- Exactly one correct answer per question; `answer` is 0–3; 4 distinct options;
+  no answer letter above 35% in a topic, passage or exam section.
+- Explanations (`why`) say in plain English why the answer is right and why the traps are wrong.
+- Khmer stays short and accurate: word meanings, the one-line `goalKm`, at most 2–3 sentences in
+  `learnKm`. No Khmer paragraphs in explanations.
+- Do not copy copyrighted word lists or exam papers; write original sentences and passages.
+- Never rename a published id, never reorder or remove published words or exam items:
+  students' saved progress and saved exam draws refer to them.
+
+## Task: "add B1 vocabulary" (a batch of words)
+1. Append words to `data/levels/b1/vocabulary.ts` – 20 per set, in whole sets (100–200 words per
+   batch). Each: `{ word, pos, meaning, km, example }`; `example` must contain `word` exactly
+   (case-insensitive). No word may already exist in any level.
+2. Optionally append hand-written vocabulary exam items to `exam.ts` (`v-NNN`, tag = the word).
+
+## Task: "add a B1 grammar topic"
+1. Append a `Topic` to `data/levels/b1/grammar.ts` following `present-perfect`: id (kebab-case),
+   title, goal, goalKm, learn, optional learnKm, examples, trap, words, exactly 20 questions.
+2. Append about 10 exam items for the topic to `exam.ts` (`g-NNN`, tag = the topic id),
+   different from the practice questions.
+
+## Task: "add a B1 reading passage"
+1. Append a `Passage` to `data/levels/b1/reading.ts` following `main-idea`: one reading skill,
+   a 250–400-word passage (`[1]`… paragraph numbers in `<span class="pn">`), 8–10 questions.
+2. Exam reading passages go in `exam.ts` → `reading` (`r-NN`, exactly 9 questions, `skill` =
+   a skill taught in a passage).
+
+## Task: "make the B1 exam ready"
+When `exam.ts` has ≥ 120 grammar, ≥ 90 vocabulary items and ≥ 10 reading passages, set
+`examReady: true` for B1 in `data/levels.ts`. Until then the exam shows "Preview – not counted".
+
+## Task: "make Day N" (practice paper)
+1. Write `data/day-NN.js` following `data/day-08.example.js` exactly (Grammar 40, Vocabulary 30,
+   Reading 30; `G(...)`/`V(...)` explanations).
+2. `python3 scripts/new_day.py N` then `node scripts/check.js public/papers/day-NN.html` until OK.
+   The home page lists papers automatically.
+
+## After every content task
+1. Run the checks above until they pass.
+2. Re-read every new answer key yourself. A wrong key is worse than a missing question.
+3. Have a fresh reviewer (a new agent) check the new keys and Khmer; fix what it finds.
+4. If `MONGODB_URI` is set in `.env.local`, run `npm run db:seed` so the database matches `data/`.
+5. Commit (message like `Add B1 words 21–120`) and push to `main`. Vercel deploys automatically.
 
 ## Commits
-Commits are authored by the repository owner only. Do not add a `Co-Authored-By: Claude`
-line (or any AI attribution) to commit messages or pull requests.
-
-Never change a lesson id in `data/course.json` once its lesson is published: students'
-saved lesson progress is keyed by id (`rsa-lesson-<id>`).
-
-Never edit an existing paper's answers without being asked: students' saved progress
-is keyed by question number.
+Commits are authored by the repository owner only. Do not add a `Co-Authored-By: Claude` line
+(or any AI attribution) to commit messages or pull requests.
+Never commit `.env.local` or any password or connection string.

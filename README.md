@@ -1,58 +1,36 @@
 # RSA English Practice
 
-Free English preparation for the RSA senior civil servant entrance exam:
+A free, open-source English course for the Royal School of Administration (RSA) senior civil
+servant entrance exam in Cambodia – **https://rsa-english-practice.vercel.app**
 
-- **Course (B1 → C2):** short lessons in Grammar, Vocabulary and Reading. Each lesson has a
-  rule or word list, the exam trap, and 10 practice questions with instant explanations.
-- **Practice papers:** the full exam, 100 questions in 90 minutes, with Khmer explanations.
+- **Course B1 → C2.** Each level has vocabulary sets (20 words with meaning, Khmer and example,
+  then a quiz), grammar topics (rule, exam trap, 20 practice questions) and reading passages
+  (one reading skill each). A **level exam** of 150 questions closes each level: pass with 70% to
+  open the next one – or take it early to skip ahead.
+- **Practice papers.** The full exam: 100 questions in 90 minutes, with Khmer explanations.
+- Progress and scores are saved in each student's own browser. No account needed.
 
-Progress and scores are saved in each student's own browser (no accounts, no server).
-
-## Put it online (one time, about 5 minutes)
-1. Create a free account at github.com and a new empty repository, e.g. `rsa-english-practice`.
-2. Upload all files in this folder to the repository (on GitHub: **Add file → Upload files**,
-   drag the whole folder content in, then **Commit changes**).
-3. Create a free account at vercel.com and choose **Continue with GitHub**.
-4. Click **Add New → Project**, pick `rsa-english-practice`, leave every setting as it is
-   (Framework: Other, no build command) and click **Deploy**.
-5. You get a link like `https://rsa-english-practice.vercel.app`. Share it with anyone.
-
-From now on, every change pushed to GitHub goes live automatically in about a minute.
-
-## Add a new day with an agent
-Open this repository in Claude Code (or another coding agent) and say:
-
-> Make Day 9 following CLAUDE.md, then commit and push.
-
-The agent writes `data/day-09.js`, builds and checks the page, updates the home page,
-and pushes. Vercel publishes it.
-
-## Add a new lesson with an agent
-> Make lesson b1-grammar-02 following CLAUDE.md, then commit and push.
-
-## Add a new lesson by hand
+## Run it on your computer
 ```
-python3 scripts/new_lesson.py b1-grammar-02
-node scripts/check_lesson.js lessons/b1-grammar-02.html
-python3 scripts/build_index.py
-node --test "tests/*.test.js"
-git add . && git commit -m "Add lesson b1-grammar-02" && git push
+npm install
+npm run dev        # http://localhost:3000
+npm test           # tests, including every content rule
+npm run build      # production build
 ```
 
-## Add a new day by hand
-```
-python3 scripts/new_day.py 9
-node scripts/check.js papers/day-09.html
-python3 scripts/build_index.py
-git add . && git commit -m "Add Day 9" && git push
-```
+## How the content works
+All course content is in typed TypeScript files under `data/levels/<level>/` – reviewed in pull
+requests and checked by `npm test`. Pages read it through one module, `src/lib/content`, so the
+content can also come from a database:
 
-## Open source
-This is a free, open-source project for anyone learning English for the RSA exam.
-All questions live in the code itself (`data/` and `papers/`); there is no database or server.
-Each student's progress is saved only in their own browser.
+- **MongoDB (optional).** Put `MONGODB_URI=...` in `.env.local` and run `npm run db:seed` to copy
+  the content into MongoDB (collections `levels`, `words`, `topics`, `passages`, `exam_items`,
+  `exam_passages`). When `MONGODB_URI` is set – locally or in Vercel's Environment Variables –
+  the site reads from the database; if the database cannot be reached, it uses the files.
 
-Contributions are welcome: open an issue to report a wrong answer, or a pull request
-to add a new day (follow `CLAUDE.md`, and make sure `node scripts/check.js` prints OK).
+## Contributing
+Found a wrong answer? Use the **Report a mistake** link on any page, or open an issue.
+To add content, follow `CLAUDE.md` (written for AI coding agents, and a good checklist for people
+too). Every change must pass `npm test` and `npm run build`.
 
 Licensed under the MIT License (see `LICENSE`).
