@@ -1,7 +1,12 @@
 # RSA English Practice
 
-Practice papers for the RSA senior civil servant entrance exam (English): 100 questions,
-90 minutes, with Khmer explanations. Scores are saved in each student's browser.
+Free English preparation for the RSA senior civil servant entrance exam:
+
+- **Course (B1 → C2):** short lessons in Grammar, Vocabulary and Reading. Each lesson has a
+  rule or word list, the exam trap, and 10 practice questions with instant explanations.
+- **Practice papers:** the full exam, 100 questions in 90 minutes, with Khmer explanations.
+
+Progress and scores are saved in each student's own browser (no accounts, no server).
 
 ## Put it online (one time, about 5 minutes)
 1. Create a free account at github.com and a new empty repository, e.g. `rsa-english-practice`.
@@ -21,6 +26,18 @@ Open this repository in Claude Code (or another coding agent) and say:
 
 The agent writes `data/day-09.js`, builds and checks the page, updates the home page,
 and pushes. Vercel publishes it.
+
+## Add a new lesson with an agent
+> Make lesson b1-grammar-02 following CLAUDE.md, then commit and push.
+
+## Add a new lesson by hand
+```
+python3 scripts/new_lesson.py b1-grammar-02
+node scripts/check_lesson.js lessons/b1-grammar-02.html
+python3 scripts/build_index.py
+node --test "tests/*.test.js"
+git add . && git commit -m "Add lesson b1-grammar-02" && git push
+```
 
 ## Add a new day by hand
 ```

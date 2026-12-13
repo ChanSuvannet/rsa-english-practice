@@ -1,7 +1,7 @@
 # Instructions for an AI agent (Claude Code or similar)
 
-This repo is a static website of English practice papers for the Cambodian Royal School of
-Administration (RSA) senior civil servant entrance exam. Vercel deploys it automatically
+This repo is a static website for the Cambodian Royal School of Administration (RSA) senior
+civil servant entrance exam (English): full practice papers, and a B1 → C2 course of short lessons. Vercel deploys it automatically
 on every push to `main`. There is no build step on Vercel: the HTML files are served as they are.
 
 ## Folder layout
@@ -12,7 +12,16 @@ on every push to `main`. There is no build step on Vercel: the HTML files are se
 - `template/head.html`, `template/tail.html` – shared page code. Do not edit unless asked.
 - `scripts/new_day.py` – builds `papers/day-NN.html` from `data/day-NN.js`.
 - `scripts/check.js` – validates a paper. Must print OK.
-- `scripts/build_index.py` – regenerates `index.html` (the home page list).
+- `scripts/build_index.py` – regenerates `index.html` (home page: course + papers).
+- `data/course.json` – the course outline: all 48 planned lessons (B1, B2, C1, C2; per level
+  Grammar 5, Vocabulary 4, Reading 3). Lessons without a data file show as "Coming soon".
+- `data/lessons/<id>.js` – one lesson's data (ids like `b1-grammar-01`). Reference examples:
+  `b1-grammar-01.js`, `b1-vocabulary-01.js`, `b1-reading-01.js`.
+- `lessons/<id>.html` – built lesson pages. Do not edit by hand.
+- `template/lesson-head.html`, `template/lesson-tail.html`, `template/course-lib.js`,
+  `template/index.template.html` – shared lesson and home page code.
+- `scripts/new_lesson.py` – builds lesson pages. `scripts/check_lesson.js` – validates one; must print OK.
+- `tests/` – tool tests: `node --test "tests/*.test.js"`.
 
 ## Task: "make Day N" (or "make Days N to M")
 For each day, one at a time:
@@ -39,6 +48,33 @@ For each day, one at a time:
    than a missing question.
 5. Run `python3 scripts/build_index.py`.
 6. Commit with message `Add Day N` and push to `main`. Vercel deploys automatically.
+
+## Task: "make lesson <id>" (or "make the next lesson", or "make B1 lessons")
+For each lesson, one at a time, in course order:
+1. Find the lesson in `data/course.json` (id, level, track, number, title).
+2. Write `data/lessons/<id>.js` following the reference lesson of the same track exactly
+   (`const LESSON = {...}`): `id, level, track, n` (must match course.json), `title`, `goal`,
+   `goalKm`, `learn` (HTML, simple English), optional `learnKm`, `examples`
+   (`[sentence, note]`; Vocabulary: one per word), `trap` (the exam trap), `words`
+   (`[word, simple meaning, Khmer]`), `passage` (Reading lessons: 250–400 words at the level),
+   and `qs`: exactly 10 questions `[text, [4 options], correctIndex 0–3, explanation]`.
+3. Content rules: the level's difficulty, RSA exam style, civil-service / Cambodia / ASEAN
+   topics, exactly one correct answer per question, each answer letter used at most 4 times,
+   explanations that say why the answer is right and why the traps are wrong.
+   Khmer stays short: word meanings, the one-line `goalKm`, and at most 2–3 sentences in
+   `learnKm`. Do not add Khmer to question explanations except single-word glosses.
+4. Run `python3 scripts/new_lesson.py <id>` then `node scripts/check_lesson.js lessons/<id>.html`.
+   Fix and repeat until it prints OK.
+5. Re-read every answer key once yourself. A wrong key is worse than a missing lesson.
+6. Run `python3 scripts/build_index.py` and `node --test "tests/*.test.js"`.
+7. Commit with message `Add lesson <id>` and push to `main`. Vercel deploys automatically.
+
+## Commits
+Commits are authored by the repository owner only. Do not add a `Co-Authored-By: Claude`
+line (or any AI attribution) to commit messages or pull requests.
+
+Never change a lesson id in `data/course.json` once its lesson is published: students'
+saved lesson progress is keyed by id (`rsa-lesson-<id>`).
 
 Never edit an existing paper's answers without being asked: students' saved progress
 is keyed by question number.
