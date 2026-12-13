@@ -2597,6 +2597,194 @@
     ]
   },
   {
+    "id": "order-of-events-2",
+    "title": "A Road That Stays Open All Year",
+    "skill": "Order of events",
+    "goal": "Follow the steps of a process using signals such as until, as soon as, while, meanwhile and soon after, and tell decisions apart from actions.",
+    "goalKm": "តាមដានជំហាននៃដំណើរការមួយ ដោយប្រើពាក្យដូចជា until, as soon as, while, meanwhile និង soon after ហើយបែងចែកការសម្រេចចិត្ត និងសកម្មភាពពិត។",
+    "learn": "<p>You already know the basic time words (<i>first, then, after, before</i>) and the past perfect. Passages about a <b>process</b> – building a road, carrying out a plan – use other signals that the exam likes to test:</p>\n<ul>\n<li><b>not … until</b> – one action waits for another: <i>Work could not start until the rain stopped</i> = the rain stopped <b>first</b>.</li>\n<li><b>as soon as</b> / <b>once</b> – the second action happens <b>immediately</b> after the first.</li>\n<li><b>while</b> / <b>meanwhile</b> / <b>at the same time</b> – two actions happen <b>together</b>, not one after the other.</li>\n<li><b>soon after</b>, <b>a few weeks later</b>, <b>in the end</b> – show how much time passes between steps.</li>\n</ul>\n<p><b>Tip:</b> draw a short time line and write each event on it with its month or day. This helps you answer “put in order” questions quickly.</p>\n<p>Look at this text: <i>“The council could not start the project until the district agreed. As soon as the letter of agreement arrived, staff ordered the materials. Meanwhile, the village chief told families about the plan.”</i></p>",
+    "learnKm": "until បង្ហាញថា សកម្មភាពមួយត្រូវរង់ចាំរហូតដល់អ្វីមួយកើតឡើងសិន។ as soon as មានន័យថា ភ្លាមៗបន្ទាប់ពី ហើយ while ឬ meanwhile បង្ហាញសកម្មភាពពីរដែលកើតឡើងក្នុងពេលតែមួយ។",
+    "examples": [
+      [
+        "<b>1st:</b> <i>the district agreed</i>",
+        "<i>not … until</i> → this had to happen before the project could start"
+      ],
+      [
+        "<b>2nd:</b> <i>staff ordered the materials</i>",
+        "<i>as soon as</i> the letter arrived – immediately after"
+      ],
+      [
+        "<b>Same time:</b> <i>the village chief told families about the plan</i>",
+        "<i>meanwhile</i> → while the materials were being ordered"
+      ],
+      [
+        "<b>Wrong:</b> <i>The project started before the district agreed.</i>",
+        "<i>not … until</i> means it could not start earlier"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – “until” read backwards.</b> In “The school could not reopen until the floodwater went down,” the water went down <b>first</b>; the school reopened after.</p>\n<p><b class=\"t\">Trap 2 – same time, not next.</b> <i>While</i> and <i>meanwhile</i> join actions that happen together. An option that says one came <b>after</b> the other is wrong.</p>\n<p><b class=\"t\">Trap 3 – agreed or decided, not done.</b> “Families <i>agreed</i> to …” or “the council <i>decided</i> to …” describes a decision. Check whether the action itself happened, and when.</p>",
+    "passage": "<h3>A Road That Stays Open All Year</h3>\n<p><span class=\"pn\">[1]</span> For many years, the dirt road that joins five villages in one commune in Kampong Speu province turned into deep mud every rainy season. Trucks could not reach the villages to buy rice and vegetables, and some students missed weeks of school. Today the road has a hard surface and stays open all year. This is how the change happened.</p>\n<p><span class=\"pn\">[2]</span> In January last year, the commune council held a public meeting to plan its projects for the coming year. Before the meeting, each village chief had asked families what they needed most. At the meeting, people discussed several ideas, including a new well and a health post, but in the end they voted for the road.</p>\n<p><span class=\"pn\">[3]</span> Soon after the meeting, the council sent its request to the district office. In March, two engineers from the provincial department of rural development came to measure the road and test the soil. While they were working, the village chiefs talked to families whose land was next to the road. Most of them agreed to move their fences back by one metre, so that the road could be made wider.</p>\n<p><span class=\"pn\">[4]</span> Work could not begin until the rainy season was over, so the builders arrived in November. First, they dug drains on both sides and put pipes under the road where water crosses it. Next, they spread and pressed several layers of stone. Finally, they covered the road with a hard surface. Meanwhile, a small group of villagers visited the site every week to check the work and report any problems to the council.</p>\n<p><span class=\"pn\">[5]</span> The road was opened in May this year, a few weeks before the rains began. Now a trip to the district market takes about twenty minutes by motorbike instead of an hour. As soon as the road opened, the council also made a new rule: every village must clean its section of the drains once a month, so that the road stays in good condition.</p>",
+    "words": [
+      [
+        "dirt road",
+        "a road without a hard surface",
+        "ផ្លូវដី"
+      ],
+      [
+        "surface",
+        "the top layer of something",
+        "ផ្ទៃ"
+      ],
+      [
+        "vote",
+        "to choose something by raising hands or marking a paper",
+        "បោះឆ្នោត"
+      ],
+      [
+        "engineer",
+        "a person trained to plan and build roads, bridges or machines",
+        "វិស្វករ"
+      ],
+      [
+        "rural development",
+        "work to improve life in the countryside",
+        "អភិវឌ្ឍន៍ជនបទ"
+      ],
+      [
+        "fence",
+        "a wall of wood or wire around a piece of land",
+        "របង"
+      ],
+      [
+        "drain",
+        "a channel or pipe that carries water away",
+        "លូបង្ហូរទឹក"
+      ],
+      [
+        "site",
+        "the place where something is being built",
+        "ការដ្ឋាន"
+      ],
+      [
+        "section",
+        "one part of something longer",
+        "កំណាត់ / ផ្នែក"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which of these happened first?",
+        "options": [
+          "The commune council held a public meeting.",
+          "The village chiefs asked families what they needed most.",
+          "The engineers measured the road.",
+          "The council sent its request to the district office."
+        ],
+        "answer": 1,
+        "why": "“<i>Before</i> the meeting, each village chief <i>had asked</i> families what they needed most” – the past perfect shows this came first → <b>B</b>. It is written after the meeting in the text, but happened earlier."
+      },
+      {
+        "q": "When did the engineers come to measure the road?",
+        "options": [
+          "in January, during the public meeting",
+          "in November, when the builders arrived",
+          "in May, after the road had opened",
+          "in March, after the council had sent its request"
+        ],
+        "answer": 3,
+        "why": "“<i>Soon after</i> the meeting, the council sent its request … <b>In March</b>, two engineers … came to measure the road” → <b>D</b>. The builders came in November; the road opened in May."
+      },
+      {
+        "q": "What happened while the engineers were working?",
+        "options": [
+          "The village chiefs talked to families whose land was next to the road.",
+          "People voted for the road.",
+          "The builders dug drains.",
+          "The council made a new rule about the drains."
+        ],
+        "answer": 0,
+        "why": "“<b>While</b> they were working, the village chiefs talked to families whose land was next to the road” → <b>A</b>. The vote was in January, the drains were dug in November, and the rule came after the road opened."
+      },
+      {
+        "q": "Why did the builders not arrive until November?",
+        "options": [
+          "The engineers had not finished testing the soil.",
+          "The families had not moved their fences.",
+          "Work could not begin until the rainy season was over.",
+          "The council was waiting for money from the district."
+        ],
+        "answer": 2,
+        "why": "“Work could not begin <b>until the rainy season was over</b>, so the builders arrived in November” → <b>C</b>. The soil test was in March; A, B and D are not given as reasons."
+      },
+      {
+        "q": "What did the builders do first?",
+        "options": [
+          "They spread several layers of stone.",
+          "They dug drains and put pipes under the road.",
+          "They covered the road with a hard surface.",
+          "They measured the road and tested the soil."
+        ],
+        "answer": 1,
+        "why": "“<b>First</b>, they dug drains on both sides and put pipes under the road” → <b>B</b>. Stone came next and the surface last; D was done earlier by the engineers, not the builders."
+      },
+      {
+        "q": "What did the builders do immediately before they covered the road with a hard surface?",
+        "options": [
+          "They dug drains on both sides.",
+          "They put pipes under the road.",
+          "They tested the soil.",
+          "They spread and pressed several layers of stone."
+        ],
+        "answer": 3,
+        "why": "The order is <i>First</i> drains and pipes → <i>Next</i> <b>layers of stone</b> → <i>Finally</i> the hard surface. So the stone came just before the surface → <b>D</b>."
+      },
+      {
+        "q": "Put these events in the correct order. (1) Families agreed to move their fences back. (2) The road was opened. (3) People voted for the road. (4) The builders dug drains.",
+        "options": [
+          "3 – 1 – 4 – 2",
+          "1 – 3 – 4 – 2",
+          "3 – 4 – 1 – 2",
+          "3 – 1 – 2 – 4"
+        ],
+        "answer": 0,
+        "why": "The vote was in January (3), the families agreed in March (1), the drains were dug from November (4) and the road opened in May (2) → <b>3 – 1 – 4 – 2</b>."
+      },
+      {
+        "q": "When did the council make the rule about cleaning the drains?",
+        "options": [
+          "at the public meeting in January",
+          "before the builders arrived",
+          "as soon as the road opened",
+          "while the engineers were measuring the road"
+        ],
+        "answer": 2,
+        "why": "“<b>As soon as the road opened</b>, the council also made a new rule” → <b>C</b>. <i>As soon as</i> means immediately after the opening, not before it."
+      },
+      {
+        "q": "“Meanwhile, a small group of villagers visited the site every week.” This means that the villagers visited the site",
+        "options": [
+          "before the building work began",
+          "during the building work",
+          "after the road had opened",
+          "only on the day the road opened"
+        ],
+        "answer": 1,
+        "why": "<i>Meanwhile</i> = at the same time as the actions just described – the builders’ work on drains, stone and surface → <b>during the building work</b> (Trap 2)."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "why roads in Cambodia turn into mud",
+          "how to build a health post in a commune",
+          "the work of truck drivers in Kampong Speu",
+          "how one commune planned and built a road that stays open all year"
+        ],
+        "answer": 3,
+        "why": "Paragraph 1 says “This is how the change happened”, and the passage follows the steps from the meeting to the opening and the new rule → <b>D</b>. A is too broad; the health post was only an idea; truck drivers are one detail."
+      }
+    ]
+  },
+  {
     "id": "best-ending-2",
     "title": "Students Who Clean the Canal",
     "skill": "Best ending",
@@ -2959,6 +3147,194 @@
         ],
         "answer": 0,
         "why": "The passage describes the problem [1], the training [2]–[3], the green signs [4] and the limits [5] of one market’s food safety project → <b>A</b>. The others are not the topic or only one detail."
+      }
+    ]
+  },
+  {
+    "id": "main-idea-3",
+    "title": "Health Care Closer to Home",
+    "skill": "Main idea",
+    "goal": "Find the main idea when no single sentence states it, by putting the details together, and choose the best title for a passage.",
+    "goalKm": "ស្វែងរកគំនិតចម្បង សូម្បីតែពេលដែលគ្មានប្រយោគណាមួយសរសេរវាដោយផ្ទាល់ ហើយជ្រើសរើសចំណងជើងល្អបំផុតសម្រាប់អត្ថបទ។",
+    "learn": "<p>In the first two lessons you found the main idea in a <b>topic sentence</b> – at the start, in the middle or at the end of a paragraph. Sometimes, however, <b>no sentence</b> gives the main idea. The writer only gives details, and you must put them together yourself. This is called an <b>implied</b> main idea.</p>\n<p><b>How to find an implied main idea:</b></p>\n<ul>\n<li>List the details quickly and ask: <i>What do they have in common?</i></li>\n<li>Make one sentence with two parts: the <b>topic</b> (what the text is about) + the writer’s <b>point</b> (what the writer says about it).</li>\n<li>For the whole passage, read the <b>last paragraph</b> carefully. Writers often repeat their main point there, after words such as <i>In short</i>, <i>Overall</i> or <i>Even so</i>.</li>\n<li>For a <b>best title</b> question, choose a short phrase that covers all the paragraphs, not just the most interesting one.</li>\n</ul>\n<p>Look at this paragraph: <i>“The health centre now opens on Saturday mornings. A nurse visits distant villages twice a month. Patients can also phone the centre for advice.”</i></p>",
+    "learnKm": "ពេលខ្លះ គ្មានប្រយោគណាមួយប្រាប់គំនិតចម្បងដោយផ្ទាល់ទេ។ ចូររកអ្វីដែលព័ត៌មានលម្អិតទាំងអស់មានដូចគ្នា ហើយសរសេរគំនិតចម្បងជាពាក្យរបស់អ្នកផ្ទាល់៖ ប្រធានបទ + អ្វីដែលអ្នកនិពន្ធនិយាយអំពីវា។",
+    "examples": [
+      [
+        "<b>Implied main idea:</b> <i>Health services are becoming easier for villagers to reach.</i>",
+        "not written in the text – you join the three details in your own words"
+      ],
+      [
+        "<b>Topic + point:</b> <i>health services</i> + <i>easier to reach</i>",
+        "Saturday opening, village visits and phone advice all make care easier to get"
+      ],
+      [
+        "<b>Too narrow:</b> <i>A nurse visits distant villages.</i>",
+        "only one of the three details"
+      ],
+      [
+        "<b>Right topic, wrong point:</b> <i>Health services are expensive.</i>",
+        "it is about health services, but the paragraph never talks about cost"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – one detail dressed up as the main idea.</b> A detail can sound important, especially if it has a place name or a short story. If the other sentences do not explain it, it is not the main idea.</p>\n<p><b class=\"t\">Trap 2 – right topic, wrong point.</b> The option names the correct topic but says something about it that the writer does not say (for example, that a service is <i>expensive</i> or <i>has failed</i>).</p>\n<p><b class=\"t\">Trap 3 – only the beginning or only the end.</b> The first paragraph often describes the old problem, and the last one may describe what is still wrong. The main idea of the whole passage must cover the change <b>and</b> the result.</p>",
+    "passage": "<h3>Health Care Closer to Home</h3>\n<p><span class=\"pn\">[1]</span> For many families in rural Cambodia, getting medical help used to mean a long and costly journey. A mother with a sick child might travel for hours on a bad road to reach the provincial hospital, and then wait all day to see a doctor. Some families simply stayed at home and hoped that the illness would pass.</p>\n<p><span class=\"pn\">[2]</span> Today, most communes can reach a public health centre much more easily. These centres are not large hospitals, but they offer the care that people need most often. Nurses and midwives check pregnant women, deliver babies, give vaccinations to children and treat common illnesses such as fever and diarrhoea. When a patient is seriously ill, the staff send him or her to a referral hospital in the district.</p>\n<p><span class=\"pn\">[3]</span> Cost has also become less of a barrier. Poor families who are registered with the government can receive many services free of charge, because the health centre is paid back through a special fund. In one commune in Takeo province, the head of the health centre says that more mothers now give birth at the centre instead of at home. “They know they will not have to borrow money,” she explains.</p>\n<p><span class=\"pn\">[4]</span> Once or twice a month, a small team from the centre travels to villages that are far away. The team members weigh babies, give vaccinations and talk to parents about clean water and good food. Village health volunteers tell families when the team is coming, so that nobody misses the visit.</p>\n<p><span class=\"pn\">[5]</span> There is still work to do. Some centres have too few staff, and medicines sometimes run out before new supplies arrive. Even so, the general direction is clear: basic health care is now much closer to the people who need it.</p>",
+    "words": [
+      [
+        "health centre",
+        "a small public clinic that gives basic medical care",
+        "មណ្ឌលសុខភាព"
+      ],
+      [
+        "midwife",
+        "a person trained to help women give birth",
+        "ឆ្មប"
+      ],
+      [
+        "vaccination",
+        "an injection that protects you from a disease",
+        "ការចាក់វ៉ាក់សាំង"
+      ],
+      [
+        "diarrhoea",
+        "an illness in which you need to go to the toilet very often",
+        "ជំងឺរាគ"
+      ],
+      [
+        "referral hospital",
+        "a bigger hospital where patients are sent for more serious care",
+        "មន្ទីរពេទ្យបង្អែក"
+      ],
+      [
+        "barrier",
+        "something that stops people from doing or getting something",
+        "ឧបសគ្គ"
+      ],
+      [
+        "free of charge",
+        "without having to pay",
+        "ដោយឥតគិតថ្លៃ"
+      ],
+      [
+        "supplies",
+        "things such as food or medicine that are given or sent when needed",
+        "សម្ភារៈផ្គត់ផ្គង់"
+      ],
+      [
+        "implied",
+        "suggested but not said directly",
+        "ដែលបង្កប់ន័យ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What is the main idea of the whole passage?",
+        "options": [
+          "Provincial hospitals are too far from most villages.",
+          "Health centres have too few staff and medicines.",
+          "Basic health care has become easier for rural families to reach and pay for, although some problems remain.",
+          "Health care in Cambodia is now as good as in any other country."
+        ],
+        "answer": 2,
+        "why": "The passage moves from the old problem [1] to nearby health centres [2], lower cost [3], village visits [4] and remaining problems [5]: “basic health care is now much closer to the people who need it” → <b>C</b>. A describes only the past in [1]; B is only part of [5]; D is too broad and never stated."
+      },
+      {
+        "q": "Which is the best title for the passage?",
+        "options": [
+          "Bringing Basic Health Care to Rural Families",
+          "How to Give Birth Safely",
+          "The Problems of Provincial Hospitals",
+          "When Medicines Run Out"
+        ],
+        "answer": 0,
+        "why": "<b>A</b> covers every paragraph: nearby centres, lower cost, village visits and the progress so far. B is one detail from [3], C is only the background in [1], and D is one problem in [5]."
+      },
+      {
+        "q": "Paragraph 1 is mainly about",
+        "options": [
+          "how provincial hospitals are managed",
+          "why mothers preferred to give birth at home",
+          "the price of medicines today",
+          "how difficult it used to be for rural families to get medical help"
+        ],
+        "answer": 3,
+        "why": "Paragraph 1 says medical help “<i>used to</i> mean a long and costly journey”, with hours of travel and a day of waiting → <b>D</b>. It says nothing about how hospitals are managed, about giving birth or about today’s medicine prices."
+      },
+      {
+        "q": "What is the main idea of paragraph 2?",
+        "options": [
+          "Nurses deliver babies at health centres.",
+          "Health centres now give the most common kinds of care close to where people live.",
+          "Health centres are larger than district hospitals.",
+          "Seriously ill patients must stay at home."
+        ],
+        "answer": 1,
+        "why": "Paragraph 2 says communes can reach a health centre “much more easily” and that the centres “offer the care that people need most often” → <b>B</b>. A is one supporting detail (too narrow); C is the opposite (“not large hospitals”); D is wrong – these patients are sent to a referral hospital."
+      },
+      {
+        "q": "Which sentence gives the main idea of paragraph 3?",
+        "options": [
+          "“In one commune in Takeo province, the head of the health centre says that more mothers now give birth at the centre.”",
+          "“They know they will not have to borrow money.”",
+          "“Cost has also become less of a barrier.”",
+          "“The health centre is paid back through a special fund.”"
+        ],
+        "answer": 2,
+        "why": "The first sentence, <b>“Cost has also become less of a barrier”</b>, is the topic sentence. The free services, the fund and the Takeo example all support it, so A, B and D are details, not the main idea."
+      },
+      {
+        "q": "In paragraph 3, the writer gives the example of the health centre in Takeo province in order to",
+        "options": [
+          "show that lower costs are helping more mothers to give birth at a health centre",
+          "prove that all mothers in Cambodia give birth at home",
+          "show that the centre does not have enough money",
+          "start a new topic about borrowing money from banks"
+        ],
+        "answer": 0,
+        "why": "The example comes after “Cost has also become less of a barrier”: mothers come because “they will not have to borrow money” → <b>A</b>. B is not stated and too strong; C and D are not what the paragraph is about."
+      },
+      {
+        "q": "Paragraph 4 has no topic sentence. Which sentence best states its main idea?",
+        "options": [
+          "Village health volunteers tell families when the team is coming.",
+          "Babies in the villages are weighed every week.",
+          "Parents need to learn more about clean water.",
+          "Health teams take services and advice to villages far from the centre."
+        ],
+        "answer": 3,
+        "why": "Put the details together: a team “travels to villages that are far away”, weighs babies, gives vaccinations and gives advice → <b>D</b> (an implied main idea). A is one detail; B is wrong (“once or twice a month”, not every week); C is only part of the advice."
+      },
+      {
+        "q": "Which option is TOO NARROW to be the main idea of the passage?",
+        "options": [
+          "Rural families can now get basic health care more easily.",
+          "Health care has moved closer to people in the countryside.",
+          "Health centres give vaccinations to children.",
+          "Basic health services in rural areas have improved, but there is still work to do."
+        ],
+        "answer": 2,
+        "why": "Vaccinations are only one of the services listed in paragraph 2, so <b>C</b> is too narrow. A, B and D describe the passage as a whole."
+      },
+      {
+        "q": "The last paragraph mainly says that",
+        "options": [
+          "the health system has failed and must start again",
+          "some problems remain, but basic care is now much closer to people",
+          "all medicines should be free for every family",
+          "a hospital must be built in every commune"
+        ],
+        "answer": 1,
+        "why": "Paragraph 5 names problems (“too few staff”, medicines that “run out”) and then says “Even so … basic health care is now much closer to the people who need it” → <b>B</b>. A is far too strong; C and D are never suggested."
+      },
+      {
+        "q": "According to paragraph 2, what happens when a patient is seriously ill?",
+        "options": [
+          "A nurse visits the patient at home.",
+          "The staff send the patient to a referral hospital in the district.",
+          "The patient must pay a special fee.",
+          "The patient waits for the next village visit."
+        ],
+        "answer": 1,
+        "why": "Paragraph 2: “When a patient is seriously ill, the staff <b>send him or her to a referral hospital in the district</b>.” The other options are not stated."
       }
     ]
   },
@@ -3329,6 +3705,382 @@
     ]
   },
   {
+    "id": "summary-matching-3",
+    "title": "Sharing the Benefits of Tourism",
+    "skill": "Summary matching",
+    "goal": "Use a paragraph map to match summaries, choose the best summary of a whole passage, and reject summaries that leave out half the story or change the strength of the text.",
+    "goalKm": "ប្រើផែនទីកថាខណ្ឌ ដើម្បីផ្គូផ្គងសេចក្ដីសង្ខេប ជ្រើសរើសសេចក្ដីសង្ខេបនៃអត្ថបទទាំងមូល និងបដិសេធសេចក្ដីសង្ខេបដែលខ្វះចំណុចសំខាន់ ឬប្ដូរកម្រិតអត្ថន័យ។",
+    "learn": "<p>In the first lessons you matched one paragraph with its summary. In the exam you may also have to choose a summary of the <b>whole passage</b>, or decide <b>why</b> a summary is poor.</p>\n<p><b>Make a paragraph map.</b> As you read, write three or four words for each paragraph, for example: <i>[1] temples → busy city; [2] jobs; [3] not equal; [4] village projects; [5] protect temples</i>. With a map you can match summaries quickly.</p>\n<ul>\n<li>A summary of the whole passage must include the <b>main points from beginning to end</b>, especially any <b>turn</b> signalled by <i>however</i> or <i>but</i>.</li>\n<li>Check the <b>strength</b> of each word: if the text says <i>some</i>, <i>can</i> or <i>may</i>, a summary with <i>all</i>, <i>will</i> or <i>always</i> is wrong.</li>\n<li>Check the <b>attitude</b>: if the writer gives good and bad points, a summary that is only positive or only negative is wrong.</li>\n</ul>\n<p>Look at this short text: <i>“The new market has brought more customers to the town. However, it has also caused traffic problems near the school.”</i></p>",
+    "learnKm": "សរសេរពាក្យពីរបីសម្រាប់កថាខណ្ឌនីមួយៗ (ផែនទីកថាខណ្ឌ)។ សេចក្ដីសង្ខេបនៃអត្ថបទទាំងមូល ត្រូវគ្របដណ្ដប់ចំណុចសំខាន់ៗទាំងអស់ ហើយមិនត្រូវប្ដូរ some ទៅជា all ឬ can ទៅជា will ទេ។",
+    "examples": [
+      [
+        "<b>Good summary:</b> <i>The market has helped business but has also caused traffic problems.</i>",
+        "covers both sides of the <i>however</i>"
+      ],
+      [
+        "<b>Only one side:</b> <i>The market has been good for the town.</i>",
+        "leaves out the problem after <i>however</i>"
+      ],
+      [
+        "<b>Too strong:</b> <i>The market has caused traffic problems all over the town.</i>",
+        "the text says only <i>near the school</i>"
+      ],
+      [
+        "<b>Map words:</b> <i>more customers / traffic near school</i>",
+        "three or four words for each point are enough"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – only half the story.</b> The summary gives the good points but leaves out the problems after <i>however</i> (or the opposite).</p>\n<p><b class=\"t\">Trap 2 – a changed strength.</b> The summary uses words from the text but changes <i>some</i> to <i>every</i>, <i>can</i> to <i>will</i>, or <i>few</i> to <i>none</i>.</p>\n<p><b class=\"t\">Trap 3 – a true detail is not a summary.</b> A sentence that is correct but covers only one example is too narrow, even if you can find its exact words in the paragraph.</p>",
+    "passage": "<h3>Sharing the Benefits of Tourism</h3>\n<p><span class=\"pn\">[1]</span> Siem Reap is home to the temples of Angkor, one of the most famous World Heritage sites in Asia. Every year, visitors from Cambodia and many other countries come to watch the sunrise at Angkor Wat and explore the ancient temples. Tourism has turned Siem Reap from a quiet provincial town into a busy city with hotels, restaurants and an international airport.</p>\n<p><span class=\"pn\">[2]</span> Tourism creates many jobs. Hotel staff, tuk-tuk drivers, tour guides, cooks and craft makers all earn a living from visitors. Many young people from nearby provinces move to Siem Reap to find work, and some of them learn English, Chinese or other languages so that they can become guides.</p>\n<p><span class=\"pn\">[3]</span> However, the benefits do not reach everyone equally. Some villages near the temples see few visitors, and farmers there still earn very little. In addition, when the number of tourists falls, as it did during the COVID-19 pandemic, many workers suddenly lose their income. A guide who depends only on foreign visitors has nothing to fall back on.</p>\n<p><span class=\"pn\">[4]</span> To spread the benefits more widely, some communities have started their own projects. In one village a short drive from the temples, families offer homestays, bicycle tours through the rice fields and cooking classes. A village committee manages the bookings and puts part of the money into a fund for the local school and road repairs. Visitors say they enjoy seeing everyday rural life, not only the temples.</p>\n<p><span class=\"pn\">[5]</span> Tourism also puts pressure on the temples and the town. Large crowds can damage old stone, and more hotels mean more rubbish and a greater demand for water. The authority that manages the Angkor area asks visitors to follow its rules, such as not climbing on fragile parts of the temples, and to dress respectfully. If tourism is managed carefully, Siem Reap can protect its heritage and still share the income with more of its people.</p>",
+    "words": [
+      [
+        "World Heritage site",
+        "a place that UNESCO lists as important for the whole world",
+        "តំបន់បេតិកភណ្ឌពិភពលោក"
+      ],
+      [
+        "ancient",
+        "very old; from a long time ago",
+        "បុរាណ"
+      ],
+      [
+        "craft",
+        "a skill of making things by hand, e.g. baskets or silk",
+        "សិប្បកម្ម"
+      ],
+      [
+        "earn a living",
+        "to get the money you need to live",
+        "រកប្រាក់ចិញ្ចឹមជីវិត"
+      ],
+      [
+        "pandemic",
+        "a disease that spreads across many countries",
+        "ជំងឺរាតត្បាតសកល"
+      ],
+      [
+        "fall back on",
+        "to use something when other things fail",
+        "ពឹងផ្អែកលើ (ពេលមានវិបត្តិ)"
+      ],
+      [
+        "homestay",
+        "a visit in which a tourist lives with a local family",
+        "ការស្នាក់នៅជាមួយគ្រួសារអ្នកស្រុក"
+      ],
+      [
+        "fragile",
+        "easily broken or damaged",
+        "ផុយស្រួយ / ងាយខូច"
+      ],
+      [
+        "heritage",
+        "old buildings and traditions that a country values",
+        "បេតិកភណ្ឌ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which sentence best summarises paragraph 1?",
+        "options": [
+          "Tourism to the famous Angkor temples has turned Siem Reap into a busy city.",
+          "Angkor Wat is the oldest temple in Asia.",
+          "Siem Reap has many hotels and restaurants.",
+          "Most visitors to Siem Reap come from Cambodia."
+        ],
+        "answer": 0,
+        "why": "Paragraph 1 introduces the temples and says “Tourism has turned Siem Reap from a quiet provincial town into a busy city” → <b>A</b>. B and D are not stated; C is only one detail (Trap 3)."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 2?",
+        "options": [
+          "Some young people learn Chinese so that they can become guides.",
+          "Tourism gives work to many kinds of people, including people from other provinces.",
+          "Farmers near the temples earn very little.",
+          "All young people in Cambodia move to Siem Reap."
+        ],
+        "answer": 1,
+        "why": "Paragraph 2 begins “Tourism creates many jobs” and lists many workers and young people from nearby provinces → <b>B</b>. A is too narrow; C is from paragraph 3; D changes “many young people from nearby provinces” into “all” (Trap 2)."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 3?",
+        "options": [
+          "Tour guides should learn more languages.",
+          "The COVID-19 pandemic ended tourism in Siem Reap for ever.",
+          "Villages near the temples have too many visitors.",
+          "Not everyone gains from tourism, and income from it can suddenly stop."
+        ],
+        "answer": 3,
+        "why": "“The benefits do not reach everyone equally”, and when tourist numbers fall “many workers suddenly lose their income” → <b>D</b>. A is not stated; B is too strong; C is the opposite (“see few visitors”)."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 4?",
+        "options": [
+          "Visitors prefer rice fields to temples.",
+          "Large crowds can damage old stone.",
+          "Some villages run their own tourism projects and use part of the income for the community.",
+          "A village committee builds new roads for tourists."
+        ],
+        "answer": 2,
+        "why": "Paragraph 4: communities “have started their own projects” and put money “into a fund for the local school and road repairs” → <b>C</b>. A goes further than the text (“not only the temples”); B is from paragraph 5; D is not stated – the fund pays for road <i>repairs</i>."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 5?",
+        "options": [
+          "Tourism puts pressure on the temples and the town, so it needs careful management.",
+          "Visitors are not allowed to enter the temples.",
+          "Hotels in Siem Reap have no water.",
+          "Tourism creates jobs for tuk-tuk drivers and cooks."
+        ],
+        "answer": 0,
+        "why": "Paragraph 5 describes damage, rubbish and water demand, then rules for visitors and the need to manage tourism “carefully” → <b>A</b>. B and C are not stated; D is from paragraph 2."
+      },
+      {
+        "q": "Which paragraph does this summary match best? “Part of the money from visitors can pay for a village school and road repairs.”",
+        "options": [
+          "Paragraph 2",
+          "Paragraph 3",
+          "Paragraph 4",
+          "Paragraph 5"
+        ],
+        "answer": 2,
+        "why": "<b>Paragraph 4</b> says the committee “puts part of the money into a fund for the local school and road repairs”. Paragraphs 2, 3 and 5 do not mention a school fund."
+      },
+      {
+        "q": "“Many workers lost their income during the COVID-19 pandemic.” This is a poor summary of paragraph 3 because it is",
+        "options": [
+          "from another paragraph",
+          "too narrow – it gives only one of the paragraph’s points",
+          "not stated anywhere in the passage",
+          "the opposite of what the paragraph says"
+        ],
+        "answer": 1,
+        "why": "The sentence is true – paragraph 3 says workers lose their income when tourist numbers fall, “as it did during the COVID-19 pandemic”. But the paragraph also says that some villages and farmers gain very little, so the sentence is <b>too narrow</b>."
+      },
+      {
+        "q": "Which sentence is a poor summary of paragraph 4 because it adds an idea that is NOT in the paragraph?",
+        "options": [
+          "Some villages offer homestays, bicycle tours and cooking classes.",
+          "A village committee manages the bookings and saves part of the money for the community.",
+          "Visitors enjoy seeing everyday life in the countryside.",
+          "Homestays have made every family in the village rich."
+        ],
+        "answer": 3,
+        "why": "The paragraph never says families have become rich, and “every family” is far too strong → <b>D</b> (Trap 2). A, B and C are all in paragraph 4."
+      },
+      {
+        "q": "According to paragraph 5, what does the authority that manages the Angkor area ask visitors to do?",
+        "options": [
+          "stay in village homestays",
+          "follow its rules, for example by not climbing on fragile parts of the temples",
+          "visit the temples only at sunrise",
+          "give money for road repairs"
+        ],
+        "answer": 1,
+        "why": "Paragraph 5: the authority “asks visitors to <b>follow its rules, such as not climbing on fragile parts of the temples</b>, and to dress respectfully”. Homestays and road repairs belong to paragraph 4; sunrise is mentioned only in paragraph 1."
+      },
+      {
+        "q": "Which sentence is the best summary of the whole passage?",
+        "options": [
+          "Siem Reap should stop building new hotels.",
+          "Tourism in Siem Reap brings only problems.",
+          "Tourism brings jobs and income to Siem Reap, but the benefits should be shared more widely and the temples protected.",
+          "Angkor Wat is the most popular place to visit in Asia."
+        ],
+        "answer": 2,
+        "why": "The passage covers growth [1], jobs [2], unequal benefits [3], village projects [4] and protecting the temples [5] → <b>C</b>. A is not suggested; B is only half the story (Trap 1); D is not stated."
+      }
+    ]
+  },
+  {
+    "id": "reference-words-4",
+    "title": "Breakfast at School",
+    "skill": "Reference words",
+    "goal": "Work out what summary nouns (this problem, such children) and words such as both, each, the others and which refer to.",
+    "goalKm": "យល់ថានាមសង្ខេប (this problem, such children) និងពាក្យដូចជា both, each, the others និង which សំដៅទៅលើអ្វី ឬនរណា។",
+    "learn": "<p>You know the common reference words (<i>it, they, this, which, who</i>) and some harder ones (<i>one, do so, the former, the latter</i>). This lesson looks at four more kinds that are common in reports and news articles.</p>\n<ul>\n<li><b>Summary nouns:</b> <i>this problem, the plan, the change, such children</i>. The writer uses a <b>new noun</b> to name an idea already described. Ask: <i>Which problem? Which children?</i> – the answer is in the sentences before.</li>\n<li><b>both / either / neither</b> point to a group of <b>two</b>; <b>each</b> points to every member of a group, one by one.</li>\n<li><b>the first … the second</b>, <b>the others</b>, <b>the rest</b>: <i>the others</i> = the other people or things in the same group.</li>\n<li><b>which after a comma</b> can point to a whole action, not only to the noun just before it.</li>\n</ul>\n<p><b>Check:</b> put your answer in place of the reference word. The sentence must make sense <b>and</b> agree with the passage.</p>",
+    "learnKm": "នាមសង្ខេប ដូចជា this problem ឬ such children ដាក់ឈ្មោះថ្មីឲ្យគំនិតដែលបាននិយាយពីមុន។ ពាក្យ both សំដៅលើរបស់ពីរ ហើយ the others សំដៅលើអ្នកដែលនៅសល់ក្នុងក្រុមតែមួយ។",
+    "examples": [
+      [
+        "<i>Many officers arrive late because of traffic. The director wants to solve <u>this problem</u>.</i>",
+        "<b>this problem</b> = officers arriving late – a new noun for the idea before"
+      ],
+      [
+        "<i>The district has two clinics. <u>Both</u> open at 7 a.m.</i>",
+        "<b>both</b> = the two clinics"
+      ],
+      [
+        "<i>Three officers went to the meeting; <u>the others</u> stayed in the office.</i>",
+        "<b>the others</b> = the other officers, not the three at the meeting"
+      ],
+      [
+        "<i>Staff work only four hours on Saturday, <u>which</u> gives them time for their families.</i>",
+        "<b>which</b> = working only four hours, not “Saturday”"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the wrong part of the situation.</b> In “Many clinics have no electricity at night, so nurses use torches. The ministry wants to end <i>this problem</i>,” the problem is the lack of electricity. The torches are only what nurses do because of it.</p>\n<p><b class=\"t\">Trap 2 – the wrong pair.</b> <i>Both</i> needs two things that were mentioned together. If a paragraph names two pairs, check which pair the sentence is about.</p>\n<p><b class=\"t\">Trap 3 – the nearest noun.</b> <i>Who</i> and <i>which</i> may look as if they point to the last noun, but meaning decides. In “a team of nurses from the district, <i>who</i> visit the villages every week”, <i>who</i> = the nurses: a district is not a person.</p>",
+    "passage": "<h3>Breakfast at School</h3>\n<p><span class=\"pn\">[1]</span> At one primary school in Kampong Thom province, the school day begins with breakfast. Before lessons start, about three hundred pupils sit in rows in the school’s dining hall and eat rice with vegetables and fish or eggs. For many of them, this is the first proper meal of the day.</p>\n<p><span class=\"pn\">[2]</span> The head teacher, Mr Keo Sambath, remembers how things were before the meals began. Many parents left home very early to work in the fields, and their children often came to school hungry. Such children found it hard to listen, and some of them stayed at home on days when there was no food. “A hungry child cannot learn,” he says. “We knew we had to solve this problem first.”</p>\n<p><span class=\"pn\">[3]</span> The school now runs its breakfast programme with support from the government and a development partner. Most of the food is bought from farmers in the nearby villages. This means that the money stays in the local area, and the vegetables arrive fresh every morning. Two farmers’ groups supply the school: the first grows vegetables, and the second raises chickens and sells eggs. Both are paid at the end of each month.</p>\n<p><span class=\"pn\">[4]</span> The cooking is done by a team of mothers from the community, who take turns to work in the kitchen. Each of them works only two mornings a week, which leaves enough time for her own work on the farm. In return, the mothers receive a small payment, and their own children eat with the others. They also keep the kitchen clean and wash their hands with soap before they cook.</p>\n<p><span class=\"pn\">[5]</span> Teachers say the results are clear. More pupils now come to school every day, and they pay more attention in morning lessons. Parents are pleased too, because they no longer worry about what their children will eat before school. However, the head teacher knows that the programme depends on outside support. He hopes the commune council will help to pay for it in the future, so that it can continue when the partner’s support ends.</p>",
+    "words": [
+      [
+        "pupil",
+        "a child who goes to school",
+        "សិស្ស"
+      ],
+      [
+        "dining hall",
+        "a large room where people eat together",
+        "សាលបរិភោគអាហារ"
+      ],
+      [
+        "proper meal",
+        "a full meal that gives enough food",
+        "អាហារពេញលេញ"
+      ],
+      [
+        "head teacher",
+        "the person in charge of a school",
+        "នាយកសាលា"
+      ],
+      [
+        "development partner",
+        "an organisation or country that gives help for development",
+        "ដៃគូអភិវឌ្ឍន៍"
+      ],
+      [
+        "supply",
+        "to give or sell things that someone needs",
+        "ផ្គត់ផ្គង់"
+      ],
+      [
+        "take turns",
+        "to do something one after another",
+        "ផ្លាស់វេនគ្នា"
+      ],
+      [
+        "in return",
+        "as payment or thanks for something",
+        "ជាថ្នូរវិញ"
+      ],
+      [
+        "summary noun",
+        "a noun such as “this problem” that names an idea already described",
+        "នាមសង្ខេប"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "In paragraph 1, the word <u>them</u> in “For many of them” refers to",
+        "options": [
+          "the teachers",
+          "the pupils",
+          "the lessons",
+          "the vegetables and fish"
+        ],
+        "answer": 1,
+        "why": "The sentence before is about “about three hundred <b>pupils</b>” who eat breakfast; for many of them, this is their first proper meal. Lessons and food do not eat meals."
+      },
+      {
+        "q": "In paragraph 2, <u>Such children</u> are children who",
+        "options": [
+          "work in the fields with their parents",
+          "are the sons and daughters of teachers",
+          "eat a big breakfast at home",
+          "came to school hungry"
+        ],
+        "answer": 3,
+        "why": "<i>Such + noun</i> points to the kind just described: “their children often <b>came to school hungry</b>” → <b>D</b>. The parents, not the children, worked in the fields; C is the opposite of the text."
+      },
+      {
+        "q": "In paragraph 2, <u>this problem</u> refers to",
+        "options": [
+          "children coming to school hungry",
+          "the lack of a dining hall",
+          "the long distance to school",
+          "a shortage of teachers"
+        ],
+        "answer": 0,
+        "why": "Mr Sambath says “A hungry child cannot learn,” and then “we had to solve <b>this problem</b>” – the problem is <b>children coming to school hungry</b>. The other options are not mentioned in the paragraph."
+      },
+      {
+        "q": "In paragraph 3, the word <u>This</u> in “This means that the money stays in the local area” refers to",
+        "options": [
+          "the support from the government",
+          "the development partner",
+          "buying most of the food from farmers in the nearby villages",
+          "the fresh vegetables"
+        ],
+        "answer": 2,
+        "why": "<i>This</i> points to the whole idea in the sentence before: “Most of the food is <b>bought from farmers in the nearby villages</b>.” Buying locally is what keeps the money in the area."
+      },
+      {
+        "q": "In paragraph 3, the word <u>Both</u> in “Both are paid at the end of each month” refers to",
+        "options": [
+          "the government and the development partner",
+          "the two farmers’ groups",
+          "the vegetables and the eggs",
+          "the farmers and the mothers"
+        ],
+        "answer": 1,
+        "why": "The sentence just before names “<b>Two farmers’ groups</b>”: the first grows vegetables, the second sells eggs. They supply the school, so they are paid. The government and the partner give support; they are not paid (Trap 2)."
+      },
+      {
+        "q": "In paragraph 4, the word <u>who</u> in “who take turns to work in the kitchen” refers to",
+        "options": [
+          "the community",
+          "the pupils",
+          "the farmers",
+          "the mothers in the cooking team"
+        ],
+        "answer": 3,
+        "why": "“A team of <b>mothers</b> from the community, who take turns” – the mothers do the cooking. “The community” is the nearest noun, but a community does not take turns in a kitchen (Trap 3)."
+      },
+      {
+        "q": "In paragraph 4, <u>the others</u> in “their own children eat with the others” means",
+        "options": [
+          "the other pupils at the school",
+          "the other mothers in the team",
+          "the other farmers",
+          "the other teachers"
+        ],
+        "answer": 0,
+        "why": "The mothers’ own children are pupils; they eat breakfast with <b>the other pupils</b>. <i>The others</i> = the rest of the same group (children who eat at school)."
+      },
+      {
+        "q": "In paragraph 4, the word <u>which</u> in “which leaves enough time for her own work on the farm” refers to",
+        "options": [
+          "the kitchen",
+          "the small payment",
+          "working only two mornings a week",
+          "the community"
+        ],
+        "answer": 2,
+        "why": "<i>Which</i> after a comma points to the action before it: each mother “works <b>only two mornings a week</b>”, so she has time for her farm. A kitchen or a payment does not leave time for work."
+      },
+      {
+        "q": "In paragraph 5, the word <u>it</u> in “help to pay for it” refers to",
+        "options": [
+          "the commune council",
+          "the development partner",
+          "the dining hall",
+          "the breakfast programme"
+        ],
+        "answer": 3,
+        "why": "The sentence before says “<b>the programme</b> depends on outside support”. The head teacher hopes the council will help to pay for the programme so that it can continue → <b>D</b>. The council is the one paying, not the thing paid for."
+      },
+      {
+        "q": "What is the main idea of the passage?",
+        "options": [
+          "Parents in Kampong Thom work long hours in the fields.",
+          "A school breakfast programme helps pupils learn and also supports the local community.",
+          "Cooking rice with fish and eggs is cheap and healthy.",
+          "Development partners will soon stop helping Cambodian schools."
+        ],
+        "answer": 1,
+        "why": "The passage explains the breakfasts [1], why they started [2], local farmers [3], mothers who cook [4] and better attendance [5] → <b>B</b>. A is background in [2]; C is not stated; D goes far beyond the hope in [5]."
+      }
+    ]
+  },
+  {
     "id": "true-or-not-stated-4",
     "title": "Safe Medicines at the Local Pharmacy",
     "skill": "True or not stated",
@@ -3508,6 +4260,189 @@
         ],
         "answer": 0,
         "why": "The length of a pharmacist’s study is never mentioned → <b>A</b>. The others appear in paragraphs 2, 5 and 3."
+      }
+    ]
+  },
+  {
+    "id": "best-ending-4",
+    "title": "After the Water Goes Down",
+    "skill": "Best ending",
+    "goal": "Predict the ending before reading the options, check the direction of cause and result, and use linking words such as until, instead of and although.",
+    "goalKm": "ទាយចុងបញ្ចប់មុនពេលអានចម្លើយ ពិនិត្យទិសនៃហេតុ និងផល ហើយប្រើពាក្យភ្ជាប់ដូចជា until, instead of និង although។",
+    "learn": "<p>You know that the beginning of the sentence tells you what <b>kind</b> of ending you need. This lesson adds three habits that make best-ending questions faster and safer.</p>\n<ul>\n<li><b>Predict first.</b> Find the place in the passage and finish the sentence in your head <b>before</b> you read the options. Then look for the option that matches your idea.</li>\n<li><b>Check the direction of cause and result.</b> In “A <b>because</b> B”, B is the cause; in “A, <b>so</b> B”, B is the result. A wrong option often puts the cause and the result the wrong way round.</li>\n<li><b>Know the linking words.</b> <i>until</i> → the time when something changes; <i>instead of</i> → the other choice; <i>unless</i> → <i>if … not</i>; <i>although</i> → a surprising contrast.</li>\n</ul>\n<p>Look at this text: <i>“The road was flooded, so the market closed. Instead of waiting, some sellers moved to the pagoda.”</i></p>",
+    "learnKm": "មុនពេលមើលចម្លើយ ចូរទាយចុងបញ្ចប់ដោយខ្លួនឯងសិន។ ពិនិត្យទិសនៃហេតុ និងផល៖ ក្នុង “A because B” B ជាហេតុ ហើយក្នុង “A, so B” B ជាផល។",
+    "examples": [
+      [
+        "<i>The market closed because</i> <b>the road was flooded</b>.",
+        "the cause – the flood came first"
+      ],
+      [
+        "<b>Wrong:</b> <i>The road was flooded because the market closed.</i>",
+        "cause and result are the wrong way round"
+      ],
+      [
+        "<i>Instead of waiting, some sellers</i> <b>moved to the pagoda</b>.",
+        "<i>instead of</i> → what they did in place of waiting"
+      ],
+      [
+        "<b>Wrong:</b> <i>Instead of waiting, all the sellers went home.</i>",
+        "not in the text, and <i>all</i> is too strong"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – cause and result reversed.</b> The ending uses facts from the passage but puts the result where the reason should be.</p>\n<p><b class=\"t\">Trap 2 – a plan, not a fact.</b> The ending describes something people decided to do <b>in the future</b>, while the sentence beginning asks what already happened.</p>\n<p><b class=\"t\">Trap 3 – the wrong kind of contrast.</b> After <i>although</i>, the ending must be a surprising contrast that the passage really states. An ending that contradicts the passage is wrong, even if it sounds like a contrast.</p>",
+    "passage": "<h3>After the Water Goes Down</h3>\n<p><span class=\"pn\">[1]</span> When floodwater covers a village, most attention goes to rescuing people and moving them to safe places. But for families in one district of Kampong Chhnang province, the hardest weeks came after the water had gone down. Houses were full of mud, wells were dirty, and many rice fields had been destroyed.</p>\n<p><span class=\"pn\">[2]</span> The district’s first task was to make sure that people had safe drinking water. Floodwater had entered many open wells, so the water in them could make people sick. Health staff warned families not to drink from these wells until they had been cleaned. Meanwhile, volunteers from the Cambodian Red Cross and staff from the district office delivered clean water in large containers and gave out water filters.</p>\n<p><span class=\"pn\">[3]</span> Next, the commune councils organised teams to clean wells, schools and the health centre. Villagers worked together in groups, because many families could not do the heavy work alone. Teachers wanted to reopen classes quickly, so they cleaned the classrooms first and dried the books that could be saved in the sun. Classes started again after ten days, although some pupils had lost their notebooks and uniforms.</p>\n<p><span class=\"pn\">[4]</span> Farmers faced a different problem. The flood had come just before the harvest, so much of their rice was lost. To help them start again, the provincial agriculture department gave seed of a fast-growing rice variety to the families who had lost the most. Instead of waiting for the next rainy season, many farmers planted a second crop as soon as the fields were dry enough.</p>\n<p><span class=\"pn\">[5]</span> A few months later, the district held a meeting to learn from the experience. Officials agreed that recovery had been faster in communes that had kept a list of vulnerable families before the flood. They also decided to raise the walls around some wells, so that floodwater cannot enter them in future. “A flood lasts a few weeks,” said one commune chief, “but recovery can take a year unless we plan for it.”</p>",
+    "words": [
+      [
+        "rescue",
+        "to save someone from danger",
+        "សង្គ្រោះ"
+      ],
+      [
+        "recovery",
+        "the process of returning to normal after a disaster",
+        "ការស្ដារឡើងវិញ"
+      ],
+      [
+        "organise",
+        "to plan and arrange something",
+        "រៀបចំ"
+      ],
+      [
+        "container",
+        "a large box or pot for keeping water or other things",
+        "ធុង"
+      ],
+      [
+        "harvest",
+        "the time when crops such as rice are collected",
+        "ការប្រមូលផល"
+      ],
+      [
+        "variety",
+        "a type of a plant, e.g. a type of rice",
+        "ពូជ"
+      ],
+      [
+        "crop",
+        "a plant that farmers grow, such as rice or corn",
+        "ដំណាំ"
+      ],
+      [
+        "vulnerable",
+        "easily hurt; needing special help",
+        "ងាយរងគ្រោះ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "For families in the district, the hardest weeks came",
+        "options": [
+          "before the flood arrived",
+          "while people were being rescued",
+          "after the water had gone down",
+          "during the next year’s harvest"
+        ],
+        "answer": 2,
+        "why": "Paragraph 1: “the hardest weeks came <b>after the water had gone down</b>” → <b>C</b>. The text says most <i>attention</i> goes to rescue, but not that rescue was the hardest time for these families."
+      },
+      {
+        "q": "Health staff warned families not to drink from the open wells",
+        "options": [
+          "until the wells had been cleaned",
+          "because the Red Cross had already cleaned them",
+          "so that the water filters would last longer",
+          "after the rice harvest"
+        ],
+        "answer": 0,
+        "why": "“Health staff warned families not to drink from these wells <b>until they had been cleaned</b>” → <b>A</b>. The Red Cross brought water and filters but did not clean the wells; C and D are not stated."
+      },
+      {
+        "q": "Floodwater had entered many open wells, so",
+        "options": [
+          "the district built new wells in every village",
+          "families moved to the pagoda",
+          "the wells were closed for ever",
+          "the water in them could make people sick"
+        ],
+        "answer": 3,
+        "why": "<i>So</i> needs a result: “Floodwater had entered many open wells, so <b>the water in them could make people sick</b>” → <b>D</b>. A, B and C are not in the passage – the wells were cleaned, not closed."
+      },
+      {
+        "q": "Villagers worked together in groups because",
+        "options": [
+          "the commune paid them for each day of work",
+          "many families could not do the heavy work alone",
+          "the teachers asked them to clean the school",
+          "the health centre was closed"
+        ],
+        "answer": 1,
+        "why": "“Villagers worked together in groups, <b>because many families could not do the heavy work alone</b>” → <b>B</b>. No payment is mentioned, and the teachers cleaned the classrooms themselves."
+      },
+      {
+        "q": "Teachers cleaned the classrooms first because",
+        "options": [
+          "they wanted to reopen classes quickly",
+          "some pupils had lost their notebooks and uniforms",
+          "the health staff told them to",
+          "the books were already dry"
+        ],
+        "answer": 0,
+        "why": "“Teachers wanted to reopen classes quickly, <b>so</b> they cleaned the classrooms first” – wanting to reopen quickly is the cause → <b>A</b>. B is a true fact but not the reason; it comes later, after <i>although</i>; C is not stated; D is wrong – they had to dry the books."
+      },
+      {
+        "q": "Classes started again after ten days, although",
+        "options": [
+          "all the school books had been destroyed",
+          "some pupils had lost their notebooks and uniforms",
+          "the teachers had not cleaned the classrooms",
+          "the school had not been flooded"
+        ],
+        "answer": 1,
+        "why": "“Classes started again after ten days, <b>although some pupils had lost their notebooks and uniforms</b>” → <b>B</b>. A is wrong – some books “could be saved”; C and D contradict the passage (Trap 3)."
+      },
+      {
+        "q": "Much of the farmers’ rice was lost because",
+        "options": [
+          "the agriculture department gave them the wrong seed",
+          "they planted a second crop too early",
+          "their fields were too dry",
+          "the flood came just before the harvest"
+        ],
+        "answer": 3,
+        "why": "“<b>The flood had come just before the harvest</b>, so much of their rice was lost” → <b>D</b>. The seed and the second crop came <i>after</i> the loss, to help farmers start again – they are not the cause (Trap 1)."
+      },
+      {
+        "q": "Instead of waiting for the next rainy season, many farmers",
+        "options": [
+          "sold their land",
+          "moved to the city to find work",
+          "planted a second crop as soon as the fields were dry enough",
+          "asked the Red Cross for rice"
+        ],
+        "answer": 2,
+        "why": "“Instead of waiting for the next rainy season, many farmers <b>planted a second crop as soon as the fields were dry enough</b>” → <b>C</b>. The other endings are not in the passage."
+      },
+      {
+        "q": "Officials agreed that recovery had been faster in communes that",
+        "options": [
+          "had kept a list of vulnerable families before the flood",
+          "had raised the walls around their wells",
+          "had received the most rice seed",
+          "had no open wells"
+        ],
+        "answer": 0,
+        "why": "“Recovery had been faster in communes that <b>had kept a list of vulnerable families before the flood</b>” → <b>A</b>. Raising well walls is a decision for the future (Trap 2); C and D are not stated."
+      },
+      {
+        "q": "The passage is mainly about",
+        "options": [
+          "how to rescue people from floodwater",
+          "how one district recovered after a flood and what it learned",
+          "why rice prices rise after a flood",
+          "the history of the Cambodian Red Cross"
+        ],
+        "answer": 1,
+        "why": "The passage describes safe water [2], cleaning and schools [3], farmers [4] and the lessons learned [5] → <b>B</b>. Paragraph 1 says rescue is <i>not</i> its focus; C and D are not discussed."
       }
     ]
   },
@@ -3695,6 +4630,194 @@
     ]
   },
   {
+    "id": "finding-details-5",
+    "title": "Paying Tax Without the Queue",
+    "skill": "Finding details",
+    "goal": "Find exact details quickly, including answers that need two facts from the text and answers to “why” questions.",
+    "goalKm": "ស្វែងរកព័ត៌មានលម្អិតយ៉ាងលឿន និងត្រឹមត្រូវ រួមទាំងចម្លើយដែលត្រូវភ្ជាប់ព័ត៌មានពីរ និងចម្លើយនៃសំណួរ “ហេតុអ្វី”។",
+    "learn": "<p>You already know how to <b>scan</b> for key words and how to find the same idea in different words. This lesson gives four more tips for detail questions.</p>\n<ul>\n<li><b>Tip 1 – Use the paragraph number.</b> If the question says <i>According to paragraph 3</i>, go straight there. The answer is in that paragraph, even if similar words appear in another one.</li>\n<li><b>Tip 2 – Some answers need two facts.</b> The question <i>How long did the meeting last?</i> may have no number for the length. The text gives a start time and an end time, and you work out the answer: <i>from 9:00 to 12:00</i> = <b>three hours</b>.</li>\n<li><b>Tip 3 – “Why” questions.</b> Look for reason and result words: <i>because, so, so that, as a result, this means</i>. In “A, <b>so</b> B”, A is the reason and B is the result.</li>\n<li><b>Tip 4 – Answer from the passage, not from what you know.</b> An option can be true in real life but still be wrong if the passage does not say it.</li>\n</ul>\n<p>Look at this text: <i>“The tax office opened a help desk on 2 May. It is open from 7:30 to 11:30 every weekday, so that business owners can ask questions before they pay.”</i></p>",
+    "learnKm": "ប្រើលេខកថាខណ្ឌក្នុងសំណួរ ដើម្បីរកចម្លើយបានលឿន។ ចម្លើយខ្លះត្រូវភ្ជាប់ព័ត៌មានពីរ (ឧ. ពីម៉ោង ៩ ដល់ម៉ោង ១២ = ៣ ម៉ោង)។ ចូរឆ្លើយតាមអត្ថបទ មិនមែនតាមអ្វីដែលអ្នកដឹងទេ។",
+    "examples": [
+      [
+        "<b>Question:</b> <i>How many hours a day is the help desk open?</i>",
+        "two facts: 7:30 to 11:30 → <b>four hours</b>"
+      ],
+      [
+        "<b>Question:</b> <i>Why did the office open the help desk?</i>",
+        "<i>so that</i> gives the purpose: <b>so that business owners can ask questions before they pay</b>"
+      ],
+      [
+        "<b>Trap:</b> <i>2 May</i>",
+        "a date from the text, but it answers <i>When did it open?</i>, not <i>How long is it open?</i>"
+      ],
+      [
+        "<b>Not in the text:</b> <i>The help desk is free.</i>",
+        "sounds sensible, but the passage does not say it"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the number you can see.</b> The option copies a number from the text, but the question needs a number you must work out (for example, the length of a meeting, not its start time).</p>\n<p><b class=\"t\">Trap 2 – the right name, the wrong person.</b> Two people are mentioned in the same part of the text. Check <b>who</b> did <b>what</b>: a neighbour is not the same as a son.</p>\n<p><b class=\"t\">Trap 3 – true, but not the reason.</b> In a “why” question, an option may be a true fact from the passage that does not answer <i>why</i>. Find the <i>because</i> or <i>so</i> that links the reason to the result.</p>",
+    "passage": "<h3>Paying Tax Without the Queue</h3>\n<p><span class=\"pn\">[1]</span> Mr Sok Vanna owns a small printing shop in Kampong Cham town. Like other business owners, he must report his sales and pay tax every month. Until last year, this meant a trip to the provincial tax office. The journey took about forty minutes each way, and he often waited two hours in the queue. “I had to close my shop for half a day, so I lost customers,” he says.</p>\n<p><span class=\"pn\">[2]</span> Then the tax office invited local business owners to a free training session on paying tax online. The session was held on a Saturday morning, from 8:00 to 11:00, in the meeting room of the provincial hall. About thirty-five people attended. An officer showed them how to create an account on the tax department’s website, fill in the monthly form and pay through a bank.</p>\n<p><span class=\"pn\">[3]</span> To use the online system, Mr Vanna needed three things: a smartphone or a computer, his tax identification number and a bank account that can make online payments. He already had a phone and a bank account, so he only had to find his tax number, which was printed on an old receipt. Now he completes the form at home in the evening, and the payment takes about ten minutes. A few minutes later, an electronic receipt arrives by email, and he saves it in a folder on his computer.</p>\n<p><span class=\"pn\">[4]</span> Not everyone has changed so quickly. Mrs Chan Thida, who sells noodles in the same street, is sixty-two and does not use the internet. For the first few months, she still travelled to the tax office. Now her son, a university student, helps her to pay online when he comes home each month.</p>\n<p><span class=\"pn\">[5]</span> The tax office has also opened a telephone help line for people who have problems with the system. It is open from Monday to Friday during office hours. The officers give one more piece of advice: do not wait until the deadline, because the system can be very slow when many people try to pay on the same day.</p>",
+    "words": [
+      [
+        "tax",
+        "money that people and businesses must pay to the government",
+        "ពន្ធ"
+      ],
+      [
+        "queue",
+        "a line of people waiting for something",
+        "ជួររង់ចាំ"
+      ],
+      [
+        "attend",
+        "to go to an event such as a meeting or a class",
+        "ចូលរួម"
+      ],
+      [
+        "provincial hall",
+        "the main office building of a province’s administration",
+        "សាលាខេត្ត"
+      ],
+      [
+        "tax identification number",
+        "the number that the tax office gives to each taxpayer",
+        "លេខអត្តសញ្ញាណកម្មសារពើពន្ធ"
+      ],
+      [
+        "receipt",
+        "a paper or message that shows you have paid",
+        "បង្កាន់ដៃ"
+      ],
+      [
+        "electronic",
+        "made or sent by computer or phone",
+        "អេឡិចត្រូនិក"
+      ],
+      [
+        "help line",
+        "a telephone number you can call to get help",
+        "ខ្សែទូរស័ព្ទជំនួយ"
+      ],
+      [
+        "deadline",
+        "the last day or time when something must be done",
+        "ថ្ងៃផុតកំណត់"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "How long did Mr Vanna’s journey to the tax office take each way?",
+        "options": [
+          "two hours",
+          "half a day",
+          "about forty minutes",
+          "about ten minutes"
+        ],
+        "answer": 2,
+        "why": "Paragraph 1: “The journey took <b>about forty minutes</b> each way.” Two hours was the wait in the queue, half a day was how long his shop was closed, and ten minutes is how long an online payment takes now (Trap 1)."
+      },
+      {
+        "q": "Why did Mr Vanna lose customers in the past?",
+        "options": [
+          "He had to close his shop for half a day to pay his tax.",
+          "His printing machine was often broken.",
+          "His tax was too high.",
+          "He moved his shop near the provincial hall."
+        ],
+        "answer": 0,
+        "why": "“I had to close my shop for half a day, <b>so</b> I lost customers” – closing the shop is the reason → <b>A</b>. The other options are not mentioned."
+      },
+      {
+        "q": "How long did the training session last?",
+        "options": [
+          "two hours",
+          "three hours",
+          "four hours",
+          "the whole of Saturday"
+        ],
+        "answer": 1,
+        "why": "Join two facts: the session ran “from 8:00 to 11:00” = <b>three hours</b>. It was “a Saturday morning”, not the whole day."
+      },
+      {
+        "q": "Where was the training session held?",
+        "options": [
+          "at Mr Vanna’s printing shop",
+          "at a bank in Kampong Cham",
+          "at a university",
+          "in the meeting room of the provincial hall"
+        ],
+        "answer": 3,
+        "why": "Paragraph 2: the session was held “<b>in the meeting room of the provincial hall</b>”. A bank is mentioned only as a way to pay, and the university is where Mrs Thida’s son studies (Trap 2)."
+      },
+      {
+        "q": "According to paragraph 3, which of these is NOT one of the three things Mr Vanna needed to use the online system?",
+        "options": [
+          "a smartphone or a computer",
+          "his tax identification number",
+          "a bank account that can make online payments",
+          "an email address"
+        ],
+        "answer": 3,
+        "why": "The three things are “a smartphone or a computer, his tax identification number and a bank account that can make online payments”. Email is mentioned later, only as the way the receipt arrives → <b>D</b>."
+      },
+      {
+        "q": "Where did Mr Vanna find his tax identification number?",
+        "options": [
+          "on an old receipt",
+          "on the tax department’s website",
+          "in an email from his bank",
+          "from the officer at the training session"
+        ],
+        "answer": 0,
+        "why": "Paragraph 3: “he only had to find his tax number, which was <b>printed on an old receipt</b>.” The other places are not given as where he found it."
+      },
+      {
+        "q": "What does Mr Vanna do with the electronic receipt?",
+        "options": [
+          "He prints it and keeps it in his shop.",
+          "He saves it in a folder on his computer.",
+          "He takes it to the tax office.",
+          "He sends it to his bank."
+        ],
+        "answer": 1,
+        "why": "“An electronic receipt arrives by email, and he <b>saves it in a folder on his computer</b>” → <b>B</b>. Printing, taking it to the office or sending it to the bank are not mentioned."
+      },
+      {
+        "q": "Who helps Mrs Chan Thida to pay her tax now?",
+        "options": [
+          "an officer from the help line",
+          "Mr Sok Vanna",
+          "her son, who is a university student",
+          "a bank officer"
+        ],
+        "answer": 2,
+        "why": "Paragraph 4: “Now <b>her son, a university student</b>, helps her to pay online.” Mr Vanna is only her neighbour in the same street (Trap 2); the help line and bank officers do not help her in the text."
+      },
+      {
+        "q": "According to paragraph 5, why should people not wait until the deadline?",
+        "options": [
+          "The help line is closed at weekends.",
+          "The system can be very slow when many people try to pay on the same day.",
+          "Late payers must go to the tax office in person.",
+          "Banks close early on that day."
+        ],
+        "answer": 1,
+        "why": "“Do not wait until the deadline, <b>because</b> the system can be very slow when many people try to pay on the same day” → <b>B</b>. A is about the help line’s hours, not the reason (Trap 3); C and D are not stated."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "why taxes are rising for small businesses",
+          "how to open a bank account for online payments",
+          "how paying tax online has changed things for small business owners in one town",
+          "the daily life of a university student"
+        ],
+        "answer": 2,
+        "why": "The passage follows Mr Vanna’s change to online payment, the training, his neighbour’s difficulties and the help line → <b>C</b>. Tax rates are never discussed; B and D are small details."
+      }
+    ]
+  },
+  {
     "id": "words-from-context-5",
     "title": "Handicraft Markets in Cambodian Towns",
     "skill": "Words from context",
@@ -3874,6 +4997,194 @@
         ],
         "answer": 1,
         "why": "Paragraph 3: “Members buy thread together, which lowers the cost, and they share one stall” → <b>B</b>. English signs are suggested for the market, not as a reason for the cooperative."
+      }
+    ]
+  },
+  {
+    "id": "writers-purpose-5",
+    "title": "Is Your Water Really Safe?",
+    "skill": "Writer's purpose",
+    "goal": "Understand why a writer uses a question, an expert’s words, a short story, instructions or a final command, and decide the purpose of the whole text.",
+    "goalKm": "យល់ថាហេតុអ្វីបានជាអ្នកនិពន្ធប្រើសំណួរ សម្ដីអ្នកជំនាញ រឿងខ្លី ការណែនាំ ឬពាក្យបញ្ជានៅចុងអត្ថបទ ហើយកំណត់គោលបំណងនៃអត្ថបទទាំងមូល។",
+    "learn": "<p>Writers use different <b>tools</b> to reach their purpose. Exam questions often ask why the writer uses one of them. Learn to recognise the tools and what they usually do:</p>\n<ul>\n<li><b>A question</b> at the start (<i>Is your water safe?</i>) → to catch attention and make readers think about something they may never have checked.</li>\n<li><b>The words of an expert</b> (a doctor, an officer, a teacher) → to make a point stronger, because readers trust the person.</li>\n<li><b>A short true story</b> about one person or family → to give an example that makes a general point real and easy to remember.</li>\n<li><b>Steps or instructions</b> (<i>boil …, keep …, check …</i>) → to advise.</li>\n<li><b>A command at the end</b> (<i>Start today.</i>) → to persuade readers to act.</li>\n</ul>\n<p>Also notice <b>who</b> the text speaks to. If it uses <i>you</i> and <i>your family</i>, the writer is probably giving advice to ordinary readers, not reporting news.</p>",
+    "learnKm": "អ្នកនិពន្ធប្រើសំណួរ សម្ដីអ្នកជំនាញ រឿងពិត ឬការណែនាំ ដើម្បីគាំទ្រគោលបំណងរបស់គាត់។ ចូរសួរថា៖ ផ្នែកនេះជួយអ្នកនិពន្ធធ្វើអ្វី – ទាក់ទាញអ្នកអាន ផ្ដល់ភស្តុតាង ឬជំរុញឲ្យអ្នកអានធ្វើសកម្មភាព?",
+    "examples": [
+      [
+        "<i>Do you know how much water your office wastes every day?</i>",
+        "a question → to <b>catch attention</b>"
+      ],
+      [
+        "<i>“Most of the fires we see start with old wires,” says one fire officer.</i>",
+        "an expert’s words → to <b>support a point</b> with evidence"
+      ],
+      [
+        "<i>Last month, one family lost their house because a candle fell over.</i>",
+        "a short story → to give a <b>real example</b>"
+      ],
+      [
+        "<i>Check your wires today. It takes five minutes.</i>",
+        "a command at the end → to <b>persuade readers to act</b>"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the story is not the purpose.</b> A writer who tells a story about one family usually does not want to report news about that family. The story is a tool to show a bigger point.</p>\n<p><b class=\"t\">Trap 2 – advertise or complain.</b> A writer who mentions a product (a filter, a helmet) or a problem is not always advertising or complaining. If no brand is named and the tone is calm, these options are wrong.</p>\n<p><b class=\"t\">Trap 3 – the opposite purpose.</b> Read the sentences around the detail. A writer may repeat a common belief (<i>“Some people say one glass of dirty water cannot hurt you”</i>) only to show that it is <b>wrong</b>.</p>",
+    "passage": "<h3>Is Your Water Really Safe?</h3>\n<p><span class=\"pn\">[1]</span> Water from a well or a rain jar often looks clear and tastes fresh. So is it safe to drink? Not always. Germs are far too small to see, and clear water can still carry illnesses such as diarrhoea and typhoid. These illnesses are especially dangerous for babies and young children.</p>\n<p><span class=\"pn\">[2]</span> Many families in the countryside still drink water straight from wells, ponds or rivers. Wells can become dirty when animals are kept nearby or when toilets are built too close to them. In the rainy season, floodwater can also wash dirt into ponds and open wells. “People often tell me their water is clean because it comes from deep under the ground,” says a health officer in one district of Svay Rieng province. “But a well that is only a few metres from a toilet is not safe.”</p>\n<p><span class=\"pn\">[3]</span> Consider the story of one family in her district. Last year, their two-year-old son had diarrhoea three times in four months. Each time, the parents spent money on medicine and lost days of work. When the health officer visited, she found that their well was very close to the place where the family kept their pigs. After the family started boiling their drinking water and moved the pigs away, the boy stayed healthy.</p>\n<p><span class=\"pn\">[4]</span> Making water safe does not have to be expensive. You can boil it for at least one minute and let it cool in a covered pot. You can also use a ceramic water filter, which many shops in Cambodia sell at a low price. Whatever method you use, keep the treated water in a clean container with a lid, and pour it out instead of dipping cups into it.</p>\n<p><span class=\"pn\">[5]</span> Clean water is one of the cheapest ways to protect your family’s health. A few minutes of boiling each day costs far less than a visit to the clinic. Talk to your village health volunteer, check where your well is, and start treating your water today.</p>",
+    "words": [
+      [
+        "germ",
+        "a very small living thing that can cause illness",
+        "មេរោគ"
+      ],
+      [
+        "typhoid",
+        "a serious illness caused by dirty water or food",
+        "ជំងឺគ្រុនពោះវៀន"
+      ],
+      [
+        "well",
+        "a deep hole in the ground from which people take water",
+        "អណ្ដូង"
+      ],
+      [
+        "pond",
+        "a small area of still water",
+        "ស្រះ"
+      ],
+      [
+        "boil",
+        "to heat water until it bubbles",
+        "ដាំឲ្យពុះ"
+      ],
+      [
+        "ceramic water filter",
+        "a clay pot that cleans water as it passes through",
+        "ឆ្នាំងចម្រោះទឹកសេរ៉ាមិច"
+      ],
+      [
+        "container",
+        "a box, pot or jar for keeping things in",
+        "ធុង / ភាជនៈ"
+      ],
+      [
+        "lid",
+        "the cover on top of a pot or container",
+        "គម្រប"
+      ],
+      [
+        "treat (water)",
+        "to make water clean and safe",
+        "ធ្វើឲ្យទឹកស្អាតមានសុវត្ថិភាព"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What is the writer’s main purpose in the passage?",
+        "options": [
+          "to persuade readers to make their drinking water safe",
+          "to report an outbreak of typhoid in one district",
+          "to advertise one brand of water filter",
+          "to explain how wells are dug"
+        ],
+        "answer": 0,
+        "why": "The writer explains the danger [1]–[2], gives an example [3], gives simple methods [4] and ends with “start treating your water today” → <b>to persuade</b>. No outbreak is reported, no brand is named (Trap 2), and digging wells is not explained."
+      },
+      {
+        "q": "Why does the writer ask “So is it safe to drink?” in paragraph 1?",
+        "options": [
+          "to show that the writer does not know the answer",
+          "to ask readers to send their answers to the writer",
+          "to make readers question something they may believe without checking",
+          "to explain why clear water tastes fresh"
+        ],
+        "answer": 2,
+        "why": "The writer answers at once – “Not always” – so the question is a tool to make readers <b>think again</b> about clear water that looks safe. The writer clearly knows the answer, and no one is asked to send anything."
+      },
+      {
+        "q": "Why does the writer include the words of the health officer in paragraph 2?",
+        "options": [
+          "to show that deep wells are always safe",
+          "to support the point with the words of an expert who sees the problem",
+          "to complain about the work of health officers",
+          "to introduce the health officer’s own family"
+        ],
+        "answer": 1,
+        "why": "A health officer is an expert, and her words make the point stronger: “a well that is only a few metres from a toilet is <b>not safe</b>” → <b>B</b>. A is the opposite – she repeats the belief about deep wells only to show it is wrong (Trap 3). The family in [3] is not hers."
+      },
+      {
+        "q": "What is the main purpose of paragraph 3?",
+        "options": [
+          "to warn readers that pigs are dangerous animals",
+          "to explain how much medicine costs",
+          "to describe a health officer’s daily work",
+          "to give a real example of how unsafe water harmed a child and how simple changes helped"
+        ],
+        "answer": 3,
+        "why": "The story shows a boy who was often ill, the cause (a well near the pigs) and the result of boiling water: “the boy stayed healthy” → <b>D</b>. It is a tool to support the bigger point (Trap 1), not a warning about pigs, a price list or a job description."
+      },
+      {
+        "q": "Why does the writer mention that the parents “spent money on medicine and lost days of work”?",
+        "options": [
+          "to show that unsafe water also costs families money and time",
+          "to criticise the parents for being careless",
+          "to explain how the medicine worked",
+          "to show that the family was rich"
+        ],
+        "answer": 0,
+        "why": "These words show the <b>cost</b> of illness from dirty water. They prepare the point in [5]: boiling “costs far less than a visit to the clinic”. The writer does not blame the parents, describe the medicine or say the family was rich."
+      },
+      {
+        "q": "What is the main purpose of paragraph 4?",
+        "options": [
+          "to warn that safe water is expensive",
+          "to compare the water in Cambodia with water in other countries",
+          "to give practical, low-cost ways to make water safe",
+          "to explain why the boy became ill"
+        ],
+        "answer": 2,
+        "why": "Paragraph 4 gives instructions: “boil it for at least one minute”, “use a ceramic water filter”, “keep the treated water in a clean container” → <b>advice</b>. It begins “Making water safe does not have to be expensive”, so A is the opposite."
+      },
+      {
+        "q": "Why does the writer say that filters are sold “at a low price”?",
+        "options": [
+          "to advertise one particular shop",
+          "to support the point that making water safe does not have to be expensive",
+          "to complain that cheap filters are of low quality",
+          "to tell readers the exact price of a filter"
+        ],
+        "answer": 1,
+        "why": "The paragraph begins “Making water safe <b>does not have to be expensive</b>”; a low price is evidence for this → <b>B</b>. No shop is named, no complaint is made and no exact price is given."
+      },
+      {
+        "q": "The last sentence, “Talk to your village health volunteer, check where your well is, and start treating your water today,” is used to",
+        "options": [
+          "report the result of a study",
+          "warn readers about village health volunteers",
+          "give the exact cost of a visit to the clinic",
+          "call on readers to take action now"
+        ],
+        "answer": 3,
+        "why": "The sentence uses commands (<i>talk, check, start</i>) and the word <i>today</i>: it is a <b>call to action</b>. Volunteers are presented as helpers, not a danger, and no study or exact cost is given."
+      },
+      {
+        "q": "Which words best describe the writer’s tone?",
+        "options": [
+          "angry and critical",
+          "humorous",
+          "caring and encouraging",
+          "worried and hopeless"
+        ],
+        "answer": 2,
+        "why": "The writer explains a danger calmly, gives easy solutions and encourages readers to act, so the tone is <b>caring and encouraging</b>. The writer does not attack anyone or make jokes, and is not hopeless – the passage says simple changes work."
+      },
+      {
+        "q": "According to paragraph 2, wells can become dirty when",
+        "options": [
+          "they are dug too deep",
+          "animals are kept nearby or toilets are built too close to them",
+          "families boil their drinking water",
+          "people use ceramic filters"
+        ],
+        "answer": 1,
+        "why": "Paragraph 2: “Wells can become dirty when <b>animals are kept nearby or when toilets are built too close to them</b>.” Boiling and filters make water safer; depth is not given as a cause."
       }
     ]
   },
