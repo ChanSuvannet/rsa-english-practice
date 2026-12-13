@@ -46,7 +46,7 @@ export function LessonShell({ courseHref, courseTitle, moduleLabel, title, kindL
   };
 
   return (
-    <div className={styles.shell}>
+    <div className={`${styles.shell} lv-${courseHref.replace(/^\//, "").split("/")[0]}`}>
       <div className={styles.bar}>
         <div className={`wrap ${styles.barIn}`}>
           <Link className={styles.back} href={courseHref}>← {courseTitle}</Link>

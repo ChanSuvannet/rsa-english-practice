@@ -1,24 +1,39 @@
 /* Shared look for the whole site – same palette as the practice papers. */
 :root {
-  --paper: #F3F5FA; --sheet: #FFFFFF; --ink: #13204A; --pencil: #5B6474; --line: #D9DDE5;
-  --mark: #1F6F5C; --mark-soft: #E3F1EC; --wrong: #B3261E; --wrong-soft: #FBE9E7;
-  --gold: #9A6B00; --gold-soft: #FBF3E0; --hero: #13204A; --lock: #8A93A3;
-  --accent: #3355E6; --accent-soft: #E8EDFF; --accent-ink: #FFFFFF;
-  --shadow: 0 1px 2px rgba(19, 32, 74, .06), 0 6px 20px rgba(19, 32, 74, .06);
+  --paper: #F5F3FB; --sheet: #FFFFFF; --ink: #16124A; --pencil: #5D5A7A; --line: #E3E0F0;
+  --mark: #0E9A7A; --mark-soft: #DDF5EE; --wrong: #D2384F; --wrong-soft: #FCE6EA;
+  --gold: #A86C00; --gold-soft: #FFF3DA; --hero: #16124A; --lock: #9A97B5;
+  --accent: #5B3FD9; --accent-soft: #ECE7FF; --accent-ink: #FFFFFF;
+  --saffron: #F4A41C; --lotus: #E2557F; --jade: #12A585; --sky: #3B8BEB;
+  --shadow: 0 1px 2px rgba(22, 18, 74, .06), 0 8px 24px rgba(22, 18, 74, .07);
   --serif: var(--font-literata), Georgia, "Times New Roman", serif;
   --sans: var(--font-public-sans), "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display: var(--font-display), var(--sans);
   --km: var(--font-khmer), var(--sans);
+  --lattice: repeating-linear-gradient(45deg, rgba(255,255,255,.06) 0 1.5px, transparent 1.5px 22px),
+             repeating-linear-gradient(-45deg, rgba(255,255,255,.06) 0 1.5px, transparent 1.5px 22px);
+}
+/* Dark: chosen with the theme switch, or the system setting when nothing is chosen. */
+:root[data-theme="dark"] {
+  --paper: #0F0C24; --sheet: #1A1638; --ink: #EDEBFA; --pencil: #A7A3C7; --line: #2E2852;
+  --mark: #3DD3AC; --mark-soft: #12352E; --wrong: #FF7A8C; --wrong-soft: #3D1622;
+  --gold: #F6C155; --gold-soft: #352812; --hero: #1F1857; --lock: #615D85;
+  --accent: #A895FF; --accent-soft: #2A2259; --accent-ink: #0F0C24;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .35);
+  color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #11161F; --sheet: #18202C; --ink: #E4E9F2; --pencil: #9AA4B5; --line: #2C3646;
-    --mark: #5BC0A0; --mark-soft: #173229; --wrong: #F2877D; --wrong-soft: #3A1E1C;
-    --gold: #E0B44E; --gold-soft: #2E2614; --hero: #1A2B57; --lock: #6B7586;
-    --accent: #8EA4FF; --accent-soft: #1D2850; --accent-ink: #0E1530;
-    --shadow: 0 1px 2px rgba(0, 0, 0, .3);
-    color-scheme: dark;
+  :root:not([data-theme="light"]) {
+    --paper: #0F0C24; --sheet: #1A1638; --ink: #EDEBFA; --pencil: #A7A3C7; --line: #2E2852;
+  --mark: #3DD3AC; --mark-soft: #12352E; --wrong: #FF7A8C; --wrong-soft: #3D1622;
+  --gold: #F6C155; --gold-soft: #352812; --hero: #1F1857; --lock: #615D85;
+  --accent: #A895FF; --accent-soft: #2A2259; --accent-ink: #0F0C24;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .35);
+  color-scheme: dark;
   }
 }
+/* Level colours */
+.lv-b1 { --lv: var(--jade); } .lv-b2 { --lv: var(--sky); } .lv-c1 { --lv: var(--saffron); } .lv-c2 { --lv: var(--lotus); }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-padding-top: 72px; }
 body {
@@ -29,7 +44,7 @@ a { color: var(--mark); }
 button { font: inherit; color: inherit; }
 :focus-visible { outline: 3px solid var(--mark); outline-offset: 2px; }
 [lang="km"] { font-family: var(--km); line-height: 1.8; }
-h1, h2, h3 { font-family: var(--serif); line-height: 1.2; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.15; letter-spacing: -.01em; }
 .wrap { max-width: 1040px; margin: 0 auto; padding: 0 18px; }
 .narrow { max-width: 780px; margin: 0 auto; padding: 0 18px; }
 .muted { color: var(--pencil); }
@@ -59,3 +74,9 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.2; }
 .html-block .pn { font-family: var(--sans); font-weight: 700; color: var(--mark); }
 .html-block b.t { color: var(--gold); }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+/* Celebration burst (lesson complete) */
+@keyframes rsa-pop { 0% { transform: translate(0, 0) scale(.6); opacity: 1; } 100% { transform: translate(var(--dx), var(--dy)) scale(1); opacity: 0; } }
+.confetti { position: fixed; left: 50%; top: 40%; width: 0; height: 0; pointer-events: none; z-index: 60; }
+.confetti i { position: absolute; width: 9px; height: 14px; border-radius: 2px; animation: rsa-pop 1.1s ease-out forwards; }
+@media (prefers-reduced-motion: reduce) { .confetti { display: none; } }

@@ -122,3 +122,19 @@ describe("WordCard and ProgressBar", () => {
     expect(screen.getByRole("progressbar", { name: "B1" })).toHaveAttribute("aria-valuenow", "3");
   });
 });
+
+describe("streak and celebration", () => {
+  it("answering a question records today's activity", async () => {
+    const { ACTIVITY_KEY, dayKey } = await import("@/lib/progress/streak");
+    const store = memoryStore();
+    render(<QuizStepper questions={QS} storageKey={KEY} store={store} />);
+    answer("B");
+    expect(store.get<{ days: string[] }>(ACTIVITY_KEY)?.days).toEqual([dayKey(new Date())]);
+  });
+
+  it("shows a celebration when the lesson is completed", () => {
+    render(<QuizStepper questions={QS} storageKey={KEY} store={memoryStore()} />);
+    answer("B"); next(); answer("C"); next(); answer("A");
+    expect(screen.getByTestId("confetti")).toBeInTheDocument();
+  });
+});

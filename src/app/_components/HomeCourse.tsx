@@ -30,7 +30,7 @@ export function HomeCourse({ levels, store: injected }: { levels: LevelSummary[]
 
   return (
     <>
-      <div className={styles.go}>
+      <div className={`lv-${cont?.level.info.slug ?? "b1"} ${styles.go}`}>
         <div className={styles.goTxt}>
           <div className={styles.goLab}>{cont ? (started ? "Continue learning" : "Start the course") : "All available lessons done"}</div>
           <div className={styles.goWhat}>{cont ? cont.unit.title : "Great work! Take a level exam or a practice paper while new lessons are added."}</div>
@@ -49,7 +49,7 @@ export function HomeCourse({ levels, store: injected }: { levels: LevelSummary[]
           const modules = buildModules(l.info.slug, l.sets, l.topics, l.passages).length;
           const empty = l.units.length === 0;
           return (
-            <Link key={l.info.slug} href={`/${l.info.slug}`} className={`${styles.level} ${isOpen ? "" : styles.locked}`}>
+            <Link key={l.info.slug} href={`/${l.info.slug}`} className={`lv-${l.info.slug} ${styles.level} ${isOpen ? "" : styles.locked}`}>
               <div className={styles.lvTop}>
                 <span className={styles.badge}>{l.info.id}</span>
                 {empty ? <span className={styles.tag}>Coming soon</span> : ex.passed ? <span className={`${styles.tag} ${styles.tagOk}`}>Passed ✓</span> : !isOpen ? <span className={styles.tag}>🔒 Locked</span> : null}

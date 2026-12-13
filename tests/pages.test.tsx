@@ -45,7 +45,7 @@ describe("course page (level dashboard)", () => {
   it("shows a Start learning button pointing at the first lesson and the module syllabus", () => {
     render(<CourseDashboard summary={summary("b1", 1)} levels={LEVELS} store={memoryStore()} />);
     expect(screen.getByRole("link", { name: /Start learning/ })).toHaveAttribute("href", "/b1/vocabulary/1");
-    expect(screen.getByText("Module 1")).toBeInTheDocument();
+    expect(screen.getByText(/^Module 1/)).toHaveTextContent("you are here");
   });
 
   it("shows an incomplete word set as Coming soon, not a link", () => {

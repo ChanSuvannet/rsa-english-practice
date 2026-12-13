@@ -8,6 +8,8 @@ import type { ProgressStore } from "@/lib/progress/store";
 import { useStore } from "@/lib/progress/useStore";
 import type { UnitRecord } from "@/lib/progress/keys";
 import { QuestionCard } from "./QuestionCard";
+import { Confetti } from "./Confetti";
+import { recordActivity } from "@/lib/progress/streak";
 import styles from "./QuizStepper.module.css";
 
 type Props = {
@@ -30,6 +32,7 @@ export function QuizStepper({ questions, storageKey, passScore = 0, nextHref, ne
   const [pending, setPending] = useState<number | undefined>(undefined);
   const [showResult, setShowResult] = useState(false);
   const [armed, setArmed] = useState(false);
+  const [celebrate, setCelebrate] = useState(false);
   const n = questions.length;
 
   useEffect(() => {
@@ -59,6 +62,16 @@ export function QuizStepper({ questions, storageKey, passScore = 0, nextHref, ne
     if (pending === undefined) return;
     const k = pending;
     setPending(undefined);
+    // celebrate when this answer completes the lesson for the first time
+    const after: Record<string, number> = { ...answers, [cur + 1]: k };
+    if (!rec.done && questions.every((_, j) => after[j + 1] !== undefined)) {
+      const sc = questions.reduce((s, q, j) => s + (after[j + 1] === q.answer ? 1 : 0), 0);
+      if (sc >= passScore) setCelebrate(true);
+    }
+    if (store) {
+      recordActivity(store);
+      window.dispatchEvent(new Event("rsa-activity"));
+    }
     setRec((prev) => {
       const prevAnswers: Record<string, number> = prev.answers ?? {};
       if (prevAnswers[cur + 1] !== undefined) return prev;
@@ -96,12 +109,14 @@ export function QuizStepper({ questions, storageKey, passScore = 0, nextHref, ne
   };
 
   if (!n) return null;
+  const burst = celebrate ? <Confetti key="c" /> : null;
 
   if (showResult) {
     const pct = score / n;
     const msg = pct >= 0.9 ? "Excellent! You are ready for the next lesson." : pct >= 0.7 ? "Good work. Review the ones you missed, then move on." : "Go back over the lesson, then try once more.";
     return (
       <div className={styles.result} role="status">
+        {burst}
         <div className={styles.ring} style={{ ["--p" as string]: `${Math.round(pct * 100)}` }}>
           <span className={styles.big} data-testid="score">{score} / {n}</span>
         </div>
@@ -127,6 +142,7 @@ export function QuizStepper({ questions, storageKey, passScore = 0, nextHref, ne
   const allDone = answered === n;
   return (
     <div className={styles.quiz}>
+      {burst}
       <div className={styles.head}>
         <span className={styles.count}>Question {cur + 1} of {n}</span>
         <span className="muted">{answered} answered · {score} correct</span>
