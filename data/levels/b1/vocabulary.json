@@ -380,7 +380,7 @@
   {
     "word": "mandate",
     "pos": "n.",
-    "meaning": "the period of time and the power given to an elected government or council",
+    "meaning": "the period of time when an elected government or council has the right to govern",
     "km": "អាណត្តិ",
     "example": "The council completed many projects during its five-year mandate."
   },
@@ -535,7 +535,7 @@
     "word": "memo",
     "pos": "n.",
     "meaning": "a short written message sent to people inside an organisation",
-    "km": "លិខិតផ្ទៃក្នុង / កំណត់សម្គាល់",
+    "km": "អនុស្សរណៈ (លិខិតផ្ទៃក្នុង)",
     "example": "The director sent a memo about the new office hours."
   },
   {
@@ -780,7 +780,7 @@
     "word": "punctual",
     "pos": "adj.",
     "meaning": "arriving or doing things at the right time; not late",
-    "km": "ទៀងពេល",
+    "km": "ទៀងទាត់ (ទាន់ពេលវេលា)",
     "example": "Please be punctual: the meeting starts at exactly 8 a.m."
   },
   {
@@ -1011,7 +1011,7 @@
     "word": "degree",
     "pos": "n.",
     "meaning": "the qualification a university gives you when you finish your studies",
-    "km": "សញ្ញាបត្រ (សាកលវិទ្យាល័យ)",
+    "km": "បរិញ្ញាបត្រ (សញ្ញាបត្រសាកលវិទ្យាល័យ)",
     "example": "He has a degree in economics from a university in Phnom Penh."
   },
   {
@@ -1711,7 +1711,7 @@
     "word": "maternal",
     "pos": "adj.",
     "meaning": "connected with a mother, especially during pregnancy and birth",
-    "km": "មាតា",
+    "km": "ទាក់ទងនឹងមាតា",
     "example": "The programme aims to improve maternal health in rural areas."
   },
   {
@@ -1739,7 +1739,7 @@
     "word": "life expectancy",
     "pos": "n.",
     "meaning": "the average number of years a person is expected to live",
-    "km": "អាយុកាលមធ្យម",
+    "km": "អាយុសង្ឃឹមរស់",
     "example": "Life expectancy has increased as healthcare has improved."
   },
   {
@@ -2313,7 +2313,7 @@
     "word": "unemployment",
     "pos": "n.",
     "meaning": "the state of not having a job; the number of people without jobs",
-    "km": "ភាពអត់ការងារធ្វើ",
+    "km": "ភាពគ្មានការងារធ្វើ",
     "example": "Vocational training can help reduce unemployment among young people."
   },
   {
@@ -2341,7 +2341,7 @@
     "word": "set aside",
     "pos": "phr. v.",
     "meaning": "to keep money or time for a special purpose",
-    "km": "ទុកដាក់ / បម្រុងទុក",
+    "km": "បម្រុងទុក (ដាក់ដោយឡែក)",
     "example": "The commune set aside part of its budget for repairs."
   },
   {
@@ -2439,7 +2439,7 @@
     "word": "gradual",
     "pos": "adj.",
     "meaning": "happening slowly over a long time",
-    "km": "បន្តិចម្តងៗ",
+    "km": "ដែលកើតឡើងបន្តិចម្តងៗ",
     "example": "There has been a gradual increase in the number of female officials."
   },
   {
