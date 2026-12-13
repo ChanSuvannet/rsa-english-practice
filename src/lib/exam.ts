@@ -27,7 +27,10 @@ export function drawExam(bank: ExamBank, rng: () => number): ExamDraw {
 }
 
 /** Turns saved ids back into questions. Ids no longer in the bank are skipped. */
-export function resolveDraw(bank: ExamBank, draw: ExamDraw): ExamQuestion[] {
+export function resolveDraw(bank: ExamBank, saved: ExamDraw | null | undefined): ExamQuestion[] {
+  // a saved draw comes from the browser and may be damaged: treat anything that is not a list as empty
+  const list = (x: unknown): string[] => (Array.isArray(x) ? x.filter((v): v is string => typeof v === "string") : []);
+  const draw = { grammar: list(saved?.grammar), vocabulary: list(saved?.vocabulary), reading: list(saved?.reading) };
   const out: Omit<ExamQuestion, "n">[] = [];
   for (const id of draw.grammar) {
     const x = bank.grammar.find((g) => g.id === id);

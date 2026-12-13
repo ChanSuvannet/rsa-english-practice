@@ -1,8 +1,4 @@
-import type { Word } from "@/types/content";
-
-// B1 vocabulary bank. APPEND ONLY: sets are fixed chunks of 20 in this order,
-// and students' progress is keyed by set number. Never reorder or remove a published word.
-export const words: Word[] = [
+[
   {
     "word": "ministry",
     "pos": "n.",
@@ -143,4 +139,4 @@ export const words: Word[] = [
     "km": "អាជ្ញាប័ណ្ណ",
     "example": "You need a licence to open a pharmacy."
   }
-];
+]

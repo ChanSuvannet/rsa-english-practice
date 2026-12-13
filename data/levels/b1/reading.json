@@ -1,7 +1,4 @@
-import type { Passage } from "@/types/content";
-
-// B1 reading passages. Ids are stable (progress is keyed by id): never rename a published id.
-export const passages: Passage[] = [
+[
   {
     "id": "main-idea",
     "title": "One Window for Public Services",
@@ -185,4 +182,4 @@ export const passages: Passage[] = [
       }
     ]
   }
-];
+]

@@ -1,9 +1,4 @@
-import type { ExamBank } from "@/types/content";
-
-// B1 exam bank. Separate from practice questions. APPEND ONLY with stable ids
-// (g-NNN grammar, v-NNN vocabulary, r-NN reading passages); a saved exam draw refers to these ids.
-// Tags: grammar → topic id, vocabulary → word, reading → skill.
-export const exam: ExamBank = {
+{
   "grammar": [
     {
       "id": "g-001",
@@ -269,4 +264,4 @@ export const exam: ExamBank = {
     }
   ],
   "reading": []
-};
+}

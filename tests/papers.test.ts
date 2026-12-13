@@ -11,8 +11,8 @@ const ORIGINAL = "5efdbb7"; // first published commit, where papers/ lived at th
 const files = ["day-01", "day-02", "day-03", "day-04", "day-05", "day-06", "day-07", "day-08", "past-paper-2016"].map((f) => `${f}.html`);
 
 describe("practice papers", () => {
-  it("are all in public/papers", () => {
-    expect(readdirSync(DIR).sort()).toEqual(files);
+  it("are all in public/papers (new days may be added)", () => {
+    expect(readdirSync(DIR)).toEqual(expect.arrayContaining(files));
   });
 
   it.each(files)("%s is byte-identical to the published paper", (f) => {

@@ -1,7 +1,4 @@
-import type { Topic } from "@/types/content";
-
-// B1 grammar topics, 20 questions each. Ids are stable (progress is keyed by id).
-export const topics: Topic[] = [
+[
   {
     "id": "present-perfect",
     "title": "Present perfect or past simple?",
@@ -287,4 +284,4 @@ export const topics: Topic[] = [
       }
     ]
   }
-];
+]

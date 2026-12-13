@@ -1,20 +1,13 @@
 // Content repository: the only code pages use to get course content.
-// The content comes from MongoDB when MONGODB_URI is set, otherwise from the files in data/
-// (see ./source.ts). Results are cached, so pages are still built as static HTML.
+// Today the content is the JSON files in data/ (see ./files.ts). If the content ever moves to a
+// database or an API, only this module changes – pages keep calling the same functions.
 import type { ExamBank, LevelInfo, LevelSlug, Passage, Topic, Word } from "@/types/content";
-import { loadWithFallback, pickSource, type Content } from "./source";
+import { levels, banks } from "./files";
 
 export const SET_SIZE = 20;
 export type WordSet = { n: number; words: Word[]; complete: boolean };
 
-async function content(): Promise<Content> {
-  "use cache";
-  return loadWithFallback(pickSource(process.env.MONGODB_URI));
-}
-const bankOf = async (slug: string) => {
-  const { banks } = await content();
-  return slug in banks ? banks[slug as LevelSlug] : null;
-};
+const bankOf = async (slug: string) => (slug in banks ? banks[slug as LevelSlug] : null);
 
 /** Split a word list into fixed sets of 20 in order; a short last set is not complete. */
 export function makeSets(words: Word[]): WordSet[] {
@@ -27,7 +20,7 @@ export function makeSets(words: Word[]): WordSet[] {
 }
 
 export async function getLevels(): Promise<LevelInfo[]> {
-  return [...(await content()).levels].sort((a, b) => a.order - b.order);
+  return [...levels].sort((a, b) => a.order - b.order);
 }
 export async function getLevel(slug: string): Promise<LevelInfo | null> {
   return (await getLevels()).find((l) => l.slug === slug) ?? null;

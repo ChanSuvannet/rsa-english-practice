@@ -84,3 +84,14 @@ describe("WordCard and ProgressBar", () => {
     expect(screen.getByRole("progressbar", { name: "B1" })).toHaveAttribute("aria-valuenow", "3");
   });
 });
+
+describe("vocabulary ticks and the quiz share one record", () => {
+  it("answering a quiz question keeps 'I know this' ticks made after the page loaded", () => {
+    const store = memoryStore({ [KEY]: { known: ["ministry"] } });
+    render(<PracticeList questions={QS} storageKey={KEY} store={store} />);
+    // the word cards tick a second word (written straight to the store, as VocabSet does)
+    store.set(KEY, { ...store.get<UnitRecord>(KEY), known: ["ministry", "budget"] });
+    pick(1, "B");
+    expect(store.get<UnitRecord>(KEY)?.known).toEqual(["ministry", "budget"]);
+  });
+});

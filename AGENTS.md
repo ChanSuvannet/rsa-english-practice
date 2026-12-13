@@ -25,14 +25,15 @@ It is a Next.js 16 app (TypeScript, App Router, Cache Components) deployed on Ve
 push to `main`.
 
 ## Folder layout
-- `data/levels/<lv>/vocabulary.ts` – the level's words (`Word[]`). **Append only.**
-- `data/levels/<lv>/grammar.ts` – grammar topics (`Topic[]`, 20 questions each).
-- `data/levels/<lv>/reading.ts` – reading passages (`Passage[]`, 8–10 questions each).
-- `data/levels/<lv>/exam.ts` – the level exam bank (`ExamBank`). **Append only, stable ids.**
-- `data/levels.ts` – the level list (`examReady` flag per level).
-- `src/types/content.ts` – the content types. Read it before writing content.
-- `src/lib/content/` – the content repository: pages get content only from here. It reads MongoDB
-  when `MONGODB_URI` is set, otherwise the files in `data/`.
+All course content is JSON in the repo (no database):
+- `data/levels/<lv>/vocabulary.json` – the level's words (`Word[]`). **Append only.**
+- `data/levels/<lv>/grammar.json` – grammar topics (`Topic[]`, 20 questions each).
+- `data/levels/<lv>/reading.json` – reading passages (`Passage[]`, 8–10 questions each).
+- `data/levels/<lv>/exam.json` – the level exam bank (`ExamBank`). **Append only, stable ids.**
+- `data/levels.json` – the level list (`examReady` flag per level).
+- `src/types/content.ts` – the shape of every JSON item. Read it before writing content.
+- `src/lib/content/` – the content repository: pages get content only from here
+  (`files.ts` imports the JSON files).
 - `src/lib/progress/` – browser progress (storage keys, done/unlock/continue rules).
 - `src/lib/quiz.ts`, `src/lib/exam.ts` – vocabulary quiz builder, exam draw and scoring.
 - `src/app/` – pages. `src/components/` – shared UI.
@@ -60,26 +61,26 @@ npx eslint src tests
   students' saved progress and saved exam draws refer to them.
 
 ## Task: "add B1 vocabulary" (a batch of words)
-1. Append words to `data/levels/b1/vocabulary.ts` – 20 per set, in whole sets (100–200 words per
+1. Append words to `data/levels/b1/vocabulary.json` – 20 per set, in whole sets (100–200 words per
    batch). Each: `{ word, pos, meaning, km, example }`; `example` must contain `word` exactly
    (case-insensitive). No word may already exist in any level.
-2. Optionally append hand-written vocabulary exam items to `exam.ts` (`v-NNN`, tag = the word).
+2. Optionally append hand-written vocabulary exam items to `exam.json` (`v-NNN`, tag = the word).
 
 ## Task: "add a B1 grammar topic"
-1. Append a `Topic` to `data/levels/b1/grammar.ts` following `present-perfect`: id (kebab-case),
+1. Append a `Topic` to `data/levels/b1/grammar.json` following `present-perfect`: id (kebab-case),
    title, goal, goalKm, learn, optional learnKm, examples, trap, words, exactly 20 questions.
-2. Append about 10 exam items for the topic to `exam.ts` (`g-NNN`, tag = the topic id),
+2. Append about 10 exam items for the topic to `exam.json` (`g-NNN`, tag = the topic id),
    different from the practice questions.
 
 ## Task: "add a B1 reading passage"
-1. Append a `Passage` to `data/levels/b1/reading.ts` following `main-idea`: one reading skill,
+1. Append a `Passage` to `data/levels/b1/reading.json` following `main-idea`: one reading skill,
    a 250–400-word passage (`[1]`… paragraph numbers in `<span class="pn">`), 8–10 questions.
-2. Exam reading passages go in `exam.ts` → `reading` (`r-NN`, exactly 9 questions, `skill` =
+2. Exam reading passages go in `exam.json` → `reading` (`r-NN`, exactly 9 questions, `skill` =
    a skill taught in a passage).
 
 ## Task: "make the B1 exam ready"
-When `exam.ts` has ≥ 120 grammar, ≥ 90 vocabulary items and ≥ 10 reading passages, set
-`examReady: true` for B1 in `data/levels.ts`. Until then the exam shows "Preview – not counted".
+When `exam.json` has ≥ 120 grammar, ≥ 90 vocabulary items and ≥ 10 reading passages, set
+`examReady: true` for B1 in `data/levels.json`. Until then the exam shows "Preview – not counted".
 
 ## Task: "make Day N" (practice paper)
 1. Write `data/day-NN.js` following `data/day-08.example.js` exactly (Grammar 40, Vocabulary 30,
@@ -91,10 +92,9 @@ When `exam.ts` has ≥ 120 grammar, ≥ 90 vocabulary items and ≥ 10 reading p
 1. Run the checks above until they pass.
 2. Re-read every new answer key yourself. A wrong key is worse than a missing question.
 3. Have a fresh reviewer (a new agent) check the new keys and Khmer; fix what it finds.
-4. If `MONGODB_URI` is set in `.env.local`, run `npm run db:seed` so the database matches `data/`.
-5. Commit (message like `Add B1 words 21–120`) and push to `main`. Vercel deploys automatically.
+4. Commit (message like `Add B1 words 21–120`) and push to `main`. Vercel deploys automatically.
 
 ## Commits
 Commits are authored by the repository owner only. Do not add a `Co-Authored-By: Claude` line
 (or any AI attribution) to commit messages or pull requests.
-Never commit `.env.local` or any password or connection string.
+Never commit `.env*` files, passwords or keys.

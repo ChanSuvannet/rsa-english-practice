@@ -39,10 +39,12 @@ export function PracticeList({ questions, storageKey, passScore = 0, nextHref, n
   const score = questions.reduce((s, q, i) => s + (answers[i + 1] === q.answer ? 1 : 0), 0);
   const finished = answered === questions.length;
 
-  // merge with what is stored now, so fields written by other parts of the page (e.g. "known" words) are kept
+  // Write only the fields this component owns on top of what is stored now, so fields written by
+  // other parts of the page (e.g. the vocabulary "known" ticks) are never overwritten.
   const persist = (next: UnitRecord) => {
     const cur = storeRef.current?.get<UnitRecord>(storageKey) ?? {};
-    storeRef.current?.set(storageKey, { ...cur, ...next });
+    const { answers, best, last, done, at } = next;
+    storeRef.current?.set(storageKey, { ...cur, answers, best, last, done, at });
   };
   const save = (next: UnitRecord) => {
     setRec(next);

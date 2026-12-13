@@ -1,6 +1,6 @@
 // Content rules from the design (§15). Every level's banks must pass these before a push.
 import { describe, it, expect } from "vitest";
-import { levels, banks } from "@data/levels";
+import { levels, banks } from "@/lib/content/files";
 import type { Question } from "@/types/content";
 
 const MIN = { grammar: 120, vocabulary: 90, reading: 10 };

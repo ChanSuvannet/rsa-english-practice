@@ -1,0 +1,34 @@
+[
+  {
+    "id": "B1",
+    "slug": "b1",
+    "name": "Intermediate",
+    "order": 1,
+    "passMark": 0.7,
+    "examReady": false
+  },
+  {
+    "id": "B2",
+    "slug": "b2",
+    "name": "Upper-intermediate",
+    "order": 2,
+    "passMark": 0.7,
+    "examReady": false
+  },
+  {
+    "id": "C1",
+    "slug": "c1",
+    "name": "Advanced",
+    "order": 3,
+    "passMark": 0.7,
+    "examReady": false
+  },
+  {
+    "id": "C2",
+    "slug": "c2",
+    "name": "Proficient",
+    "order": 4,
+    "passMark": 0.7,
+    "examReady": false
+  }
+]

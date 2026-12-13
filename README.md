@@ -19,14 +19,20 @@ npm run build      # production build
 ```
 
 ## How the content works
-All course content is in typed TypeScript files under `data/levels/<level>/` – reviewed in pull
-requests and checked by `npm test`. Pages read it through one module, `src/lib/content`, so the
-content can also come from a database:
+All course content is JSON in this repository – no database, no server:
 
-- **MongoDB (optional).** Put `MONGODB_URI=...` in `.env.local` and run `npm run db:seed` to copy
-  the content into MongoDB (collections `levels`, `words`, `topics`, `passages`, `exam_items`,
-  `exam_passages`). When `MONGODB_URI` is set – locally or in Vercel's Environment Variables –
-  the site reads from the database; if the database cannot be reached, it uses the files.
+```
+data/levels.json                 the levels (B1, B2, C1, C2)
+data/levels/b1/vocabulary.json   words, learned in sets of 20
+data/levels/b1/grammar.json      grammar topics (20 questions each)
+data/levels/b1/reading.json      reading passages
+data/levels/b1/exam.json         the level exam question bank
+```
+
+The shape of every item is in `src/types/content.ts`, and `npm test` checks every content rule
+(one right answer, 4 different options, examples contain their word, no duplicate words …).
+Pages read content only through `src/lib/content`, so it could move to a database later without
+changing any page. Every push to `main` is built and published by Vercel automatically.
 
 ## Contributing
 Found a wrong answer? Use the **Report a mistake** link on any page, or open an issue.

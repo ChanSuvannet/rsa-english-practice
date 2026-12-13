@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { drawExam, resolveDraw, scoreExam, seededRng, EXAM_SIZE } from "@/lib/exam";
-import { banks } from "@data/levels";
+import { banks } from "@/lib/content/files";
 import type { ExamBank, Question } from "@/types/content";
 
 const Q = (i: number): Question => ({ q: `q${i}`, options: ["a", "b", "c", "d"], answer: (i % 4) as 0 | 1 | 2 | 3, why: "w" });
@@ -70,5 +70,14 @@ describe("pass mark", () => {
     expect(hasPassed(r(105, 150), 0.7)).toBe(true);
     expect(hasPassed(r(104, 150), 0.7)).toBe(false);
     expect(hasPassed(r(0, 0), 0.7)).toBe(false);
+  });
+});
+
+describe("damaged saved exams", () => {
+  it("a saved draw with missing lists does not crash", () => {
+    const bank = fullBank();
+    expect(() => resolveDraw(bank, { grammar: ["g-1"] } as unknown as Parameters<typeof resolveDraw>[1])).not.toThrow();
+    expect(resolveDraw(bank, { grammar: ["g-1"] } as unknown as Parameters<typeof resolveDraw>[1]).map((x) => x.key)).toEqual(["g-1"]);
+    expect(resolveDraw(bank, null as unknown as Parameters<typeof resolveDraw>[1])).toEqual([]);
   });
 });
