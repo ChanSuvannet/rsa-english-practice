@@ -2597,6 +2597,189 @@
     ]
   },
   {
+    "id": "writers-purpose-2",
+    "title": "Staying Safe in the Hottest Months",
+    "skill": "Writer's purpose",
+    "goal": "Work out the job of each part of a text – an opening question, a list, an instruction, an expert’s words – and how the parts serve the writer’s overall purpose.",
+    "goalKm": "ស្វែងយល់តួនាទីនៃផ្នែកនីមួយៗក្នុងអត្ថបទ ដូចជា សំណួរ បញ្ជី ការណែនាំ ឬសម្ដីអ្នកជំនាញ និងរបៀបដែលវាជួយគោលបំណងរួមរបស់អ្នកនិពន្ធ។",
+    "learn": "<p>To find the writer’s purpose, ask two questions: <b>Who is the reader?</b> and <b>What does the writer want the reader to know, think or do</b> after reading?</p>\n<p>Each part of a text also has its own job. <b>Clues to the job of a part:</b></p>\n<ul>\n<li><b>A question at the start</b> (<i>Have you noticed …?</i>) catches the reader’s attention and connects the topic to their own life.</li>\n<li><b>Instructions</b> – sentences that begin with a verb, such as <i>Drink …</i>, <i>Wear …</i>, <i>Avoid …</i> – show that the writer is <b>advising</b>.</li>\n<li><b>The words of an expert</b> (a doctor, an engineer, an official) make a point more <b>believable</b>.</li>\n<li><b>A list</b> after <i>such as</i> gives <b>examples</b> that make a general idea clear.</li>\n<li><b>The last sentence</b> often repeats the main message or asks the reader to act.</li>\n</ul>\n<p>Look at this short notice: <i>“Is your office ready for the rainy season? Last year, water damaged files in three district offices. ‘Most of the damage could have been avoided,’ says one archive officer. Move important files off the floor this week.”</i></p>",
+    "learnKm": "សួរខ្លួនឯងថា តើអ្នកអានជានរណា ហើយអ្នកនិពន្ធចង់ឲ្យអ្នកអានដឹង គិត ឬធ្វើអ្វី។ សំណួរនៅដើមអត្ថបទទាក់ទាញការចាប់អារម្មណ៍ ប្រយោគបញ្ជាផ្ដល់ដំបូន្មាន ហើយសម្ដីអ្នកជំនាញធ្វើឲ្យចំណុចនោះគួរឲ្យជឿ។",
+    "examples": [
+      [
+        "<i>Is your office ready for the rainy season?</i>",
+        "a question to <b>catch attention</b> and make readers think about their own office"
+      ],
+      [
+        "<i>Last year, water damaged files in three district offices.</i>",
+        "a fact that shows the problem is <b>real and serious</b>"
+      ],
+      [
+        "<i>‘Most of the damage could have been avoided,’ says one archive officer.</i>",
+        "an expert’s words make the point <b>believable</b>"
+      ],
+      [
+        "<i>Move important files off the floor this week.</i>",
+        "an instruction at the end: the writer wants readers to <b>act</b>"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the topic, not the purpose.</b> “To talk about hot weather” only names the topic. A purpose says what the writer wants to <b>do</b>: <i>to warn</i>, <i>to advise</i>, <i>to persuade</i>, <i>to explain</i>.</p>\n<p><b class=\"t\">Trap 2 – a quotation is not the main purpose.</b> The words of a doctor <b>support</b> the writer’s point. The writer did not write the text to advertise the hospital or to report news about it.</p>\n<p><b class=\"t\">Trap 3 – the wrong reader.</b> Advice to managers in one paragraph does not mean the whole text was written only for managers. Check who the writer speaks to in <b>every</b> paragraph.</p>",
+    "passage": "<h3>Staying Safe in the Hottest Months</h3>\n<p><span class=\"pn\">[1]</span> Have you noticed that the hot season seems to be getting hotter? In recent years, many parts of Cambodia and its neighbours have had periods of extreme heat in March, April and May, when temperatures stay very high for several days in a row. These periods are called heat waves, and scientists expect them to become more common as the world’s climate changes.</p>\n<p><span class=\"pn\">[2]</span> Heat waves are not just uncomfortable; they can be dangerous. When the body cannot cool down, a person can suffer from heatstroke. Warning signs include a headache, feeling dizzy, hot red skin and confusion. Without quick help, heatstroke can damage the brain and other organs, and it can even kill. The people most at risk are young children, older people, pregnant women and those who work outdoors, such as farmers, builders and traffic police.</p>\n<p><span class=\"pn\">[3]</span> Fortunately, most heat illness can be prevented with simple habits. Drink water regularly, even before you feel thirsty, and avoid too many sweet or alcoholic drinks. Wear light, loose clothes and a hat. If possible, do hard physical work in the early morning or late afternoon, and rest in the shade during the hottest hours, from about 11 a.m. to 3 p.m. If someone shows signs of heatstroke, move them to a cool place, wet their skin with water and call for medical help at once.</p>\n<p><span class=\"pn\">[4]</span> Workplaces have a role too. A doctor at one provincial hospital in Kampong Cham explains, “Every hot season we see construction workers who collapsed in the middle of the day. Most of these cases could be avoided with more breaks and clean drinking water on site.” Managers of offices and building sites should therefore plan work around the heat, not against it.</p>\n<p><span class=\"pn\">[5]</span> Finally, remember your neighbours. An elderly person who lives alone may not notice that the room is too hot, or may not want to ask for help. A short visit or a phone call during a heat wave costs nothing, but it could save a life.</p>",
+    "words": [
+      [
+        "heat wave",
+        "a period of several days when the weather is much hotter than usual",
+        "រលកកម្ដៅ"
+      ],
+      [
+        "temperature",
+        "how hot or cold something is",
+        "សីតុណ្ហភាព"
+      ],
+      [
+        "heatstroke",
+        "a dangerous illness caused when the body becomes too hot",
+        "ជំងឺលើសកម្ដៅ"
+      ],
+      [
+        "dizzy",
+        "feeling that everything is turning round and you may fall",
+        "វិលមុខ"
+      ],
+      [
+        "at risk",
+        "in danger of being harmed",
+        "ប្រឈមនឹងហានិភ័យ"
+      ],
+      [
+        "shade",
+        "a cool area that the sun does not reach",
+        "ម្លប់"
+      ],
+      [
+        "collapse",
+        "to fall down suddenly because you are ill or weak",
+        "ដួលសន្លប់"
+      ],
+      [
+        "elderly",
+        "old (a polite word for people)",
+        "វ័យចំណាស់"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What is the writer’s main purpose in the passage?",
+        "options": [
+          "to report the temperature on one day in April",
+          "to warn readers about the dangers of heat waves and advise them how to stay safe",
+          "to explain how scientists measure the climate",
+          "to persuade readers to move to a cooler country"
+        ],
+        "answer": 1,
+        "why": "Paragraph 2 warns that heat waves “can be dangerous”, and paragraphs 3–5 give advice to individuals, workplaces and neighbours → <b>B</b>. No single day’s temperature is given (A); scientists are mentioned only once (C); moving country is never suggested (D)."
+      },
+      {
+        "q": "Why does the writer begin the passage with a question?",
+        "options": [
+          "to test the reader’s knowledge of science",
+          "to show that the writer does not know the answer",
+          "to catch the reader’s attention with something from their own experience",
+          "to complain about the government"
+        ],
+        "answer": 2,
+        "why": "“Have you noticed that the hot season seems to be getting hotter?” asks readers to think about their own life, which <b>catches their attention</b> before the writer explains heat waves. It is not a science test, and the writer clearly knows the answer; no one is blamed."
+      },
+      {
+        "q": "The main purpose of paragraph 2 is to",
+        "options": [
+          "explain why heat waves are dangerous and who is most at risk",
+          "describe the work of traffic police",
+          "give advice on what clothes to wear",
+          "explain how the brain works"
+        ],
+        "answer": 0,
+        "why": "Paragraph 2 begins “they can be dangerous”, describes heatstroke and ends with “The people most at risk are …” → <b>A</b>. Traffic police are only one example; advice on clothes is in [3]."
+      },
+      {
+        "q": "Why does the writer mention “farmers, builders and traffic police” in paragraph 2?",
+        "options": [
+          "to criticise people who do these jobs",
+          "to show which jobs pay the most money",
+          "to give examples of people who work outdoors",
+          "to explain what causes heat waves"
+        ],
+        "answer": 2,
+        "why": "The list comes after “those who work outdoors, such as …”, so it gives <b>examples of outdoor workers</b>, who are at risk. The writer does not criticise them, talk about pay or say they cause heat waves."
+      },
+      {
+        "q": "Paragraph 3 is written mainly to",
+        "options": [
+          "tell the story of one sick child",
+          "give facts about the world’s climate",
+          "persuade readers to drink less water",
+          "give practical advice on preventing and dealing with heat illness"
+        ],
+        "answer": 3,
+        "why": "Paragraph 3 is a series of instructions – “Drink water …”, “Wear light, loose clothes …”, “rest in the shade …”, “move them to a cool place …” – so it gives <b>practical advice</b>. C is the opposite of the advice; A and B are not in the paragraph."
+      },
+      {
+        "q": "Which words in paragraph 3 show most clearly that the writer is giving advice?",
+        "options": [
+          "“Fortunately”",
+          "“most heat illness”",
+          "“Drink water regularly … Wear light, loose clothes and a hat.”",
+          "“from about 11 a.m. to 3 p.m.”"
+        ],
+        "answer": 2,
+        "why": "Sentences that begin with a verb, such as <b>“Drink …” and “Wear …”</b>, are instructions – the clearest sign of advice. A shows the writer’s attitude; B and D are details."
+      },
+      {
+        "q": "Why does the writer include the words of a doctor in paragraph 4?",
+        "options": [
+          "to make the point about workplaces more believable with an expert’s experience",
+          "to advertise the hospital in Kampong Cham",
+          "to show that doctors also work on building sites",
+          "to report that the hospital needs more beds"
+        ],
+        "answer": 0,
+        "why": "The doctor has seen workers who collapsed and says “Most of these cases could be avoided”. This expert experience <b>supports</b> the writer’s point that “Workplaces have a role too”. The writer is not advertising or reporting hospital news."
+      },
+      {
+        "q": "In paragraph 4, the writer says that managers “should therefore plan work around the heat, not against it.” Here the writer is trying to",
+        "options": [
+          "describe a new law for building sites",
+          "persuade managers to change how they organise work",
+          "warn managers that they will be punished",
+          "explain how buildings are made"
+        ],
+        "answer": 1,
+        "why": "<i>Should</i> is a sign of persuading: the writer wants managers to <b>organise work differently</b>, for example with more breaks. No law or punishment is mentioned."
+      },
+      {
+        "q": "What is the purpose of the last paragraph?",
+        "options": [
+          "to ask readers to check on elderly neighbours during a heat wave",
+          "to explain why old people like hot rooms",
+          "to describe the writer’s own family",
+          "to give the price of a phone call"
+        ],
+        "answer": 0,
+        "why": "“Finally, remember your neighbours … A short visit or a phone call … could save a life” asks readers to <b>act and check on elderly neighbours</b>. The paragraph does not say old people like heat, and it does not mention the writer’s family; “costs nothing” is not a price."
+      },
+      {
+        "q": "According to paragraph 3, what should you do if someone shows signs of heatstroke?",
+        "options": [
+          "give them a sweet drink and let them continue working",
+          "tell them to walk home in the sun",
+          "wait until the afternoon to see if they feel better",
+          "move them to a cool place, wet their skin and call for medical help"
+        ],
+        "answer": 3,
+        "why": "Paragraph 3: “move them to a cool place, wet their skin with water and call for medical help at once” → <b>D</b>. The writer says to avoid too many sweet drinks (A), and waiting (C) goes against “at once”."
+      }
+    ]
+  },
+  {
     "id": "true-or-not-stated-2",
     "title": "Farmers Working Together",
     "skill": "True or not stated",
@@ -4442,6 +4625,189 @@
     ]
   },
   {
+    "id": "true-or-not-stated-3",
+    "title": "Protecting the Fish of the Mekong",
+    "skill": "True or not stated",
+    "goal": "Use a step-by-step method to decide if a statement is true, false or not stated, paying attention to who does something, direction, certainty and number.",
+    "goalKm": "ប្រើវិធីសាស្ត្រមួយជំហានម្ដងៗ ដើម្បីសម្រេចថាសេចក្ដីថ្លែងមួយ ពិត មិនពិត ឬមិនបានបញ្ជាក់ ដោយយកចិត្តទុកដាក់លើ អ្នកណា ទិសដៅ កម្រិតប្រាកដប្រជា និងចំនួន។",
+    "learn": "<p>You know the three possible answers: <b>true</b>, <b>false</b> and <b>not stated</b>. This lesson gives you a step-by-step method and shows the details that most often decide the answer.</p>\n<ul>\n<li><b>Step 1 – find the key words</b> in the statement. Names, places, numbers and times are easy to find again in the passage.</li>\n<li><b>Step 2 – find the same part of the passage.</b> Expect different words with the same meaning: <i>gives work to many families</i> = <i>many families earn a living</i>.</li>\n<li><b>Step 3 – compare the details</b> that can change the answer: <b>who</b> does it (the teacher or the students?), <b>direction</b> (from the city to the village, or the other way?), <b>certainty</b> (<i>may</i> is not <i>will</i>; <i>one cause</i> is not <i>the main cause</i>) and <b>number</b> (<i>some</i> is not <i>all</i>).</li>\n</ul>\n<p>If the passage says nothing about one part of the statement, the answer is <b>not stated</b> – even if the rest of the statement is true.</p>\n<p>Compare these statements with the text <i>“Heavy rain may delay work on the new road.”</i></p>",
+    "learnKm": "ជំហាន៖ រកពាក្យគន្លឹះ រកផ្នែកដូចគ្នាក្នុងអត្ថបទ ហើយប្រៀបធៀបព័ត៌មានលម្អិត (អ្នកណា ទិសដៅ កម្រិតប្រាកដប្រជា និងចំនួន)។ បើអត្ថបទមិននិយាយអំពីផ្នែកណាមួយនៃសេចក្ដីថ្លែងទាល់តែសោះ ចម្លើយគឺ មិនបានបញ្ជាក់។",
+    "examples": [
+      [
+        "<b>TRUE:</b> <i>Rain could make the road work late.</i>",
+        "<i>could</i> = <i>may</i>; <i>make … late</i> = <i>delay</i>"
+      ],
+      [
+        "<b>FALSE:</b> <i>Rain cannot affect work on the road.</i>",
+        "the text says the opposite"
+      ],
+      [
+        "<b>NOT STATED:</b> <i>The road will cost more because of the rain.</i>",
+        "the text says nothing about cost"
+      ],
+      [
+        "<b>Careful:</b> <i>Rain is the main reason why the road is late.</i>",
+        "<i>may delay</i> is not <i>the main reason</i>, and the text does not say the road is late"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the right words, the wrong person.</b> The statement uses words from the passage, but it gives the action to someone else, for example <i>officers</i> instead of <i>villagers</i>.</p>\n<p><b class=\"t\">Trap 2 – “may” becomes “the main reason”.</b> When the writer is careful (<i>may</i>, <i>one cause</i>, <i>often</i>), a statement that is certain or says <i>the main</i> goes further than the text.</p>\n<p><b class=\"t\">Trap 3 – half true.</b> One part of the statement is in the passage, but another part is not. The <b>whole</b> statement must be supported.</p>",
+    "passage": "<h3>Protecting the Fish of the Mekong</h3>\n<p><span class=\"pn\">[1]</span> The Mekong River and the Tonle Sap Lake are among the richest freshwater fishing areas in the world. For millions of Cambodians, fish is a main source of protein, eaten every day with rice in dishes such as fish soup and prahok. Fishing also gives work to many families, who catch, prepare and sell fish in local markets.</p>\n<p><span class=\"pn\">[2]</span> The lake has a special connection with the river. In the rainy season, the Mekong rises so high that water flows backwards up the Tonle Sap River and into the lake, which grows to several times its dry-season size. Fish move into the flooded forests around the lake to feed and lay their eggs. When the water goes down at the end of the year, many fish swim back towards the river, and this is the busiest time for fishing.</p>\n<p><span class=\"pn\">[3]</span> However, fishing communities say that their catches have become smaller in many places. Several causes are often mentioned. Some people use illegal methods, such as electric shocks and nets with very small holes, which kill young fish before they can grow. Flooded forests have been cut down for farmland and firewood, so fish have fewer places to breed. Changes in the river’s water level, linked to dams and to dry years, may also affect the fish.</p>\n<p><span class=\"pn\">[4]</span> In response, the government has supported community fisheries, in which local people help to manage and protect a fishing area. In one village in Kampong Chhnang province, members take turns to patrol the water at night by boat. When they find illegal nets, they report them to the fisheries officers. The members have also planted young trees along the edge of the lake. They say that some kinds of fish which had almost disappeared from their area are now being caught again.</p>\n<p><span class=\"pn\">[5]</span> Protecting fish is not only the job of fishers. Buyers can help by not choosing very small fish, and students can learn why flooded forests matter. If the fish are protected today, the lake can continue to feed families for many years to come.</p>",
+    "words": [
+      [
+        "freshwater",
+        "water in rivers and lakes that is not salty",
+        "ទឹកសាប"
+      ],
+      [
+        "protein",
+        "a part of food, found in fish, meat and eggs, that the body needs to grow",
+        "ប្រូតេអ៊ីន"
+      ],
+      [
+        "flooded forest",
+        "a forest that stands in water for part of the year",
+        "ព្រៃលិចទឹក"
+      ],
+      [
+        "catch",
+        "(noun) the amount of fish that someone catches",
+        "ផលនេសាទ"
+      ],
+      [
+        "illegal",
+        "against the law",
+        "ខុសច្បាប់"
+      ],
+      [
+        "breed",
+        "(of animals) to produce young ones",
+        "បន្តពូជ"
+      ],
+      [
+        "dam",
+        "a wall built across a river to hold back water",
+        "ទំនប់"
+      ],
+      [
+        "patrol",
+        "to go around an area to check that nothing is wrong",
+        "ល្បាត"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which statement is TRUE according to paragraph 1?",
+        "options": [
+          "Cambodians eat fish only on special days.",
+          "Many families earn a living from fishing.",
+          "Most fish from the lake is sold to other countries.",
+          "Prahok is the most popular dish in Cambodia."
+        ],
+        "answer": 1,
+        "why": "“Fishing also gives work to many families” means the same as <b>many families earn a living from fishing</b>. A is false (fish is eaten “every day”); C and D are not stated."
+      },
+      {
+        "q": "“In the rainy season, the Tonle Sap Lake becomes much bigger.” According to the passage, this statement is",
+        "options": [
+          "true – paragraph 2 says the lake grows to several times its dry-season size",
+          "false – the lake becomes smaller in the rainy season",
+          "not stated – the passage does not talk about the size of the lake",
+          "true – but only in years when there are dams"
+        ],
+        "answer": 0,
+        "why": "Paragraph 2: the lake “grows to several times its dry-season size” in the rainy season → <b>true</b>. B is the opposite, C is wrong because the size is mentioned, and D adds a condition the passage never gives."
+      },
+      {
+        "q": "“During the rainy season, water from the lake flows out into the Mekong.” According to the passage, this statement is",
+        "options": [
+          "true – paragraph 2 says so",
+          "not stated – the passage does not mention the direction of the water",
+          "false – paragraph 2 says that in the rainy season, water flows from the river into the lake",
+          "true – that is why fish swim back to the river"
+        ],
+        "answer": 2,
+        "why": "Check the <b>direction</b>: in the rainy season “water flows backwards up the Tonle Sap River and into the lake”. The statement says the opposite direction, so it is <b>false</b>. D mixes in the end of the year, when the water goes down."
+      },
+      {
+        "q": "The passage does NOT state that",
+        "options": [
+          "fish lay their eggs in the flooded forests",
+          "the end of the year is the busiest time for fishing",
+          "some people use electric shocks to catch fish",
+          "fishing is the most dangerous job in Cambodia"
+        ],
+        "answer": 3,
+        "why": "Nothing in the passage compares the danger of different jobs, so <b>D</b> is not stated. A and B are in [2]; C is in [3]."
+      },
+      {
+        "q": "“Nets with very small holes are harmful because they kill young fish.” According to paragraph 3, this statement is",
+        "options": [
+          "true – the paragraph says these nets “kill young fish before they can grow”",
+          "false – the paragraph says only electric shocks are harmful",
+          "not stated – the paragraph does not explain why the nets are a problem",
+          "false – small nets are legal"
+        ],
+        "answer": 0,
+        "why": "Paragraph 3 lists “nets with very small holes, which kill young fish before they can grow” among the illegal methods → <b>true</b>. B and D contradict the text, and C is wrong because the reason is given."
+      },
+      {
+        "q": "“Dams are the main reason why catches have become smaller.” According to the passage, this statement is",
+        "options": [
+          "true – paragraph 3 says so",
+          "false – paragraph 3 says that dams have no effect on fish",
+          "not stated – the passage lists several causes and says water changes “may also” affect fish, but it never says which cause is the main one",
+          "true – because dams change the water level"
+        ],
+        "answer": 2,
+        "why": "Check the <b>certainty</b>: the writer gives “several causes” and says changes linked to dams “<i>may also</i> affect the fish”. The passage never names a main cause, so the statement is <b>not stated</b>. B is wrong because the text does not say dams have no effect."
+      },
+      {
+        "q": "Which statement is TRUE according to paragraph 4?",
+        "options": [
+          "Fisheries officers patrol the water every night.",
+          "Members of the community fishery patrol the water in turns at night.",
+          "The community fishery was started by a foreign company.",
+          "All kinds of fish have come back to the village’s area."
+        ],
+        "answer": 1,
+        "why": "“Members take turns to patrol the water at night by boat” → <b>B</b>. A gives the action to the wrong people – the members report to the officers; C is not stated; D is false because the text says “some kinds of fish”."
+      },
+      {
+        "q": "“Members of the community fishery receive a salary from the government.” According to the passage, this statement is",
+        "options": [
+          "true – the government supports community fisheries",
+          "false – the members work without any payment",
+          "true – the members are fisheries officers",
+          "not stated – the passage does not say whether the members are paid"
+        ],
+        "answer": 3,
+        "why": "The passage says the government “has supported” community fisheries but says nothing about pay, so it is <b>not stated</b>. B is also not in the text, and C is wrong because the members report <i>to</i> the officers."
+      },
+      {
+        "q": "“According to the members, some kinds of fish that had almost disappeared are being caught again.” This statement is",
+        "options": [
+          "true – the members say this in paragraph 4",
+          "false – the members say that all the fish have disappeared",
+          "not stated – the passage does not mention fish coming back",
+          "false – the passage says that more fish are caught in the dry season"
+        ],
+        "answer": 0,
+        "why": "Paragraph 4: “They say that some kinds of fish which had almost disappeared from their area are now being caught again” → <b>true</b>. B and D contradict or misread the text, and C is wrong because the passage does mention it."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "how to cook fish soup and prahok",
+          "the history of dams on the Mekong",
+          "why Mekong fish matter, why there are fewer of them and how people are protecting them",
+          "why students should become fishers"
+        ],
+        "answer": 2,
+        "why": "The passage explains the importance of fish [1]–[2], the causes of smaller catches [3] and ways to protect them [4]–[5] → <b>C</b>. Dishes and dams are details; D is not said."
+      }
+    ]
+  },
+  {
     "id": "order-of-events-3",
     "title": "A Commune Cleans Up",
     "skill": "Order of events",
@@ -4996,6 +5362,189 @@
     ]
   },
   {
+    "id": "simple-inference-3",
+    "title": "Sokunthea Learns a Trade",
+    "skill": "Simple inference",
+    "goal": "Make safe inferences from numbers, actions, the questions people ask and what will probably happen next, and point to the words that support them.",
+    "goalKm": "ធ្វើការសន្និដ្ឋានដោយសុវត្ថិភាព ពីលេខ សកម្មភាព សំណួរដែលមនុស្សសួរ និងអ្វីដែលទំនងនឹងកើតឡើងបន្ទាប់ ហើយចង្អុលបង្ហាញពាក្យដែលគាំទ្រវា។",
+    "learn": "<p>Inferences are not only about feelings. This lesson shows four more places where clues hide.</p>\n<ul>\n<li><b>Numbers and comparisons.</b> <i>Only three of the forty officers were over fifty</i> → most officers in that office are younger.</li>\n<li><b>Actions, not words.</b> What people <b>do</b> tells you about them. An officer who stays late to finish reports without being asked probably cares about doing the job well.</li>\n<li><b>Questions and requests.</b> If a teacher asks a student, <i>“Could you show the class how you did that?”</i>, she probably thinks the student did it well.</li>\n<li><b>What will probably happen next.</b> A prediction must follow from the clues: if a manager buys extra fans and water after three very hot days, he probably expects the heat to continue.</li>\n</ul>\n<p><b>Always ask:</b> <i>Which words in the passage lead me to this idea?</i> If you cannot point to them, the inference is not safe.</p>\n<p>Look at this short text: <i>“On the first day of the course, Mr Dara arrived thirty minutes early. He sat in the front row and wrote down every word the trainer said. At the break, he asked for extra exercises.”</i></p>",
+    "learnKm": "ការសន្និដ្ឋានអាចមកពីលេខ និងការប្រៀបធៀប ពីសកម្មភាពរបស់មនុស្ស ពីសំណួរដែលគេសួរ ឬពីអ្វីដែលទំនងនឹងកើតឡើងបន្ទាប់។ អ្នកត្រូវតែអាចចង្អុលបង្ហាញពាក្យក្នុងអត្ថបទ ដែលគាំទ្រការសន្និដ្ឋានរបស់អ្នក។",
+    "examples": [
+      [
+        "<b>Safe inference:</b> <i>Mr Dara was keen to learn.</i>",
+        "clues: he came early, sat in front, took notes and asked for more work"
+      ],
+      [
+        "<b>Stated, not inferred:</b> <i>Mr Dara sat in the front row.</i>",
+        "the text says this directly"
+      ],
+      [
+        "<b>Too far:</b> <i>Mr Dara will get the highest mark on the course.</i>",
+        "being keen does not prove the final result"
+      ],
+      [
+        "<b>Not supported:</b> <i>Mr Dara did not like the trainer.</i>",
+        "nothing in the text shows this"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – reading a remark word for word.</b> When a manager says “My door is always open”, she does not mean the door is never closed; she means staff can come and talk to her. Think about what the speaker really means.</p>\n<p><b class=\"t\">Trap 2 – “few” becomes “none”.</b> If only a few people do something, do not choose an option that says nobody is <i>allowed</i> to do it, or that it <i>never</i> happens.</p>\n<p><b class=\"t\">Trap 3 – a prediction that is too sure.</b> “She <i>may</i> apply for the course” can be a safe prediction; “she <i>has already</i> applied” goes beyond the clues.</p>",
+    "passage": "<h3>Sokunthea Learns a Trade</h3>\n<p><span class=\"pn\">[1]</span> When Sokunthea finished upper secondary school in Battambang, she passed the national exam, but her marks were not high enough for a university scholarship. For a few weeks she helped her mother sell vegetables at the market and hardly spoke to anyone. Then a poster at the commune office caught her eye: the provincial vocational training centre was offering a free one-year course in electrical work for young people.</p>\n<p><span class=\"pn\">[2]</span> On the first day, Sokunthea counted the students in her class. There were twenty-four, and only two of them were women. One of the young men laughed and asked her whether she was in the wrong room. Sokunthea did not answer. She simply sat in the front row and, at the end of the lesson, asked the teacher for extra reading.</p>\n<p><span class=\"pn\">[3]</span> The course was hard. In the mornings the students learned about electrical safety and how to read wiring plans; in the afternoons they practised in a workshop, fixing lights, sockets and fans. In the third month, Sokunthea failed her first practical test because she forgot to switch off the power before she touched a wire. The teacher did not shout. He just said, “In this job, you only get to make that mistake once.” After that, Sokunthea checked the power switch twice before every task, and she passed all her other tests.</p>\n<p><span class=\"pn\">[4]</span> Near the end of the year, each student spent six weeks working with a local company. Sokunthea joined a small team that puts electricity into new houses. The owner, Mr Visal, had never employed a woman electrician before. On her last day, he asked her whether she had already accepted another job.</p>\n<p><span class=\"pn\">[5]</span> Today Sokunthea earns a regular income and sends part of it home every month. Her younger sister, who is in grade 11, has started asking her about the training centre. And the young man who laughed on the first day? He now sometimes phones Sokunthea when he cannot solve a wiring problem.</p>",
+    "words": [
+      [
+        "trade",
+        "a job that needs special skills with the hands, e.g. electrician",
+        "មុខរបរជំនាញ"
+      ],
+      [
+        "scholarship",
+        "money given to a student to pay for their studies",
+        "អាហារូបករណ៍"
+      ],
+      [
+        "vocational training",
+        "training that teaches the skills for a particular job",
+        "ការបណ្ដុះបណ្ដាលវិជ្ជាជីវៈ"
+      ],
+      [
+        "wiring",
+        "the electric wires in a building",
+        "ប្រព័ន្ធខ្សែភ្លើង"
+      ],
+      [
+        "socket",
+        "the place in a wall where you connect electrical equipment",
+        "ព្រីភ្លើង"
+      ],
+      [
+        "workshop",
+        "a room where people make or repair things",
+        "រោងជាង"
+      ],
+      [
+        "employ",
+        "to give someone a paid job",
+        "ជួលឲ្យធ្វើការ"
+      ],
+      [
+        "income",
+        "money that you receive for your work",
+        "ប្រាក់ចំណូល"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What does paragraph 1 suggest about Sokunthea after she received her exam results?",
+        "options": [
+          "She was disappointed and unhappy.",
+          "She was pleased to work at the market.",
+          "She had already chosen a university.",
+          "She wanted to become a teacher."
+        ],
+        "answer": 0,
+        "why": "Her marks were “not high enough for a university scholarship”, and afterwards she “hardly spoke to anyone” – clues that she was <b>disappointed</b>. Nothing suggests she was pleased (B), and C goes against the missing scholarship."
+      },
+      {
+        "q": "What can we infer from the numbers in Sokunthea’s class (twenty-four students, only two women)?",
+        "options": [
+          "Women are not allowed to join the course.",
+          "The teacher did not want women in the class.",
+          "Most of the students had failed their exams.",
+          "Few women train for electrical work in that area."
+        ],
+        "answer": 3,
+        "why": "Only two of twenty-four students were women, and a classmate thought she was “in the wrong room” – so electrical work is still <b>unusual for women</b> there. A turns “few” into “not allowed”; B and C have no clues in the text."
+      },
+      {
+        "q": "When the young man laughed, Sokunthea “did not answer” but sat in the front row and asked for extra reading. This suggests that she",
+        "options": [
+          "felt she should leave the course",
+          "was determined to show that she could succeed",
+          "was too shy to speak to anyone",
+          "agreed that she was in the wrong room"
+        ],
+        "answer": 1,
+        "why": "Her <b>actions</b> – sitting in front and asking for more work – show she was <b>determined</b>. C is wrong because she did speak to the teacher; A and D are the opposite of what she did."
+      },
+      {
+        "q": "What does the teacher mean when he says, “In this job, you only get to make that mistake once”?",
+        "options": [
+          "Students may take each test only one time.",
+          "Touching a wire with the power on can be extremely dangerous, even deadly.",
+          "He was angry and wanted Sokunthea to leave the course.",
+          "Sokunthea would get a second chance in the next test."
+        ],
+        "answer": 1,
+        "why": "The mistake was touching a wire without switching off the power. In real work this can kill you, so you may not get a second chance → <b>B</b>. A reads the words literally; C is wrong because “The teacher did not shout”; D is about tests, not about the job."
+      },
+      {
+        "q": "What can we infer about Sokunthea from the end of paragraph 3?",
+        "options": [
+          "She learned from her mistake and became more careful.",
+          "She never made any mistakes.",
+          "She found the workshop easier than the morning lessons.",
+          "She stopped going to the practical lessons."
+        ],
+        "answer": 0,
+        "why": "After failing, she “checked the power switch twice before every task” and “passed all her other tests” → she <b>learned from her mistake</b>. B is false (she failed one test); C and D have no support."
+      },
+      {
+        "q": "On Sokunthea’s last day, Mr Visal asked whether she “had already accepted another job.” This most likely means that he",
+        "options": [
+          "wanted her to leave his company quickly",
+          "thought she was not good enough for the work",
+          "was interested in offering her a job himself",
+          "did not know that she was a student"
+        ],
+        "answer": 2,
+        "why": "An employer asks this <b>question</b> when he hopes the person is still free to work for him → <b>C</b>. If he wanted her to leave (A) or thought her work was poor (B), he would have no reason to ask; D has no clue, since she joined his team as part of her course."
+      },
+      {
+        "q": "Sokunthea’s younger sister “has started asking her about the training centre.” This suggests that her sister",
+        "options": [
+          "wants to leave school immediately",
+          "may be thinking about doing a course there herself",
+          "does not like Sokunthea’s job",
+          "already works as an electrician"
+        ],
+        "answer": 1,
+        "why": "Asking about the centre after seeing her sister’s success suggests she <b>may be thinking</b> of training there too – a careful prediction. A is too sure and too strong; C has no clue; D is wrong because she is still in grade 11."
+      },
+      {
+        "q": "What does the last paragraph suggest about the young man who laughed on the first day?",
+        "options": [
+          "He now respects Sokunthea’s skills.",
+          "He still thinks women cannot be electricians.",
+          "He now works for Mr Visal.",
+          "He failed the course."
+        ],
+        "answer": 0,
+        "why": "He “phones Sokunthea when he cannot solve a wiring problem” – you ask for help from someone whose skills you <b>respect</b>. B is the opposite; C and D are not supported by any clue."
+      },
+      {
+        "q": "Which statement would the writer most probably agree with?",
+        "options": [
+          "Vocational training is only for students who fail their exams.",
+          "Women should not do electrical work.",
+          "With good training and hard work, young people can build a career without a university degree.",
+          "Teachers should shout at students who make mistakes."
+        ],
+        "answer": 2,
+        "why": "The whole story shows Sokunthea succeeding through training and effort, without going to university → <b>C</b>. A is too strong (“only”), and Sokunthea had passed her exam; B is the opposite of the story; D goes against the teacher who “did not shout”."
+      },
+      {
+        "q": "Which sentence best describes the passage as a whole?",
+        "options": [
+          "Battambang needs more electricians for new houses.",
+          "Electrical work is too dangerous for young people.",
+          "Market sellers in Battambang earn very little money.",
+          "A young woman gets over her disappointment and the doubts of others to build a career through vocational training."
+        ],
+        "answer": 3,
+        "why": "The passage follows Sokunthea from her disappointing exam results [1], through doubts [2] and hard training [3]–[4], to a regular income [5] → <b>D</b>. A, B and C are not what the passage is about."
+      }
+    ]
+  },
+  {
     "id": "main-idea-4",
     "title": "Selling Cambodian Rice to the World",
     "skill": "Main idea",
@@ -5363,6 +5912,189 @@
         ],
         "answer": 2,
         "why": "The passage describes the checkpoint’s lanes [2], the travellers’ hall [3], the new online system [4] and its problems [5] → <b>C</b>. A is only one detail from [5]; B and D are not discussed."
+      }
+    ]
+  },
+  {
+    "id": "words-from-context-4",
+    "title": "Your Identity on Your Phone",
+    "skill": "Words from context",
+    "goal": "Work out the meaning of a new word by checking its word type, reading the sentences before and after it, and noticing whether its meaning is positive or negative.",
+    "goalKm": "ស្វែងយល់អត្ថន័យពាក្យថ្មី ដោយពិនិត្យប្រភេទពាក្យ អានប្រយោគមុន និងក្រោយ ហើយកត់សម្គាល់ថាអត្ថន័យរបស់វាវិជ្ជមាន ឬអវិជ្ជមាន។",
+    "learn": "<p>You already know four kinds of context clue: definition, example, contrast, and cause and result. This lesson adds three more ways to work out a new word.</p>\n<ul>\n<li><b>Decide the word type first.</b> Is the new word a noun (a thing), a verb (an action) or an adjective (it describes something)? Small words such as <i>to</i>, <i>the</i>, <i>very</i> and endings such as <i>-ed</i>, <i>-tion</i>, <i>-ful</i> help you. The right meaning is usually the same type of word.</li>\n<li><b>Read beyond the sentence.</b> The clue is not always next to the word. Often the <b>next sentence</b> explains it or gives an example, so read one sentence before and one sentence after.</li>\n<li><b>Notice the writer’s attitude.</b> Words such as <i>Fortunately</i>, <i>Sadly</i>, <i>Not everyone</i> or <i>Some people worry</i> tell you whether the new word has a positive or a negative meaning.</li>\n</ul>\n<p>Then put your answer in place of the word and read the sentence again.</p>",
+    "learnKm": "ដំបូង កំណត់ប្រភេទពាក្យ (នាម កិរិយាស័ព្ទ ឬគុណនាម)។ តម្រុយខ្លះនៅក្នុងប្រយោគបន្ទាប់ ដូច្នេះត្រូវអានប្រយោគមុន និងក្រោយ។ ពាក្យដូចជា Fortunately ឬ Sadly ប្រាប់ថាអត្ថន័យវិជ្ជមាន ឬអវិជ្ជមាន។",
+    "examples": [
+      [
+        "<i>The training is <u>compulsory</u> for all new staff. Nobody can start work until they have finished it.</i>",
+        "the <b>next sentence</b> explains it: compulsory = must be done"
+      ],
+      [
+        "<i>The officer <u>inspected</u> the documents carefully.</i>",
+        "<i>-ed</i> after a person shows a verb: inspected = looked at closely to check"
+      ],
+      [
+        "<i>Sadly, the old bridge has become <u>hazardous</u>, and children no longer cross it.</i>",
+        "<i>Sadly</i> and the result show a negative meaning: hazardous = dangerous"
+      ],
+      [
+        "<i>Many people are <u>hesitant</u> about paying online. Some worry about mistakes; others do not trust the apps.</i>",
+        "the next sentence gives reasons for worry: hesitant = not sure, slow to act"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – it fits the topic, not the sentence.</b> In a passage about phones, an option such as “send a code” looks right because it is about phones – but it does not match the clue around the word.</p>\n<p><b class=\"t\">Trap 2 – too strong or too weak.</b> Check the strength of the meaning: <i>not keen</i> means “not excited about it”, not “angry”; <i>reduce</i> means “make smaller”, not “stop completely”.</p>\n<p><b class=\"t\">Trap 3 – the picture meaning.</b> Some words are used in a picture-like way: <i>a flood of complaints</i> means “very many complaints”, not water. If the everyday meaning makes a strange sentence, look for another meaning.</p>",
+    "passage": "<h3>Your Identity on Your Phone</h3>\n<p><span class=\"pn\">[1]</span> Every day, people have to prove who they are. They show an ID card to open a bank account, to sit an exam or to apply for a government job. Now many countries, including several in ASEAN, are developing a digital ID: a safe way to prove your identity online, often through an app on your phone. In Cambodia, too, a growing number of public services can be used online.</p>\n<p><span class=\"pn\">[2]</span> With a digital ID, a citizen does not have to queue at an office with a pile of paper copies. Instead, she can log in to a government website and verify her identity in a few minutes – the system checks that she really is the person she says she is. Forms can then be filled in automatically with her name, date of birth and address, so there are fewer mistakes.</p>\n<p><span class=\"pn\">[3]</span> Digital IDs are designed to be hard to copy. To log in, users usually need two things, such as a password and a code sent to their phone. This extra step makes it much harder for a criminal to impersonate someone, that is, to pretend to be another person in order to steal money or information.</p>\n<p><span class=\"pn\">[4]</span> Not everyone is enthusiastic about the change. Some older people prefer paper documents because they find apps confusing, and some citizens worry that their personal data could be misused – for example, shared with companies without permission. These concerns are legitimate: they are reasonable and deserve a serious answer. Governments therefore need clear rules about who may see the data and why.</p>\n<p><span class=\"pn\">[5]</span> Officials also stress that a digital ID will be optional at first. People who do not have a smartphone, or who are not comfortable using one, will still be able to visit an office in person. The aim is not to replace every counter overnight, but to give citizens a faster choice and to make services more accessible – easier to reach and use – for people who live far from a provincial town.</p>",
+    "words": [
+      [
+        "identity",
+        "who a person is",
+        "អត្តសញ្ញាណ"
+      ],
+      [
+        "digital",
+        "using computers, phones or the internet",
+        "ឌីជីថល"
+      ],
+      [
+        "queue",
+        "to wait in a line of people",
+        "តម្រង់ជួរ"
+      ],
+      [
+        "log in",
+        "to enter a website or app with your name and password",
+        "ចូលប្រព័ន្ធ"
+      ],
+      [
+        "password",
+        "a secret word that lets you use an account",
+        "ពាក្យសម្ងាត់"
+      ],
+      [
+        "criminal",
+        "a person who breaks the law",
+        "ឧក្រិដ្ឋជន"
+      ],
+      [
+        "personal data",
+        "information about a person, such as name, address and phone number",
+        "ទិន្នន័យផ្ទាល់ខ្លួន"
+      ],
+      [
+        "context clue",
+        "words near a new word that help you guess its meaning",
+        "តម្រុយបរិបទ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "In paragraph 2, the word <u>verify</u> is closest in meaning to",
+        "options": [
+          "change",
+          "hide",
+          "show or check that something is true",
+          "forget"
+        ],
+        "answer": 2,
+        "why": "The words after the dash explain it: “the system checks that she really is the person she says she is” → <b>show or check that something is true</b>. Changing, hiding or forgetting your identity does not match the clue."
+      },
+      {
+        "q": "In paragraph 3, the word <u>impersonate</u> means",
+        "options": [
+          "to pretend to be another person",
+          "to help another person",
+          "to take a photo of someone",
+          "to send a code to someone’s phone"
+        ],
+        "answer": 0,
+        "why": "The definition comes after <i>that is</i>: “to pretend to be another person in order to steal money or information” → <b>A</b>. D is about phones, so it fits the topic, but not the clue."
+      },
+      {
+        "q": "In paragraph 4, the word <u>enthusiastic</u> is closest in meaning to",
+        "options": [
+          "worried and afraid",
+          "confused",
+          "old-fashioned",
+          "excited and positive"
+        ],
+        "answer": 3,
+        "why": "“<i>Not everyone</i> is enthusiastic” is followed by people who find apps confusing and people who worry. These people are the opposite of enthusiastic, so it means <b>excited and positive</b>. A and B describe the people who are <i>not</i> enthusiastic."
+      },
+      {
+        "q": "In paragraph 4, data that is <u>misused</u> is",
+        "options": [
+          "stored on paper",
+          "used too slowly",
+          "used in a wrong or harmful way",
+          "lost for ever"
+        ],
+        "answer": 2,
+        "why": "The example after the dash explains it: “shared with companies without permission” – this is <b>using data in a wrong way</b>. The word part <i>mis-</i> also means “wrongly”. Nothing is said about paper, speed or losing data."
+      },
+      {
+        "q": "In paragraph 4, the word <u>legitimate</u> is closest in meaning to",
+        "options": [
+          "against the law",
+          "fair and reasonable",
+          "too small to matter",
+          "kept secret"
+        ],
+        "answer": 1,
+        "why": "The words after the colon explain it: “they are reasonable and deserve a serious answer” → <b>fair and reasonable</b>. Concerns that “deserve a serious answer” are not too small to matter (C), and A is the opposite."
+      },
+      {
+        "q": "In paragraph 5, the word <u>stress</u> means",
+        "options": [
+          "feel worried and under pressure",
+          "say clearly that something is important",
+          "speak in a loud, angry voice",
+          "write something down"
+        ],
+        "answer": 1,
+        "why": "Officials “stress that a digital ID will be optional” and then explain the point, so here <i>stress</i> is a verb meaning <b>say clearly that something is important</b>. A is the everyday meaning of the noun <i>stress</i>, which does not fit this sentence; nothing suggests anger."
+      },
+      {
+        "q": "In paragraph 5, the word <u>optional</u> means",
+        "options": [
+          "something you can choose to use or not use",
+          "something that everybody must use",
+          "something that costs extra money",
+          "something only for officials"
+        ],
+        "answer": 0,
+        "why": "The next sentence explains it: people without a smartphone “will still be able to visit an office in person”, so using a digital ID is a choice → <b>A</b>. B is the opposite; cost and officials are not mentioned."
+      },
+      {
+        "q": "In paragraph 5, “not to replace every counter <u>overnight</u>” means not to replace them",
+        "options": [
+          "during the night",
+          "very suddenly, in a very short time",
+          "every evening",
+          "after office hours"
+        ],
+        "answer": 1,
+        "why": "Here <i>overnight</i> has a picture meaning: <b>very suddenly</b>. The aim is to give citizens a choice step by step. A, C and D use the everyday meaning about night or time of day, which makes no sense in the sentence."
+      },
+      {
+        "q": "In paragraph 5, the word <u>accessible</u> is closest in meaning to",
+        "options": [
+          "expensive",
+          "modern",
+          "easy to reach and use",
+          "hard to understand"
+        ],
+        "answer": 2,
+        "why": "The definition is between the dashes: “– easier to reach and use –” → <b>easy to reach and use</b>. The sentence is about people who live far from a provincial town, so the meaning is about reaching services, not about price or being modern."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "how to buy a smartphone",
+          "why older people do not trust banks",
+          "how criminals steal money online",
+          "what digital IDs are, how they help citizens and what worries some people have about them"
+        ],
+        "answer": 3,
+        "why": "The passage explains what a digital ID is [1], its benefits [2]–[3], people’s concerns [4] and the plan to keep offices open [5] → <b>D</b>. Criminals are only one detail in [3]; A and B are not discussed."
       }
     ]
   },
@@ -5921,6 +6653,189 @@
     ]
   },
   {
+    "id": "order-of-events-4",
+    "title": "A Name on Paper",
+    "skill": "Order of events",
+    "goal": "Follow the real order of events when a story starts at the end, and count the days with phrases such as the next morning and a week later.",
+    "goalKm": "តាមដានលំដាប់ពិតនៃព្រឹត្តិការណ៍ ពេលរឿងចាប់ផ្ដើមពីចុងបញ្ចប់ ហើយរាប់ថ្ងៃដោយប្រើឃ្លាដូចជា the next morning និង a week later។",
+    "learn": "<p>Not every story is told from beginning to end. Some writers start with <b>the situation now</b> and then go back to tell how it happened. This is called a <b>flashback</b>.</p>\n<ul>\n<li><b>Make a quick timeline.</b> Write the events on a line in the order they really happened, with the day next to each one.</li>\n<li><b>Count the days.</b> Phrases such as <i>the next morning</i>, <i>the following Monday</i>, <i>the next two days</i> and <i>a week after</i> tell you exactly when something happened.</li>\n<li><b>Watch for <i>not until</i> and <i>only after</i>.</b> <i>Only after the meeting ended did we eat</i> = first the meeting ended, then we ate.</li>\n<li><b>Separate past, present and future.</b> <i>Today</i>, <i>now</i> and <i>since then</i> bring you to the present; <i>plans to</i>, <i>will</i> and <i>next month</i> describe something that has not happened yet.</li>\n</ul>\n<p>Look at this short text: <i>“Today Mr Sok has a new ID card. He applied for it in March. Not until he had shown his old card did the officer take his photo. He will apply for a passport next year.”</i></p>",
+    "learnKm": "អត្ថបទខ្លះចាប់ផ្ដើមពីស្ថានភាពបច្ចុប្បន្ន រួចត្រឡប់ទៅរៀបរាប់រឿងពីដើម (flashback)។ គូសបន្ទាត់ពេលវេលាខ្លីមួយ ហើយរាប់ថ្ងៃ។ ពាក្យ plans to ឬ will បង្ហាញរឿងដែលមិនទាន់កើតឡើង។",
+    "examples": [
+      [
+        "<b>Now:</b> <i>Today Mr Sok has a new ID card.</i>",
+        "the text begins at the end of the story"
+      ],
+      [
+        "<b>1st:</b> <i>He applied for it in March.</i>",
+        "the flashback goes back to the start"
+      ],
+      [
+        "<b>2nd, 3rd:</b> <i>Not until he had shown his old card did the officer take his photo.</i>",
+        "first he showed his card, then the officer took the photo"
+      ],
+      [
+        "<b>Future:</b> <i>He will apply for a passport next year.</i>",
+        "a plan – it has not happened yet"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – first in the text is not first in time.</b> In a flashback story, paragraph 1 often describes the <b>end</b> of the story.</p>\n<p><b class=\"t\">Trap 2 – counting the days wrongly.</b> <i>The following Monday</i> after a Thursday is four days later, not one. Write the days of the week on your timeline.</p>\n<p><b class=\"t\">Trap 3 – a plan is not an event.</b> <i>Plans to</i>, <i>will</i> and <i>next month</i> describe the future. These things did not happen in the story.</p>",
+    "passage": "<h3>A Name on Paper</h3>\n<p><span class=\"pn\">[1]</span> Today, Chenda keeps her daughter’s birth certificate in a plastic folder in the family cupboard. It is only one sheet of paper, but she knows how important it is. Without it, her daughter could have problems later when she starts school, applies for an ID card or looks for a job. Getting the certificate, however, took Chenda and her husband, Rith, longer than they expected.</p>\n<p><span class=\"pn\">[2]</span> Their daughter, Sreyneang, was born at the health centre in their commune in Kampong Chhnang province on a Thursday night in June. The next morning, before the family went home, the midwife gave them a birth notice, a paper that shows the date and place of the birth. She told them to take it to the commune office as soon as possible.</p>\n<p><span class=\"pn\">[3]</span> Rith went to the commune office the following Monday. However, the clerk could not register the baby that day, because Rith had brought only his own ID card. The clerk needed the birth notice, both parents’ ID cards and the family book. Rith had left the birth notice at home, and the family book was at his mother’s house in another village. He spent the next two days collecting the papers.</p>\n<p><span class=\"pn\">[4]</span> On Thursday, a week after the birth, Rith and Chenda returned to the office together with all the documents. The clerk checked each paper, wrote the baby’s details in the civil register and asked the parents to check the spelling of the name. Only after they had signed the register did she print the certificate. The parents then added their daughter’s name to the family book.</p>\n<p><span class=\"pn\">[5]</span> Since then, Chenda has told her neighbours about her experience. Her advice is simple: prepare all the documents before the baby is born, and register the birth as soon as possible. Next month, the commune council plans to put up a poster at the health centre with a list of the papers that parents need.</p>",
+    "words": [
+      [
+        "birth certificate",
+        "an official paper that shows when and where a person was born",
+        "សំបុត្រកំណើត"
+      ],
+      [
+        "midwife",
+        "a person trained to help women when they give birth",
+        "ឆ្មប"
+      ],
+      [
+        "birth notice",
+        "a paper from the health centre that reports a birth",
+        "លិខិតបញ្ជាក់កំណើត"
+      ],
+      [
+        "clerk",
+        "an office worker who keeps records",
+        "ស្មៀន"
+      ],
+      [
+        "register",
+        "to put a name or fact on an official list",
+        "ចុះបញ្ជី"
+      ],
+      [
+        "family book",
+        "an official book that lists the members of a family",
+        "សៀវភៅគ្រួសារ"
+      ],
+      [
+        "civil register",
+        "the official record of births, marriages and deaths",
+        "បញ្ជីអត្រានុកូលដ្ឋាន"
+      ],
+      [
+        "flashback",
+        "a part of a story that goes back to earlier events",
+        "ការរំលឹកព្រឹត្តិការណ៍មុន"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which of these events happened first?",
+        "options": [
+          "Rith went to the commune office alone.",
+          "Chenda put the certificate in a plastic folder.",
+          "The midwife gave the family a birth notice.",
+          "The parents signed the civil register."
+        ],
+        "answer": 2,
+        "why": "The birth notice was given “the next morning” after the birth → <b>C</b>. Rith went to the office the following Monday, the parents signed a week after the birth, and the folder (B) is the situation <i>today</i> – it is first in the text but last in time."
+      },
+      {
+        "q": "Paragraph 1 describes",
+        "options": [
+          "the first event in the story",
+          "the situation now, after all the events in the story",
+          "what happened on the night of the birth",
+          "a plan for the future"
+        ],
+        "answer": 1,
+        "why": "Paragraph 1 begins with “Today” and describes the certificate that Chenda already has – <b>the situation now</b>. The story of how she got it starts in paragraph 2 (a flashback)."
+      },
+      {
+        "q": "When did the family receive the birth notice?",
+        "options": [
+          "on the Thursday night of the birth",
+          "on the following Monday",
+          "on the morning after the birth, before they went home",
+          "a week after the birth"
+        ],
+        "answer": 2,
+        "why": "Paragraph 2: “The next morning, before the family went home, the midwife gave them a birth notice” → <b>C</b>. The birth was on Thursday night (A); Monday was Rith’s first visit to the office (B)."
+      },
+      {
+        "q": "Why could the clerk not register the baby on Monday?",
+        "options": [
+          "The office was closed.",
+          "Rith had not brought all the documents that she needed.",
+          "The baby was not with him.",
+          "The midwife had not written the birth notice."
+        ],
+        "answer": 1,
+        "why": "Paragraph 3: “Rith had brought only his own ID card”, but the clerk needed four documents → <b>B</b>. The office was open, the baby is not mentioned, and the birth notice had been written but left at home."
+      },
+      {
+        "q": "What did Rith do on Tuesday and Wednesday?",
+        "options": [
+          "He collected the missing papers.",
+          "He visited the health centre again.",
+          "He waited at the commune office.",
+          "He printed the birth certificate."
+        ],
+        "answer": 0,
+        "why": "After Monday, “He spent the next two days collecting the papers” – the next two days are Tuesday and Wednesday → <b>A</b>. The clerk printed the certificate on Thursday (D)."
+      },
+      {
+        "q": "“Only after they had signed the register did she print the certificate.” Which happened first?",
+        "options": [
+          "The clerk printed the certificate.",
+          "The parents added the name to the family book.",
+          "The parents went home with the certificate.",
+          "The parents signed the register."
+        ],
+        "answer": 3,
+        "why": "<i>Only after A did B</i> means A came first: <b>the parents signed the register</b>, and then the clerk printed the certificate. Adding the name to the family book came “then”, after the certificate."
+      },
+      {
+        "q": "Put these events in the correct order. (1) The clerk wrote the baby’s details in the civil register. (2) Rith collected the missing papers. (3) The parents checked the spelling of the name. (4) The parents added their daughter’s name to the family book.",
+        "options": [
+          "1 – 2 – 3 – 4",
+          "2 – 3 – 1 – 4",
+          "2 – 1 – 3 – 4",
+          "2 – 1 – 4 – 3"
+        ],
+        "answer": 2,
+        "why": "Rith collected the papers on Tuesday and Wednesday (2). On Thursday the clerk wrote the details (1) and then asked the parents to check the spelling (3); the name was added to the family book at the end (4) → <b>2 – 1 – 3 – 4</b>."
+      },
+      {
+        "q": "How long after the birth did the family get the birth certificate?",
+        "options": [
+          "one day",
+          "four days",
+          "about two weeks",
+          "one week"
+        ],
+        "answer": 3,
+        "why": "The baby was born on a Thursday, and the certificate was printed “On Thursday, a week after the birth” → <b>one week</b>. Four days (B) is only until Rith’s first visit on Monday."
+      },
+      {
+        "q": "Which of these has NOT happened yet?",
+        "options": [
+          "Chenda told her neighbours about her experience.",
+          "The commune council put up a poster at the health centre.",
+          "The parents added their daughter’s name to the family book.",
+          "The clerk checked each of the documents."
+        ],
+        "answer": 1,
+        "why": "“Next month, the commune council <i>plans to</i> put up a poster” – this is a plan for the future → <b>B</b>. A (“Since then, Chenda has told …”), C and D have already happened."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "how one family registered their baby’s birth and what they learned from it",
+          "the work of midwives in Kampong Chhnang province",
+          "why family books are kept at grandparents’ houses",
+          "how to become a clerk at a commune office"
+        ],
+        "answer": 0,
+        "why": "The passage tells the steps the family took to get the certificate and ends with Chenda’s advice → <b>A</b>. Midwives and the family book are only details; becoming a clerk is not discussed."
+      }
+    ]
+  },
+  {
     "id": "summary-matching-4",
     "title": "Safer Roads for Schoolchildren",
     "skill": "Summary matching",
@@ -6466,6 +7381,189 @@
         ],
         "answer": 3,
         "why": "She listened without interrupting, thanked a critic and thought about how to include quiet staff and women → <b>D</b>. No clue shows impatience, carelessness or unfriendliness."
+      }
+    ]
+  },
+  {
+    "id": "main-idea-5",
+    "title": "Power from the Sun",
+    "skill": "Main idea",
+    "goal": "Tell the topic from the main idea, and use the main idea of each paragraph to find the main idea of the whole passage.",
+    "goalKm": "បែងចែកប្រធានបទ និងគំនិតចម្បង ហើយប្រើគំនិតចម្បងនៃកថាខណ្ឌនីមួយៗ ដើម្បីរកគំនិតចម្បងនៃអត្ថបទទាំងមូល។",
+    "learn": "<p>The <b>topic</b> and the <b>main idea</b> are not the same thing. The topic is the subject in a few words (<i>solar power</i>). The main idea is a full sentence: the topic <b>plus</b> what the writer says about it (<i>Solar power is becoming useful in Cambodia</i>).</p>\n<p><b>How to find the main idea of a longer passage:</b></p>\n<ul>\n<li>Give each paragraph a short <b>label</b> of two or three words, for example <i>problem – solution – example – limits</i>. The labels show the writer’s plan.</li>\n<li>Read the <b>introduction</b> (paragraph 1) and the <b>conclusion</b> (the last paragraph) carefully. Writers often state the main idea in one of them, and sometimes in both.</li>\n<li>Choose the option that agrees with <b>all</b> your labels. If one paragraph begins with <i>However</i> and talks about problems, a good main idea often includes them too (<i>…, although …</i>).</li>\n</ul>\n<p>Look at the labels for a short text about solar panels in schools: <i>[1] high electricity bills – [2] panels on school roofs – [3] money saved – [4] high cost at the start</i>.</p>",
+    "learnKm": "ប្រធានបទ (topic) គឺពាក្យតែពីរបីម៉ាត់ ចំណែកគំនិតចម្បង (main idea) គឺជាប្រយោគពេញលេញ ដែលប្រាប់ថាអ្នកនិពន្ធនិយាយអ្វីអំពីប្រធានបទនោះ។ ដាក់ស្លាកខ្លីៗឲ្យកថាខណ្ឌនីមួយៗ ហើយជ្រើសចម្លើយដែលត្រូវនឹងស្លាកទាំងអស់។",
+    "examples": [
+      [
+        "<b>Topic:</b> <i>solar panels in schools</i>",
+        "only the subject – a few words, not a sentence"
+      ],
+      [
+        "<b>Main idea:</b> <i>Solar panels help schools to save money, although they cost a lot at the start.</i>",
+        "the topic + what the writer says; it agrees with all four labels"
+      ],
+      [
+        "<b>One label only:</b> <i>Schools pay high electricity bills.</i>",
+        "the point of paragraph 1, not of the whole text"
+      ],
+      [
+        "<b>Too broad:</b> <i>Energy is important for every country.</i>",
+        "much bigger than a text about schools"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – a topic, not a main idea.</b> An option such as “Solar power in Cambodia” names the subject, but it does not say anything about it. A main idea is a statement.</p>\n<p><b class=\"t\">Trap 2 – one paragraph only.</b> The option is a good main idea of one paragraph (often the first one, or the one with the most interesting story), but it leaves out the rest of the passage.</p>\n<p><b class=\"t\">Trap 3 – the writer’s point made stronger.</b> The option goes further than the writer, for example “Solar power will replace all other energy” when the writer says it works best <i>together with</i> other sources.</p>",
+    "passage": "<h3>Power from the Sun</h3>\n<p><span class=\"pn\">[1]</span> Cambodia has a lot of sunshine for most of the year. For a long time, this sunshine was seen mainly as a problem: it made offices hot and dried out rice fields. Today, more and more people see it in a different way. Sunshine can be turned into electricity, and solar power is becoming an important part of the country’s energy supply.</p>\n<p><span class=\"pn\">[2]</span> Solar panels work in a simple way. They are flat boards, usually placed on a roof or on open land, that collect sunlight and change it into electricity. Once they are in place, they need no fuel, make no noise and produce no smoke. They only need to be cleaned from time to time, because dust can reduce the amount of power they produce.</p>\n<p><span class=\"pn\">[3]</span> Solar power is especially useful in places that are far from the national electricity network. Take one village health centre in Mondulkiri province. Before it had solar panels, the staff used a small diesel generator for only a few hours each evening, and it was difficult to keep medicines cool. Now panels on the roof run a fridge for vaccines and lights for births at night. The nurse says that the centre spends much less on fuel than before.</p>\n<p><span class=\"pn\">[4]</span> Solar power also helps in towns. Some factories, schools and government buildings have put panels on their roofs. Most of their work takes place in the daytime, when the sun is shining, so they can use the electricity at once and buy less from the grid. Over a few years, the savings can pay for the panels.</p>\n<p><span class=\"pn\">[5]</span> However, solar power is not a complete answer. Panels produce nothing at night and less on cloudy days in the rainy season, and batteries to store the power are still expensive. Buying panels also costs a lot of money at the start, even if the savings come later. For these reasons, experts say that solar power works best together with other sources of energy, not instead of them.</p>",
+    "words": [
+      [
+        "solar power",
+        "electricity that is made from sunlight",
+        "ថាមពលពន្លឺព្រះអាទិត្យ"
+      ],
+      [
+        "solar panel",
+        "a flat board that changes sunlight into electricity",
+        "ផ្ទាំងសូឡា"
+      ],
+      [
+        "supply",
+        "an amount of something that is provided for people to use",
+        "ការផ្គត់ផ្គង់"
+      ],
+      [
+        "fuel",
+        "something that is burned to make heat or power, e.g. diesel",
+        "ឥន្ធនៈ"
+      ],
+      [
+        "generator",
+        "a machine that makes electricity, usually by burning fuel",
+        "ម៉ាស៊ីនភ្លើង"
+      ],
+      [
+        "vaccine",
+        "a medicine that protects people from a disease",
+        "វ៉ាក់សាំង"
+      ],
+      [
+        "grid",
+        "the network of power lines that brings electricity to buildings",
+        "បណ្ដាញអគ្គិសនី"
+      ],
+      [
+        "battery",
+        "an object that stores electricity",
+        "អាគុយ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What is the main idea of the whole passage?",
+        "options": [
+          "Solar panels need to be cleaned from time to time.",
+          "Solar power is becoming useful in Cambodian villages and towns, although it has some limits.",
+          "Cambodia will soon get all its electricity from the sun.",
+          "Hot weather is a serious problem for Cambodian offices."
+        ],
+        "answer": 1,
+        "why": "Paragraph 1 says solar power “is becoming an important part of the country’s energy supply”, paragraphs 3–4 show its use in villages and towns, and paragraph 5 gives its limits – only <b>B</b> covers all of this. A is one detail from [2]; C goes further than the writer, who says solar power is “not a complete answer”; D is the old view in [1]."
+      },
+      {
+        "q": "What is the <b>topic</b> of the passage, in a few words?",
+        "options": [
+          "solar power",
+          "vaccines",
+          "rice fields",
+          "diesel generators"
+        ],
+        "answer": 0,
+        "why": "Every paragraph talks about <b>solar power</b>: what it is, how panels work, where it helps and its limits. Vaccines and generators appear only in the example in [3]; rice fields only in [1]."
+      },
+      {
+        "q": "Which sentence from paragraph 1 best states the main idea of the whole passage?",
+        "options": [
+          "“Cambodia has a lot of sunshine for most of the year.”",
+          "“For a long time, this sunshine was seen mainly as a problem.”",
+          "“Today, more and more people see it in a different way.”",
+          "“Sunshine can be turned into electricity, and solar power is becoming an important part of the country’s energy supply.”"
+        ],
+        "answer": 3,
+        "why": "The last sentence of the introduction gives the topic (solar power) and the writer’s point about it, so <b>D</b> is the main idea. A and B only lead in; C says people see sunshine “in a different way” but does not say what that way is."
+      },
+      {
+        "q": "Paragraph 2 is mainly about",
+        "options": [
+          "how solar panels work and what they need",
+          "why solar panels are expensive",
+          "where people can buy solar panels",
+          "how dust causes illness"
+        ],
+        "answer": 0,
+        "why": "Paragraph 2 explains that panels “collect sunlight and change it into electricity”, need no fuel and “only need to be cleaned from time to time” → <b>A</b>. The cost of panels is in [5]; buying places and illness are not mentioned."
+      },
+      {
+        "q": "What is the main idea of paragraph 3?",
+        "options": [
+          "Many babies are born at night in Mondulkiri.",
+          "Diesel generators are noisy and dirty.",
+          "Solar power is especially useful in places far from the electricity network.",
+          "Vaccines must be kept in a fridge."
+        ],
+        "answer": 2,
+        "why": "The topic sentence is the first one: “Solar power is especially useful in places that are far from the national electricity network” → <b>C</b>. The health centre is an example of it. A and D are small details; B is not said in [3]."
+      },
+      {
+        "q": "Why does the writer describe the health centre in Mondulkiri province?",
+        "options": [
+          "to give an example that supports the main idea of paragraph 3",
+          "to show that the centre needs more nurses",
+          "to complain about the price of diesel",
+          "to explain how vaccines are made"
+        ],
+        "answer": 0,
+        "why": "The paragraph begins with its main idea and then says “Take one village health centre…” – the centre is <b>an example</b> that supports it. Nurses, diesel prices and making vaccines are not the writer’s point."
+      },
+      {
+        "q": "Which sentence gives the main idea of paragraph 4?",
+        "options": [
+          "Factories in Cambodia work only in the daytime.",
+          "Buildings in towns that use power in the daytime can save money with solar panels.",
+          "Government buildings should stop buying electricity from the grid.",
+          "Schools in towns are bigger than schools in villages."
+        ],
+        "answer": 1,
+        "why": "Paragraph 4 says these buildings “use the electricity at once and buy less from the grid”, and “the savings can pay for the panels” → <b>B</b>. A uses “only”, which the text does not say; C goes further than “buy less”; D is not mentioned."
+      },
+      {
+        "q": "Paragraph 5 begins with “However”. This shows that the paragraph will",
+        "options": [
+          "give another example of the benefits of solar power",
+          "explain how to put in a battery",
+          "repeat the information in paragraph 1",
+          "turn to the limits of solar power"
+        ],
+        "answer": 3,
+        "why": "<i>However</i> signals a change of direction: after the benefits in [2]–[4], paragraph 5 says “solar power is not a complete answer” and lists its problems → <b>D</b>."
+      },
+      {
+        "q": "Which option is <b>too broad</b> to be the main idea of the passage?",
+        "options": [
+          "Solar power in Cambodia is useful, but it also has limits.",
+          "Many countries face problems with energy and the environment.",
+          "The sun can help to power Cambodian villages and towns.",
+          "Solar power is playing a growing role in Cambodia."
+        ],
+        "answer": 1,
+        "why": "The passage is about solar power in Cambodia, not about energy and the environment in many countries, so <b>B</b> is much too broad. A, C and D all stay with the passage’s topic."
+      },
+      {
+        "q": "According to paragraph 5, what do experts say?",
+        "options": [
+          "Solar power should replace all other sources of energy.",
+          "Batteries are now cheap enough for every home.",
+          "Solar power works best together with other sources of energy.",
+          "Panels produce more power in the rainy season."
+        ],
+        "answer": 2,
+        "why": "Paragraph 5: experts say “solar power works best together with other sources of energy, not instead of them” → <b>C</b>. A is the opposite; B is wrong because batteries “are still expensive”; D is wrong because panels produce “less on cloudy days in the rainy season”."
       }
     ]
   },
@@ -7574,6 +8672,189 @@
         ],
         "answer": 1,
         "why": "The passage lists the steps in order: preparation [1], opening [2], voting [3], count [4] and delivery [5] → <b>B</b>. It does not discuss the other topics."
+      }
+    ]
+  },
+  {
+    "id": "summary-matching-5",
+    "title": "Getting Around Phnom Penh",
+    "skill": "Summary matching",
+    "goal": "Match paragraphs with summaries by turning lists into general words, leaving out examples and naming each paragraph’s job (problem, effect, solution).",
+    "goalKm": "ផ្គូផ្គងកថាខណ្ឌជាមួយសេចក្ដីសង្ខេប ដោយប្ដូរបញ្ជីទៅជាពាក្យទូទៅ ទុកឧទាហរណ៍ចោល និងកំណត់តួនាទីនៃកថាខណ្ឌនីមួយៗ (បញ្ហា ផលវិបាក ដំណោះស្រាយ)។",
+    "learn": "<p>A summary is <b>shorter and more general</b> than the paragraph. People who write summaries use three tricks, so expect them in the options:</p>\n<ul>\n<li><b>A list becomes one general word.</b> <i>Rice, vegetables and fish all cost more</i> → <i>food prices have risen</i>.</li>\n<li><b>Examples disappear.</b> A story about one person or one place is usually left out, or becomes <i>some people</i> or <i>in some places</i>.</li>\n<li><b>The paragraph’s job is named.</b> Ask: is this paragraph about a <b>problem</b>, a <b>cause</b>, an <b>effect</b>, a <b>solution</b> or <b>reasons</b>? A good summary does the same job.</li>\n</ul>\n<p><b>Be careful with word-matching.</b> An option that copies many words from the paragraph is often a trap. The right summary may share very few words with the text but have the <b>same meaning</b>.</p>\n<p>Look at this paragraph: <i>“Rice, vegetables and fish all cost more this year. One family in Prey Veng says it now spends half its income on food. Many families have had to buy less meat.”</i></p>",
+    "learnKm": "សេចក្ដីសង្ខេបខ្លី និងទូទៅជាងកថាខណ្ឌ៖ បញ្ជីក្លាយជាពាក្យទូទៅមួយ ហើយឧទាហរណ៍ត្រូវបានទុកចោល។ សួរថាកថាខណ្ឌនោះនិយាយអំពី បញ្ហា មូលហេតុ ផលវិបាក ឬដំណោះស្រាយ។ ចម្លើយដែលចម្លងពាក្យពីអត្ថបទច្រើន ច្រើនតែជាអន្ទាក់។",
+    "examples": [
+      [
+        "<b>Good summary:</b> <i>Higher food prices are making life harder for families.</i>",
+        "the list becomes <i>food prices</i>; the paragraph’s job is the <b>effect</b> on families"
+      ],
+      [
+        "<b>Copied words:</b> <i>Rice, vegetables and fish all cost more this year.</i>",
+        "true, but it repeats the first sentence and leaves out the effect on families"
+      ],
+      [
+        "<b>Example only:</b> <i>A family in Prey Veng spends half its income on food.</i>",
+        "one example – too narrow"
+      ],
+      [
+        "<b>Adds an idea:</b> <i>The government should lower food prices.</i>",
+        "the paragraph does not suggest any solution"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – copied words.</b> The option repeats one sentence of the paragraph almost word for word. It looks safe, but it is usually only one detail.</p>\n<p><b class=\"t\">Trap 2 – the right topic, the wrong job.</b> The option is about the same topic as the paragraph, but it describes problems when the paragraph gives solutions, or the other way round.</p>\n<p><b class=\"t\">Trap 3 – an extra opinion.</b> The option adds <i>should</i>, <i>must</i> or <i>the best</i> when the paragraph only describes the situation.</p>",
+    "passage": "<h3>Getting Around Phnom Penh</h3>\n<p><span class=\"pn\">[1]</span> Phnom Penh has grown quickly in the last twenty years. New housing areas, markets, factories and universities have spread far from the old city centre, and every day many thousands of people travel across the city to work and study. Most of them use motorbikes, and a growing number drive cars. At busy times, traffic on the main roads can move very slowly.</p>\n<p><span class=\"pn\">[2]</span> Heavy traffic causes more than lost time. Office workers arrive late and tired, delivery costs go up, and smoke from engines makes the air dirty. Road accidents are also a serious concern, especially where motorbikes, cars and trucks share narrow streets. City planners agree that the problem will grow if more and more people buy private vehicles.</p>\n<p><span class=\"pn\">[3]</span> Public buses are one part of the answer. Phnom Penh’s city bus service has routes along major roads, linking the centre with markets, universities and outer districts. Fares are low, the buses are air-conditioned, and passengers can check the routes on their phones. One bus can carry as many people as dozens of motorbikes, so every full bus takes vehicles off the road.</p>\n<p><span class=\"pn\">[4]</span> However, many people still do not take the bus. Some say the buses are slow because they are stuck in the same traffic as everyone else. Others live too far from a bus stop, or need to make several short trips in a day, which is easier by motorbike. A civil servant who lives in Chbar Ampov district explains, “I would take the bus, but the nearest stop is a twenty-minute walk from my house, and in the rainy season that is not easy.”</p>\n<p><span class=\"pn\">[5]</span> Experts suggest several ways to make buses more attractive. Special bus lanes would let buses pass traffic jams, and more routes would bring stops closer to people’s homes. Safe waiting areas with shade would help in the heat and the rain. If buses become faster and easier to reach, more people may leave their motorbikes at home.</p>",
+    "words": [
+      [
+        "route",
+        "the way that a bus regularly travels from one place to another",
+        "ខ្សែផ្លូវ"
+      ],
+      [
+        "fare",
+        "the money you pay to travel on a bus, train, etc.",
+        "ថ្លៃធ្វើដំណើរ"
+      ],
+      [
+        "traffic jam",
+        "a long line of vehicles that cannot move or move very slowly",
+        "ការកកស្ទះចរាចរណ៍"
+      ],
+      [
+        "private vehicle",
+        "a car or motorbike that belongs to one person or family",
+        "យានយន្តឯកជន"
+      ],
+      [
+        "delivery",
+        "taking goods to the place where they are needed",
+        "ការដឹកជញ្ជូន"
+      ],
+      [
+        "lane",
+        "one part of a road, marked by lines, for one line of vehicles",
+        "គន្លងផ្លូវ"
+      ],
+      [
+        "attractive",
+        "pleasing, so that people want to use it",
+        "គួរឲ្យទាក់ទាញ"
+      ],
+      [
+        "summary",
+        "a short sentence or text that gives the main points",
+        "សេចក្ដីសង្ខេប"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which sentence best summarises paragraph 1?",
+        "options": [
+          "Universities in Phnom Penh are far from the city centre.",
+          "As the city has grown, more people travel across it, mostly by private vehicle, and the roads are often crowded.",
+          "Buses are the best way to travel in Phnom Penh.",
+          "Heavy traffic makes the air dirty."
+        ],
+        "answer": 1,
+        "why": "Paragraph 1 describes the city’s growth, people travelling across it on motorbikes and in cars, and slow traffic → <b>B</b>. A is one detail; C adds an opinion; D belongs to paragraph 2."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 2?",
+        "options": [
+          "Heavy traffic has several harmful effects, and it may get worse.",
+          "Office workers often arrive late and tired.",
+          "Trucks should not be allowed on narrow streets.",
+          "Many people do not take the bus for practical reasons."
+        ],
+        "answer": 0,
+        "why": "The list – lateness, delivery costs, dirty air, accidents – becomes <b>several harmful effects</b>, and the last sentence says the problem “will grow” → <b>A</b>. B copies one detail; C adds an opinion; D summarises paragraph 4."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 3?",
+        "options": [
+          "Bus tickets in Phnom Penh are too expensive.",
+          "Passengers can check the routes on their phones.",
+          "The city bus service offers a cheap, comfortable way to travel and helps to reduce traffic.",
+          "Experts want special lanes for buses."
+        ],
+        "answer": 2,
+        "why": "Paragraph 3 says fares are low and buses are air-conditioned (cheap, comfortable), and that “every full bus takes vehicles off the road” (reduces traffic) → <b>C</b>. A is the opposite of “Fares are low”; B is one detail; D is from paragraph 5."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 4?",
+        "options": [
+          "Civil servants refuse to travel by bus.",
+          "The rainy season causes floods in Chbar Ampov district.",
+          "Buses are faster than motorbikes.",
+          "For several practical reasons, many people still choose not to use the bus."
+        ],
+        "answer": 3,
+        "why": "Paragraph 4 gives reasons why people “still do not take the bus”: slow buses, stops too far away, many short trips → <b>D</b>. A turns one example into a rule; B is not stated; C is the opposite of what some people say."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 5?",
+        "options": [
+          "Better lanes, more routes and good waiting areas could encourage more people to use buses.",
+          "Motorbikes should be banned in the city centre.",
+          "Waiting areas need shade.",
+          "Phnom Penh has grown very quickly."
+        ],
+        "answer": 0,
+        "why": "Paragraph 5 lists experts’ ideas (bus lanes, more routes, waiting areas) and their possible result (more people using buses) – its job is <b>solutions</b> → <b>A</b>. B adds an idea; C is one detail; D is from paragraph 1."
+      },
+      {
+        "q": "“Fares are low, and the buses are air-conditioned.” This is a poor summary of paragraph 3 because",
+        "options": [
+          "it comes from paragraph 5",
+          "it copies two details and leaves out the main point that buses can take vehicles off the road",
+          "it says the opposite of the paragraph",
+          "it adds an idea that is not in the passage"
+        ],
+        "answer": 1,
+        "why": "The sentence is true, but it copies only <b>two details</b> and misses the point that buses help to reduce traffic. It is from paragraph 3 (not A), it agrees with the text (not C), and it adds nothing new (not D)."
+      },
+      {
+        "q": "Which paragraph does this summary match best? “Changes that could make the bus service more popular.”",
+        "options": [
+          "Paragraph 2",
+          "Paragraph 3",
+          "Paragraph 4",
+          "Paragraph 5"
+        ],
+        "answer": 3,
+        "why": "Paragraph 5 begins “Experts suggest several ways to make buses more attractive” → <b>Paragraph 5</b>. Paragraph 3 describes the service as it is now, and paragraph 4 gives the problems, not the changes."
+      },
+      {
+        "q": "Which sentence is a poor summary of paragraph 4 because it adds an idea that is NOT in the paragraph?",
+        "options": [
+          "Some people find the buses too slow.",
+          "Some people live too far from a bus stop.",
+          "Some people think the bus drivers are rude.",
+          "Some people make many short trips that are easier by motorbike."
+        ],
+        "answer": 2,
+        "why": "Paragraph 4 never mentions bus drivers, so <b>C</b> adds a new idea. A, B and D are all reasons given in the paragraph."
+      },
+      {
+        "q": "According to paragraph 4, why does the civil servant from Chbar Ampov not take the bus?",
+        "options": [
+          "The bus fare is too high.",
+          "The buses have no air-conditioning.",
+          "The nearest stop is a long walk from home, which is hard in the rainy season.",
+          "This person has to make many short trips each day."
+        ],
+        "answer": 2,
+        "why": "The civil servant says “the nearest stop is a twenty-minute walk from my house, and in the rainy season that is not easy” → <b>C</b>. A and B contradict paragraph 3; D is a reason that <i>other</i> people give."
+      },
+      {
+        "q": "Which sentence is the best summary of the whole passage?",
+        "options": [
+          "Buses can help to reduce Phnom Penh’s traffic problems, but they need to become faster and easier to reach.",
+          "Phnom Penh’s traffic problems would end if everyone stopped driving.",
+          "Phnom Penh needs more parking for motorbikes.",
+          "Bus fares in Phnom Penh should go up."
+        ],
+        "answer": 0,
+        "why": "The passage describes the traffic problem [1]–[2], the bus service as part of the answer [3], why people do not use it [4] and how it could improve [5] → <b>A</b>. B goes much further than the text; C and D are not suggested."
       }
     ]
   },
