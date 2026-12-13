@@ -283,5 +283,2570 @@
         "why": "<i>Yesterday</i> is a finished time → past simple <b>left</b>. The present perfect never goes with <i>yesterday</i>."
       }
     ]
+  },
+  {
+    "id": "quantifiers",
+    "title": "Countable and uncountable nouns: much, many, a few, a little, some, any",
+    "goal": "Choose the right quantity word for countable and uncountable nouns in exam sentences.",
+    "goalKm": "ជ្រើសរើស much/many, a few/a little, some/any ឲ្យត្រឹមត្រូវ ជាមួយនាមរាប់បាន និងនាមរាប់មិនបាន។",
+    "learn": "<p><b>Countable nouns</b> can be counted and have a plural: <i>one officer, two officers; a document, many documents</i>.\n<b>Uncountable nouns</b> have <b>no plural</b> and no <i>a/an</i>: <i>information, advice, equipment, money, evidence, furniture, feedback, traffic, news</i>.</p>\n<p>Use <b>some</b> in positive sentences and in offers and requests (<i>Would you like some tea?</i>).\nUse <b>any</b> in negative sentences and questions (<i>We don’t have any money. Do you have any questions?</i>).</p>\n<table><thead><tr><th>Countable (plural)</th><th>Uncountable</th></tr></thead><tbody>\n<tr><td>many officers – How many?</td><td>much money – How much?</td></tr>\n<tr><td>a few (= some, a small number)</td><td>a little (= some, a small amount)</td></tr>\n<tr><td>few (= not many, not enough)</td><td>little (= not much, not enough)</td></tr>\n<tr><td>fewer mistakes</td><td>less information</td></tr>\n<tr><td>a large number of reports</td><td>a large amount of rice</td></tr>\n<tr><td colspan=\"2\">both: some, any, a lot of, lots of, no</td></tr>\n</tbody></table>",
+    "learnKm": "នាមរាប់បាន (documents, officers) ប្រើជាមួយ many, a few, fewer។ នាមរាប់មិនបាន (information, advice, equipment) ប្រើជាមួយ much, a little, less ហើយមិនថែម -s ឬ a/an ទេ។ some ប្រើក្នុងប្រយោគវិជ្ជមាន ចំណែក any ប្រើក្នុងប្រយោគអវិជ្ជមាន និងសំណួរ។",
+    "examples": [
+      [
+        "The office has received <b>many</b> complaints this month.",
+        "complaints = countable plural → many"
+      ],
+      [
+        "We do not have <b>much</b> information about the new rule.",
+        "information = uncountable → much"
+      ],
+      [
+        "Only <b>a few</b> officials attended the training.",
+        "a few + plural noun = a small number"
+      ],
+      [
+        "Could you give me <b>some</b> advice about the form?",
+        "some in a polite request; advice has no -s"
+      ],
+      [
+        "There isn’t <b>any</b> money left in the budget.",
+        "negative sentence → any"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – nouns that look countable but are not.</b> <i>information, advice, equipment, furniture, evidence, feedback, news, traffic, progress</i> are uncountable: never <i>informations, an advice, many equipments</i>. To count them, use <i>a piece of</i>: <i>two pieces of equipment</i>.</p>\n<p><b class=\"t\">Trap 2 – a few vs few.</b> <i>a few / a little</i> = some (a positive idea). <i>few / little</i> = almost none, not enough (a negative idea). After <i>very</i> or <i>only</i> look carefully: <i>very few, very little, only a few, only a little</i>.</p>\n<p><b class=\"t\">Trap 3 – hidden negatives.</b> <i>hardly, never, without</i> make the sentence negative, so they take <b>any</b>: <i>There is hardly any water.</i></p>\n<p><b class=\"t\">Trap 4 – fewer/less, number/amount.</b> <i>fewer</i> and <i>a number of</i> go with plural countable nouns; <i>less</i> and <i>an amount of</i> go with uncountable nouns.</p>\n<p><b class=\"t\">Trap 5 – the verb.</b> An uncountable noun takes a singular verb: <i>The news <u>is</u> good. There <u>was</u> a lot of traffic.</i></p>",
+    "words": [
+      [
+        "budget",
+        "the money that an office can spend in a year",
+        "ថវិកា"
+      ],
+      [
+        "equipment",
+        "the tools and machines needed for a job",
+        "បរិក្ខារ"
+      ],
+      [
+        "evidence",
+        "facts that show something is true",
+        "ភស្តុតាង"
+      ],
+      [
+        "feedback",
+        "comments about how good or bad something is",
+        "មតិត្រឡប់"
+      ],
+      [
+        "complaint",
+        "a statement that something is wrong or not good enough",
+        "ពាក្យបណ្ដឹង"
+      ],
+      [
+        "reservoir",
+        "a large lake used to store water",
+        "អាងស្តុកទឹក"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "The new district office does not have ______ equipment yet.",
+        "options": [
+          "many",
+          "much",
+          "a few",
+          "several"
+        ],
+        "answer": 1,
+        "why": "<i>equipment</i> is uncountable, and the sentence is negative, so we use <b>much</b>. <i>many</i>, <i>a few</i> and <i>several</i> go only with plural countable nouns."
+      },
+      {
+        "q": "How ______ officials will attend the ASEAN workshop in Siem Reap?",
+        "options": [
+          "any",
+          "much",
+          "little",
+          "many"
+        ],
+        "answer": 3,
+        "why": "<i>officials</i> is a plural countable noun, so we ask <b>How many</b>. <i>How much</i> is for uncountable nouns; <i>How little</i> and <i>How any</i> are not correct here."
+      },
+      {
+        "q": "There is still ______ time before the deadline, so we do not need to hurry.",
+        "options": [
+          "a little",
+          "a few",
+          "few",
+          "many"
+        ],
+        "answer": 0,
+        "why": "<i>time</i> (meaning minutes and hours) is uncountable. <b>a little</b> = some, which fits “we do not need to hurry”. <i>a few</i>, <i>few</i> and <i>many</i> are for plural countable nouns."
+      },
+      {
+        "q": "The ministry gave us ______ useful advice about the procurement rules.",
+        "options": [
+          "an",
+          "a",
+          "some",
+          "many"
+        ],
+        "answer": 2,
+        "why": "<i>advice</i> is uncountable: it has no <i>a/an</i> and no plural. So we use <b>some</b>. <i>a useful advice</i> and <i>many advice</i> are wrong."
+      },
+      {
+        "q": "Very ______ citizens complained about the new online service, so the minister was pleased.",
+        "options": [
+          "a few",
+          "little",
+          "few",
+          "much"
+        ],
+        "answer": 2,
+        "why": "<i>citizens</i> is plural countable, and the minister was pleased, so the meaning is “almost none” → <b>very few</b>. <i>very a few</i> is not English; <i>little</i> and <i>much</i> are for uncountable nouns."
+      },
+      {
+        "q": "Do you have ______ questions about the application form?",
+        "options": [
+          "any",
+          "much",
+          "a little",
+          "a"
+        ],
+        "answer": 0,
+        "why": "In questions we normally use <b>any</b>: <i>Do you have any questions?</i> <i>much</i> and <i>a little</i> are for uncountable nouns, and <i>a</i> cannot go before a plural noun."
+      },
+      {
+        "q": "The researchers did not find ______ evidence of corruption in the provincial accounts.",
+        "options": [
+          "few",
+          "many",
+          "a few",
+          "any"
+        ],
+        "answer": 3,
+        "why": "The sentence is negative and <i>evidence</i> is uncountable, so <b>any</b> is correct. <i>many</i>, <i>a few</i> and <i>few</i> can only go with plural countable nouns."
+      },
+      {
+        "q": "We received ______ information from the survey than we expected.",
+        "options": [
+          "fewer",
+          "less",
+          "little",
+          "least"
+        ],
+        "answer": 1,
+        "why": "<i>information</i> is uncountable, and <i>than</i> needs a comparative → <b>less</b>. <i>fewer</i> is for plural countable nouns; <i>little</i> and <i>least</i> cannot go with <i>than</i>."
+      },
+      {
+        "q": "For Visit Cambodia Year, the Ministry of Tourism printed a large ______ of brochures.",
+        "options": [
+          "number",
+          "amount",
+          "deal",
+          "much"
+        ],
+        "answer": 0,
+        "why": "<i>brochures</i> is plural countable, so we say <b>a large number of</b>. <i>a large amount of</i> and <i>a great deal of</i> are used with uncountable nouns; <i>a large much</i> is not English."
+      },
+      {
+        "q": "There are ______ mistakes in this report, but it is mostly good.",
+        "options": [
+          "much",
+          "a little",
+          "a few",
+          "little"
+        ],
+        "answer": 2,
+        "why": "<i>mistakes</i> is plural countable, and “but it is mostly good” shows a small number → <b>a few</b>. <i>a little</i>, <i>much</i> and <i>little</i> are for uncountable nouns."
+      },
+      {
+        "q": "Several ______ arrived from Japan to support the new water project.",
+        "options": [
+          "equipments",
+          "pieces of equipment",
+          "equipment",
+          "an equipment"
+        ],
+        "answer": 1,
+        "why": "<i>equipment</i> is uncountable, so after <i>Several</i> we must count it with <b>pieces of equipment</b>. <i>equipments</i> and <i>an equipment</i> do not exist; <i>several equipment</i> is wrong."
+      },
+      {
+        "q": "The commune has very ______ money left in the budget, so the new road must wait until next year.",
+        "options": [
+          "many",
+          "few",
+          "a little",
+          "little"
+        ],
+        "answer": 3,
+        "why": "<i>money</i> is uncountable, and the road must wait, so the meaning is “not enough” → <b>very little</b>. <i>very a little</i> is not English; <i>few</i> and <i>many</i> are for countable nouns."
+      },
+      {
+        "q": "Not ______ people know that Cambodia joined ASEAN in 1999.",
+        "options": [
+          "any",
+          "much",
+          "a little",
+          "many"
+        ],
+        "answer": 3,
+        "why": "<i>people</i> is a plural countable noun, so we say <b>Not many people</b>. <i>much</i> and <i>a little</i> are for uncountable nouns; <i>Not any people</i> is not used."
+      },
+      {
+        "q": "Would you like ______ tea before the meeting starts?",
+        "options": [
+          "many",
+          "some",
+          "a few",
+          "few"
+        ],
+        "answer": 1,
+        "why": "In offers we use <b>some</b>: <i>Would you like some tea?</i> <i>tea</i> is uncountable here, so <i>many</i>, <i>a few</i> and <i>few</i> are wrong."
+      },
+      {
+        "q": "The news about the new salary scale ______ very good.",
+        "options": [
+          "were",
+          "are",
+          "is",
+          "have been"
+        ],
+        "answer": 2,
+        "why": "<i>news</i> ends in -s but it is uncountable and takes a singular verb → <b>is</b>. <i>are</i>, <i>were</i> and <i>have been</i> are plural forms."
+      },
+      {
+        "q": "After the long dry season, there is hardly ______ water in the reservoir.",
+        "options": [
+          "any",
+          "some",
+          "many",
+          "few"
+        ],
+        "answer": 0,
+        "why": "<i>hardly</i> = almost not, so the sentence is negative and takes <b>any</b>: <i>hardly any water</i>. <i>some</i> is for positive sentences; <i>many</i> and <i>few</i> are for countable nouns."
+      },
+      {
+        "q": "There ______ much traffic on Monivong Boulevard this morning, so I arrived early.",
+        "options": [
+          "weren’t",
+          "were",
+          "wasn’t",
+          "aren’t"
+        ],
+        "answer": 2,
+        "why": "<i>traffic</i> is uncountable and takes a singular verb; <i>this morning</i> is past and “I arrived early” shows a negative idea → <b>wasn’t</b>. <i>were</i>, <i>weren’t</i> and <i>aren’t</i> are plural."
+      },
+      {
+        "q": "We have had ______ feedback from citizens since the new website was launched – more than 3,000 comments.",
+        "options": [
+          "few",
+          "many",
+          "a few",
+          "a lot of"
+        ],
+        "answer": 3,
+        "why": "<i>feedback</i> is uncountable, and “more than 3,000 comments” shows a big quantity → <b>a lot of</b>. <i>many</i>, <i>a few</i> and <i>few</i> can only go with plural countable nouns."
+      },
+      {
+        "q": "The new policy will create ______ jobs for young people in rural areas.",
+        "options": [
+          "many",
+          "much",
+          "a great deal of",
+          "an amount of"
+        ],
+        "answer": 0,
+        "why": "<i>jobs</i> is plural countable → <b>many</b>. <i>much</i>, <i>a great deal of</i> and <i>an amount of</i> are used only with uncountable nouns."
+      },
+      {
+        "q": "Only ______ of the 25 provinces have finished their reports; most are still working on them.",
+        "options": [
+          "a little",
+          "a few",
+          "little",
+          "much"
+        ],
+        "answer": 1,
+        "why": "<i>provinces</i> is countable, and “most are still working” shows a small number → <b>only a few of</b>. <i>a little</i>, <i>little</i> and <i>much</i> are for uncountable nouns."
+      }
+    ]
+  },
+  {
+    "id": "comparatives-superlatives",
+    "title": "Comparatives and superlatives",
+    "goal": "Form and use comparatives (bigger, more modern … than) and superlatives (the biggest, the most modern) correctly.",
+    "goalKm": "ប្រើទម្រង់ប្រៀបធៀប (-er / more … than) និងទម្រង់ឧត្តមភាព (the -est / the most) ឲ្យបានត្រឹមត្រូវ។",
+    "learn": "<p>Use a <b>comparative + than</b> to compare two things: <i>Phnom Penh is bigger than Battambang.</i>\nUse <b>the + superlative</b> to say one thing is first in a group: <i>the longest river in Southeast Asia</i>.</p>\n<table><thead><tr><th>Adjective</th><th>Comparative</th><th>Superlative</th></tr></thead><tbody>\n<tr><td>short: cheap, safe</td><td>cheaper, safer</td><td>the cheapest, the safest</td></tr>\n<tr><td>short with one vowel + consonant: big, hot</td><td>bigger, hotter</td><td>the biggest, the hottest</td></tr>\n<tr><td>ending in -y: busy, easy</td><td>busier, easier</td><td>the busiest, the easiest</td></tr>\n<tr><td>long: modern, useful, important</td><td>more modern, more useful</td><td>the most modern, the most useful</td></tr>\n<tr><td>irregular: good / bad / far</td><td>better / worse / further</td><td>the best / the worst / the furthest</td></tr>\n</tbody></table>\n<p>Other patterns: <b>as + adjective + as</b> (the same): <i>as good as</i>; <b>not as … as</b> (less); <b>less + adjective + than</b>; <b>the + comparative …, the + comparative</b>: <i>The more you practise, the better you get.</i></p>",
+    "learnKm": "ប្រៀបធៀបរបស់ពីរ៖ ប្រើ adjective-er ឬ more + adjective + than។ របស់មួយលេចធ្លោជាងគេក្នុងក្រុម៖ ប្រើ the + adjective-est ឬ the most + adjective។ កុំប្រើ more និង -er ជាមួយគ្នា (more cheaper ខុស)។",
+    "examples": [
+      [
+        "The new road is <b>safer than</b> the old one.",
+        "short adjective + -er + than"
+      ],
+      [
+        "Online applications are <b>more convenient than</b> paper forms.",
+        "long adjective → more … than"
+      ],
+      [
+        "The Mekong is <b>the longest</b> river in Southeast Asia.",
+        "the + -est + in + place"
+      ],
+      [
+        "This year’s flood was <b>worse than</b> last year’s.",
+        "bad → worse (irregular)"
+      ],
+      [
+        "Rice is not <b>as expensive as</b> it was last year.",
+        "not as … as = less"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – double comparatives.</b> Never use <i>more</i> and <i>-er</i> together: <i>more cheaper, most biggest</i> are wrong.</p>\n<p><b class=\"t\">Trap 2 – than vs that / then.</b> After a comparative we use <b>than</b>: <i>faster than</i>, not <i>faster that</i> or <i>faster then</i>.</p>\n<p><b class=\"t\">Trap 3 – as … as.</b> The second word is also <i>as</i>: <i>as good as</i>, never <i>as good than</i>.</p>\n<p><b class=\"t\">Trap 4 – the.</b> A superlative needs <i>the</i> (or <i>my, our …</i>): <i>the most famous temple</i>. Look for clues like <i>in Cambodia, of all, ever, one of</i>. After <i>one of the …</i> use a superlative + a plural noun: <i>one of the most serious problems</i>.</p>\n<p><b class=\"t\">Trap 5 – the more …, the more ….</b> Both parts need <i>the</i>: <i>The more taxes people pay, the more money the government can spend.</i></p>",
+    "words": [
+      [
+        "infrastructure",
+        "roads, bridges, water and power systems of a country",
+        "ហេដ្ឋារចនាសម្ព័ន្ធ"
+      ],
+      [
+        "candidate",
+        "a person who is trying to get a job or pass an exam",
+        "បេក្ខជន"
+      ],
+      [
+        "population",
+        "all the people who live in a country or area",
+        "ចំនួនប្រជាជន"
+      ],
+      [
+        "reform",
+        "a change that makes a system better",
+        "កំណែទម្រង់"
+      ],
+      [
+        "detailed",
+        "with many small facts and points",
+        "លម្អិត"
+      ],
+      [
+        "corruption",
+        "dishonest use of power for money or other gain",
+        "អំពើពុករលួយ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Phnom Penh is ______ than Battambang.",
+        "options": [
+          "biggest",
+          "more big",
+          "bigger",
+          "more bigger"
+        ],
+        "answer": 2,
+        "why": "<i>big</i> is a short adjective: <b>bigger</b> + than (double the g). <i>more big</i> and <i>more bigger</i> are wrong; <i>biggest</i> is a superlative and cannot go with <i>than</i>."
+      },
+      {
+        "q": "Angkor Wat is ______ temple in Cambodia.",
+        "options": [
+          "the most famous",
+          "the famousest",
+          "more famous",
+          "most famous"
+        ],
+        "answer": 0,
+        "why": "<i>in Cambodia</i> = first in a group → superlative. <i>famous</i> is long, so <b>the most famous</b>. <i>most famous</i> without <i>the</i> is wrong before a singular noun; <i>famousest</i> does not exist."
+      },
+      {
+        "q": "The new road to Sihanoukville is ______ than the old one.",
+        "options": [
+          "more safer",
+          "safer",
+          "safest",
+          "the safer"
+        ],
+        "answer": 1,
+        "why": "<i>than</i> → comparative. <i>safe</i> is short → <b>safer</b>. <i>more safer</i> is a double comparative; <i>safest</i> is a superlative; <i>the safer than</i> is wrong."
+      },
+      {
+        "q": "This year’s flood was ______ than the one in 2011.",
+        "options": [
+          "more bad",
+          "badder",
+          "worst",
+          "worse"
+        ],
+        "answer": 3,
+        "why": "<i>bad</i> is irregular: bad – <b>worse</b> – the worst. <i>badder</i> and <i>more bad</i> do not exist in standard English; <i>worst</i> is the superlative and cannot go with <i>than</i>."
+      },
+      {
+        "q": "Online applications are ______ paper applications.",
+        "options": [
+          "fastest than",
+          "faster that",
+          "fast than",
+          "faster than"
+        ],
+        "answer": 3,
+        "why": "To compare two things we need a comparative + <b>than</b>: <b>faster than</b>. <i>that</i> is not used after a comparative; <i>fast than</i> and <i>fastest than</i> are wrong forms."
+      },
+      {
+        "q": "The Mekong is ______ river in Southeast Asia.",
+        "options": [
+          "the longer",
+          "the longest",
+          "longest",
+          "the most long"
+        ],
+        "answer": 1,
+        "why": "<i>in Southeast Asia</i> = first in a group → <b>the longest</b>. <i>long</i> is short, so not <i>the most long</i>; a superlative before a singular noun needs <i>the</i>."
+      },
+      {
+        "q": "Rice is not as expensive ______ it was last year.",
+        "options": [
+          "as",
+          "than",
+          "like",
+          "that"
+        ],
+        "answer": 0,
+        "why": "The pattern is <b>not as … as</b>: <i>not as expensive as</i>. <i>than</i> only follows a comparative (<i>more expensive than</i>)."
+      },
+      {
+        "q": "Of all the ASEAN countries, Indonesia has ______ population.",
+        "options": [
+          "the most large",
+          "the larger",
+          "the largest",
+          "larger than"
+        ],
+        "answer": 2,
+        "why": "<i>Of all the ASEAN countries</i> = a group of ten → superlative <b>the largest</b>. <i>the larger</i> compares only two; <i>most large</i> is wrong for a short adjective."
+      },
+      {
+        "q": "The ministry needs a ______ plan than the one we discussed last week.",
+        "options": [
+          "detaileder",
+          "more detailed",
+          "most detailed",
+          "more detaileder"
+        ],
+        "answer": 1,
+        "why": "<i>detailed</i> is a long adjective, so the comparative is <b>more detailed</b> + than. <i>detaileder</i> does not exist; <i>most</i> is for superlatives."
+      },
+      {
+        "q": "Mr Rith works ______ than any other officer in the department.",
+        "options": [
+          "more harder",
+          "more hard",
+          "hardest",
+          "harder"
+        ],
+        "answer": 3,
+        "why": "<i>hard</i> (adverb) is short → <b>harder</b> + than. <i>more hard</i> and <i>more harder</i> are wrong; <i>hardest</i> cannot go with <i>than</i>."
+      },
+      {
+        "q": "Today’s meeting was ______ one of the year.",
+        "options": [
+          "the longer",
+          "longer",
+          "the longest",
+          "most long"
+        ],
+        "answer": 2,
+        "why": "<i>of the year</i> = first in a group → <b>the longest</b>. <i>longer</i> needs <i>than</i>; <i>most long</i> is wrong for a short adjective."
+      },
+      {
+        "q": "Bus travel is much ______ than air travel.",
+        "options": [
+          "cheaper",
+          "cheap",
+          "cheapest",
+          "more cheaper"
+        ],
+        "answer": 0,
+        "why": "<i>much</i> + comparative + <i>than</i> → <b>much cheaper than</b>. <i>cheap than</i> has no comparative; <i>more cheaper</i> is a double comparative; <i>cheapest</i> is a superlative."
+      },
+      {
+        "q": "The ______ you prepare, the better your exam result will be.",
+        "options": [
+          "more",
+          "most",
+          "much",
+          "many"
+        ],
+        "answer": 0,
+        "why": "The pattern is <b>the + comparative …, the + comparative</b>: <i>The more you prepare, the better …</i>. <i>most</i>, <i>much</i> and <i>many</i> are not comparatives."
+      },
+      {
+        "q": "Siem Reap is ______ from Phnom Penh than Kampong Cham is.",
+        "options": [
+          "furthest",
+          "far",
+          "further",
+          "more far"
+        ],
+        "answer": 2,
+        "why": "<i>far</i> is irregular: far – <b>further</b> – the furthest. <i>far than</i> and <i>more far</i> are wrong; <i>furthest</i> is a superlative and cannot go with <i>than</i>."
+      },
+      {
+        "q": "This is ______ report I have ever read.",
+        "options": [
+          "the more useful",
+          "the usefulest",
+          "more useful",
+          "the most useful"
+        ],
+        "answer": 3,
+        "why": "<i>I have ever read</i> is a superlative clue. <i>useful</i> is long → <b>the most useful</b>. <i>usefulest</i> does not exist; <i>more useful</i> needs <i>than</i>."
+      },
+      {
+        "q": "The second training course was ______ the first one – both were excellent.",
+        "options": [
+          "as good than",
+          "as good as",
+          "good as",
+          "as better as"
+        ],
+        "answer": 1,
+        "why": "“both were excellent” = the same level → <b>as good as</b>. The second word must be <i>as</i>, not <i>than</i>; inside <i>as … as</i> we use the normal adjective, not <i>better</i>."
+      },
+      {
+        "q": "Corruption is one of ______ problems that the new reform aims to solve.",
+        "options": [
+          "the seriousest",
+          "the more serious",
+          "most serious",
+          "the most serious"
+        ],
+        "answer": 3,
+        "why": "After <i>one of</i> we use <b>the + superlative + plural noun</b>: <i>one of the most serious problems</i>. <i>serious</i> is long, so <i>seriousest</i> is wrong; <i>most serious</i> needs <i>the</i> here."
+      },
+      {
+        "q": "Cambodia’s economy grew ______ in 2019 than in 2020.",
+        "options": [
+          "faster",
+          "more fastly",
+          "fastest",
+          "more fast"
+        ],
+        "answer": 0,
+        "why": "<i>fast</i> is both an adjective and an adverb; its comparative is <b>faster</b>. <i>fastly</i> does not exist; <i>more fast</i> is wrong; <i>fastest</i> cannot go with <i>than</i>."
+      },
+      {
+        "q": "The more taxes people pay, ______ money the government can spend on schools.",
+        "options": [
+          "more",
+          "the more",
+          "the most",
+          "much"
+        ],
+        "answer": 1,
+        "why": "The pattern needs <i>the</i> + comparative in BOTH parts: <i>The more taxes …, <b>the more</b> money …</i>. <i>more</i> without <i>the</i>, <i>the most</i> and <i>much</i> break the pattern."
+      },
+      {
+        "q": "This year’s exam was ______ difficult than last year’s, so more candidates passed.",
+        "options": [
+          "fewer",
+          "more",
+          "less",
+          "least"
+        ],
+        "answer": 2,
+        "why": "More candidates passed, so the exam was easier → <b>less difficult than</b>. <i>more difficult</i> does not match the result; <i>fewer</i> goes with plural nouns; <i>least</i> cannot go with <i>than</i>."
+      }
+    ]
+  },
+  {
+    "id": "modal-verbs",
+    "title": "Modal verbs: can, could, must, have to, should, may, might",
+    "goal": "Choose the modal verb that matches the meaning (ability, rule, no need, advice, possibility) and use the correct form after it.",
+    "goalKm": "ជ្រើសរើសកិរិយាសព្ទជំនួយ (modal verbs) ឲ្យត្រូវនឹងអត្ថន័យ៖ សមត្ថភាព កាតព្វកិច្ច ដំបូន្មាន ឬលទ្ធភាព។",
+    "learn": "<p>A modal verb is followed by the <b>base form</b> of a verb, with no <i>to</i> and no <i>-s</i>: <i>She <b>can speak</b> Thai.</i> (not <i>can to speak, can speaks</i>). Modals do not change for <i>he/she/it</i>.\n<b>have to</b> is different: it changes like a normal verb (<i>has to, had to, don’t have to</i>).</p>\n<table><thead><tr><th>Meaning</th><th>Present / future</th><th>Past</th></tr></thead><tbody>\n<tr><td>ability</td><td>can / can’t</td><td>could / couldn’t</td></tr>\n<tr><td>permission (asking)</td><td>can I …? may I …? (more formal)</td><td>–</td></tr>\n<tr><td>a rule, something necessary</td><td>must / have to</td><td>had to</td></tr>\n<tr><td>NOT allowed</td><td>must not (mustn’t)</td><td>wasn’t allowed to</td></tr>\n<tr><td>NOT necessary</td><td>don’t have to / doesn’t have to</td><td>didn’t have to</td></tr>\n<tr><td>advice</td><td>should / shouldn’t</td><td>–</td></tr>\n<tr><td>possibility (not sure)</td><td>may / might / could</td><td>–</td></tr>\n</tbody></table>",
+    "learnKm": "បន្ទាប់ពី modal verb ត្រូវប្រើកិរិយាសព្ទដើម (គ្មាន to គ្មាន -s)។ must not = ហាមឃាត់ ចំណែក don’t have to = មិនចាំបាច់។ ទម្រង់អតីតកាលនៃ must គឺ had to។",
+    "examples": [
+      [
+        "All applicants <b>must submit</b> a copy of their ID card.",
+        "a rule → must + base form"
+      ],
+      [
+        "You <b>don’t have to</b> print the form; you can send it online.",
+        "not necessary → don’t have to"
+      ],
+      [
+        "Visitors <b>must not</b> take photos inside the courtroom.",
+        "not allowed → must not"
+      ],
+      [
+        "Last year we <b>had to</b> work every Saturday.",
+        "past of must / have to → had to"
+      ],
+      [
+        "Take a raincoat. It <b>might</b> rain this afternoon.",
+        "not sure → might"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the form after a modal.</b> Base form only: <i>must submit</i>, not <i>must to submit</i>, <i>must submits</i> or <i>must submitted</i>. But <i>have to</i>, <i>ought to</i> and <i>be able to</i> keep their <i>to</i>.</p>\n<p><b class=\"t\">Trap 2 – mustn’t vs don’t have to.</b> <i>You mustn’t pay</i> = paying is forbidden. <i>You don’t have to pay</i> = paying is not necessary (it is free). Read the reason in the sentence.</p>\n<p><b class=\"t\">Trap 3 – the past.</b> <i>must</i> has no past form: use <b>had to</b>. The past of <i>can</i> is <b>could</b>.</p>\n<p><b class=\"t\">Trap 4 – the meaning clue.</b> “It is a rule / the law” → must; “I think / It is a good idea” → should; “I’m not sure / perhaps” → may, might; “it is free / it is not necessary” → don’t have to.</p>\n<p><b class=\"t\">Trap 5 – questions and the future.</b> <i>Do we have to …?</i> (not <i>Do we must</i>). For the future of <i>can</i>, use <i>will be able to</i> (not <i>will can</i>).</p>",
+    "words": [
+      [
+        "uniform",
+        "special clothes that all staff in an office wear",
+        "ឯកសណ្ឋាន"
+      ],
+      [
+        "applicant",
+        "a person who asks formally for a job, a licence or a place",
+        "អ្នកដាក់ពាក្យ"
+      ],
+      [
+        "permission",
+        "when someone says you are allowed to do something",
+        "ការអនុញ្ញាត"
+      ],
+      [
+        "fine",
+        "money you must pay because you broke a rule",
+        "ការពិន័យ"
+      ],
+      [
+        "valid",
+        "legally accepted; not out of date",
+        "មានសុពលភាព"
+      ],
+      [
+        "summit",
+        "a meeting of the leaders of several countries",
+        "កិច្ចប្រជុំកំពូល"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "According to the new rules, civil servants ______ their uniform every Monday.",
+        "options": [
+          "must wearing",
+          "must to wear",
+          "musts wear",
+          "must wear"
+        ],
+        "answer": 3,
+        "why": "After a modal verb we use the base form: <b>must wear</b>. <i>must to wear</i>, <i>musts</i> and <i>must wearing</i> are all wrong forms."
+      },
+      {
+        "q": "You ______ bring your own laptop to the workshop; the organisers will provide computers for everyone.",
+        "options": [
+          "mustn’t",
+          "don’t have to",
+          "have to",
+          "doesn’t have to"
+        ],
+        "answer": 1,
+        "why": "Computers are provided, so bringing a laptop is not necessary → <b>don’t have to</b>. <i>mustn’t</i> would mean it is forbidden, which the sentence does not say; <i>have to</i> is the opposite; <i>doesn’t</i> does not agree with <i>you</i>."
+      },
+      {
+        "q": "Smoking is against the law in this building, so you ______ smoke here.",
+        "options": [
+          "should",
+          "don’t have to",
+          "must not",
+          "might"
+        ],
+        "answer": 2,
+        "why": "“against the law” = forbidden → <b>must not</b>. <i>don’t have to</i> means only “not necessary”; <i>should</i> and <i>might</i> do not match a law that forbids smoking."
+      },
+      {
+        "q": "When he was young, Mr Kosal ______ speak French well, but he has forgotten most of it now.",
+        "options": [
+          "could",
+          "can",
+          "must",
+          "may"
+        ],
+        "answer": 0,
+        "why": "Ability in the past (<i>When he was young</i>) → <b>could</b>. <i>can</i> is present; <i>must</i> and <i>may</i> do not express past ability."
+      },
+      {
+        "q": "You look very tired. I think you ______ take a day off.",
+        "options": [
+          "should",
+          "should to",
+          "ought",
+          "must to"
+        ],
+        "answer": 0,
+        "why": "Advice (<i>I think …</i>) → <b>should</b> + base form. <i>should to</i> and <i>must to</i> have an extra <i>to</i>; <i>ought</i> needs <i>to</i> (<i>ought to take</i>)."
+      },
+      {
+        "q": "Take an umbrella. It ______ rain this afternoon, but I am not sure.",
+        "options": [
+          "mights",
+          "might to",
+          "might",
+          "is able to"
+        ],
+        "answer": 2,
+        "why": "Possibility (<i>I am not sure</i>) → <b>might</b> + base form. <i>might to</i> and <i>mights</i> are wrong forms; <i>is able to</i> is about ability, and weather has no ability."
+      },
+      {
+        "q": "Last year, all candidates ______ submit a copy of their degree with the application.",
+        "options": [
+          "must",
+          "had to",
+          "have to",
+          "musted"
+        ],
+        "answer": 1,
+        "why": "<i>Last year</i> is past. <i>must</i> has no past form, so we use <b>had to</b>. <i>have to</i> is present; <i>musted</i> does not exist."
+      },
+      {
+        "q": "“______ I use your phone for a moment, please?” the visitor asked the receptionist.",
+        "options": [
+          "Do",
+          "Must",
+          "Will",
+          "May"
+        ],
+        "answer": 3,
+        "why": "To ask for permission politely we use <b>May I …?</b> <i>Must I</i> asks about a rule; <i>Will I use</i> and <i>Do I use</i> are not requests for permission."
+      },
+      {
+        "q": "The director is not in her office. She ______ be at the ministry meeting, but I am not sure.",
+        "options": [
+          "can’t",
+          "must",
+          "may",
+          "has to"
+        ],
+        "answer": 2,
+        "why": "“but I am not sure” shows possibility → <b>may</b>. <i>must</i> and <i>has to</i> here would mean the speaker is certain; <i>can’t</i> would mean it is impossible."
+      },
+      {
+        "q": "Each applicant ______ fill in the form in blue or black ink.",
+        "options": [
+          "has to",
+          "have to",
+          "has",
+          "must to"
+        ],
+        "answer": 0,
+        "why": "<i>Each applicant</i> is singular → <b>has to</b> + base form. <i>have to</i> does not agree; <i>has fill</i> is wrong; <i>must to</i> has an extra <i>to</i>."
+      },
+      {
+        "q": "Candidates ______ use mobile phones during the exam. If they do, they will fail.",
+        "options": [
+          "should",
+          "don’t have to",
+          "needn’t",
+          "must not"
+        ],
+        "answer": 3,
+        "why": "“If they do, they will fail” shows it is forbidden → <b>must not</b>. <i>don’t have to</i> and <i>needn’t</i> only mean “not necessary”; <i>should</i> is the opposite meaning."
+      },
+      {
+        "q": "My computer is broken, so I ______ send you the report until tomorrow.",
+        "options": [
+          "mustn’t",
+          "can’t",
+          "needn’t",
+          "couldn’t to"
+        ],
+        "answer": 1,
+        "why": "A broken computer means I am not able to → <b>can’t</b>. <i>mustn’t</i> means a rule forbids it; <i>needn’t</i> means it is not necessary; <i>couldn’t to</i> is a wrong form."
+      },
+      {
+        "q": "Do we ______ wear a tie to the ceremony?",
+        "options": [
+          "must",
+          "have to",
+          "should to",
+          "can to"
+        ],
+        "answer": 1,
+        "why": "After <i>Do we</i> we need a normal verb: <b>Do we have to …?</b> <i>Do we must</i> is wrong because a modal cannot follow <i>do</i>; <i>should to</i> and <i>can to</i> have an extra <i>to</i>."
+      },
+      {
+        "q": "Citizens ______ pay their taxes on time; otherwise they will get a fine.",
+        "options": [
+          "have",
+          "has to",
+          "having to",
+          "have to"
+        ],
+        "answer": 3,
+        "why": "Obligation with a plural subject → <b>have to</b> + base form. <i>has to</i> is for a singular subject; <i>having to</i> is not a finite verb; <i>have pay</i> is missing <i>to</i>."
+      },
+      {
+        "q": "I ______ swim when I was five, but now I am a good swimmer.",
+        "options": [
+          "couldn’t",
+          "can’t",
+          "mustn’t",
+          "shouldn’t"
+        ],
+        "answer": 0,
+        "why": "Past ability (<i>when I was five</i>) → <b>couldn’t</b>. <i>can’t</i> is present; <i>mustn’t</i> and <i>shouldn’t</i> are about rules and advice, not ability."
+      },
+      {
+        "q": "The minister is ill, so she will not ______ attend the ASEAN summit next week.",
+        "options": [
+          "could",
+          "can",
+          "be able to",
+          "must"
+        ],
+        "answer": 2,
+        "why": "After <i>will not</i> we need a base form, and <i>can</i> has none → <b>will not be able to</b>. Two modals cannot go together: <i>will not can</i>, <i>will not could</i>, <i>will not must</i> are wrong."
+      },
+      {
+        "q": "We ______ now, or we will miss the last bus to Kampot.",
+        "options": [
+          "must leave",
+          "must leaving",
+          "must to leave",
+          "must left"
+        ],
+        "answer": 0,
+        "why": "After <i>must</i> we use the base form: <b>must leave</b>. <i>leaving</i>, <i>to leave</i> and <i>left</i> are wrong after a modal."
+      },
+      {
+        "q": "Yesterday was a public holiday, so we ______ go to work.",
+        "options": [
+          "mustn’t",
+          "didn’t have to",
+          "don’t have to",
+          "hadn’t to"
+        ],
+        "answer": 1,
+        "why": "Past + not necessary → <b>didn’t have to</b>. <i>mustn’t</i> has no past and means “forbidden”; <i>don’t have to</i> is present; <i>hadn’t to</i> is not correct English."
+      },
+      {
+        "q": "At the job interview, they asked me: “______ you speak any other ASEAN languages?”",
+        "options": [
+          "Have",
+          "Are",
+          "Can",
+          "Does"
+        ],
+        "answer": 2,
+        "why": "A question about ability → <b>Can you speak …?</b> <i>Are you speak</i> and <i>Have you speak</i> are wrong; <i>Does</i> does not agree with <i>you</i>."
+      },
+      {
+        "q": "If the funds arrive late, the project ______ on time.",
+        "options": [
+          "mightn’t finishes",
+          "might not to finish",
+          "not might finish",
+          "might not finish"
+        ],
+        "answer": 3,
+        "why": "Possibility → <b>might not finish</b>: modal + <i>not</i> + base form. <i>to finish</i> and <i>finishes</i> are wrong after a modal, and <i>not</i> comes after the modal, not before."
+      }
+    ]
+  },
+  {
+    "id": "gerund-infinitive",
+    "title": "Gerund or infinitive?",
+    "goal": "Know which verbs are followed by -ing and which by to + verb, and use -ing after prepositions.",
+    "goalKm": "ដឹងថាពេលណាប្រើ V-ing និងពេលណាប្រើ to + V បន្ទាប់ពីកិរិយាសព្ទ និងធ្នាក់។",
+    "learn": "<p>Some verbs are followed by a <b>gerund</b> (verb + -ing); others are followed by an <b>infinitive</b> (to + verb). You must learn them.</p>\n<table><thead><tr><th>Verb + -ing</th><th>Verb + to + verb</th></tr></thead><tbody>\n<tr><td>enjoy, finish, avoid, mind</td><td>decide, plan, hope, want, would like</td></tr>\n<tr><td>suggest, consider, keep, practise</td><td>agree, refuse, promise, offer</td></tr>\n<tr><td>admit, deny, delay, postpone</td><td>need, expect, manage, fail, afford</td></tr>\n</tbody></table>\n<p>After a <b>preposition</b> (in, at, of, about, before, after, without, instead of) we always use <b>-ing</b>: <i>interested <b>in working</b>, good <b>at writing</b>, <b>before leaving</b></i>.</p>\n<p>An <b>-ing</b> form can be the <b>subject</b> of a sentence: <i><b>Learning</b> English takes time.</i>\nTo give a <b>purpose</b> (why), use <b>to + verb</b>: <i>He went to the office <b>to apply</b> for a passport.</i>\nAfter <b>It is + adjective</b> use <b>to + verb</b>: <i>It is important <b>to meet</b> the deadline.</i></p>",
+    "learnKm": "កិរិយាសព្ទខ្លះតាមដោយ V-ing (enjoy, finish, avoid, suggest) ខ្លះទៀតតាមដោយ to + V (decide, plan, hope, refuse)។ បន្ទាប់ពីធ្នាក់ (in, at, before, without) ត្រូវប្រើ V-ing ជានិច្ច។ សម្រាប់បង្ហាញគោលបំណង ប្រើ to + V។",
+    "examples": [
+      [
+        "The committee <b>decided to postpone</b> the meeting.",
+        "decide + to + verb"
+      ],
+      [
+        "Most officers <b>enjoy working</b> with the new system.",
+        "enjoy + -ing"
+      ],
+      [
+        "She is <b>interested in joining</b> the ASEAN youth programme.",
+        "preposition (in) + -ing"
+      ],
+      [
+        "We are <b>looking forward to meeting</b> the delegation.",
+        "look forward to: to is a preposition → -ing"
+      ],
+      [
+        "He went to the provincial hall <b>to apply</b> for a birth certificate.",
+        "purpose → to + verb"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – look forward to.</b> Here <i>to</i> is a preposition, so it takes <b>-ing</b>: <i>We look forward to <u>hearing</u> from you</i> (not <i>to hear</i>).</p>\n<p><b class=\"t\">Trap 2 – suggest.</b> <i>suggest</i> takes -ing: <i>He suggested <u>sending</u> the report</i>. Never <i>suggested to send</i>.</p>\n<p><b class=\"t\">Trap 3 – purpose.</b> Use <i>to + verb</i>, not <i>for + verb</i>: <i>I came here <u>to apply</u></i>, not <i>for apply</i> or <i>for applying</i>.</p>\n<p><b class=\"t\">Trap 4 – stop doing vs stop to do.</b> <i>He stopped smoking</i> = he does not smoke any more. <i>He stopped to smoke</i> = he stopped what he was doing in order to smoke. Read the context.</p>\n<p><b class=\"t\">Trap 5 – the subject.</b> At the start of a sentence, use -ing as the subject: <i><u>Learning</u> a language takes time</i>, not <i>Learn a language takes time</i>.</p>",
+    "words": [
+      [
+        "postpone",
+        "to move an event to a later time",
+        "ពន្យារពេល"
+      ],
+      [
+        "delegation",
+        "a group of people sent to represent a country or an organisation",
+        "គណៈប្រតិភូ"
+      ],
+      [
+        "recruit",
+        "to find and employ new staff",
+        "ជ្រើសរើសបុគ្គលិក"
+      ],
+      [
+        "investment",
+        "money put into a business or project to get a profit",
+        "ការវិនិយោគ"
+      ],
+      [
+        "afford",
+        "to have enough money to pay for something",
+        "មានលទ្ធភាពចំណាយ"
+      ],
+      [
+        "birth certificate",
+        "an official paper that shows when and where you were born",
+        "សំបុត្រកំណើត"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "The committee decided ______ the meeting until next week.",
+        "options": [
+          "to postpone",
+          "postponing",
+          "postpone",
+          "postponed"
+        ],
+        "answer": 0,
+        "why": "<i>decide</i> is followed by <b>to + verb</b>: <i>decided to postpone</i>. <i>decided postponing</i>, <i>decided postpone</i> and <i>decided postponed</i> are wrong."
+      },
+      {
+        "q": "Most officers enjoy ______ with the new online system.",
+        "options": [
+          "work",
+          "to work",
+          "working",
+          "worked"
+        ],
+        "answer": 2,
+        "why": "<i>enjoy</i> is always followed by <b>-ing</b>: <i>enjoy working</i>. <i>enjoy to work</i> is a common mistake."
+      },
+      {
+        "q": "We are looking forward to ______ the delegation from Vietnam next month.",
+        "options": [
+          "be welcome",
+          "welcome",
+          "welcomed",
+          "welcoming"
+        ],
+        "answer": 3,
+        "why": "In <i>look forward to</i>, <i>to</i> is a preposition, so it takes <b>-ing</b>: <i>looking forward to welcoming</i>. <i>to welcome</i> is the classic trap."
+      },
+      {
+        "q": "Please avoid ______ personal information on social media.",
+        "options": [
+          "to post",
+          "posting",
+          "post",
+          "posted"
+        ],
+        "answer": 1,
+        "why": "<i>avoid</i> is followed by <b>-ing</b>: <i>avoid posting</i>. <i>avoid to post</i> is wrong."
+      },
+      {
+        "q": "The governor promised ______ the road before the rainy season.",
+        "options": [
+          "repairing",
+          "to repair",
+          "repair",
+          "repaired"
+        ],
+        "answer": 1,
+        "why": "<i>promise</i> is followed by <b>to + verb</b>: <i>promised to repair</i>."
+      },
+      {
+        "q": "Sophal is very good at ______ reports in English.",
+        "options": [
+          "wrote",
+          "write",
+          "to write",
+          "writing"
+        ],
+        "answer": 3,
+        "why": "<i>at</i> is a preposition, and after a preposition we use <b>-ing</b>: <i>good at writing</i>."
+      },
+      {
+        "q": "Would you mind ______ the window? It is very hot in here.",
+        "options": [
+          "open",
+          "to open",
+          "opening",
+          "opened"
+        ],
+        "answer": 2,
+        "why": "<i>mind</i> is followed by <b>-ing</b>: <i>Would you mind opening …?</i> <i>mind to open</i> is wrong."
+      },
+      {
+        "q": "The minister refused ______ questions about the budget.",
+        "options": [
+          "to answer",
+          "answering",
+          "answer",
+          "answered"
+        ],
+        "answer": 0,
+        "why": "<i>refuse</i> is followed by <b>to + verb</b>: <i>refused to answer</i>."
+      },
+      {
+        "q": "Before ______ the form, please read the instructions carefully.",
+        "options": [
+          "filled in",
+          "fill in",
+          "to fill in",
+          "filling in"
+        ],
+        "answer": 3,
+        "why": "<i>Before</i> is a preposition here, so it takes <b>-ing</b>: <i>Before filling in …</i>."
+      },
+      {
+        "q": "The ministry plans ______ 200 new teachers next year.",
+        "options": [
+          "recruiting",
+          "to recruit",
+          "recruit",
+          "recruited"
+        ],
+        "answer": 1,
+        "why": "<i>plan</i> is followed by <b>to + verb</b>: <i>plans to recruit</i>. <i>plans recruiting</i> is wrong."
+      },
+      {
+        "q": "______ a second language takes time and patience.",
+        "options": [
+          "Learning",
+          "Learn",
+          "Learned",
+          "Learns"
+        ],
+        "answer": 0,
+        "why": "The subject of the sentence is an activity, so we use the <b>-ing</b> form: <i>Learning a second language takes time</i>. A base form or past form cannot be the subject."
+      },
+      {
+        "q": "My supervisor suggested ______ the report to the director before Friday.",
+        "options": [
+          "send",
+          "to send",
+          "sending",
+          "sent"
+        ],
+        "answer": 2,
+        "why": "<i>suggest</i> is followed by <b>-ing</b>: <i>suggested sending</i>. <i>suggested to send</i> is a very common mistake."
+      },
+      {
+        "q": "Many farmers cannot afford ______ new machines.",
+        "options": [
+          "buy",
+          "buying",
+          "to buy",
+          "bought"
+        ],
+        "answer": 2,
+        "why": "<i>afford</i> is followed by <b>to + verb</b>: <i>cannot afford to buy</i>."
+      },
+      {
+        "q": "Instead of ______ by car, many officials now take the new city bus.",
+        "options": [
+          "travelling",
+          "travel",
+          "to travel",
+          "travelled"
+        ],
+        "answer": 0,
+        "why": "<i>Instead of</i> ends with the preposition <i>of</i>, so it takes <b>-ing</b>: <i>Instead of travelling</i>."
+      },
+      {
+        "q": "The new staff member has finished ______ the training course.",
+        "options": [
+          "to do",
+          "doing",
+          "do",
+          "done"
+        ],
+        "answer": 1,
+        "why": "<i>finish</i> is followed by <b>-ing</b>: <i>has finished doing</i>. <i>finished to do</i> is wrong."
+      },
+      {
+        "q": "Cambodia hopes ______ more foreign investment this year.",
+        "options": [
+          "attracted",
+          "attracting",
+          "attract",
+          "to attract"
+        ],
+        "answer": 3,
+        "why": "<i>hope</i> is followed by <b>to + verb</b>: <i>hopes to attract</i>."
+      },
+      {
+        "q": "Mr Vibol went to the provincial hall ______ for a birth certificate.",
+        "options": [
+          "for apply",
+          "to apply",
+          "applying",
+          "apply"
+        ],
+        "answer": 1,
+        "why": "To show purpose (why he went), we use <b>to + verb</b>: <i>to apply</i>. <i>for apply</i> is a common mistake; <i>applying</i> and <i>apply</i> do not show purpose."
+      },
+      {
+        "q": "It is important ______ the deadline for tax payments.",
+        "options": [
+          "meet",
+          "meeting",
+          "to meet",
+          "met"
+        ],
+        "answer": 2,
+        "why": "After <i>It is + adjective</i> we use <b>to + verb</b>: <i>It is important to meet …</i>."
+      },
+      {
+        "q": "The officer kept ______ the same question, but nobody answered.",
+        "options": [
+          "asked",
+          "to ask",
+          "ask",
+          "asking"
+        ],
+        "answer": 3,
+        "why": "<i>keep</i> (= continue again and again) is followed by <b>-ing</b>: <i>kept asking</i>."
+      },
+      {
+        "q": "Mr Dara smoked for twenty years, but after the doctor’s warning he stopped ______ last year.",
+        "options": [
+          "smoking",
+          "to smoke",
+          "smoke",
+          "smoked"
+        ],
+        "answer": 0,
+        "why": "He gave up the habit → <b>stopped smoking</b>. <i>stopped to smoke</i> would mean he stopped another activity in order to smoke, which does not fit the doctor’s warning."
+      }
+    ]
+  },
+  {
+    "id": "conditionals",
+    "title": "First and second conditionals",
+    "goal": "Use the right verb forms in first conditionals (real future) and second conditionals (unreal or imagined situations).",
+    "goalKm": "ប្រើទម្រង់កិរិយាសព្ទឲ្យត្រឹមត្រូវក្នុងប្រយោគលក្ខខណ្ឌប្រភេទទី១ និងប្រភេទទី២។",
+    "learn": "<p>The <b>first conditional</b> is for a <b>real, possible</b> situation in the future.\nThe <b>second conditional</b> is for an <b>unreal</b> or <b>imagined</b> situation now, or something very unlikely.</p>\n<table><thead><tr><th></th><th>if-clause</th><th>main clause</th></tr></thead><tbody>\n<tr><td>First (real)</td><td>if + <b>present simple</b><br><i>If it rains tomorrow,</i></td><td><b>will</b> + base form<br><i>the ceremony will move inside.</i></td></tr>\n<tr><td>Second (unreal)</td><td>if + <b>past simple</b><br><i>If I were the minister,</i></td><td><b>would</b> + base form<br><i>I would build more schools.</i></td></tr>\n</tbody></table>\n<p>The if-clause can come first (with a comma) or second (no comma): <i>The project will be late if the funds arrive late.</i>\n<b>unless</b> = <b>if … not</b>: <i>Unless you hurry, you will miss the bus</i> = <i>If you don’t hurry, …</i></p>",
+    "learnKm": "លក្ខខណ្ឌប្រភេទទី១ (អាចកើតឡើងពិត)៖ If + present simple, will + V។ លក្ខខណ្ឌប្រភេទទី២ (មិនពិត ឬស្រមៃ)៖ If + past simple, would + V។ កុំប្រើ will ក្នុងឃ្លា if ហើយ unless មានន័យថា if … not។",
+    "examples": [
+      [
+        "If the budget <b>is</b> approved, we <b>will build</b> three new health centres.",
+        "real possibility → present + will"
+      ],
+      [
+        "If I <b>were</b> the Minister of Education, I <b>would build</b> more rural schools.",
+        "imagined → past (were) + would"
+      ],
+      [
+        "The project <b>will be</b> delayed if the funds <b>arrive</b> late.",
+        "if-clause second → no comma"
+      ],
+      [
+        "<b>Unless</b> you <b>have</b> a valid ID card, you cannot open a bank account.",
+        "unless = if … not"
+      ],
+      [
+        "If he <b>lived</b> closer to the office, he <b>would cycle</b> to work.",
+        "he does not live close → second conditional"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – no will in the if-clause.</b> <i>If it <u>rains</u> tomorrow</i>, not <i>If it will rain</i>. The future meaning is in the main clause.</p>\n<p><b class=\"t\">Trap 2 – match the two halves.</b> present + <i>will</i>; past + <i>would</i>. Do not mix: <i>If I have more time, I would …</i> is wrong in the exam.</p>\n<p><b class=\"t\">Trap 3 – were.</b> In the second conditional, the exam uses <b>were</b> for all subjects: <i>If I were you …, If there were no traffic …</i>.</p>\n<p><b class=\"t\">Trap 4 – unless.</b> <i>unless</i> already contains “not”, so the verb after it is positive: <i>Unless the rain <u>stops</u></i>, not <i>Unless the rain doesn’t stop</i>.</p>\n<p><b class=\"t\">Trap 5 – the past form does not mean past time.</b> In <i>If I had a car, I would drive</i>, <i>had</i> is about now (I don’t have a car), not about yesterday.</p>",
+    "words": [
+      [
+        "approve",
+        "to officially agree to a plan or a request",
+        "អនុម័ត"
+      ],
+      [
+        "harvest",
+        "the time when farmers collect their crops",
+        "ការប្រមូលផល"
+      ],
+      [
+        "infrastructure",
+        "roads, bridges, power and water systems",
+        "ហេដ្ឋារចនាសម្ព័ន្ធ"
+      ],
+      [
+        "efficiently",
+        "well, without wasting time or money",
+        "ប្រកបដោយប្រសិទ្ធភាព"
+      ],
+      [
+        "register",
+        "to put your name on an official list",
+        "ចុះឈ្មោះ"
+      ],
+      [
+        "ceremony",
+        "a formal public event",
+        "ពិធី"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "If it ______ tomorrow, the outdoor ceremony will be moved inside.",
+        "options": [
+          "will rain",
+          "rains",
+          "rained",
+          "would rain"
+        ],
+        "answer": 1,
+        "why": "First conditional: <i>if</i> + present simple, <i>will</i> + verb → <b>rains</b>. We never use <i>will</i> in the if-clause; <i>rained</i> and <i>would rain</i> do not match <i>will be moved</i>."
+      },
+      {
+        "q": "If the budget is approved, we ______ three new health centres.",
+        "options": [
+          "would have built",
+          "would build",
+          "built",
+          "will build"
+        ],
+        "answer": 3,
+        "why": "<i>is approved</i> (present) in the if-clause → first conditional → <b>will build</b>. <i>would build</i> belongs to the second conditional; <i>built</i> and <i>would have built</i> are about the past."
+      },
+      {
+        "q": "If I ______ the Minister of Education, I would build more schools in rural areas.",
+        "options": [
+          "were",
+          "am",
+          "will be",
+          "be"
+        ],
+        "answer": 0,
+        "why": "<i>would build</i> shows an imagined situation → second conditional → past form <b>were</b> (used for all subjects in exam English). <i>am</i> and <i>will be</i> do not match <i>would</i>."
+      },
+      {
+        "q": "If Cambodia had more engineers, it ______ more of its own infrastructure.",
+        "options": [
+          "builds",
+          "will build",
+          "would build",
+          "would built"
+        ],
+        "answer": 2,
+        "why": "<i>had</i> in the if-clause → second conditional → <b>would build</b>. After <i>would</i> we use the base form, so <i>would built</i> is wrong; <i>will build</i> belongs to the first conditional."
+      },
+      {
+        "q": "You will not get the job ______ you improve your English.",
+        "options": [
+          "because",
+          "if",
+          "unless",
+          "so"
+        ],
+        "answer": 2,
+        "why": "<b>unless</b> = if … not: you will not get the job if you do not improve. <i>if</i> gives the opposite meaning; <i>because</i> and <i>so</i> do not make sense."
+      },
+      {
+        "q": "If you ______ the form today, you will receive your passport next week.",
+        "options": [
+          "submit",
+          "will submit",
+          "submitted",
+          "would submit"
+        ],
+        "answer": 0,
+        "why": "First conditional: <i>if</i> + present simple → <b>submit</b>. No <i>will</i> in the if-clause; <i>submitted</i> and <i>would submit</i> do not match <i>will receive</i>."
+      },
+      {
+        "q": "What would you do if you ______ a large amount of money in the street?",
+        "options": [
+          "would find",
+          "find",
+          "will find",
+          "found"
+        ],
+        "answer": 3,
+        "why": "<i>would you do</i> → second conditional → past simple <b>found</b> in the if-clause. <i>find</i> and <i>will find</i> do not match <i>would</i>; <i>would</i> is not used in the if-clause."
+      },
+      {
+        "q": "If the officials ______ more training, they would work more efficiently.",
+        "options": [
+          "have",
+          "had",
+          "will have",
+          "would have"
+        ],
+        "answer": 1,
+        "why": "<i>would work</i> → second conditional → past simple <b>had</b>. <i>have</i> and <i>will have</i> belong to the first conditional; <i>would</i> does not go in the if-clause."
+      },
+      {
+        "q": "Unless the rain ______ soon, the rice harvest will be poor.",
+        "options": [
+          "stops",
+          "doesn’t stop",
+          "will stop",
+          "stopped"
+        ],
+        "answer": 0,
+        "why": "<i>unless</i> already means “if not”, so the verb is positive and in the present simple: <b>Unless the rain stops</b>. <i>doesn’t stop</i> makes a double negative; <i>will stop</i> cannot follow <i>unless</i> here."
+      },
+      {
+        "q": "If I were you, I ______ for the RSA exam early.",
+        "options": [
+          "registered",
+          "will register",
+          "would register",
+          "would registered"
+        ],
+        "answer": 2,
+        "why": "<i>If I were you</i> is a second conditional used for advice → <b>would register</b>. <i>will</i> does not match <i>were</i>; after <i>would</i> we need the base form."
+      },
+      {
+        "q": "The project will be delayed if the funds ______ late.",
+        "options": [
+          "will arrive",
+          "arrive",
+          "arrived",
+          "would arrive"
+        ],
+        "answer": 1,
+        "why": "The main clause has <i>will be delayed</i> → first conditional → present simple <b>arrive</b> in the if-clause, even when it comes second."
+      },
+      {
+        "q": "If he lived closer to the office, he ______ to work by bicycle.",
+        "options": [
+          "would went",
+          "will go",
+          "goes",
+          "would go"
+        ],
+        "answer": 3,
+        "why": "<i>lived</i> (he does not live close now) → second conditional → <b>would go</b>. <i>will go</i> and <i>goes</i> do not match; <i>would went</i> is a wrong form."
+      },
+      {
+        "q": "We ______ the meeting if the minister cannot attend.",
+        "options": [
+          "would have cancelled",
+          "would cancel",
+          "cancelled",
+          "will cancel"
+        ],
+        "answer": 3,
+        "why": "<i>cannot attend</i> is present, a real possibility → first conditional → <b>will cancel</b>. <i>would cancel</i> needs a past form in the if-clause."
+      },
+      {
+        "q": "If the ministry ______ its website more often, citizens would trust it more.",
+        "options": [
+          "updates",
+          "updated",
+          "will update",
+          "would update"
+        ],
+        "answer": 1,
+        "why": "<i>would trust</i> → second conditional → past simple <b>updated</b>. <i>updates</i> and <i>will update</i> do not match <i>would</i>."
+      },
+      {
+        "q": "I’m sure you will pass the exam if you ______ hard.",
+        "options": [
+          "studied",
+          "will study",
+          "study",
+          "would study"
+        ],
+        "answer": 2,
+        "why": "<i>will pass</i> → first conditional → present simple <b>study</b> in the if-clause. No <i>will</i> or <i>would</i> after <i>if</i> here."
+      },
+      {
+        "q": "If there ______ no traffic jams in Phnom Penh, I would get to work in ten minutes.",
+        "options": [
+          "were",
+          "are",
+          "will be",
+          "is"
+        ],
+        "answer": 0,
+        "why": "<i>would get</i> shows an imagined situation (there ARE traffic jams) → second conditional → <b>were</b>. <i>are</i>, <i>is</i> and <i>will be</i> do not match <i>would</i>."
+      },
+      {
+        "q": "Unless you ______ a valid ID card, you cannot open a bank account.",
+        "options": [
+          "will have",
+          "don’t have",
+          "have",
+          "had"
+        ],
+        "answer": 2,
+        "why": "<i>unless</i> = if not, so the verb stays positive: <b>Unless you have …</b>. <i>don’t have</i> makes a double negative; <i>will have</i> and <i>had</i> do not match <i>cannot</i>."
+      },
+      {
+        "q": "If the price of rice goes up, farmers ______ more money.",
+        "options": [
+          "earns",
+          "would earn",
+          "earned",
+          "will earn"
+        ],
+        "answer": 3,
+        "why": "<i>goes up</i> (present) → first conditional → <b>will earn</b>. <i>would earn</i> belongs to the second conditional; <i>earns</i> does not agree with <i>farmers</i>."
+      },
+      {
+        "q": "She would apply for the job ______ she spoke better English.",
+        "options": [
+          "if",
+          "unless",
+          "will",
+          "so"
+        ],
+        "answer": 0,
+        "why": "Second conditional: <i>would apply</i> + <b>if</b> + past simple. <i>unless</i> gives the wrong meaning (she would apply only if she did NOT speak better English); <i>will</i> and <i>so</i> do not make a condition."
+      },
+      {
+        "q": "If the government ______ taxes, people would have less money to spend.",
+        "options": [
+          "raises",
+          "raised",
+          "will raise",
+          "would raise"
+        ],
+        "answer": 1,
+        "why": "<i>would have</i> → second conditional → past simple <b>raised</b> in the if-clause. <i>raises</i> and <i>will raise</i> match <i>will</i>, not <i>would</i>; <i>would</i> does not go after <i>if</i>."
+      }
+    ]
+  },
+  {
+    "id": "passive-voice",
+    "title": "The passive: present simple and past simple",
+    "goal": "Form the passive (is/are/was/were + past participle) and know when an exam sentence needs it.",
+    "goalKm": "បង្កើតសំណង់កម្មវាច្យ (is/are/was/were + V3) និងដឹងថាពេលណាប្រយោគប្រឡងត្រូវការវា។",
+    "learn": "<p>In an <b>active</b> sentence the subject <b>does</b> the action: <i>The ministry issues passports.</i>\nIn a <b>passive</b> sentence the subject <b>receives</b> the action: <i>Passports are issued by the ministry.</i></p>\n<p>Form: <b>be + past participle</b> (issued, written, sent, built). The verb <i>be</i> shows the tense and agrees with the subject.\nUse the passive when the doer is <b>unknown</b>, <b>not important</b> or <b>obvious</b>. Add <b>by + doer</b> only when it is useful.</p>\n<table><thead><tr><th>Tense</th><th>Active</th><th>Passive</th></tr></thead><tbody>\n<tr><td>Present simple</td><td>The office <b>checks</b> every form.</td><td>Every form <b>is checked</b>. / The forms <b>are checked</b>.</td></tr>\n<tr><td>Past simple</td><td>The governor <b>opened</b> the school.</td><td>The school <b>was opened</b>. / The schools <b>were opened</b>.</td></tr>\n<tr><td>Negative</td><td>They <b>did not sign</b> the letter.</td><td>The letter <b>was not signed</b>.</td></tr>\n<tr><td>Question</td><td><b>Did</b> they <b>send</b> the report?</td><td><b>Was</b> the report <b>sent</b>?</td></tr>\n</tbody></table>",
+    "learnKm": "Passive = be + V3។ បច្ចុប្បន្នកាល៖ am/is/are + V3; អតីតកាល៖ was/were + V3។ ប្រើនៅពេលប្រធានមិនមែនជាអ្នកធ្វើសកម្មភាព ហើយអ្នកធ្វើមិនសំខាន់ ឬមិនស្គាល់។",
+    "examples": [
+      [
+        "Most government forms <b>are written</b> in Khmer.",
+        "a general fact → present simple passive: are + written"
+      ],
+      [
+        "The new school <b>was opened</b> by the provincial governor last year.",
+        "last year → past simple passive; by + the doer"
+      ],
+      [
+        "These rules <b>were introduced</b> in 2020.",
+        "plural subject → were, not was"
+      ],
+      [
+        "<b>Was</b> the letter <b>sent</b> yesterday?",
+        "question: was/were + subject + past participle"
+      ],
+      [
+        "The documents <b>were not signed</b> on time.",
+        "negative: was/were + not + past participle"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – who does the action?</b> Ask: can the subject do this action itself? A budget cannot approve\nanything, so “The budget ______ every year” needs the passive <i>is approved</i>, not <i>approves</i>.</p>\n<p><b class=\"t\">Trap 2 – be must agree.</b> Find the real subject: “The <u>reports</u> … <i>were</i> sent”, “Each <u>form</u> … <i>is</i> checked”.</p>\n<p><b class=\"t\">Trap 3 – past participle, not past simple.</b> <i>was written</i>, <i>were sent</i>, <i>was given</i> – never\n<i>was wrote</i>, <i>were send</i> or <i>was give</i>.</p>\n<p><b class=\"t\">Trap 4 – no passive for some verbs.</b> <i>happen, arrive, die, fall, occur</i> have no object, so they\nhave no passive: “The accident <i>happened</i>”, never “was happened”.</p>",
+    "words": [
+      [
+        "census",
+        "an official count of all the people in a country",
+        "ជំរឿន"
+      ],
+      [
+        "budget",
+        "the money a government plans to spend in a year",
+        "ថវិកា"
+      ],
+      [
+        "issue",
+        "to officially give a document, such as a passport or a card",
+        "ចេញ (ឯកសារ)"
+      ],
+      [
+        "approve",
+        "to officially agree to a plan or a law",
+        "អនុម័ត"
+      ],
+      [
+        "royal decree",
+        "an official order signed by the King",
+        "ព្រះរាជក្រឹត្យ"
+      ],
+      [
+        "regulation",
+        "an official rule",
+        "បទប្បញ្ញត្តិ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "The national budget ______ by the National Assembly every year.",
+        "options": [
+          "approves",
+          "is approved",
+          "approved",
+          "is approving"
+        ],
+        "answer": 1,
+        "why": "A budget cannot approve anything – the National Assembly approves it – so we need the passive. <i>every year</i> → present simple: <b>is approved</b>. <i>approves</i> and <i>is approving</i> are active; <i>approved</i> alone has no <i>be</i>."
+      },
+      {
+        "q": "The new identity cards ______ to all citizens in the province last month.",
+        "options": [
+          "were issued",
+          "issued",
+          "are issued",
+          "have issued"
+        ],
+        "answer": 0,
+        "why": "Cards do not issue themselves → passive. <i>last month</i> + plural subject → <b>were issued</b>. <i>issued</i> and <i>have issued</i> are active; <i>are issued</i> is present, but the time is finished."
+      },
+      {
+        "q": "Angkor Wat ______ by more than a million foreign tourists every year.",
+        "options": [
+          "visits",
+          "is visiting",
+          "visited",
+          "is visited"
+        ],
+        "answer": 3,
+        "why": "<i>by … tourists</i> shows the tourists do the action, so Angkor Wat receives it → passive. <i>every year</i> → present simple: <b>is visited</b>. <i>visited</i> alone has no <i>be</i>."
+      },
+      {
+        "q": "The last general population census ______ in Cambodia in 2019.",
+        "options": [
+          "carried out",
+          "was carried out",
+          "is carried out",
+          "carries out"
+        ],
+        "answer": 1,
+        "why": "A census is done by people → passive. <i>in 2019</i> is a finished time → past simple passive <b>was carried out</b>. <i>is carried out</i> is present; <i>carried out</i> and <i>carries out</i> are active."
+      },
+      {
+        "q": "Many of the ministry’s reports ______ in both Khmer and English.",
+        "options": [
+          "writes",
+          "is written",
+          "are written",
+          "wrote"
+        ],
+        "answer": 2,
+        "why": "Reports cannot write → passive. The subject is <i>Many of the … reports</i> (plural), so <b>are written</b>. <i>is written</i> does not agree; <i>writes</i> and <i>wrote</i> are active."
+      },
+      {
+        "q": "The meeting room ______ every morning before the staff arrive.",
+        "options": [
+          "is cleaned",
+          "cleans",
+          "cleaned",
+          "is cleaning"
+        ],
+        "answer": 0,
+        "why": "A room does not clean itself → passive. <i>every morning</i> → present simple: <b>is cleaned</b>. <i>cleans</i> and <i>is cleaning</i> are active; <i>cleaned</i> alone has no <i>be</i>."
+      },
+      {
+        "q": "An old wooden bridge in the district ______ by the flood last year.",
+        "options": [
+          "destroyed",
+          "is destroyed",
+          "was destroyed",
+          "has destroyed"
+        ],
+        "answer": 2,
+        "why": "<i>by the flood</i> shows the flood did the action → passive. <i>last year</i> → past simple: <b>was destroyed</b>. <i>is destroyed</i> is present; <i>destroyed</i> and <i>has destroyed</i> are active."
+      },
+      {
+        "q": "The new provincial governors ______ by royal decree last week.",
+        "options": [
+          "appointed",
+          "are appointed",
+          "have appointed",
+          "were appointed"
+        ],
+        "answer": 3,
+        "why": "The governors did not appoint anyone – they received the action → passive. <i>last week</i> + plural subject → <b>were appointed</b>. <i>are appointed</i> is present; <i>appointed</i> and <i>have appointed</i> are active."
+      },
+      {
+        "q": "Passports ______ only to citizens of the country.",
+        "options": [
+          "issue",
+          "are issued",
+          "were issuing",
+          "is issued"
+        ],
+        "answer": 1,
+        "why": "Passports do not issue anything → passive. This is a general fact, so present simple; <i>Passports</i> is plural → <b>are issued</b>. <i>is issued</i> does not agree; <i>issue</i> and <i>were issuing</i> are active."
+      },
+      {
+        "q": "Every year, a large amount of Cambodian rice ______ to China and Europe.",
+        "options": [
+          "is exported",
+          "exports",
+          "is exporting",
+          "exported"
+        ],
+        "answer": 0,
+        "why": "Rice cannot export itself → passive. <i>Every year</i> → present simple; <i>amount</i> is singular → <b>is exported</b>. <i>exports</i> and <i>is exporting</i> are active; <i>exported</i> alone has no <i>be</i>."
+      },
+      {
+        "q": "The opening speech was given ______ the Minister of Civil Service.",
+        "options": [
+          "from",
+          "with",
+          "of",
+          "by"
+        ],
+        "answer": 3,
+        "why": "In a passive sentence, the doer of the action comes after <b>by</b>: <i>was given <b>by</b> the minister</i>. <i>from</i>, <i>with</i> and <i>of</i> do not introduce the doer."
+      },
+      {
+        "q": "The accident ______ on National Road 5 early yesterday morning.",
+        "options": [
+          "was happened",
+          "is happened",
+          "happened",
+          "was happen"
+        ],
+        "answer": 2,
+        "why": "<i>happen</i> has no object, so it has <b>no passive</b>: <b>happened</b>. <i>was happened</i> and <i>is happened</i> are never correct; <i>was happen</i> is also wrong."
+      },
+      {
+        "q": "______ the results of the exam announced yesterday?",
+        "options": [
+          "Were",
+          "Did",
+          "Have",
+          "Are"
+        ],
+        "answer": 0,
+        "why": "Passive question in the past: <b>Were</b> + subject + past participle. <i>results</i> is plural and <i>yesterday</i> is finished. <i>Did … announced</i> is wrong; <i>Have</i> and <i>Are</i> cannot go with <i>yesterday</i>."
+      },
+      {
+        "q": "The application ______ because some documents were missing.",
+        "options": [
+          "didn’t accept",
+          "was not accepted",
+          "not accepted",
+          "is not accept"
+        ],
+        "answer": 1,
+        "why": "The office did not accept the application → passive negative: <b>was not accepted</b>. <i>didn’t accept</i> is active (the application did not accept something); <i>not accepted</i> has no <i>be</i>; <i>is not accept</i> needs a past participle."
+      },
+      {
+        "q": "The letters were ______ to every commune office on Monday.",
+        "options": [
+          "send",
+          "sending",
+          "sended",
+          "sent"
+        ],
+        "answer": 3,
+        "why": "After <i>were</i> in a passive we need the past participle: <b>sent</b>. <i>send</i> is the base form, <i>sending</i> would make it active, and <i>sended</i> is not a word."
+      },
+      {
+        "q": "The Ministry of Health ______ a new vaccination campaign last month.",
+        "options": [
+          "was launched",
+          "is launched",
+          "launched",
+          "launches"
+        ],
+        "answer": 2,
+        "why": "Here the subject (the ministry) <b>does</b> the action and there is an object (<i>a new vaccination campaign</i>), so we need the active past simple <b>launched</b>. The passive (<i>was/is launched</i>) is wrong; <i>launches</i> is present."
+      },
+      {
+        "q": "Every year, thousands of young trees ______ in Mondulkiri as part of a forest project.",
+        "options": [
+          "plant",
+          "are planted",
+          "planted",
+          "are planting"
+        ],
+        "answer": 1,
+        "why": "Trees do not plant anything – people plant them → passive. <i>Every year</i> + plural subject → <b>are planted</b>. <i>plant</i> and <i>are planting</i> are active; <i>planted</i> alone has no <i>be</i>."
+      },
+      {
+        "q": "Each application form ______ carefully before it is sent to the director.",
+        "options": [
+          "is checked",
+          "are checked",
+          "checks",
+          "checked"
+        ],
+        "answer": 0,
+        "why": "<i>Each</i> + singular noun → singular verb, and a form is checked by people → <b>is checked</b>. <i>are checked</i> does not agree with <i>Each … form</i>; <i>checks</i> is active; <i>checked</i> alone has no <i>be</i>."
+      },
+      {
+        "q": "Cambodia ______ to ASEAN in 1999.",
+        "options": [
+          "admitted",
+          "admits",
+          "is admitted",
+          "was admitted"
+        ],
+        "answer": 3,
+        "why": "ASEAN admitted Cambodia, so Cambodia receives the action → passive. <i>in 1999</i> → past simple: <b>was admitted</b>. <i>is admitted</i> is present; <i>admitted</i> and <i>admits</i> are active."
+      },
+      {
+        "q": "When the inspectors arrived, they found that the forms ______ by hand, not on a computer.",
+        "options": [
+          "filled in",
+          "fill in",
+          "were filled in",
+          "were filling in"
+        ],
+        "answer": 2,
+        "why": "Forms cannot fill themselves in; <i>by hand</i> tells us how people did it → passive. The story is in the past → <b>were filled in</b>. <i>were filling in</i> is active (the forms were doing the action), and <i>filled in</i>/<i>fill in</i> have no <i>be</i>."
+      }
+    ]
+  },
+  {
+    "id": "relative-clauses",
+    "title": "Relative clauses: who, which, that, whose, where",
+    "goal": "Join two ideas with who, which, that, whose or where, and choose the right word for people, things and places.",
+    "goalKm": "ភ្ជាប់គំនិតពីរដោយប្រើ who, which, that, whose ឬ where ហើយជ្រើសពាក្យត្រឹមត្រូវសម្រាប់មនុស្ស វត្ថុ និងទីកន្លែង។",
+    "learn": "<p>A <b>relative clause</b> gives more information about a noun. It starts with a relative word that\n<b>replaces</b> a pronoun: <i>The officer is helpful. <u>She</u> checks passports.</i> → <i>The officer <b>who</b> checks passports is helpful.</i></p>\n<table><thead><tr><th>Word</th><th>Use it for</th><th>Example</th></tr></thead><tbody>\n<tr><td><b>who</b></td><td>people</td><td>the officer <b>who</b> signed the letter</td></tr>\n<tr><td><b>which</b></td><td>things, animals, organisations</td><td>Kep, <b>which</b> is near the sea, …</td></tr>\n<tr><td><b>that</b></td><td>people or things – only <b>without commas</b></td><td>the form <b>that</b> you need</td></tr>\n<tr><td><b>whose</b></td><td>possession (= his, her, its, their) + a noun</td><td>the official <b>whose</b> car was stolen</td></tr>\n<tr><td><b>where</b></td><td>places + a full clause (subject + verb …)</td><td>the office <b>where</b> I work</td></tr>\n</tbody></table>\n<p><b>Commas:</b> with commas, the clause adds extra information about a noun we already know\n(<i>Siem Reap, which …</i>). After a comma use <i>who</i> or <i>which</i> – <b>never <i>that</i></b>.</p>",
+    "learnKm": "who សម្រាប់មនុស្ស, which សម្រាប់វត្ថុ, that សម្រាប់មនុស្ស ឬវត្ថុ (គ្មានសញ្ញាក្បៀស), whose = របស់ (+ នាម), where = ទីកន្លែង (+ ឃ្លាពេញ)។ កុំប្រើ that បន្ទាប់ពីសញ្ញាក្បៀស។",
+    "examples": [
+      [
+        "The officer <b>who</b> checks the passports is very helpful.",
+        "who – a person"
+      ],
+      [
+        "Kampot, <b>which</b> is famous for pepper, is near the sea.",
+        "comma + which (never comma + that)"
+      ],
+      [
+        "The form <b>that</b> you need is on my desk.",
+        "that – a thing, no commas"
+      ],
+      [
+        "The official <b>whose</b> car was stolen called the police.",
+        "whose + noun = his car"
+      ],
+      [
+        "This is the office <b>where</b> I worked for five years.",
+        "where + full clause (I worked)"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – comma + that.</b> “The new hall, <u>that</u> opened last year, …” is wrong. After a comma use\n<i>which</i> (things) or <i>who</i> (people).</p>\n<p><b class=\"t\">Trap 2 – where or which?</b> Use <i>where</i> only when the clause is already complete:\n“the village <i>where</i> we stayed”. If the verb still needs an object or a preposition, use <i>which</i>:\n“the province <i>which</i> the minister visited”, “the village <i>which</i> we stayed <u>in</u>” – never “where … in”.</p>\n<p><b class=\"t\">Trap 3 – whose, not who’s.</b> <i>whose</i> + noun shows possession (<i>whose son</i>).\n<i>who’s</i> = <i>who is</i>.</p>\n<p><b class=\"t\">Trap 4 – do not repeat the subject.</b> The relative word already replaces it:\n“the documents which <u>are</u> on the table”, never “which <u>they</u> are”.</p>",
+    "words": [
+      [
+        "delegate",
+        "a person sent to a meeting to represent a country or a group",
+        "ប្រតិភូ"
+      ],
+      [
+        "commune chief",
+        "the head of a commune",
+        "មេឃុំ"
+      ],
+      [
+        "scholarship",
+        "money given to a student to pay for study",
+        "អាហារូបករណ៍"
+      ],
+      [
+        "judge",
+        "a person who decides cases in a court",
+        "ចៅក្រម"
+      ],
+      [
+        "health centre",
+        "a small clinic for a local area",
+        "មណ្ឌលសុខភាព"
+      ],
+      [
+        "retire",
+        "to stop working because of age",
+        "ចូលនិវត្តន៍"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "The officer ______ handles visa applications is on leave today.",
+        "options": [
+          "which",
+          "whose",
+          "who",
+          "where"
+        ],
+        "answer": 2,
+        "why": "The noun is a person (<i>the officer</i>) and the clause needs a subject for <i>handles</i> → <b>who</b>. <i>which</i> is for things; <i>whose</i> needs a noun after it; <i>where</i> is for places."
+      },
+      {
+        "q": "Siem Reap, ______ is famous for Angkor Wat, attracts visitors from all over the world.",
+        "options": [
+          "which",
+          "that",
+          "who",
+          "where"
+        ],
+        "answer": 0,
+        "why": "Siem Reap is a place used as a thing, and the clause is between commas → <b>which</b>. <i>that</i> can never follow a comma; <i>who</i> is for people; <i>where</i> needs its own subject (<i>where it is famous</i>)."
+      },
+      {
+        "q": "The minister thanked the teachers ______ schools had won national awards.",
+        "options": [
+          "who",
+          "whose",
+          "which",
+          "that"
+        ],
+        "answer": 1,
+        "why": "<i>their schools</i> → <b>whose schools</b>. A noun (<i>schools</i>) follows the gap, which shows possession. <i>who</i>, <i>which</i> and <i>that</i> cannot go before a noun to mean “their”."
+      },
+      {
+        "q": "This is the office ______ citizens can apply for a birth certificate.",
+        "options": [
+          "which",
+          "who",
+          "whose",
+          "where"
+        ],
+        "answer": 3,
+        "why": "<i>the office</i> is a place and the clause is complete (<i>citizens can apply for …</i>) → <b>where</b> (= in which). <i>which</i> would need <i>in which</i>; <i>who</i> is for people; <i>whose</i> needs a noun."
+      },
+      {
+        "q": "Mr Rithy, ______ has worked in the provincial hall for twenty years, will retire next month.",
+        "options": [
+          "who",
+          "that",
+          "which",
+          "whose"
+        ],
+        "answer": 0,
+        "why": "A person + commas → <b>who</b>. <i>that</i> is never used after a comma; <i>which</i> is for things; <i>whose</i> must be followed by a noun."
+      },
+      {
+        "q": "The report ______ you sent me yesterday had several mistakes.",
+        "options": [
+          "who",
+          "where",
+          "that",
+          "whose"
+        ],
+        "answer": 2,
+        "why": "<i>the report</i> is a thing, there are no commas, and <i>sent</i> needs an object → <b>that</b>. <i>who</i> is for people; <i>where</i> is for places; <i>whose</i> needs a noun after it."
+      },
+      {
+        "q": "Kampot, ______ my grandparents live, is well known for its pepper.",
+        "options": [
+          "which",
+          "that",
+          "who",
+          "where"
+        ],
+        "answer": 3,
+        "why": "The clause <i>my grandparents live</i> is about a place and is complete → <b>where</b> (= in Kampot). <i>which</i> would need <i>in which</i>; <i>that</i> cannot follow a comma; <i>who</i> is for people."
+      },
+      {
+        "q": "The documents which ______ on the table belong to the director.",
+        "options": [
+          "they are",
+          "are",
+          "it is",
+          "is it"
+        ],
+        "answer": 1,
+        "why": "<i>which</i> is already the subject of the clause, so we must not add another subject: <b>which are</b>. <i>which they are</i> and <i>which it is</i> repeat the subject; <i>is</i> does not agree with <i>documents</i>."
+      },
+      {
+        "q": "We visited the village ______ the new health centre was built.",
+        "options": [
+          "where",
+          "which",
+          "who",
+          "whose"
+        ],
+        "answer": 0,
+        "why": "A place + a complete clause (<i>the new health centre was built</i>) → <b>where</b>. <i>which</i> would need <i>in which</i>; <i>who</i> is for people; <i>whose</i> would need a noun straight after it."
+      },
+      {
+        "q": "Cambodia is a country ______ economy has grown quickly in the last twenty years.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "answer": 2,
+        "why": "<i>its economy</i> → <b>whose economy</b>. <i>whose</i> can be used for countries and things, too. <i>which economy</i> and <i>who economy</i> are wrong; <i>where</i> would need <i>the</i> before <i>economy</i>."
+      },
+      {
+        "q": "The woman ______ we met at the ASEAN meeting is a judge from Laos.",
+        "options": [
+          "which",
+          "who",
+          "where",
+          "whose"
+        ],
+        "answer": 1,
+        "why": "<i>the woman</i> is a person → <b>who</b> (here she is the object of <i>met</i>). <i>which</i> is for things; <i>where</i> is for places; <i>whose</i> needs a noun after it."
+      },
+      {
+        "q": "The commune chief, ______ son studies in Japan, gave a short speech.",
+        "options": [
+          "who",
+          "who’s",
+          "which",
+          "whose"
+        ],
+        "answer": 3,
+        "why": "<i>his son</i> → <b>whose son</b>. <i>who’s</i> means <i>who is</i> (“who is son” makes no sense); <i>who</i> and <i>which</i> cannot go before a noun to show possession."
+      },
+      {
+        "q": "The law ______ was passed in 2023 protects the rights of workers.",
+        "options": [
+          "who",
+          "whose",
+          "that",
+          "where"
+        ],
+        "answer": 2,
+        "why": "<i>the law</i> is a thing, there are no commas, and the clause needs a subject for <i>was passed</i> → <b>that</b>. <i>who</i> is for people; <i>whose</i> needs a noun; <i>where</i> is for places."
+      },
+      {
+        "q": "Battambang is the province ______ the minister described in his speech.",
+        "options": [
+          "which",
+          "where",
+          "whose",
+          "who"
+        ],
+        "answer": 0,
+        "why": "<i>described</i> needs an object (described <u>it</u>), so the relative word is the object → <b>which</b>. <i>where</i> is only for a clause that is already complete (e.g. <i>where the minister was born</i>). <i>who</i> is for people; <i>whose</i> needs a noun."
+      },
+      {
+        "q": "Ms Chanthy, ______ you met at the training course, is now our new director.",
+        "options": [
+          "which",
+          "that",
+          "whose",
+          "who"
+        ],
+        "answer": 3,
+        "why": "A person + commas → <b>who</b>. <i>that</i> can never follow a comma; <i>which</i> is for things; <i>whose</i> needs a noun after it."
+      },
+      {
+        "q": "The hotel ______ the ASEAN delegates stayed was close to the conference hall.",
+        "options": [
+          "which",
+          "where",
+          "who",
+          "whose"
+        ],
+        "answer": 1,
+        "why": "<i>the delegates stayed</i> is a complete clause about a place → <b>where</b> (= at which). <i>which</i> alone would need <i>at which</i> or <i>stayed at</i>; <i>who</i> is for people; <i>whose</i> needs a noun."
+      },
+      {
+        "q": "Every civil servant ______ wants to take the course must fill in this form.",
+        "options": [
+          "which",
+          "whose",
+          "where",
+          "who"
+        ],
+        "answer": 3,
+        "why": "<i>civil servant</i> is a person and <i>wants</i> needs a subject → <b>who</b>. <i>which</i> is for things; <i>whose</i> needs a noun; <i>where</i> is for places."
+      },
+      {
+        "q": "The new bus station, ______ opened last year, is much bigger than the old one.",
+        "options": [
+          "which",
+          "that",
+          "who",
+          "where"
+        ],
+        "answer": 0,
+        "why": "A thing + commas → <b>which</b>. <i>that</i> can never follow a comma; <i>who</i> is for people; <i>where</i> would need its own subject."
+      },
+      {
+        "q": "Students ______ parents work abroad can apply for this scholarship.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "answer": 2,
+        "why": "<i>their parents</i> → <b>whose parents</b>. A noun follows the gap, so we need the possessive word. <i>who</i>, <i>which</i> and <i>where</i> do not mean “their”."
+      },
+      {
+        "q": "The village ______ we stayed in had no electricity until 2018.",
+        "options": [
+          "where",
+          "which",
+          "who",
+          "whose"
+        ],
+        "answer": 1,
+        "why": "The clause ends with <i>in</i> (<i>stayed in</i> it), so the relative word is the object of <i>in</i> → <b>which</b>. <i>where … in</i> is wrong because <i>where</i> already means “in which”. <i>who</i> is for people; <i>whose</i> needs a noun."
+      }
+    ]
+  },
+  {
+    "id": "prepositions-time-place",
+    "title": "Prepositions of time and place: in, on, at, since, for, during, by, until",
+    "goal": "Choose the correct preposition for times, dates, places and periods.",
+    "goalKm": "ជ្រើសរើសធ្នាក់ (preposition) ត្រឹមត្រូវសម្រាប់ម៉ោង កាលបរិច្ឆេទ ទីកន្លែង និងរយៈពេល។",
+    "learn": "<p><b>Time: at – on – in</b> go from small to big: <b>at</b> a clock time, <b>on</b> a day or date, <b>in</b> a month,\nyear or season. <b>Place:</b> <b>at</b> a point (at the gate, at the airport), <b>in</b> a space, city or country\n(in Phnom Penh, in Cambodia), <b>on</b> a surface or a floor (on the desk, on the third floor).</p>\n<table><thead><tr><th>Word</th><th>Use</th><th>Example</th></tr></thead><tbody>\n<tr><td><b>at</b></td><td>clock time, night; a point</td><td>at 8 a.m., at night, at the main gate</td></tr>\n<tr><td><b>on</b></td><td>day, date, day + part of day</td><td>on Monday, on 9 November, on Friday afternoon</td></tr>\n<tr><td><b>in</b></td><td>month, year, season, part of day; city, country</td><td>in May, in 2019, in the morning, in Kampot</td></tr>\n<tr><td><b>since / for</b></td><td>starting point / length of time (+ present perfect)</td><td>since 2016, for six years</td></tr>\n<tr><td><b>during</b></td><td>inside an event or period (+ a noun)</td><td>during the meeting</td></tr>\n<tr><td><b>by / until</b></td><td>not later than (deadline) / continuing up to</td><td>submit by Friday, open until 5 p.m.</td></tr>\n</tbody></table>",
+    "learnKm": "at + ម៉ោង, on + ថ្ងៃ/កាលបរិច្ឆេទ, in + ខែ/ឆ្នាំ/រដូវ/ទីក្រុង/ប្រទេស។ since + ចំណុចចាប់ផ្តើម, for + រយៈពេល, by = មិនឲ្យហួសពី, until = រហូតដល់។",
+    "examples": [
+      [
+        "The meeting starts <b>at</b> 8 a.m. <b>on</b> Monday.",
+        "at + clock time; on + day"
+      ],
+      [
+        "The new law came into force <b>in</b> 2024.",
+        "in + year"
+      ],
+      [
+        "She has worked here <b>since</b> 2019 – <b>for</b> five years now.",
+        "since + starting point; for + length of time"
+      ],
+      [
+        "Please submit the report <b>by</b> Friday.",
+        "by = not later than Friday (one action, a deadline)"
+      ],
+      [
+        "The office is open <b>until</b> 5 p.m.",
+        "until = the situation continues up to 5 p.m."
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – by or until?</b> <i>by</i> is a deadline for one action (<i>finish/submit/send <u>by</u> Friday</i>).\n<i>until</i> means an action or state continues (<i>work/wait/stay open <u>until</u> Friday</i>).</p>\n<p><b class=\"t\">Trap 2 – since or for?</b> <i>since</i> + a point in time (since 2016, since Monday);\n<i>for</i> + a length of time (for six years). Both usually go with the present perfect.</p>\n<p><b class=\"t\">Trap 3 – during + noun.</b> <i>during the meeting</i>, <i>during the dry season</i>. Do not use\n<i>while</i> before a noun alone.</p>\n<p><b class=\"t\">Trap 4 – part of a day.</b> <i>in the morning</i>, but <i>on Friday afternoon</i> and\n<i>on the morning of 15 March</i>; and <i>at night</i> (no <i>the</i>).</p>",
+    "words": [
+      [
+        "delegation",
+        "a group of people sent to represent a country or an organisation",
+        "គណៈប្រតិភូ"
+      ],
+      [
+        "submit",
+        "to officially give a document to someone",
+        "ដាក់ជូន"
+      ],
+      [
+        "mission",
+        "an official trip for work",
+        "បេសកកម្ម"
+      ],
+      [
+        "rainy season",
+        "the months of the year with a lot of rain",
+        "រដូវវស្សា"
+      ],
+      [
+        "candidate",
+        "a person taking an exam or trying to get a job",
+        "បេក្ខជន"
+      ],
+      [
+        "guard",
+        "a person whose job is to protect a building",
+        "សន្តិសុខ (អ្នកយាម)"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "The meeting will start ______ 8:30 a.m. sharp.",
+        "options": [
+          "in",
+          "on",
+          "during",
+          "at"
+        ],
+        "answer": 3,
+        "why": "A clock time takes <b>at</b>: <i>at 8:30 a.m.</i> <i>on</i> is for days and dates; <i>in</i> is for months and years; <i>during</i> needs a period or event, not a clock time."
+      },
+      {
+        "q": "Cambodia’s Independence Day is celebrated ______ 9 November.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "since"
+        ],
+        "answer": 1,
+        "why": "A date takes <b>on</b>: <i>on 9 November</i>. <i>in</i> is for a month alone (<i>in November</i>); <i>at</i> is for clock times; <i>since</i> needs the present perfect."
+      },
+      {
+        "q": "Many civil servants go back to their home provinces ______ April for Khmer New Year.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "since"
+        ],
+        "answer": 0,
+        "why": "A month takes <b>in</b>: <i>in April</i>. <i>on</i> needs a day or date; <i>at</i> is for clock times; <i>since</i> needs the present perfect and a starting point."
+      },
+      {
+        "q": "Mr Sovann has worked for the Ministry of Commerce ______ 2016.",
+        "options": [
+          "for",
+          "during",
+          "since",
+          "in"
+        ],
+        "answer": 2,
+        "why": "Present perfect + a starting point (<i>2016</i>) → <b>since</b>. <i>for</i> needs a length of time (<i>for eight years</i>); <i>in 2016</i> is a finished time and cannot go with <i>has worked</i>; <i>during</i> is wrong here."
+      },
+      {
+        "q": "She has been the head of the department ______ six years.",
+        "options": [
+          "since",
+          "for",
+          "during",
+          "in"
+        ],
+        "answer": 1,
+        "why": "<i>six years</i> is a length of time → <b>for</b>. <i>since</i> needs a starting point (<i>since 2019</i>); <i>during six years</i> and <i>in six years</i> are not correct with this present perfect sentence."
+      },
+      {
+        "q": "All applications must be submitted ______ 30 June at the latest.",
+        "options": [
+          "until",
+          "since",
+          "during",
+          "by"
+        ],
+        "answer": 3,
+        "why": "<i>at the latest</i> shows a deadline for one action → <b>by</b>. <i>until</i> is for an action that continues, but submitting happens once; <i>since</i> and <i>during</i> do not fit."
+      },
+      {
+        "q": "The office stays open ______ 5 p.m., so you still have time to go.",
+        "options": [
+          "until",
+          "by",
+          "since",
+          "during"
+        ],
+        "answer": 0,
+        "why": "<i>stays open</i> is a situation that continues up to a time → <b>until</b>. <i>by</i> is a deadline for one action; <i>since</i> needs the present perfect; <i>during</i> needs a period, not a clock time."
+      },
+      {
+        "q": "Please switch off your phone ______ the meeting.",
+        "options": [
+          "while",
+          "since",
+          "during",
+          "on"
+        ],
+        "answer": 2,
+        "why": "<i>the meeting</i> is a noun (an event) → <b>during</b>. <i>while</i> needs a clause (<i>while we are in the meeting</i>); <i>since</i> needs the present perfect; <i>on the meeting</i> is wrong."
+      },
+      {
+        "q": "The delegation arrived ______ Vientiane late on Sunday evening.",
+        "options": [
+          "at",
+          "on",
+          "to",
+          "in"
+        ],
+        "answer": 3,
+        "why": "We <i>arrive <b>in</b></i> a city or country: <i>arrived in Vientiane</i>. <i>arrive at</i> is for a building or point (<i>at the airport</i>); <i>arrive to</i> is never correct; <i>on</i> is wrong for a city."
+      },
+      {
+        "q": "Please meet the visitors ______ the main gate of the ministry.",
+        "options": [
+          "at",
+          "in",
+          "on",
+          "to"
+        ],
+        "answer": 0,
+        "why": "A gate is a point where people meet → <b>at</b> the main gate. <i>in</i> is for an enclosed space; <i>on</i> is for a surface; <i>meet … to</i> is wrong."
+      },
+      {
+        "q": "The finance office is ______ the third floor.",
+        "options": [
+          "in",
+          "at",
+          "on",
+          "by"
+        ],
+        "answer": 2,
+        "why": "Floors of a building take <b>on</b>: <i>on the third floor</i>. <i>in</i>, <i>at</i> and <i>by</i> are not used with floor numbers."
+      },
+      {
+        "q": "The training course will finish ______ Friday afternoon.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "since"
+        ],
+        "answer": 1,
+        "why": "A day + part of the day takes <b>on</b>: <i>on Friday afternoon</i>. We say <i>in the afternoon</i>, but when a day is named we use <i>on</i>. <i>at</i> is for clock times; <i>since</i> needs the present perfect."
+      },
+      {
+        "q": "The guards work ______ night and sleep during the day.",
+        "options": [
+          "at",
+          "in",
+          "on",
+          "for"
+        ],
+        "answer": 0,
+        "why": "The fixed phrase is <b>at night</b> (no <i>the</i>). <i>in night</i> and <i>on night</i> are wrong (we say <i>in the night</i> only with <i>the</i>); <i>for night</i> is wrong."
+      },
+      {
+        "q": "My brother lives ______ Kampong Cham, near the river.",
+        "options": [
+          "at",
+          "on",
+          "to",
+          "in"
+        ],
+        "answer": 3,
+        "why": "A town, city or province takes <b>in</b>: <i>lives in Kampong Cham</i>. <i>at</i> is for a point; <i>on</i> is for a surface; <i>lives to</i> is wrong."
+      },
+      {
+        "q": "The rainy season in Cambodia usually starts ______ May.",
+        "options": [
+          "on",
+          "at",
+          "in",
+          "since"
+        ],
+        "answer": 2,
+        "why": "A month takes <b>in</b>: <i>in May</i>. <i>on</i> needs a day or date; <i>at</i> is for clock times; <i>since</i> needs the present perfect."
+      },
+      {
+        "q": "The project must be finished ______ the end of this year.",
+        "options": [
+          "until",
+          "by",
+          "since",
+          "during"
+        ],
+        "answer": 1,
+        "why": "<i>must be finished</i> = a deadline → <b>by</b> the end of this year (not later than). <i>until</i> is for an action that continues; <i>since</i> needs a past starting point; <i>during the end</i> is wrong."
+      },
+      {
+        "q": "Candidates must not talk ______ the exam.",
+        "options": [
+          "during",
+          "since",
+          "while",
+          "by"
+        ],
+        "answer": 0,
+        "why": "<i>the exam</i> is a noun (an event) → <b>during</b>. <i>while</i> needs a clause (<i>while they are taking the exam</i>); <i>since</i> needs the present perfect; <i>by</i> is a deadline."
+      },
+      {
+        "q": "The director will stay in Singapore ______ Thursday and then fly to Jakarta.",
+        "options": [
+          "by",
+          "since",
+          "during",
+          "until"
+        ],
+        "answer": 3,
+        "why": "<i>stay</i> continues up to Thursday, and then something new happens → <b>until</b>. <i>by</i> is a deadline for one action, not for staying; <i>since</i> needs the present perfect; <i>during Thursday</i> does not fit with <i>and then fly</i>."
+      },
+      {
+        "q": "The train left exactly ______ time, at 7:00.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "by"
+        ],
+        "answer": 1,
+        "why": "<b>on time</b> = at the planned time, not late. <i>exactly … at 7:00</i> shows the planned time. <i>in time</i> means “early enough for something”, which does not go with <i>exactly</i>; <i>at time</i> and <i>by time</i> are wrong."
+      },
+      {
+        "q": "The minister will visit the school ______ the morning of 15 March.",
+        "options": [
+          "in",
+          "at",
+          "on",
+          "since"
+        ],
+        "answer": 2,
+        "why": "When the morning belongs to a named date, we use <b>on</b>: <i>on the morning of 15 March</i>. <i>in the morning</i> is used only without a date; <i>at</i> is for clock times; <i>since</i> needs the present perfect."
+      }
+    ]
+  },
+  {
+    "id": "linking-words",
+    "title": "Linking words: because, so, but, although, however, despite",
+    "goal": "Join ideas with the right linking word and the right grammar after it: a clause, a noun or a comma.",
+    "goalKm": "ភ្ជាប់គំនិតដោយប្រើពាក្យតភ្ជាប់ត្រឹមត្រូវ និងវេយ្យាករណ៍ត្រឹមត្រូវបន្ទាប់ពីវា (ឃ្លា នាម ឬសញ្ញាក្បៀស)។",
+    "learn": "<p>First decide the <b>meaning</b>: is the second idea a <b>reason</b>, a <b>result</b> or a <b>contrast</b> (a surprise)?\nThen check the <b>grammar</b> after the gap: a clause (subject + verb), a noun, or a new sentence with a comma.</p>\n<table><thead><tr><th>Meaning</th><th>+ clause (subject + verb)</th><th>+ noun / -ing</th><th>New sentence</th></tr></thead><tbody>\n<tr><td>Reason</td><td><b>because</b> it rained</td><td><b>because of</b> the rain</td><td>–</td></tr>\n<tr><td>Result</td><td>…, <b>so</b> we stayed inside</td><td>–</td><td>–</td></tr>\n<tr><td>Contrast</td><td>…, <b>but</b> we went out<br><b>although</b> it rained</td><td><b>despite</b> the rain<br><b>despite</b> feeling tired</td><td>It rained. <b>However,</b> we went out.</td></tr>\n</tbody></table>",
+    "learnKm": "because/so សម្រាប់មូលហេតុ និងលទ្ធផល; but/although/however/despite សម្រាប់ការផ្ទុយគ្នា។ although + ឃ្លា (S + V), despite + នាម ឬ V-ing, However ចាប់ផ្តើមប្រយោគថ្មី ហើយមានសញ្ញាក្បៀសពីក្រោយ។",
+    "examples": [
+      [
+        "The meeting was postponed <b>because</b> the minister was ill.",
+        "because + clause → a reason"
+      ],
+      [
+        "The minister was ill, <b>so</b> the meeting was postponed.",
+        "so + clause → a result"
+      ],
+      [
+        "<b>Although</b> it rained, the ceremony went ahead.",
+        "although + subject + verb; no comma straight after although"
+      ],
+      [
+        "<b>Despite</b> the rain, the ceremony went ahead.",
+        "despite + noun (or -ing), never + a clause"
+      ],
+      [
+        "It rained heavily. <b>However,</b> the ceremony went ahead.",
+        "however starts a new sentence and has a comma after it"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – despite or although?</b> Look at what follows. A noun or -ing → <i>despite</i>\n(<i>despite the rain</i>). A subject + verb → <i>although</i> (<i>although it rained</i>). Never “despite it rained”.</p>\n<p><b class=\"t\">Trap 2 – However, vs Although.</b> <i>However</i> begins a new sentence and is followed by a comma:\n“… on time. <i>However,</i> …”. <i>Although</i> joins two clauses in one sentence and never has a comma straight after it.</p>\n<p><b class=\"t\">Trap 3 – because or so?</b> <i>because</i> + the cause; <i>so</i> + the result. Check the logic:\n“The road was flooded, <i>so</i> the bus could not pass.”</p>\n<p><b class=\"t\">Trap 4 – only one linker.</b> “<u>Although</u> it was late, <u>but</u> we continued” is wrong. Use\n<i>although</i> OR <i>but</i>, not both.</p>",
+    "words": [
+      [
+        "shortage",
+        "a situation when there is not enough of something",
+        "កង្វះខាត"
+      ],
+      [
+        "postpone",
+        "to move an event to a later time",
+        "ពន្យារពេល"
+      ],
+      [
+        "queue",
+        "to wait in a line",
+        "តម្រង់ជួរ"
+      ],
+      [
+        "urgent",
+        "needing to be done immediately",
+        "បន្ទាន់"
+      ],
+      [
+        "income",
+        "money that a person earns",
+        "ចំណូល"
+      ],
+      [
+        "sign up",
+        "to put your name on a list to join something",
+        "ចុះឈ្មោះ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "The meeting was cancelled ______ the director was ill.",
+        "options": [
+          "because",
+          "so",
+          "despite",
+          "however"
+        ],
+        "answer": 0,
+        "why": "<i>the director was ill</i> is the reason → <b>because</b> + clause. <i>so</i> would introduce a result; <i>despite</i> needs a noun; <i>however</i> starts a new sentence."
+      },
+      {
+        "q": "The road was flooded, ______ the bus could not reach the village.",
+        "options": [
+          "because",
+          "although",
+          "so",
+          "despite"
+        ],
+        "answer": 2,
+        "why": "The bus could not reach the village as a result of the flood → <b>so</b>. <i>because</i> would make the bus the cause of the flood; <i>although</i> shows a contrast, which is not logical; <i>despite</i> needs a noun."
+      },
+      {
+        "q": "______ the heavy rain, most officials arrived at work on time.",
+        "options": [
+          "Although",
+          "Because",
+          "However",
+          "Despite"
+        ],
+        "answer": 3,
+        "why": "<i>the heavy rain</i> is a noun phrase, and arriving on time is a surprise → <b>Despite</b>. <i>Although</i> needs a clause (<i>Although it rained heavily</i>); <i>Because</i> would need <i>of</i>; <i>However</i> cannot join a noun to a clause."
+      },
+      {
+        "q": "The new system is fast. ______, many older staff find it difficult to use.",
+        "options": [
+          "Although",
+          "However",
+          "Because",
+          "Despite"
+        ],
+        "answer": 1,
+        "why": "A new sentence, a contrast and a comma after the gap → <b>However,</b>. <i>Although</i> and <i>Because</i> must join two clauses and are never followed by a comma alone; <i>Despite</i> needs a noun."
+      },
+      {
+        "q": "______ the office opens at 8 a.m., many people start queuing at 7.",
+        "options": [
+          "Despite",
+          "However",
+          "Although",
+          "So"
+        ],
+        "answer": 2,
+        "why": "A clause follows (<i>the office opens …</i>) and the two ideas contrast → <b>Although</b>. <i>Despite</i> needs a noun; <i>However</i> cannot join two clauses in one sentence; <i>So</i> cannot start this clause."
+      },
+      {
+        "q": "Sokha wanted to attend the workshop, ______ she had to finish an urgent report.",
+        "options": [
+          "but",
+          "so",
+          "because",
+          "despite"
+        ],
+        "answer": 0,
+        "why": "She wanted to go, but something stopped her → contrast → <b>but</b>. <i>so</i> and <i>because</i> do not make sense here; <i>despite</i> needs a noun, not a clause."
+      },
+      {
+        "q": "The project was delayed ______ a shortage of building materials.",
+        "options": [
+          "because",
+          "because of",
+          "so",
+          "although"
+        ],
+        "answer": 1,
+        "why": "A reason that is a noun phrase (<i>a shortage of …</i>) → <b>because of</b>. <i>because</i> needs a clause; <i>so</i> introduces a result; <i>although</i> shows a contrast and needs a clause."
+      },
+      {
+        "q": "The exam was very difficult. ______, more than 70 percent of candidates passed.",
+        "options": [
+          "Although",
+          "Despite",
+          "Because",
+          "However"
+        ],
+        "answer": 3,
+        "why": "A new sentence + a surprising contrast + a comma → <b>However,</b>. <i>Although</i> and <i>Because</i> need a clause after them, not a comma; <i>Despite</i> needs a noun."
+      },
+      {
+        "q": "______ his lack of experience, Vannak was chosen to lead the team.",
+        "options": [
+          "Despite",
+          "Although",
+          "Because",
+          "However"
+        ],
+        "answer": 0,
+        "why": "<i>his lack of experience</i> is a noun phrase, and being chosen is a surprise → <b>Despite</b>. <i>Although</i> needs a subject + verb; <i>Because</i> would need <i>of</i> and is not logical; <i>However</i> cannot go before a noun like this."
+      },
+      {
+        "q": "The deadline was very close, ______ the whole team worked late.",
+        "options": [
+          "despite",
+          "although",
+          "because",
+          "so"
+        ],
+        "answer": 3,
+        "why": "The team worked late as a result of the close deadline → <b>so</b>. <i>because</i> reverses the cause and the result; <i>although</i> shows a contrast, which is not logical; <i>despite</i> needs a noun."
+      },
+      {
+        "q": "Despite ______, the ministry finished the project on time.",
+        "options": [
+          "it was a small budget",
+          "the budget was small",
+          "the small budget",
+          "small the budget"
+        ],
+        "answer": 2,
+        "why": "<i>Despite</i> must be followed by a noun phrase (or -ing) → <b>the small budget</b>. <i>it was a small budget</i> and <i>the budget was small</i> are clauses and would need <i>although</i>; <i>small the budget</i> has the wrong word order."
+      },
+      {
+        "q": "The training room is small, ______ it has a good projector.",
+        "options": [
+          "because",
+          "but",
+          "so",
+          "despite"
+        ],
+        "answer": 1,
+        "why": "Small (bad) vs a good projector (good) → contrast → <b>but</b>. <i>because</i> and <i>so</i> show cause and result, which make no sense here; <i>despite</i> needs a noun."
+      },
+      {
+        "q": "______ the price of rice went up, farmers’ incomes did not increase.",
+        "options": [
+          "Despite",
+          "However",
+          "Because",
+          "Although"
+        ],
+        "answer": 3,
+        "why": "A clause follows and the result is a surprise → <b>Although</b>. <i>Despite</i> needs a noun (<i>despite the rise in …</i>); <i>However</i> cannot join two clauses; <i>Because</i> is not logical."
+      },
+      {
+        "q": "Many flights were cancelled ______ the storm.",
+        "options": [
+          "because of",
+          "because",
+          "although",
+          "however"
+        ],
+        "answer": 0,
+        "why": "The reason is a noun (<i>the storm</i>) → <b>because of</b>. <i>because</i> needs a subject + verb (<i>because there was a storm</i>); <i>although</i> shows a contrast; <i>however</i> starts a new sentence."
+      },
+      {
+        "q": "Although the office was busy, ______ staff helped every visitor quickly.",
+        "options": [
+          "but the",
+          "so the",
+          "the",
+          "however the"
+        ],
+        "answer": 2,
+        "why": "<i>Although</i> already joins the two clauses, so no second linker is needed → <b>the</b> staff. <i>Although … but</i> is a common mistake; <i>so</i> and <i>however</i> would also add a second linker."
+      },
+      {
+        "q": "______ the printer was broken, we sent the documents by email.",
+        "options": [
+          "Despite",
+          "Because",
+          "However",
+          "So"
+        ],
+        "answer": 1,
+        "why": "The broken printer is the reason for sending by email, and a clause follows → <b>Because</b>. <i>Despite</i> needs a noun; <i>However</i> cannot join two clauses; <i>So</i> cannot start the reason clause."
+      },
+      {
+        "q": "The provincial hall is far from the city centre, ______ many visitors still come every day.",
+        "options": [
+          "because",
+          "so",
+          "but",
+          "despite"
+        ],
+        "answer": 2,
+        "why": "<i>still</i> shows a surprise → contrast → <b>but</b>. <i>so</i> would mean being far away causes more visitors, which is not logical; <i>because</i> is also not logical; <i>despite</i> needs a noun."
+      },
+      {
+        "q": "______ living in Phnom Penh for ten years, Dara still gets lost in the city.",
+        "options": [
+          "Despite",
+          "In spite",
+          "However",
+          "Because"
+        ],
+        "answer": 0,
+        "why": "An -ing form follows and <i>still</i> shows a contrast → <b>Despite</b> living. <i>In spite</i> needs <i>of</i> (<i>in spite of living</i>); <i>However</i> cannot go before -ing like this; <i>Because</i> needs a clause and is not logical."
+      },
+      {
+        "q": "The training course was free, ______ only a few people signed up.",
+        "options": [
+          "because",
+          "so",
+          "despite",
+          "but"
+        ],
+        "answer": 3,
+        "why": "Free (we expect many people) vs only a few people → contrast → <b>but</b>. <i>so</i> and <i>because</i> show cause and result, which are not logical here; <i>despite</i> needs a noun."
+      },
+      {
+        "q": "The committee approved the plan ______ some members were against it.",
+        "options": [
+          "despite",
+          "although",
+          "because of",
+          "however"
+        ],
+        "answer": 1,
+        "why": "A clause follows (<i>some members were …</i>) and the ideas contrast → <b>although</b>. <i>despite</i> and <i>because of</i> need a noun, not a clause; <i>however</i> cannot join two clauses without a full stop or semicolon."
+      }
+    ]
   }
 ]

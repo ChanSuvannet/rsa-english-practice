@@ -23,7 +23,9 @@ describe("exam draw", () => {
   it("uses whatever exists in a small (preview) bank", () => {
     const b1 = banks.b1.exam;
     const items = resolveDraw(b1, drawExam(b1, seededRng(2)));
-    expect(items).toHaveLength(b1.grammar.length + b1.vocabulary.length + b1.reading.reduce((s, p) => s + p.questions.length, 0));
+    expect(items.filter((x) => x.section === "grammar")).toHaveLength(Math.min(60, b1.grammar.length));
+    expect(items.filter((x) => x.section === "vocabulary")).toHaveLength(Math.min(45, b1.vocabulary.length));
+    expect(new Set(items.filter((x) => x.section === "reading").map((x) => x.passage?.id)).size).toBe(Math.min(5, b1.reading.length));
   });
 
   it("different seeds give different draws", () => {

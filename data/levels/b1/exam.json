@@ -129,6 +129,942 @@
       ],
       "answer": 1,
       "why": "<i>in 2018</i> is a finished time → past simple <b>finished</b>."
+    },
+    {
+      "id": "g-051",
+      "tag": "quantifiers",
+      "q": "How ______ money does the province need for the new hospital?",
+      "options": [
+        "a few",
+        "many",
+        "much",
+        "few"
+      ],
+      "answer": 2,
+      "why": "<i>money</i> is uncountable → <b>How much</b>. <i>many</i>, <i>a few</i> and <i>few</i> are for plural countable nouns."
+    },
+    {
+      "id": "g-052",
+      "tag": "quantifiers",
+      "q": "The minister answered only ______ questions because she had to leave early.",
+      "options": [
+        "a few",
+        "a little",
+        "much",
+        "little"
+      ],
+      "answer": 0,
+      "why": "<i>questions</i> is plural countable and the number was small → <b>a few</b>. <i>a little</i>, <i>much</i> and <i>little</i> are for uncountable nouns."
+    },
+    {
+      "id": "g-053",
+      "tag": "quantifiers",
+      "q": "There isn’t ______ paper left in the printer.",
+      "options": [
+        "a few",
+        "some",
+        "many",
+        "any"
+      ],
+      "answer": 3,
+      "why": "Negative sentence + uncountable <i>paper</i> → <b>any</b>. <i>some</i> is for positive sentences; <i>many</i> and <i>a few</i> are for countable nouns."
+    },
+    {
+      "id": "g-054",
+      "tag": "quantifiers",
+      "q": "The government has spent a lot of money on ______ for rural schools.",
+      "options": [
+        "new furnitures",
+        "new furniture",
+        "a new furniture",
+        "many new furniture"
+      ],
+      "answer": 1,
+      "why": "<i>furniture</i> is uncountable: no -s, no <i>a</i>, no <i>many</i> → <b>new furniture</b>."
+    },
+    {
+      "id": "g-055",
+      "tag": "quantifiers",
+      "q": "This year, ______ candidates failed the exam than last year, so the results are better.",
+      "options": [
+        "less",
+        "fewer",
+        "little",
+        "much"
+      ],
+      "answer": 1,
+      "why": "<i>candidates</i> is plural countable and <i>than</i> needs a comparative → <b>fewer</b>. <i>less</i> is for uncountable nouns."
+    },
+    {
+      "id": "g-056",
+      "tag": "quantifiers",
+      "q": "We need ______ more information before we can make a decision.",
+      "options": [
+        "several",
+        "a few",
+        "many",
+        "a little"
+      ],
+      "answer": 3,
+      "why": "<i>information</i> is uncountable → <b>a little more information</b>. <i>a few</i>, <i>many</i> and <i>several</i> are for countable nouns."
+    },
+    {
+      "id": "g-057",
+      "tag": "quantifiers",
+      "q": "Could you give me ______ help with these forms, please?",
+      "options": [
+        "some",
+        "many",
+        "a few",
+        "an"
+      ],
+      "answer": 0,
+      "why": "In a polite request we use <b>some</b>, and <i>help</i> is uncountable. <i>many</i> and <i>a few</i> need countable nouns; <i>an help</i> is wrong."
+    },
+    {
+      "id": "g-058",
+      "tag": "quantifiers",
+      "q": "The World Food Programme delivered a large ______ of rice to the flooded villages.",
+      "options": [
+        "many",
+        "number",
+        "amount",
+        "few"
+      ],
+      "answer": 2,
+      "why": "<i>rice</i> is uncountable → <b>a large amount of</b>. <i>a large number of</i> is for plural countable nouns."
+    },
+    {
+      "id": "g-059",
+      "tag": "comparatives-superlatives",
+      "q": "Kep is ______ than Phnom Penh.",
+      "options": [
+        "much more smaller",
+        "more small",
+        "smallest",
+        "much smaller"
+      ],
+      "answer": 3,
+      "why": "<i>small</i> is short → <b>smaller</b>; <i>much</i> can make a comparative stronger. <i>more small</i> and <i>more smaller</i> are wrong; <i>smallest</i> cannot go with <i>than</i>."
+    },
+    {
+      "id": "g-060",
+      "tag": "comparatives-superlatives",
+      "q": "This is ______ building in the province.",
+      "options": [
+        "the taller",
+        "the tallest",
+        "tallest",
+        "the most tall"
+      ],
+      "answer": 1,
+      "why": "<i>in the province</i> = first in a group → <b>the tallest</b>. A short adjective takes -est, not <i>most</i>."
+    },
+    {
+      "id": "g-061",
+      "tag": "comparatives-superlatives",
+      "q": "The new hospital is ______ than the old one.",
+      "options": [
+        "more modern",
+        "modernest",
+        "most modern",
+        "more moderner"
+      ],
+      "answer": 0,
+      "why": "<i>modern</i> is a long adjective → <b>more modern</b> + than. <i>most</i> and <i>-est</i> are superlatives; <i>more moderner</i> is a double comparative."
+    },
+    {
+      "id": "g-062",
+      "tag": "comparatives-superlatives",
+      "q": "The traffic in the city is getting ______.",
+      "options": [
+        "worst and worst",
+        "badder and badder",
+        "worse and worse",
+        "more bad"
+      ],
+      "answer": 2,
+      "why": "To show that something keeps changing, we repeat the comparative: <b>worse and worse</b>. <i>bad</i> is irregular (bad – worse – worst)."
+    },
+    {
+      "id": "g-063",
+      "tag": "comparatives-superlatives",
+      "q": "My office is not as large ______ yours.",
+      "options": [
+        "that",
+        "than",
+        "as",
+        "then"
+      ],
+      "answer": 2,
+      "why": "The pattern is <b>not as … as</b>. <i>than</i> only follows a comparative."
+    },
+    {
+      "id": "g-064",
+      "tag": "comparatives-superlatives",
+      "q": "Mr Samnang is the ______ officer in our team; he always helps everyone.",
+      "options": [
+        "kindest",
+        "kinder",
+        "most kindest",
+        "more kind"
+      ],
+      "answer": 0,
+      "why": "<i>the … in our team</i> → superlative. <i>kind</i> is short → <b>the kindest</b>. <i>most kindest</i> is a double superlative."
+    },
+    {
+      "id": "g-065",
+      "tag": "comparatives-superlatives",
+      "q": "The results this year are ______ than we expected.",
+      "options": [
+        "gooder",
+        "better",
+        "best",
+        "more good"
+      ],
+      "answer": 1,
+      "why": "<i>good</i> is irregular: good – <b>better</b> – the best. <i>gooder</i> and <i>more good</i> are wrong; <i>best</i> cannot go with <i>than</i>."
+    },
+    {
+      "id": "g-066",
+      "tag": "comparatives-superlatives",
+      "q": "Laos has ______ population than Cambodia.",
+      "options": [
+        "a more small",
+        "smaller",
+        "the smallest",
+        "a smaller"
+      ],
+      "answer": 3,
+      "why": "<i>than</i> → comparative, and the singular noun <i>population</i> needs an article → <b>a smaller population</b>. <i>more small</i> is wrong for a short adjective."
+    },
+    {
+      "id": "g-067",
+      "tag": "modal-verbs",
+      "q": "Every visitor ______ show an ID card at the gate. This is a security rule.",
+      "options": [
+        "must",
+        "might",
+        "can",
+        "could"
+      ],
+      "answer": 0,
+      "why": "“This is a security rule” = obligation → <b>must</b>. <i>might</i> and <i>could</i> express possibility; <i>can</i> expresses ability or permission, not a rule."
+    },
+    {
+      "id": "g-068",
+      "tag": "modal-verbs",
+      "q": "You ______ pay to visit the National Museum today – entry is free.",
+      "options": [
+        "have to",
+        "mustn’t",
+        "don’t have to",
+        "has to"
+      ],
+      "answer": 2,
+      "why": "Entry is free, so paying is not necessary → <b>don’t have to</b>. <i>mustn’t</i> would mean paying is forbidden; <i>have to</i> is the opposite, and <i>has to</i> does not agree with <i>you</i>."
+    },
+    {
+      "id": "g-069",
+      "tag": "modal-verbs",
+      "q": "When I was a student, I ______ study late at night, but now I get tired early.",
+      "options": [
+        "can",
+        "could",
+        "must",
+        "should"
+      ],
+      "answer": 1,
+      "why": "Past ability (<i>When I was a student</i>) → <b>could</b>. <i>can</i> is present; <i>must</i> and <i>should</i> are not about ability."
+    },
+    {
+      "id": "g-070",
+      "tag": "modal-verbs",
+      "q": "Mr Visal ______ three languages: Khmer, English and Thai.",
+      "options": [
+        "is can speak",
+        "cans speak",
+        "can to speak",
+        "can speak"
+      ],
+      "answer": 3,
+      "why": "Modal + base form → <b>can speak</b>. Modals take no <i>-s</i>, no <i>to</i> and no <i>is</i>."
+    },
+    {
+      "id": "g-071",
+      "tag": "modal-verbs",
+      "q": "Last week, the team ______ work on Saturday to finish the budget.",
+      "options": [
+        "have to",
+        "must",
+        "has to",
+        "had to"
+      ],
+      "answer": 3,
+      "why": "<i>Last week</i> is past, and <i>must</i> has no past form → <b>had to</b>."
+    },
+    {
+      "id": "g-072",
+      "tag": "modal-verbs",
+      "q": "I’m not sure, but the meeting ______ be cancelled because of the storm.",
+      "options": [
+        "must",
+        "might",
+        "has to",
+        "might to"
+      ],
+      "answer": 1,
+      "why": "“I’m not sure” → possibility → <b>might</b> + base form. <i>must</i> and <i>has to</i> would show certainty; <i>might to</i> is a wrong form."
+    },
+    {
+      "id": "g-073",
+      "tag": "modal-verbs",
+      "q": "You ______ touch that machine – it is very dangerous.",
+      "options": [
+        "needn’t",
+        "don’t have to",
+        "mustn’t",
+        "can"
+      ],
+      "answer": 2,
+      "why": "Dangerous → it is forbidden → <b>mustn’t</b>. <i>don’t have to</i> and <i>needn’t</i> only mean “not necessary”; <i>can</i> gives permission."
+    },
+    {
+      "id": "g-074",
+      "tag": "modal-verbs",
+      "q": "If you feel sick, you ______ see a doctor.",
+      "options": [
+        "should",
+        "should to",
+        "ought",
+        "shoulds"
+      ],
+      "answer": 0,
+      "why": "Advice → <b>should</b> + base form. <i>should to</i> and <i>shoulds</i> are wrong forms; <i>ought</i> needs <i>to</i>."
+    },
+    {
+      "id": "g-075",
+      "tag": "gerund-infinitive",
+      "q": "The director agreed ______ our request for more staff.",
+      "options": [
+        "considering",
+        "to consider",
+        "consider",
+        "considered"
+      ],
+      "answer": 1,
+      "why": "<i>agree</i> is followed by <b>to + verb</b>: <i>agreed to consider</i>."
+    },
+    {
+      "id": "g-076",
+      "tag": "gerund-infinitive",
+      "q": "Many young people enjoy ______ in the ASEAN youth programme.",
+      "options": [
+        "took part",
+        "to take part",
+        "take part",
+        "taking part"
+      ],
+      "answer": 3,
+      "why": "<i>enjoy</i> is followed by <b>-ing</b>: <i>enjoy taking part</i>."
+    },
+    {
+      "id": "g-077",
+      "tag": "gerund-infinitive",
+      "q": "We are interested in ______ the training on public finance.",
+      "options": [
+        "to attend",
+        "attend",
+        "attending",
+        "attended"
+      ],
+      "answer": 2,
+      "why": "After the preposition <i>in</i> we use <b>-ing</b>: <i>interested in attending</i>."
+    },
+    {
+      "id": "g-078",
+      "tag": "gerund-infinitive",
+      "q": "The company failed ______ its taxes on time.",
+      "options": [
+        "to pay",
+        "paying",
+        "pay",
+        "paid"
+      ],
+      "answer": 0,
+      "why": "<i>fail</i> is followed by <b>to + verb</b>: <i>failed to pay</i>."
+    },
+    {
+      "id": "g-079",
+      "tag": "gerund-infinitive",
+      "q": "Please finish ______ the documents before you go home.",
+      "options": [
+        "checking",
+        "to check",
+        "check",
+        "checked"
+      ],
+      "answer": 0,
+      "why": "<i>finish</i> is followed by <b>-ing</b>: <i>finish checking</i>."
+    },
+    {
+      "id": "g-080",
+      "tag": "gerund-infinitive",
+      "q": "He left the office without ______ goodbye.",
+      "options": [
+        "to say",
+        "say",
+        "saying",
+        "said"
+      ],
+      "answer": 2,
+      "why": "<i>without</i> is a preposition, so it takes <b>-ing</b>: <i>without saying</i>."
+    },
+    {
+      "id": "g-081",
+      "tag": "gerund-infinitive",
+      "q": "The government expects ______ the new bridge next year.",
+      "options": [
+        "opened",
+        "opening",
+        "open",
+        "to open"
+      ],
+      "answer": 3,
+      "why": "<i>expect</i> is followed by <b>to + verb</b>: <i>expects to open</i>."
+    },
+    {
+      "id": "g-082",
+      "tag": "gerund-infinitive",
+      "q": "Have you considered ______ for a job at the Ministry of Commerce?",
+      "options": [
+        "to apply",
+        "applying",
+        "apply",
+        "applied"
+      ],
+      "answer": 1,
+      "why": "<i>consider</i> is followed by <b>-ing</b>: <i>considered applying</i>."
+    },
+    {
+      "id": "g-083",
+      "tag": "conditionals",
+      "q": "If you ______ late again, the director will be angry.",
+      "options": [
+        "were",
+        "will be",
+        "are",
+        "would be"
+      ],
+      "answer": 2,
+      "why": "<i>will be angry</i> → first conditional → present simple <b>are</b> in the if-clause. No <i>will</i> after <i>if</i>."
+    },
+    {
+      "id": "g-084",
+      "tag": "conditionals",
+      "q": "If I had more time, I ______ a new language.",
+      "options": [
+        "would learn",
+        "will learn",
+        "learn",
+        "learned"
+      ],
+      "answer": 0,
+      "why": "<i>had</i> in the if-clause → second conditional → <b>would learn</b>."
+    },
+    {
+      "id": "g-085",
+      "tag": "conditionals",
+      "q": "We will go to Kep on Sunday unless it ______.",
+      "options": [
+        "rained",
+        "doesn’t rain",
+        "will rain",
+        "rains"
+      ],
+      "answer": 3,
+      "why": "<i>unless</i> = if not, so the verb is positive and in the present simple → <b>rains</b>. <i>doesn’t rain</i> makes a double negative."
+    },
+    {
+      "id": "g-086",
+      "tag": "conditionals",
+      "q": "If she ______ the answer, she would tell us.",
+      "options": [
+        "knows",
+        "knew",
+        "will know",
+        "would know"
+      ],
+      "answer": 1,
+      "why": "<i>would tell</i> → second conditional → past simple <b>knew</b>."
+    },
+    {
+      "id": "g-087",
+      "tag": "conditionals",
+      "q": "The office ______ early if there is no electricity.",
+      "options": [
+        "would close",
+        "will close",
+        "closed",
+        "closing"
+      ],
+      "answer": 1,
+      "why": "<i>there is</i> (present) → first conditional → <b>will close</b>."
+    },
+    {
+      "id": "g-088",
+      "tag": "conditionals",
+      "q": "If I ______ a car, I would drive to Siem Reap.",
+      "options": [
+        "would have",
+        "have",
+        "will have",
+        "had"
+      ],
+      "answer": 3,
+      "why": "<i>would drive</i> → second conditional → past simple <b>had</b> (I don’t have a car now)."
+    },
+    {
+      "id": "g-089",
+      "tag": "conditionals",
+      "q": "If the minister ______ tomorrow, we will start the meeting without him.",
+      "options": [
+        "doesn’t come",
+        "won’t come",
+        "didn’t come",
+        "wouldn’t come"
+      ],
+      "answer": 0,
+      "why": "<i>will start</i> → first conditional → present simple <b>doesn’t come</b>. No <i>will</i> or <i>would</i> after <i>if</i>."
+    },
+    {
+      "id": "g-090",
+      "tag": "conditionals",
+      "q": "If it ______ my decision, I would give all teachers a higher salary.",
+      "options": [
+        "will be",
+        "is",
+        "were",
+        "be"
+      ],
+      "answer": 2,
+      "why": "<i>would give</i> → second conditional → <b>were</b> (it is not my decision)."
+    },
+    {
+      "id": "g-091",
+      "tag": "passive-voice",
+      "q": "The new district bridge ______ last year.",
+      "options": [
+        "was completed",
+        "completed",
+        "is completed",
+        "has completed"
+      ],
+      "answer": 0,
+      "why": "A bridge is completed by workers → passive; <i>last year</i> → past simple: <b>was completed</b>."
+    },
+    {
+      "id": "g-092",
+      "tag": "passive-voice",
+      "q": "Khmer ______ in Cambodia and in parts of Thailand and Vietnam.",
+      "options": [
+        "speaks",
+        "is spoken",
+        "spoken",
+        "is speaking"
+      ],
+      "answer": 1,
+      "why": "A language is spoken by people → passive; a general fact → present simple: <b>is spoken</b>. <i>spoken</i> alone has no <i>be</i>."
+    },
+    {
+      "id": "g-093",
+      "tag": "passive-voice",
+      "q": "All visitors ______ to show their ID cards at the gate.",
+      "options": [
+        "ask",
+        "asking",
+        "are asked",
+        "is asked"
+      ],
+      "answer": 2,
+      "why": "The guards ask the visitors → passive; plural subject → <b>are asked</b>. <i>is asked</i> does not agree with <i>visitors</i>."
+    },
+    {
+      "id": "g-094",
+      "tag": "passive-voice",
+      "q": "The winners of the award ______ at a ceremony last Friday.",
+      "options": [
+        "announced",
+        "are announced",
+        "announce",
+        "were announced"
+      ],
+      "answer": 3,
+      "why": "The winners did not announce anything → passive; <i>last Friday</i> + plural → <b>were announced</b>."
+    },
+    {
+      "id": "g-095",
+      "tag": "passive-voice",
+      "q": "The report was prepared ______ a team of young officials.",
+      "options": [
+        "by",
+        "from",
+        "of",
+        "at"
+      ],
+      "answer": 0,
+      "why": "In the passive, the doer comes after <b>by</b>: <i>prepared by a team</i>."
+    },
+    {
+      "id": "g-096",
+      "tag": "passive-voice",
+      "q": "The flight to Bangkok ______ yesterday because of bad weather.",
+      "options": [
+        "cancelled",
+        "was cancelled",
+        "is cancel",
+        "was cancel"
+      ],
+      "answer": 1,
+      "why": "The airline cancelled the flight → passive; <i>yesterday</i> → <b>was cancelled</b>. The passive needs the past participle, so <i>is cancel</i> and <i>was cancel</i> are wrong."
+    },
+    {
+      "id": "g-097",
+      "tag": "passive-voice",
+      "q": "These computers ______ in Japan and then sent to Cambodia.",
+      "options": [
+        "make",
+        "are making",
+        "are made",
+        "is made"
+      ],
+      "answer": 2,
+      "why": "Computers are made by a company → passive; plural subject → <b>are made</b>, which matches <i>sent</i> after <i>and</i>."
+    },
+    {
+      "id": "g-098",
+      "tag": "passive-voice",
+      "q": "Nobody was hurt when the old building ______ down last year.",
+      "options": [
+        "was fallen",
+        "is fallen",
+        "was fall",
+        "fell"
+      ],
+      "answer": 3,
+      "why": "<i>fall</i> has no object, so it has no passive → past simple <b>fell</b>. <i>was fallen</i> is never correct."
+    },
+    {
+      "id": "g-099",
+      "tag": "relative-clauses",
+      "q": "The doctor ______ works at the district hospital is from Kampong Thom.",
+      "options": [
+        "which",
+        "who",
+        "where",
+        "whose"
+      ],
+      "answer": 1,
+      "why": "A person + the clause needs a subject for <i>works</i> → <b>who</b>."
+    },
+    {
+      "id": "g-100",
+      "tag": "relative-clauses",
+      "q": "Kep, ______ is a small province by the sea, is famous for its crab.",
+      "options": [
+        "who",
+        "that",
+        "which",
+        "where"
+      ],
+      "answer": 2,
+      "why": "A place used as a thing, between commas, and <i>is</i> needs a subject → <b>which</b>. <i>that</i> never follows a comma."
+    },
+    {
+      "id": "g-101",
+      "tag": "relative-clauses",
+      "q": "This is the room ______ the exam will take place.",
+      "options": [
+        "which",
+        "who",
+        "whose",
+        "where"
+      ],
+      "answer": 3,
+      "why": "A place + a complete clause (<i>the exam will take place</i>) → <b>where</b>."
+    },
+    {
+      "id": "g-102",
+      "tag": "relative-clauses",
+      "q": "I spoke to the man ______ car was parked in front of the gate.",
+      "options": [
+        "whose",
+        "who",
+        "which",
+        "where"
+      ],
+      "answer": 0,
+      "why": "<i>his car</i> → <b>whose car</b>. A noun follows the gap, so we need the possessive word."
+    },
+    {
+      "id": "g-103",
+      "tag": "relative-clauses",
+      "q": "The form ______ you need is on the second floor.",
+      "options": [
+        "who",
+        "whose",
+        "that",
+        "where"
+      ],
+      "answer": 2,
+      "why": "A thing, no commas, and <i>need</i> needs an object → <b>that</b>."
+    },
+    {
+      "id": "g-104",
+      "tag": "relative-clauses",
+      "q": "My manager, ______ studied in France, speaks French very well.",
+      "options": [
+        "that",
+        "which",
+        "whose",
+        "who"
+      ],
+      "answer": 3,
+      "why": "A person + commas → <b>who</b>. <i>that</i> never follows a comma; <i>which</i> is for things."
+    },
+    {
+      "id": "g-105",
+      "tag": "relative-clauses",
+      "q": "The building ______ we work in is very old.",
+      "options": [
+        "which",
+        "where",
+        "who",
+        "whose"
+      ],
+      "answer": 0,
+      "why": "The clause ends with <i>in</i>, so we need the object of <i>in</i> → <b>which</b>. <i>where … in</i> says “in” twice."
+    },
+    {
+      "id": "g-106",
+      "tag": "relative-clauses",
+      "q": "The officials ______ names are on this list must attend the meeting.",
+      "options": [
+        "who",
+        "whose",
+        "which",
+        "who’s"
+      ],
+      "answer": 1,
+      "why": "<i>their names</i> → <b>whose names</b>. <i>who’s</i> means <i>who is</i>."
+    },
+    {
+      "id": "g-107",
+      "tag": "prepositions-time-place",
+      "q": "The office is closed ______ Sundays.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "since"
+      ],
+      "answer": 2,
+      "why": "Days of the week take <b>on</b>: <i>on Sundays</i>."
+    },
+    {
+      "id": "g-108",
+      "tag": "prepositions-time-place",
+      "q": "Please send me the report ______ Wednesday at the latest.",
+      "options": [
+        "until",
+        "since",
+        "during",
+        "by"
+      ],
+      "answer": 3,
+      "why": "<i>at the latest</i> = a deadline for one action → <b>by</b>. <i>until</i> is for an action that continues."
+    },
+    {
+      "id": "g-109",
+      "tag": "prepositions-time-place",
+      "q": "I have lived in Phnom Penh ______ ten years.",
+      "options": [
+        "for",
+        "since",
+        "during",
+        "in"
+      ],
+      "answer": 0,
+      "why": "<i>ten years</i> is a length of time + present perfect → <b>for</b>. <i>since</i> needs a starting point."
+    },
+    {
+      "id": "g-110",
+      "tag": "prepositions-time-place",
+      "q": "The new hospital will open ______ 2027.",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "since"
+      ],
+      "answer": 1,
+      "why": "A year takes <b>in</b>: <i>in 2027</i>."
+    },
+    {
+      "id": "g-111",
+      "tag": "prepositions-time-place",
+      "q": "Our team waited ______ 7 p.m., but the visitors did not arrive.",
+      "options": [
+        "by",
+        "since",
+        "during",
+        "until"
+      ],
+      "answer": 3,
+      "why": "<i>waited</i> continues up to a time → <b>until</b> 7 p.m. <i>by</i> is a deadline for one action."
+    },
+    {
+      "id": "g-112",
+      "tag": "prepositions-time-place",
+      "q": "We will arrive ______ the airport at about 6 p.m.",
+      "options": [
+        "at",
+        "in",
+        "to",
+        "on"
+      ],
+      "answer": 0,
+      "why": "We arrive <b>at</b> a building or point (<i>at the airport</i>) and <i>in</i> a city or country. <i>arrive to</i> is never correct."
+    },
+    {
+      "id": "g-113",
+      "tag": "prepositions-time-place",
+      "q": "Many tourists come to Cambodia ______ the dry season.",
+      "options": [
+        "since",
+        "during",
+        "until",
+        "by"
+      ],
+      "answer": 1,
+      "why": "<i>the dry season</i> is a period (a noun) and the action happens inside it → <b>during</b>."
+    },
+    {
+      "id": "g-114",
+      "tag": "prepositions-time-place",
+      "q": "There has been no rain ______ March.",
+      "options": [
+        "for",
+        "ago",
+        "since",
+        "at"
+      ],
+      "answer": 2,
+      "why": "Present perfect + a starting point (<i>March</i>) → <b>since</b>. <i>for</i> needs a length of time; <i>ago</i> goes after a period and with the past simple."
+    },
+    {
+      "id": "g-115",
+      "tag": "linking-words",
+      "q": "The school was closed ______ the flood.",
+      "options": [
+        "because",
+        "although",
+        "so",
+        "because of"
+      ],
+      "answer": 3,
+      "why": "The reason is a noun (<i>the flood</i>) → <b>because of</b>. <i>because</i> needs a clause."
+    },
+    {
+      "id": "g-116",
+      "tag": "linking-words",
+      "q": "It was raining heavily. ______, the ceremony went ahead as planned.",
+      "options": [
+        "Although",
+        "Because",
+        "However",
+        "Despite"
+      ],
+      "answer": 2,
+      "why": "A new sentence + a contrast + a comma → <b>However,</b>. <i>Although</i> and <i>Despite</i> cannot be followed by a comma alone."
+    },
+    {
+      "id": "g-117",
+      "tag": "linking-words",
+      "q": "______ he was tired, the officer continued working until midnight.",
+      "options": [
+        "Although",
+        "Despite",
+        "However",
+        "Because of"
+      ],
+      "answer": 0,
+      "why": "A clause follows (<i>he was tired</i>) and the ideas contrast → <b>Although</b>. <i>Despite</i> and <i>Because of</i> need a noun."
+    },
+    {
+      "id": "g-118",
+      "tag": "linking-words",
+      "q": "The computer was very old, ______ the office bought a new one.",
+      "options": [
+        "because",
+        "so",
+        "although",
+        "despite"
+      ],
+      "answer": 1,
+      "why": "Buying a new one is the result of the old computer → <b>so</b>."
+    },
+    {
+      "id": "g-119",
+      "tag": "linking-words",
+      "q": "______ the long journey, the delegates were ready for the meeting.",
+      "options": [
+        "Although",
+        "Despite",
+        "Because",
+        "However"
+      ],
+      "answer": 1,
+      "why": "A noun phrase follows (<i>the long journey</i>) and the ideas contrast → <b>Despite</b>. <i>Although</i> needs a clause."
+    },
+    {
+      "id": "g-120",
+      "tag": "linking-words",
+      "q": "I called the department twice, ______ nobody answered.",
+      "options": [
+        "but",
+        "so",
+        "because",
+        "despite"
+      ],
+      "answer": 0,
+      "why": "I called, yet nobody answered → contrast → <b>but</b>. <i>despite</i> cannot go before a clause."
+    },
+    {
+      "id": "g-121",
+      "tag": "linking-words",
+      "q": "The farmers lost their crops ______ there was no rain for three months.",
+      "options": [
+        "although",
+        "despite",
+        "however",
+        "because"
+      ],
+      "answer": 3,
+      "why": "<i>there was no rain</i> is the reason, and it is a clause → <b>because</b>."
+    },
+    {
+      "id": "g-122",
+      "tag": "linking-words",
+      "q": "Despite ______ hard, Sophal did not pass the exam.",
+      "options": [
+        "he studied",
+        "study",
+        "studying",
+        "to study"
+      ],
+      "answer": 2,
+      "why": "<i>Despite</i> is followed by a noun or an -ing form → <b>studying</b>. <i>Despite he studied</i> is wrong; use <i>Although he studied</i>."
     }
   ],
   "vocabulary": [
