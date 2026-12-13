@@ -41,3 +41,11 @@ test("the built page carries the course list with built flags and the shared log
   assert.strictEqual(course.find((x) => x.id === "b1-grammar-02").built, false);
   assert.match(html, /function nextLesson/);
 });
+
+test("new_lesson.py fails when the id is not in course.json", () => {
+  const dir = project();
+  fs.copyFileSync(path.join(dir, "data", "lessons", "b1-grammar-01.js"), path.join(dir, "data", "lessons", "b1-grammar-09.js"));
+  const b = spawnSync(PY, [path.join(dir, "scripts", "new_lesson.py"), "b1-grammar-09"], { encoding: "utf8" });
+  assert.notStrictEqual(b.status, 0);
+  assert.match(b.stderr, /b1-grammar-09 is not in data\/course.json/);
+});

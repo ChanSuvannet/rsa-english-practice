@@ -92,7 +92,7 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding:22px 0 40px;colo
 footer .wrap{display:flex;gap:12px 24px;flex-wrap:wrap;align-items:center}
 footer .sp{flex:1}
 .reset{border:1.5px solid var(--line);background:transparent;color:var(--pencil);border-radius:6px;padding:6px 12px;font:inherit;font-weight:600;cursor:pointer}
-.reset.armed{background:var(--wrong);border-color:var(--wrong);color:#fff}
+.reset.armed{background:var(--wrong);border-color:var(--wrong);color:var(--sheet)}
 
 @media (max-width:760px){
   .tracks{grid-template-columns:1fr;gap:0}
@@ -146,14 +146,14 @@ footer .sp{flex:1}
 const store = (() => { try { const t = "__t"; localStorage.setItem(t, t); localStorage.removeItem(t); return localStorage; } catch (e) { return { getItem(){ return null; }, setItem(){}, removeItem(){}, key(){ return null; }, length: 0 }; } })();
 const levels = [...new Set(COURSE.map(x => x.level))];
 const cont = continueLesson(COURSE, store);
-const anyDone = COURSE.some(x => isDone(store, x.id));
+const anyDone = hasStarted(COURSE, store);
 
 // lessons: status
 document.querySelectorAll(".ls[data-id]").forEach(el => {
   const id = el.dataset.id, s = readLesson(store, id), st = el.querySelector(".st");
   if (s && s.done){ el.classList.add("done"); st.textContent = `✓ ${s.best ?? s.last ?? ""}/10`; el.querySelector(".no").textContent = "✓"; }
   else if (s && s.answers && Object.keys(s.answers).length){ st.textContent = `${Object.keys(s.answers).length}/10`; }
-  if (cont && cont.id === id){ el.classList.add("next"); if (!(s && s.done)) st.textContent = anyDone ? "Next" : "Start here"; }
+  if (cont && cont.id === id){ el.classList.add("next"); if (!(s && s.done)){ const a = s && s.answers ? Object.keys(s.answers).length : 0; st.textContent = a ? `Next · ${a}/10` : (anyDone ? "Next" : "Start here"); } }
 });
 // levels: progress bars and which one is open
 levels.forEach(lv => {

@@ -36,6 +36,8 @@ if __name__ == "__main__":
         sys.exit(__doc__)
     want = sys.argv[1]
     course = course_list()
+    if want not in {x["id"] for x in course}:
+        sys.exit(f"{want} is not in data/course.json")
     if not (root / f"data/lessons/{want}.js").exists():
         sys.exit(f"missing data/lessons/{want}.js")
     for x in course:

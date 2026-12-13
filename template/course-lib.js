@@ -14,8 +14,11 @@ function nextLesson(course, id) {
 function continueLesson(course, storage) {
   return course.find((x) => x.built && !isDone(storage, x.id)) || null;
 }
+function hasStarted(course, storage) {
+  return course.some((x) => { const s = readLesson(storage, x.id); return !!s && (s.done || (s.answers && Object.keys(s.answers).length > 0)); });
+}
 function progress(course, storage, level) {
   const list = course.filter((x) => !level || x.level === level);
   return { done: list.filter((x) => isDone(storage, x.id)).length, total: list.length };
 }
-if (typeof module !== "undefined") module.exports = { lessonKey, readLesson, isDone, nextLesson, continueLesson, progress };
+if (typeof module !== "undefined") module.exports = { lessonKey, readLesson, isDone, nextLesson, continueLesson, hasStarted, progress };

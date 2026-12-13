@@ -48,3 +48,9 @@ test("progress counts done lessons out of all planned lessons in a level", () =>
   assert.deepStrictEqual(lib.progress(COURSE, s, "B1"), { done: 1, total: 3 });
   assert.deepStrictEqual(lib.progress(COURSE, s), { done: 1, total: 4 });
 });
+
+test("hasStarted is true when a lesson has answers but none is done", () => {
+  const s = store({ "rsa-lesson-b1-grammar-01": JSON.stringify({ answers: { 1: 2, 2: 0 } }) });
+  assert.strictEqual(lib.hasStarted(COURSE, s), true);
+  assert.strictEqual(lib.hasStarted(COURSE, store({})), false);
+});
