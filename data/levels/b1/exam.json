@@ -1197,7 +1197,1285 @@
       ],
       "answer": 2,
       "why": "Governments introduce a <b>policy</b> (គោលនយោបាយ) – a plan of action – to solve a problem. A minister, a commune and a civil servant are not plans."
+    },
+    {
+      "id": "v-011",
+      "tag": "postpone",
+      "q": "The workshop was <u>postponed</u> because of the heavy rain. The underlined word is closest in meaning to",
+      "options": [
+        "cancelled",
+        "moved to a later time",
+        "finished early",
+        "moved to another place"
+      ],
+      "answer": 1,
+      "why": "<b>postpone</b> = move to a later time (ពន្យារពេល). <i>cancelled</i> means it will not happen at all; <i>finished early</i> and <i>moved to another place</i> do not mean a later time."
+    },
+    {
+      "id": "v-012",
+      "tag": "eligible",
+      "q": "Only families with an IDPoor card are <u>eligible</u> for free treatment. The underlined word is closest in meaning to",
+      "options": [
+        "responsible",
+        "grateful",
+        "allowed to receive",
+        "asked to pay"
+      ],
+      "answer": 2,
+      "why": "<b>eligible</b> = having the right to receive something (មានសិទ្ធិ). <i>asked to pay</i> is the opposite of free treatment; <i>responsible</i> and <i>grateful</i> are different ideas."
+    },
+    {
+      "id": "v-013",
+      "tag": "submit",
+      "q": "Applicants must ______ their documents to the provincial office before 30 June.",
+      "options": [
+        "submit",
+        "apply",
+        "approve",
+        "attend"
+      ],
+      "answer": 0,
+      "why": "We <b>submit</b> (ដាក់ជូន) documents <i>to</i> an office. <i>apply</i> needs <i>for</i> (apply for a job); the office, not the applicant, <i>approves</i> documents; and we <i>attend</i> meetings or classes."
+    },
+    {
+      "id": "v-014",
+      "tag": "vacancy",
+      "q": "The Ministry of Commerce has a ______ for an accountant. Please send your CV by Friday.",
+      "options": [
+        "vacation",
+        "variety",
+        "valuation",
+        "vacancy"
+      ],
+      "answer": 3,
+      "why": "A <b>vacancy</b> (តំណែងទំនេរ) is a job that is free for someone to fill. A <i>vacation</i> is a holiday, a <i>variety</i> is a mix of different kinds, and a <i>valuation</i> says how much something is worth."
+    },
+    {
+      "id": "v-015",
+      "tag": "carry out",
+      "q": "The team will ______ a survey of 500 households next month.",
+      "options": [
+        "take off",
+        "turn down",
+        "carry out",
+        "put up"
+      ],
+      "answer": 2,
+      "why": "We <b>carry out</b> (អនុវត្ត / ធ្វើ) a survey, a study or a plan. <i>take off</i> is used for planes and clothes, <i>turn down</i> means refuse, and <i>put up</i> means build or raise."
+    },
+    {
+      "id": "v-016",
+      "tag": "confidential",
+      "q": "Staff records are <u>confidential</u>. The underlined word is closest in meaning to",
+      "options": [
+        "secret",
+        "complete",
+        "old",
+        "important"
+      ],
+      "answer": 0,
+      "why": "<b>confidential</b> = secret; only certain people may see it (សម្ងាត់). Records may also be complete, old or important, but none of these words means <i>secret</i>."
+    },
+    {
+      "id": "v-017",
+      "tag": "deal with",
+      "q": "This office was set up to ______ complaints from the public.",
+      "options": [
+        "look like",
+        "deal with",
+        "take after",
+        "run into"
+      ],
+      "answer": 1,
+      "why": "<b>deal with</b> = take action to solve (ដោះស្រាយ). <i>look like</i> and <i>take after</i> mean be similar to someone, and <i>run into</i> means meet by chance; none of them describes the work of an office."
+    },
+    {
+      "id": "v-018",
+      "tag": "agenda",
+      "q": "The first item on the ______ for today’s meeting is next year’s budget.",
+      "options": [
+        "agenda",
+        "agency",
+        "audience",
+        "attendance"
+      ],
+      "answer": 0,
+      "why": "An <b>agenda</b> (របៀបវារៈ) is the list of items to discuss at a meeting. An <i>agency</i> is an organisation, an <i>audience</i> is a group of listeners, and <i>attendance</i> means being present."
+    },
+    {
+      "id": "v-019",
+      "tag": "appoint",
+      "q": "The minister will <u>appoint</u> a new director next month. The underlined word is closest in meaning to",
+      "options": [
+        "officially choose",
+        "dismiss",
+        "interview",
+        "pay"
+      ],
+      "answer": 0,
+      "why": "<b>appoint</b> = officially choose someone for a job (តែងតាំង). <i>dismiss</i> is the opposite; <i>interview</i> and <i>pay</i> are different actions."
+    },
+    {
+      "id": "v-020",
+      "tag": "resign",
+      "q": "Mr Vibol decided to <u>resign</u> from his post so that he could start his own business. The underlined word is closest in meaning to",
+      "options": [
+        "get a promotion",
+        "leave his job officially",
+        "retire because of his age",
+        "take a holiday"
+      ],
+      "answer": 1,
+      "why": "<b>resign</b> = officially leave your job (លាលែងពីតំណែង). He leaves to start a business, not because of his age, so <i>retire</i> is wrong; with a promotion or a holiday he keeps the job."
+    },
+    {
+      "id": "v-021",
+      "tag": "fill in",
+      "q": "Please ______ this form in black ink and sign it at the bottom.",
+      "options": [
+        "break in",
+        "look in",
+        "fill in",
+        "fall in"
+      ],
+      "answer": 2,
+      "why": "We <b>fill in</b> (បំពេញ) a form by writing in the spaces. <i>break in</i> means enter a building by force, <i>look in</i> means make a short visit, and <i>fall in</i> means drop into something."
+    },
+    {
+      "id": "v-022",
+      "tag": "efficient",
+      "q": "The new online system is more <u>efficient</u> than the old paper system. The underlined word is closest in meaning to",
+      "options": [
+        "working well without wasting time",
+        "expensive",
+        "modern",
+        "difficult to use"
+      ],
+      "answer": 0,
+      "why": "<b>efficient</b> = working well without wasting time or money (មានប្រសិទ្ធភាព). An online system may also be <i>modern</i>, but that is a different idea; <i>expensive</i> and <i>difficult to use</i> are negative."
+    },
+    {
+      "id": "v-023",
+      "tag": "promotion",
+      "q": "After ten years of excellent work, she received a ______ to deputy director.",
+      "options": [
+        "pension",
+        "permission",
+        "prescription",
+        "promotion"
+      ],
+      "answer": 3,
+      "why": "A <b>promotion</b> (ការដំឡើងឋានៈ) is a move to a higher position; note <i>to deputy director</i>. A <i>pension</i> is paid after you retire, <i>permission</i> is agreement to do something, and a <i>prescription</i> is a doctor’s order for medicine."
+    },
+    {
+      "id": "v-024",
+      "tag": "curriculum",
+      "q": "The Ministry of Education has added more English lessons to the national ______.",
+      "options": [
+        "curriculum",
+        "certificate",
+        "campus",
+        "career"
+      ],
+      "answer": 0,
+      "why": "The <b>curriculum</b> (កម្មវិធីសិក្សា) is everything that is taught in schools, so lessons are added to it. A <i>certificate</i> is a paper, a <i>campus</i> is university land, and a <i>career</i> is a person’s working life."
+    },
+    {
+      "id": "v-025",
+      "tag": "compulsory",
+      "q": "English is <u>compulsory</u> for all RSA candidates. The underlined word is closest in meaning to",
+      "options": [
+        "optional",
+        "required",
+        "difficult",
+        "popular"
+      ],
+      "answer": 1,
+      "why": "<b>compulsory</b> = required; you must do it (ជាកាតព្វកិច្ច). <i>optional</i> is the opposite; <i>difficult</i> and <i>popular</i> do not mean <i>must</i>."
+    },
+    {
+      "id": "v-026",
+      "tag": "drop out",
+      "q": "Some children ______ of school to help their parents on the farm.",
+      "options": [
+        "fall down",
+        "take off",
+        "give up",
+        "drop out"
+      ],
+      "answer": 3,
+      "why": "<b>drop out of</b> school = leave before finishing (បោះបង់ការសិក្សា). <i>give up</i> takes a direct object (<i>give up school</i>), not <i>of</i>; <i>fall down</i> and <i>take off</i> have different meanings."
+    },
+    {
+      "id": "v-027",
+      "tag": "scholarship",
+      "q": "She won a ______ to study in Japan, so she does not have to pay any tuition fees.",
+      "options": [
+        "salary",
+        "receipt",
+        "scholarship",
+        "penalty"
+      ],
+      "answer": 2,
+      "why": "A <b>scholarship</b> (អាហារូបករណ៍) is money given to pay for your studies. A <i>salary</i> is pay for work, a <i>receipt</i> shows that you have paid, and a <i>penalty</i> is a punishment."
+    },
+    {
+      "id": "v-028",
+      "tag": "literacy",
+      "q": "Adult ______ classes teach villagers to read and write.",
+      "options": [
+        "literature",
+        "numeracy",
+        "library",
+        "literacy"
+      ],
+      "answer": 3,
+      "why": "<b>literacy</b> (អក្ខរកម្ម) = the ability to read and write. <i>numeracy</i> is about numbers, <i>literature</i> means novels and poems, and a <i>library</i> is a place for books."
+    },
+    {
+      "id": "v-029",
+      "tag": "fluent",
+      "q": "Applicants must be <u>fluent</u> in English. The underlined word is closest in meaning to",
+      "options": [
+        "able to use it easily and well",
+        "interested",
+        "beginners",
+        "teachers"
+      ],
+      "answer": 0,
+      "why": "<b>fluent</b> = able to speak and use a language easily and well (ស្ទាត់). <i>beginners</i> is almost the opposite; being <i>interested</i> or being <i>teachers</i> is a different idea."
+    },
+    {
+      "id": "v-030",
+      "tag": "vocational training",
+      "q": "<u>Vocational training</u> helps young people get jobs as mechanics and electricians. The underlined phrase is closest in meaning to",
+      "options": [
+        "university research",
+        "free school meals",
+        "training for a particular job",
+        "training for teachers only"
+      ],
+      "answer": 2,
+      "why": "<b>vocational training</b> (ការបណ្តុះបណ្តាលវិជ្ជាជីវៈ) teaches the skills for a particular job, such as mechanic or electrician. It is not university research, school meals or training only for teachers."
+    },
+    {
+      "id": "v-031",
+      "tag": "symptom",
+      "q": "A high fever is a common ______ of dengue.",
+      "options": [
+        "system",
+        "symptom",
+        "sympathy",
+        "syllabus"
+      ],
+      "answer": 1,
+      "why": "A <b>symptom</b> (រោគសញ្ញា) is a sign of an illness. <i>system</i>, <i>sympathy</i> and <i>syllabus</i> look similar but have nothing to do with illness."
+    },
+    {
+      "id": "v-032",
+      "tag": "prevent",
+      "q": "Sleeping under a mosquito net helps ______ malaria.",
+      "options": [
+        "prevent",
+        "protect",
+        "spread",
+        "cause"
+      ],
+      "answer": 0,
+      "why": "<b>prevent</b> (បង្ការ) = stop something from happening. We protect people <i>from</i> malaria; we do not <i>protect malaria</i>. <i>spread</i> and <i>cause</i> give the opposite meaning."
+    },
+    {
+      "id": "v-033",
+      "tag": "recover",
+      "q": "It took him two weeks to <u>recover</u> from dengue fever. The underlined word is closest in meaning to",
+      "options": [
+        "get sick",
+        "be tested",
+        "be vaccinated",
+        "become healthy again"
+      ],
+      "answer": 3,
+      "why": "<b>recover</b> = become healthy again (ជាសះស្បើយ). <i>get sick</i> is the opposite; being tested or vaccinated does not mean getting better."
+    },
+    {
+      "id": "v-034",
+      "tag": "outbreak",
+      "q": "The health ministry acted quickly to control the ______ of bird flu in the province.",
+      "options": [
+        "output",
+        "outlook",
+        "outbreak",
+        "outcome"
+      ],
+      "answer": 2,
+      "why": "An <b>outbreak</b> (ការផ្ទុះឡើងនៃជំងឺ) is the sudden start of a disease in an area. <i>output</i> is the amount produced, <i>outlook</i> is a view of the future, and <i>outcome</i> is a result."
+    },
+    {
+      "id": "v-035",
+      "tag": "infectious",
+      "q": "Tuberculosis is an <u>infectious</u> disease. The underlined word is closest in meaning to",
+      "options": [
+        "easily treated",
+        "able to pass from person to person",
+        "very rare",
+        "not serious"
+      ],
+      "answer": 1,
+      "why": "<b>infectious</b> = able to pass from one person to another (ឆ្លង). The other options describe how serious, common or treatable a disease is, not how it moves between people."
+    },
+    {
+      "id": "v-036",
+      "tag": "prescription",
+      "q": "Antibiotics should only be sold with a doctor’s ______.",
+      "options": [
+        "description",
+        "subscription",
+        "inscription",
+        "prescription"
+      ],
+      "answer": 3,
+      "why": "A <b>prescription</b> (វេជ្ជបញ្ជា) is a doctor’s written order for medicine. A <i>description</i> tells what something is like, a <i>subscription</i> is a regular payment, and an <i>inscription</i> is writing cut into stone or metal."
+    },
+    {
+      "id": "v-037",
+      "tag": "midwife",
+      "q": "A ______ helped the woman give birth at the health centre.",
+      "options": [
+        "mechanic",
+        "lecturer",
+        "midwife",
+        "customs officer"
+      ],
+      "answer": 2,
+      "why": "A <b>midwife</b> (ឆ្មប) is trained to help women give birth. A mechanic repairs machines, a lecturer teaches at a university, and a customs officer checks goods at the border."
+    },
+    {
+      "id": "v-038",
+      "tag": "malnutrition",
+      "q": "<u>Malnutrition</u> can stop children from growing properly. The underlined word is closest in meaning to",
+      "options": [
+        "poor health from not eating enough good food",
+        "too much exercise",
+        "dirty water",
+        "a lack of sleep"
+      ],
+      "answer": 0,
+      "why": "<b>malnutrition</b> (កង្វះអាហារូបត្ថម្ភ) = bad health caused by poor food. Dirty water and lack of sleep can also harm children, but they are not what the word means."
+    },
+    {
+      "id": "v-039",
+      "tag": "inflation",
+      "q": "High ______ means that the same amount of money buys less food than before.",
+      "options": [
+        "income",
+        "inflation",
+        "interest",
+        "investment"
+      ],
+      "answer": 1,
+      "why": "<b>inflation</b> (អតិផរណា) = a general rise in prices, so money buys less. High <i>income</i> lets you buy more, not less; <i>interest</i> and <i>investment</i> do not describe rising prices."
+    },
+    {
+      "id": "v-040",
+      "tag": "afford",
+      "q": "Many poor families cannot ______ private school fees.",
+      "options": [
+        "effort",
+        "earn",
+        "owe",
+        "afford"
+      ],
+      "answer": 3,
+      "why": "<b>afford</b> (មានលទ្ធភាព) = have enough money to pay for something. <i>effort</i> is a noun, not a verb; families pay fees, they do not <i>earn</i> them; and <i>cannot owe</i> makes no sense here."
+    },
+    {
+      "id": "v-041",
+      "tag": "revenue",
+      "q": "Tax <u>revenue</u> rose by 12 percent last year. The underlined word is closest in meaning to",
+      "options": [
+        "money the government spends",
+        "money people borrow",
+        "money the government receives",
+        "money owed to other countries"
+      ],
+      "answer": 2,
+      "why": "<b>revenue</b> = money that comes in (ចំណូល); tax revenue is the money the government receives from taxes. Money spent is <i>expenditure</i>, and money borrowed or owed is <i>debt</i>."
+    },
+    {
+      "id": "v-042",
+      "tag": "borrow",
+      "q": "Farmers often ______ money from microfinance institutions to buy seeds.",
+      "options": [
+        "lend",
+        "borrow",
+        "owe",
+        "pay back"
+      ],
+      "answer": 1,
+      "why": "We <b>borrow</b> (ខ្ចី) money <i>from</i> a bank. The institutions <i>lend</i> money <i>to</i> farmers; you only <i>owe</i> or <i>pay back</i> money after you have borrowed it, and neither fits <i>from … to buy seeds</i>."
+    },
+    {
+      "id": "v-043",
+      "tag": "export",
+      "q": "Cambodia ______ milled rice to many countries in Europe.",
+      "options": [
+        "exports",
+        "imports",
+        "borrows",
+        "consumes"
+      ],
+      "answer": 0,
+      "why": "<b>export</b> (នាំចេញ) = sell goods to another country, so it goes with <i>to … Europe</i>. <i>imports</i> means buying from abroad, and <i>borrows</i> and <i>consumes</i> do not fit <i>rice to many countries</i>."
+    },
+    {
+      "id": "v-044",
+      "tag": "subsidy",
+      "q": "The government pays a <u>subsidy</u> to keep electricity prices low. The underlined word is closest in meaning to",
+      "options": [
+        "a tax",
+        "a fine",
+        "money given to help keep costs down",
+        "a loan"
+      ],
+      "answer": 2,
+      "why": "A <b>subsidy</b> (ការឧបត្ថម្ភធន) is money the government pays to keep a price low. A tax and a fine are paid <i>to</i> the government, and a loan must be paid back."
+    },
+    {
+      "id": "v-045",
+      "tag": "pay back",
+      "q": "He took out a bank loan, and he needs three years to ______ the money.",
+      "options": [
+        "pay back",
+        "take back",
+        "give up",
+        "put off"
+      ],
+      "answer": 0,
+      "why": "<b>pay back</b> (សងវិញ) = return money you borrowed. <i>take back</i> means get something returned to you, <i>give up</i> means stop, and <i>put off</i> means delay."
+    },
+    {
+      "id": "v-046",
+      "tag": "procurement",
+      "q": "All public ______ must follow open and fair rules, so every company has an equal chance to sell goods to the government.",
+      "options": [
+        "promotion",
+        "production",
+        "property",
+        "procurement"
+      ],
+      "answer": 3,
+      "why": "<b>procurement</b> (លទ្ធកម្ម) = the process of buying goods and services for an organisation; the clue is <i>sell goods to the government</i>. Promotion, production and property are not about the government buying."
+    },
+    {
+      "id": "v-047",
+      "tag": "increase",
+      "q": "The number of tourists is expected to <u>increase</u> next year. The underlined word is closest in meaning to",
+      "options": [
+        "fall",
+        "stay the same",
+        "change direction",
+        "go up"
+      ],
+      "answer": 3,
+      "why": "<b>increase</b> = go up (កើនឡើង). <i>fall</i> is the opposite and <i>stay the same</i> means no change; <i>change direction</i> does not say up or down."
+    },
+    {
+      "id": "v-048",
+      "tag": "fluctuate",
+      "q": "Vegetable prices ______ a lot: they go up in the dry season and come down in the rainy season.",
+      "options": [
+        "level off",
+        "remain stable",
+        "fluctuate",
+        "double"
+      ],
+      "answer": 2,
+      "why": "<b>fluctuate</b> (ប្រែប្រួលឡើងចុះ) = go up and down often, as the second half of the sentence explains. <i>level off</i> and <i>remain stable</i> mean stay the same, and <i>double</i> means only go up."
+    },
+    {
+      "id": "v-049",
+      "tag": "approximately",
+      "q": "The new bridge cost <u>approximately</u> 20 million dollars. The underlined word is closest in meaning to",
+      "options": [
+        "exactly",
+        "more than",
+        "at least",
+        "about"
+      ],
+      "answer": 3,
+      "why": "<b>approximately</b> = about (ប្រហែល). <i>exactly</i> is the opposite, and <i>more than</i> and <i>at least</i> only allow numbers above 20 million."
+    },
+    {
+      "id": "v-050",
+      "tag": "complaint",
+      "q": "If an officer asks you for an unofficial fee, you can make a ______ to the district office.",
+      "options": [
+        "complaint",
+        "compliment",
+        "complement",
+        "competition"
+      ],
+      "answer": 0,
+      "why": "A <b>complaint</b> (ពាក្យបណ្តឹង) says that something is wrong. A <i>compliment</i> is praise, a <i>complement</i> is something that goes well with another thing, and a <i>competition</i> is a contest."
+    },
+    {
+      "id": "v-051",
+      "tag": "in advance",
+      "q": "Please book the meeting room two days ______.",
+      "options": [
+        "on time",
+        "in charge",
+        "in advance",
+        "so far"
+      ],
+      "answer": 2,
+      "why": "<b>in advance</b> (ជាមុន) = before something happens; <i>two days in advance</i> means two days before the meeting. <i>on time</i> means not late, <i>in charge</i> means responsible, and <i>so far</i> means until now."
+    },
+    {
+      "id": "v-052",
+      "tag": "temporary",
+      "q": "The office moved to a <u>temporary</u> building while the old one was repaired. The underlined word is closest in meaning to",
+      "options": [
+        "permanent",
+        "used for a short time only",
+        "very modern",
+        "rented"
+      ],
+      "answer": 1,
+      "why": "<b>temporary</b> = lasting only for a short time (បណ្តោះអាសន្ន): only while the repairs take place. <i>permanent</i> is the opposite; <i>modern</i> and <i>rented</i> are different ideas."
+    },
+    {
+      "id": "v-053",
+      "tag": "estimate",
+      "q": "Experts ______ that the repairs will cost about 50,000 dollars, but the final cost is not known yet.",
+      "options": [
+        "decline",
+        "estimate",
+        "measure",
+        "exceed"
+      ],
+      "answer": 1,
+      "why": "<b>estimate</b> (ប៉ាន់ស្មាន) = guess an amount from the information you have; note <i>about</i> and <i>not known yet</i>. <i>decline</i>, <i>measure</i> and <i>exceed</i> cannot be followed by <i>that</i> + a clause."
+    },
+    {
+      "id": "v-054",
+      "tag": "majority",
+      "q": "The <u>majority</u> of Cambodians live in rural areas. The underlined word is closest in meaning to",
+      "options": [
+        "a small number",
+        "all",
+        "exactly half",
+        "more than half"
+      ],
+      "answer": 3,
+      "why": "<b>majority</b> = more than half (ភាគច្រើន). <i>a small number</i> is the opposite (a minority), <i>all</i> is too many, and <i>exactly half</i> is not more than half."
+    },
+    {
+      "id": "v-055",
+      "tag": "oversee",
+      "q": "A senior engineer will <u>oversee</u> the building of the new school. The underlined word is closest in meaning to",
+      "options": [
+        "pay for",
+        "forget about",
+        "watch and check",
+        "stop"
+      ],
+      "answer": 2,
+      "why": "<b>oversee</b> = watch and check work to make sure it is done correctly (មើលការខុសត្រូវ). It does not mean paying for, forgetting or stopping the work."
+    },
+    {
+      "id": "v-056",
+      "tag": "congestion",
+      "q": "The new ring road is expected to reduce <u>congestion</u> in central Phnom Penh. The underlined word is closest in meaning to",
+      "options": [
+        "air pollution",
+        "heavy traffic",
+        "road accidents",
+        "noise"
+      ],
+      "answer": 1,
+      "why": "<b>congestion</b> = too much traffic, so vehicles move slowly (ការកកស្ទះ). Pollution, accidents and noise can come with traffic, but they are different things."
+    },
+    {
+      "id": "v-057",
+      "tag": "itinerary",
+      "q": "The delegation’s ______ shows that they will visit Hanoi on Monday and Vientiane on Wednesday.",
+      "options": [
+        "itinerary",
+        "accommodation",
+        "luggage",
+        "fare"
+      ],
+      "answer": 0,
+      "why": "An <b>itinerary</b> (កម្មវិធីធ្វើដំណើរ) is a plan of places and dates. <i>Accommodation</i> is where you sleep, <i>luggage</i> is your bags and a <i>fare</i> is money – none of them shows a travel plan."
+    },
+    {
+      "id": "v-058",
+      "tag": "remote",
+      "q": "Mobile teams now visit <u>remote</u> villages in Mondulkiri. The underlined word is closest in meaning to",
+      "options": [
+        "crowded",
+        "modern",
+        "far away and hard to reach",
+        "large"
+      ],
+      "answer": 2,
+      "why": "<b>remote</b> = far from towns and difficult to reach (ដាច់ស្រយាល). <i>Crowded</i> and <i>modern</i> describe the opposite kind of place; <i>large</i> is about size, not distance."
+    },
+    {
+      "id": "v-059",
+      "tag": "overloaded",
+      "q": "Police stopped an ______ truck that was carrying twice the legal weight.",
+      "options": [
+        "overworked",
+        "overseas",
+        "overpaid",
+        "overloaded"
+      ],
+      "answer": 3,
+      "why": "A vehicle carrying more than is allowed is <b>overloaded</b> (ផ្ទុកលើសចំណុះ). <i>Overworked</i> and <i>overpaid</i> describe people; <i>overseas</i> means abroad."
+    },
+    {
+      "id": "v-060",
+      "tag": "fare",
+      "q": "The bus ______ from Phnom Penh to Kampot has gone up to nine dollars.",
+      "options": [
+        "toll",
+        "fare",
+        "fine",
+        "rent"
+      ],
+      "answer": 1,
+      "why": "The money you pay for a journey by bus, train or boat is the <b>fare</b> (ថ្លៃធ្វើដំណើរ). A <i>toll</i> is paid to use a road or bridge, a <i>fine</i> is a punishment and <i>rent</i> is paid for a home or office."
+    },
+    {
+      "id": "v-061",
+      "tag": "set off",
+      "q": "The inspection team will ______ for Kratie at six in the morning, so please be ready early.",
+      "options": [
+        "set up",
+        "put off",
+        "set off",
+        "give off"
+      ],
+      "answer": 2,
+      "why": "<b>set off</b> = start a journey (ចេញដំណើរ). <i>Set up</i> = start or organise something; <i>put off</i> = delay; <i>give off</i> = produce smoke, heat or a smell."
+    },
+    {
+      "id": "v-062",
+      "tag": "accessible",
+      "q": "All new public buildings must be <u>accessible</u> to wheelchair users. The underlined word is closest in meaning to",
+      "options": [
+        "easy to enter and use",
+        "attractive",
+        "free of charge",
+        "open at night"
+      ],
+      "answer": 0,
+      "why": "<b>accessible</b> = easy to reach, enter or use (អាចចូលទៅដល់ ឬប្រើប្រាស់បានងាយ). The other options may be good things, but they do not help a person in a wheelchair get in."
+    },
+    {
+      "id": "v-063",
+      "tag": "drought",
+      "q": "The long ______ destroyed the rice crops because there was almost no rain for four months.",
+      "options": [
+        "flood",
+        "harvest",
+        "drought",
+        "storm"
+      ],
+      "answer": 2,
+      "why": "A long time with no rain is a <b>drought</b> (គ្រោះរាំងស្ងួត). A <i>flood</i> and a <i>storm</i> bring too much water, and a <i>harvest</i> does not destroy crops."
+    },
+    {
+      "id": "v-064",
+      "tag": "endangered",
+      "q": "The Irrawaddy dolphin is an <u>endangered</u> species. The underlined word is closest in meaning to",
+      "options": [
+        "dangerous",
+        "at risk of disappearing",
+        "protected by law",
+        "very common"
+      ],
+      "answer": 1,
+      "why": "<b>endangered</b> = at risk of dying out completely (ជិតផុតពូជ). It does not mean <i>dangerous</i>. Such animals are often <i>protected by law</i>, but that is a different idea, and <i>very common</i> is the opposite."
+    },
+    {
+      "id": "v-065",
+      "tag": "sustainable",
+      "q": "The ministry promotes <u>sustainable</u> fishing so that fish do not disappear from the lake. The underlined word is closest in meaning to",
+      "options": [
+        "profitable",
+        "modern",
+        "illegal",
+        "able to continue without harming nature"
+      ],
+      "answer": 3,
+      "why": "<b>sustainable</b> = able to continue for a long time without harming the environment (ប្រកបដោយចីរភាព). <i>Profitable</i> and <i>modern</i> do not stop fish from disappearing; the ministry would never promote <i>illegal</i> fishing."
+    },
+    {
+      "id": "v-066",
+      "tag": "dispose of",
+      "q": "Hospitals must ______ medical waste safely.",
+      "options": [
+        "dispose of",
+        "get rid",
+        "throw out of",
+        "put away"
+      ],
+      "answer": 0,
+      "why": "<b>dispose of</b> = get rid of waste (បោះចោល). <i>Get rid</i> needs <i>of</i>; <i>throw out of</i> needs a place after it; <i>put away</i> means to store something tidily, not to remove it."
+    },
+    {
+      "id": "v-067",
+      "tag": "irrigation",
+      "q": "New ______ canals let farmers grow two rice crops a year, even in the dry season.",
+      "options": [
+        "drainage",
+        "erosion",
+        "pollution",
+        "irrigation"
+      ],
+      "answer": 3,
+      "why": "<b>irrigation</b> (ធារាសាស្ត្រ) canals bring water to fields so crops can grow in the dry season. <i>Drainage</i> canals take water away; <i>erosion</i> and <i>pollution</i> are problems, not types of canal."
+    },
+    {
+      "id": "v-068",
+      "tag": "yield",
+      "q": "Better seeds have raised the rice <u>yield</u> in Takeo province. The underlined word is closest in meaning to",
+      "options": [
+        "price",
+        "amount produced",
+        "quality",
+        "export"
+      ],
+      "answer": 1,
+      "why": "<b>yield</b> = the amount of crops produced from the land (ទិន្នផល). Price, quality and export are different measures of rice."
+    },
+    {
+      "id": "v-069",
+      "tag": "vulnerable",
+      "q": "Poor farming families are the most ______ to floods and droughts because they have no savings.",
+      "options": [
+        "vulnerable",
+        "resilient",
+        "sustainable",
+        "organic"
+      ],
+      "answer": 0,
+      "why": "<b>vulnerable</b> = easily harmed (ងាយរងគ្រោះ); having no savings makes families easily harmed. <i>Resilient</i> is the opposite; <i>sustainable</i> and <i>organic</i> do not go with <i>to floods</i>."
+    },
+    {
+      "id": "v-070",
+      "tag": "verify",
+      "q": "Before you share news online, always <u>verify</u> it. The underlined word is closest in meaning to",
+      "options": [
+        "delete",
+        "translate",
+        "check that it is true",
+        "forward"
+      ],
+      "answer": 2,
+      "why": "<b>verify</b> = check that something is true (ផ្ទៀងផ្ទាត់). <i>Forward</i> means to send it on, which is what you do after checking; <i>delete</i> and <i>translate</i> are different actions."
+    },
+    {
+      "id": "v-071",
+      "tag": "back up",
+      "q": "Remember to ______ your files every Friday in case the computer breaks.",
+      "options": [
+        "back up",
+        "back off",
+        "back down",
+        "back out"
+      ],
+      "answer": 0,
+      "why": "<b>back up</b> = make a copy of files in case they are lost (បម្រុងទុកទិន្នន័យ). <i>Back off</i> = move away; <i>back down</i> = stop arguing; <i>back out</i> = decide not to do something you agreed to do."
+    },
+    {
+      "id": "v-072",
+      "tag": "notify",
+      "q": "The office will ______ successful candidates by email next week.",
+      "options": [
+        "notice",
+        "note",
+        "notion",
+        "notify"
+      ],
+      "answer": 3,
+      "why": "<b>notify</b> = tell someone officially (ជូនដំណឹង). As a verb, <i>notice</i> means to see something and <i>note</i> means to write it down; <i>notion</i> is a noun (an idea)."
+    },
+    {
+      "id": "v-073",
+      "tag": "spokesperson",
+      "q": "At the press conference, the ministry’s ______ answered journalists’ questions.",
+      "options": [
+        "salesperson",
+        "layperson",
+        "craftsperson",
+        "spokesperson"
+      ],
+      "answer": 3,
+      "why": "A <b>spokesperson</b> (អ្នកនាំពាក្យ) speaks officially for an organisation. A <i>salesperson</i> sells goods, a <i>craftsperson</i> makes things by hand and a <i>layperson</i> is not an expert."
+    },
+    {
+      "id": "v-074",
+      "tag": "get through",
+      "q": "I tried to phone the provincial office all morning, but I couldn’t ______.",
+      "options": [
+        "get over",
+        "get through",
+        "get by",
+        "get away"
+      ],
+      "answer": 1,
+      "why": "<b>get through</b> = succeed in reaching someone by phone (ទាក់ទងបាន). <i>Get over</i> = recover; <i>get by</i> = manage with little money; <i>get away</i> = escape."
+    },
+    {
+      "id": "v-075",
+      "tag": "misinformation",
+      "q": "<u>Misinformation</u> about the new ID card fees spread quickly on social media. The underlined word is closest in meaning to",
+      "options": [
+        "false information",
+        "official information",
+        "secret information",
+        "useful information"
+      ],
+      "answer": 0,
+      "why": "The prefix <i>mis-</i> means wrong: <b>misinformation</b> = false or wrong information (ព័ត៌មានមិនពិត). The other options describe information that is true."
+    },
+    {
+      "id": "v-076",
+      "tag": "user-friendly",
+      "q": "The new tax website is more <u>user-friendly</u> than the old one. The underlined word is closest in meaning to",
+      "options": [
+        "expensive",
+        "secure",
+        "easy to use",
+        "popular"
+      ],
+      "answer": 2,
+      "why": "<b>user-friendly</b> = easy to use (ងាយស្រួលប្រើ). A website can also be <i>secure</i> or <i>popular</i>, but those are different qualities."
+    },
+    {
+      "id": "v-077",
+      "tag": "prosecutor",
+      "q": "In court, the ______ represents the state and tries to prove that the accused is guilty.",
+      "options": [
+        "witness",
+        "victim",
+        "judge",
+        "prosecutor"
+      ],
+      "answer": 3,
+      "why": "The <b>prosecutor</b> (ព្រះរាជអាជ្ញា) accuses a person on behalf of the state. The <i>judge</i> decides the case and must be neutral; a <i>witness</i> tells what they saw; a <i>victim</i> is the person harmed."
+    },
+    {
+      "id": "v-078",
+      "tag": "comply with",
+      "q": "All factories must ______ the new safety standards.",
+      "options": [
+        "consist of",
+        "complain of",
+        "comply with",
+        "result in"
+      ],
+      "answer": 2,
+      "why": "<b>comply with</b> = obey a rule or law (អនុលោមតាម). <i>Consist of</i> = be made of; <i>complain of</i> = say you have a pain or problem; <i>result in</i> = cause."
+    },
+    {
+      "id": "v-079",
+      "tag": "bribe",
+      "q": "The officer was dismissed for accepting a <u>bribe</u>. The underlined word is closest in meaning to",
+      "options": [
+        "an illegal payment to influence him",
+        "a reward for good work",
+        "a fine",
+        "a loan"
+      ],
+      "answer": 0,
+      "why": "A <b>bribe</b> (សំណូក) is money or a gift given to make someone do something dishonest. A reward for good work would not get him dismissed; a <i>fine</i> is money paid as a punishment and a <i>loan</i> is borrowed money."
+    },
+    {
+      "id": "v-080",
+      "tag": "enforce",
+      "q": "Traffic police will ______ the helmet law more strictly during the holidays.",
+      "options": [
+        "enrich",
+        "enforce",
+        "enlarge",
+        "enjoy"
+      ],
+      "answer": 1,
+      "why": "<b>enforce</b> a law = make sure people obey it (អនុវត្តច្បាប់ឲ្យបានម៉ឺងម៉ាត់). We do not <i>enrich</i>, <i>enlarge</i> or <i>enjoy</i> a law <i>strictly</i>."
+    },
+    {
+      "id": "v-081",
+      "tag": "innocent",
+      "q": "A person is considered <u>innocent</u> until a court decides otherwise. The underlined word is closest in meaning to",
+      "options": [
+        "guilty",
+        "not guilty",
+        "arrested",
+        "honest"
+      ],
+      "answer": 1,
+      "why": "<b>innocent</b> = not guilty of a crime (គ្មានទោស). <i>Guilty</i> is the opposite. <i>Honest</i> describes a person’s character, not a legal decision."
+    },
+    {
+      "id": "v-082",
+      "tag": "compensation",
+      "q": "Families who lost land to the new road received ______ from the government.",
+      "options": [
+        "competition",
+        "complaint",
+        "contribution",
+        "compensation"
+      ],
+      "answer": 3,
+      "why": "Money paid to people for loss or damage is <b>compensation</b> (សំណង). A <i>competition</i> is an event, not something families receive; a <i>complaint</i> is made by the families, not given to them; a <i>contribution</i> is money given to help a shared cost."
+    },
+    {
+      "id": "v-083",
+      "tag": "discrimination",
+      "q": "The law forbids ______ against people with disabilities in the workplace.",
+      "options": [
+        "mediation",
+        "discrimination",
+        "corruption",
+        "compensation"
+      ],
+      "answer": 1,
+      "why": "<b>discrimination against</b> someone = treating them unfairly (ការរើសអើង). <i>Mediation</i> and <i>compensation</i> are good things, and <i>corruption</i> is not followed by <i>against people</i>."
+    },
+    {
+      "id": "v-084",
+      "tag": "dispute",
+      "q": "The commune council helped settle a land <u>dispute</u> between two families. The underlined word is closest in meaning to",
+      "options": [
+        "sale",
+        "title",
+        "disagreement",
+        "border"
+      ],
+      "answer": 2,
+      "why": "<b>dispute</b> = a serious disagreement (វិវាទ). We <i>settle</i> a disagreement <i>between</i> two sides; a <i>sale</i>, a <i>title</i> or a <i>border</i> is not something a council settles between two families."
+    },
+    {
+      "id": "v-085",
+      "tag": "valid",
+      "q": "Your passport must be ______ for at least six months when you enter the country.",
+      "options": [
+        "valuable",
+        "variable",
+        "available",
+        "valid"
+      ],
+      "answer": 3,
+      "why": "<b>valid</b> = officially acceptable for a certain time (មានសុពលភាព). <i>Valuable</i> = worth a lot of money; <i>variable</i> = often changing; <i>available</i> = ready to be used or bought."
+    },
+    {
+      "id": "v-086",
+      "tag": "reluctant",
+      "q": "Some villagers are <u>reluctant</u> to report crimes to the police. The underlined word is closest in meaning to",
+      "options": [
+        "eager",
+        "too busy",
+        "unwilling",
+        "quick"
+      ],
+      "answer": 2,
+      "why": "<b>reluctant</b> = not wanting to do something (មិនសូវចង់). <i>Eager</i> and <i>quick</i> are the opposite; <i>too busy</i> gives a different reason."
+    },
+    {
+      "id": "v-087",
+      "tag": "cope with",
+      "q": "New staff often find it hard to ______ so much paperwork.",
+      "options": [
+        "come up with",
+        "look up to",
+        "run out of",
+        "cope with"
+      ],
+      "answer": 3,
+      "why": "<b>cope with</b> = deal successfully with something difficult (ទប់ទល់). You <i>come up with</i> an idea, <i>look up to</i> a person you admire and <i>run out of</i> something you need – none fits <i>find it hard to … so much paperwork</i>."
+    },
+    {
+      "id": "v-088",
+      "tag": "punctual",
+      "q": "Civil servants should be <u>punctual</u> for meetings. The underlined word is closest in meaning to",
+      "options": [
+        "well dressed",
+        "on time",
+        "prepared",
+        "polite"
+      ],
+      "answer": 1,
+      "why": "<b>punctual</b> = arriving at the right time, not late (ទៀងពេល). Good staff are also well dressed, prepared and polite, but those are different ideas."
+    },
+    {
+      "id": "v-089",
+      "tag": "grateful",
+      "q": "The villagers were very ______ for the help they received after the flood.",
+      "options": [
+        "grateful",
+        "graceful",
+        "great",
+        "greedy"
+      ],
+      "answer": 0,
+      "why": "<b>grateful for</b> = wanting to thank someone (ដឹងគុណ). <i>Graceful</i> describes beautiful movement, <i>great</i> does not take <i>for the help</i>, and <i>greedy</i> means wanting too much."
+    },
+    {
+      "id": "v-090",
+      "tag": "hesitate",
+      "q": "Do not ______ to contact us if you need more information.",
+      "options": [
+        "hesitant",
+        "hesitation",
+        "hesitate",
+        "hesitantly"
+      ],
+      "answer": 2,
+      "why": "After <i>Do not</i> we need a base verb: <b>hesitate</b> (ស្ទាក់ស្ទើរ). <i>Hesitant</i> is an adjective, <i>hesitation</i> a noun and <i>hesitantly</i> an adverb."
+    },
+    {
+      "id": "v-091",
+      "tag": "arrogant",
+      "q": "An <u>arrogant</u> manager seldom listens to his team. The underlined word is closest in meaning to",
+      "options": [
+        "humble",
+        "thinking he is better than others",
+        "very busy",
+        "shy"
+      ],
+      "answer": 1,
+      "why": "<b>arrogant</b> = thinking you are better or more important than others (ក្រអឺតក្រទម). <i>Humble</i> is the opposite; a busy or shy manager may also not listen, but for a different reason."
+    },
+    {
+      "id": "v-092",
+      "tag": "rely on",
+      "q": "Most farmers in Cambodia still ______ rain to water their rice.",
+      "options": [
+        "rely on",
+        "result in",
+        "account for",
+        "insist on"
+      ],
+      "answer": 0,
+      "why": "<b>rely on</b> = depend on (ពឹងផ្អែកលើ). <i>Result in</i> = cause; <i>account for</i> = explain or form a part of; <i>insist on</i> = demand firmly. Only <i>rely on</i> fits."
+    },
+    {
+      "id": "v-093",
+      "tag": "crucial",
+      "q": "Clean water is <u>crucial</u> for public health. The underlined word is closest in meaning to",
+      "options": [
+        "harmful",
+        "expensive",
+        "extremely important",
+        "rarely needed"
+      ],
+      "answer": 2,
+      "why": "<b>crucial</b> = extremely important (សំខាន់ខ្លាំង). <i>Rarely needed</i> is the opposite, and clean water is not <i>harmful</i> to health."
+    },
+    {
+      "id": "v-094",
+      "tag": "consequence",
+      "q": "One ______ of deforestation is more serious flooding.",
+      "options": [
+        "cause",
+        "consequence",
+        "reason",
+        "solution"
+      ],
+      "answer": 1,
+      "why": "Flooding happens <i>after</i> and <i>because of</i> deforestation, so it is a <b>consequence</b> (ផលវិបាក) – a result. A <i>cause</i> or <i>reason</i> comes before; flooding is not a <i>solution</i>."
+    },
+    {
+      "id": "v-095",
+      "tag": "carry out",
+      "q": "Police will ______ checks on all vehicles entering the city.",
+      "options": [
+        "take over",
+        "make up",
+        "carry on",
+        "carry out"
+      ],
+      "answer": 3,
+      "why": "We <b>carry out</b> checks, surveys or plans (ធ្វើ / អនុវត្ត). <i>Carry on</i> = continue and needs <i>with</i> before a noun; <i>take over</i> = take control; <i>make up</i> = invent."
+    },
+    {
+      "id": "v-096",
+      "tag": "sufficient",
+      "q": "The district does not have <u>sufficient</u> staff to process all the applications. The underlined word is closest in meaning to",
+      "options": [
+        "enough",
+        "trained",
+        "honest",
+        "local"
+      ],
+      "answer": 0,
+      "why": "<b>sufficient</b> = enough (គ្រប់គ្រាន់). The sentence is about the number of staff, not whether they are trained, honest or local."
+    },
+    {
+      "id": "v-097",
+      "tag": "nevertheless",
+      "q": "The project faced many problems. ______, it was finished on time.",
+      "options": [
+        "Furthermore",
+        "Consequently",
+        "Nevertheless",
+        "Similarly"
+      ],
+      "answer": 2,
+      "why": "The second sentence is surprising after the first, so we need a contrast word: <b>Nevertheless</b> (ទោះជាយ៉ាងណាក៏ដោយ). <i>Furthermore</i> adds, <i>Consequently</i> gives a result and <i>Similarly</i> compares."
+    },
+    {
+      "id": "v-098",
+      "tag": "take into account",
+      "q": "The new building plan must ______ the needs of people with disabilities.",
+      "options": [
+        "take into account",
+        "take part in",
+        "take place",
+        "take after"
+      ],
+      "answer": 0,
+      "why": "<b>take into account</b> = consider something when making a decision (យកមកពិចារណា). <i>Take part in</i> = join an activity; <i>take place</i> = happen and has no object; <i>take after</i> = look like a parent."
+    },
+    {
+      "id": "v-099",
+      "tag": "obtain",
+      "q": "You must <u>obtain</u> permission before using the meeting hall. The underlined word is closest in meaning to",
+      "options": [
+        "give",
+        "get",
+        "refuse",
+        "forget"
+      ],
+      "answer": 1,
+      "why": "<b>obtain</b> = get, often with some effort (ទទួលបាន). <i>Give</i> and <i>refuse</i> are what the manager does, not you; <i>forget</i> has a different meaning."
+    },
+    {
+      "id": "v-100",
+      "tag": "enable",
+      "q": "The new mobile app will ______ citizens to pay fees online.",
+      "options": [
+        "let",
+        "make",
+        "enable",
+        "accept"
+      ],
+      "answer": 2,
+      "why": "<b>enable</b> someone <b>to</b> do something = make it possible (ធ្វើឲ្យអាច). <i>Let</i> and <i>make</i> are followed by a verb without <i>to</i>; <i>accept</i> cannot be followed by a person + <i>to</i>."
     }
   ],
-  "reading": []
+  "reading": [
+    {
+      "id": "r-07",
+      "title": "Vaccination Day",
+      "skill": "Order of events",
+      "passage": "<h3>Vaccination Day</h3>\n<p><span class=\"pn\">[1]</span> Last March, the health centre in one commune in Kampong Speu province organised a vaccination day for\nyoung children. The head of the centre, Ms Chanthy, wanted to reach every child under two years old, including children from\nfamilies who rarely came to the centre.</p>\n<p><span class=\"pn\">[2]</span> Three weeks before the event, she asked the village health volunteers to visit every household and make\na list of children who had missed their vaccinations. The volunteers found twenty-three children, most of them in families who\nlived far from the main road. Once the list was ready, Ms Chanthy ordered the vaccines from the provincial health department and\nchecked that the centre’s refrigerator was working properly.</p>\n<p><span class=\"pn\">[3]</span> One week before the vaccination day, the village chief announced the date at a village meeting, and the\nvolunteers gave a printed notice to each family on the list. On the evening before the event, the vaccines arrived in a cool box,\nand the nurses kept them in the refrigerator overnight.</p>\n<p><span class=\"pn\">[4]</span> On the day itself, the nurses set up tables at the village pagoda, because it was easier for families to\nreach than the health centre. Parents first registered their children with a volunteer, then waited while a nurse checked each\nchild’s health, and finally the child received the vaccination. Every child was given a small card showing the date of the next dose.</p>\n<p><span class=\"pn\">[5]</span> By the afternoon, twenty-one of the twenty-three children had been vaccinated. The other two had a fever,\nso the nurses decided to wait. A volunteer visited these families the following week, and both children were vaccinated at the\nhealth centre after they had recovered. Ms Chanthy now plans to hold a similar day every six months.</p>",
+      "questions": [
+        {
+          "q": "What did Ms Chanthy do first to prepare for the vaccination day?",
+          "options": [
+            "She ordered vaccines from the provincial health department.",
+            "She asked volunteers to make a list of children who had missed vaccinations.",
+            "She set up tables at the pagoda.",
+            "She checked the centre’s refrigerator."
+          ],
+          "answer": 1,
+          "why": "“<b>Three weeks before the event</b>, she asked the village health volunteers to … make a list” → <b>B</b>. She ordered vaccines and checked the refrigerator only “<i>Once the list was ready</i>”; the tables were set up on the day itself."
+        },
+        {
+          "q": "When did Ms Chanthy order the vaccines?",
+          "options": [
+            "before the volunteers started visiting families",
+            "on the evening before the event",
+            "after the list of children was ready",
+            "on the vaccination day"
+          ],
+          "answer": 2,
+          "why": "“<b>Once the list was ready</b>, Ms Chanthy ordered the vaccines” → <b>C</b>. The evening before the event is when the vaccines <i>arrived</i>, not when they were ordered."
+        },
+        {
+          "q": "What happened one week before the vaccination day?",
+          "options": [
+            "The vaccines arrived in a cool box.",
+            "The volunteers found twenty-three children.",
+            "The nurses set up tables at the pagoda.",
+            "The village chief announced the date at a meeting."
+          ],
+          "answer": 3,
+          "why": "“<b>One week before</b> the vaccination day, the village chief announced the date at a village meeting” → <b>D</b>. The vaccines arrived the evening before; the list was made about three weeks before; the tables were set up on the day."
+        },
+        {
+          "q": "When did the vaccines arrive?",
+          "options": [
+            "on the evening before the vaccination day",
+            "three weeks before the event",
+            "on the morning of the vaccination day",
+            "one week after the vaccination day"
+          ],
+          "answer": 0,
+          "why": "“<b>On the evening before the event</b>, the vaccines arrived in a cool box” → <b>A</b>. The nurses then kept them in the refrigerator overnight."
+        },
+        {
+          "q": "On the vaccination day, what did parents do just before a nurse checked their child’s health?",
+          "options": [
+            "They received a card showing the date of the next dose.",
+            "They registered their child with a volunteer.",
+            "They watched their child receive the vaccination.",
+            "They went to a village meeting."
+          ],
+          "answer": 1,
+          "why": "“Parents <b>first registered</b> their children with a volunteer, <b>then</b> waited while a nurse checked each child’s health” → <b>B</b>. The vaccination came “finally”, after the check; the meeting was a week earlier."
+        },
+        {
+          "q": "Put these events in the correct order. (1) The nurses kept the vaccines in the refrigerator. (2) Families received a printed notice. (3) Two children with a fever were vaccinated at the health centre. (4) Twenty-one children were vaccinated.",
+          "options": [
+            "2 – 1 – 4 – 3",
+            "1 – 2 – 4 – 3",
+            "2 – 1 – 3 – 4",
+            "2 – 4 – 1 – 3"
+          ],
+          "answer": 0,
+          "why": "Notices were given one week before (2), the vaccines were kept in the refrigerator the night before (1), twenty-one children were vaccinated on the day (4), and the last two after they recovered (3) → <b>2 – 1 – 4 – 3</b>."
+        },
+        {
+          "q": "Why were two children not vaccinated on the day?",
+          "options": [
+            "Their parents did not receive the notice.",
+            "There were not enough vaccines.",
+            "They had a fever.",
+            "They lived too far from the pagoda."
+          ],
+          "answer": 2,
+          "why": "“The other two <b>had a fever</b>, so the nurses decided to wait” → <b>C</b>. The other reasons are not given in the passage."
+        },
+        {
+          "q": "When were the last two children vaccinated?",
+          "options": [
+            "on the same afternoon at the pagoda",
+            "one week before the vaccination day",
+            "six months later",
+            "after they had recovered, at the health centre"
+          ],
+          "answer": 3,
+          "why": "“Both children were vaccinated <b>at the health centre after they had recovered</b>” → <b>D</b>. “Every six months” is Ms Chanthy’s plan for future vaccination days."
+        },
+        {
+          "q": "Why did the nurses hold the vaccinations at the pagoda?",
+          "options": [
+            "It was easier for families to reach than the health centre.",
+            "The health centre’s refrigerator was broken.",
+            "The village chief asked them to.",
+            "The pagoda had more nurses."
+          ],
+          "answer": 0,
+          "why": "The nurses used the pagoda “<b>because it was easier for families to reach than the health centre</b>” → <b>A</b>. B is false – Ms Chanthy checked that the refrigerator “was working properly”; C and D are not stated."
+        }
+      ]
+    }
+  ]
 }

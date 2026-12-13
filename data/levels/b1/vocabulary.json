@@ -138,5 +138,5465 @@
     "meaning": "an official paper that allows you to do something, e.g. run a business",
     "km": "អាជ្ញាប័ណ្ណ",
     "example": "You need a licence to open a pharmacy."
+  },
+  {
+    "word": "authority",
+    "pos": "n.",
+    "meaning": "an official group or organisation that has the power to make decisions",
+    "km": "អាជ្ញាធរ",
+    "example": "The local authority has repaired the road to the commune office."
+  },
+  {
+    "word": "province",
+    "pos": "n.",
+    "meaning": "one of the large areas that Cambodia is divided into",
+    "km": "ខេត្ត",
+    "example": "Siem Reap province receives millions of tourists every year."
+  },
+  {
+    "word": "district",
+    "pos": "n.",
+    "meaning": "a part of a province, bigger than a commune",
+    "km": "ស្រុក / ខណ្ឌ",
+    "example": "The district office opens at 7:30 every morning."
+  },
+  {
+    "word": "governor",
+    "pos": "n.",
+    "meaning": "the person in charge of a province, district or town",
+    "km": "អភិបាល",
+    "example": "The provincial governor opened the new market on Monday."
+  },
+  {
+    "word": "National Assembly",
+    "pos": "n.",
+    "meaning": "the elected group of people that makes Cambodia’s laws",
+    "km": "រដ្ឋសភា",
+    "example": "Members of the National Assembly are elected every five years."
+  },
+  {
+    "word": "Senate",
+    "pos": "n.",
+    "meaning": "the group that checks laws after the National Assembly passes them",
+    "km": "ព្រឹទ្ធសភា",
+    "example": "The draft law was sent to the Senate for review."
+  },
+  {
+    "word": "Council of Ministers",
+    "pos": "n.",
+    "meaning": "the group of all ministers, led by the Prime Minister",
+    "km": "គណៈរដ្ឋមន្ត្រី",
+    "example": "The Council of Ministers met on Friday to discuss the budget."
+  },
+  {
+    "word": "department",
+    "pos": "n.",
+    "meaning": "a part of a ministry or organisation with its own work",
+    "km": "នាយកដ្ឋាន",
+    "example": "She works in the Department of Personnel at the ministry."
+  },
+  {
+    "word": "administration",
+    "pos": "n.",
+    "meaning": "the work of organising and running an office or a government",
+    "km": "រដ្ឋបាល",
+    "example": "Good administration helps citizens get services quickly."
+  },
+  {
+    "word": "reform",
+    "pos": "n.",
+    "meaning": "a change made to improve a system",
+    "km": "កំណែទម្រង់",
+    "example": "Public financial reform has made budget spending more transparent."
+  },
+  {
+    "word": "election",
+    "pos": "n.",
+    "meaning": "a time when people vote to choose their leaders",
+    "km": "ការបោះឆ្នោត",
+    "example": "The commune election will take place in June."
+  },
+  {
+    "word": "council",
+    "pos": "n.",
+    "meaning": "a group of people chosen to make decisions for an area",
+    "km": "ក្រុមប្រឹក្សា",
+    "example": "The district council approved a plan for three new wells."
+  },
+  {
+    "word": "committee",
+    "pos": "n.",
+    "meaning": "a small group of people chosen to deal with a special task",
+    "km": "គណៈកម្មាធិការ",
+    "example": "A committee was formed to study the new pay system."
+  },
+  {
+    "word": "delegation",
+    "pos": "n.",
+    "meaning": "a group of people sent to represent a country or organisation",
+    "km": "គណៈប្រតិភូ",
+    "example": "A Cambodian delegation attended the ASEAN meeting in Jakarta."
+  },
+  {
+    "word": "sub-decree",
+    "pos": "n.",
+    "meaning": "an official legal order signed by the Prime Minister",
+    "km": "អនុក្រឹត្យ",
+    "example": "A new sub-decree sets the fees for business licences."
+  },
+  {
+    "word": "public sector",
+    "pos": "n.",
+    "meaning": "all the organisations that are owned and run by the government",
+    "km": "វិស័យសាធារណៈ",
+    "example": "Many graduates want a stable job in the public sector."
+  },
+  {
+    "word": "birth certificate",
+    "pos": "n.",
+    "meaning": "an official paper that shows when and where you were born",
+    "km": "សំបុត្រកំណើត",
+    "example": "Parents should get a birth certificate for their baby at the commune office."
+  },
+  {
+    "word": "identity card",
+    "pos": "n.",
+    "meaning": "an official card that shows who you are",
+    "km": "អត្តសញ្ញាណប័ណ្ណ",
+    "example": "Please bring your identity card when you collect the documents."
+  },
+  {
+    "word": "one-window service",
+    "pos": "n.",
+    "meaning": "an office where people can get many public services in one place",
+    "km": "សេវារដ្ឋបាលច្រកចេញចូលតែមួយ",
+    "example": "The one-window service office lets people get permits without visiting many departments."
+  },
+  {
+    "word": "serve",
+    "pos": "v.",
+    "meaning": "to work for and help people or your country",
+    "km": "បម្រើ",
+    "example": "Civil servants should serve the public honestly."
+  },
+  {
+    "word": "represent",
+    "pos": "v.",
+    "meaning": "to speak or act officially for another person or group",
+    "km": "តំណាង",
+    "example": "She will represent the ministry at the regional workshop."
+  },
+  {
+    "word": "appoint",
+    "pos": "v.",
+    "meaning": "to officially choose someone for a job or position",
+    "km": "តែងតាំង",
+    "example": "The minister will appoint a new director next month."
+  },
+  {
+    "word": "resign",
+    "pos": "v.",
+    "meaning": "to officially leave your job or position",
+    "km": "លាលែងពីតំណែង",
+    "example": "The director decided to resign after ten years in the post."
+  },
+  {
+    "word": "consult",
+    "pos": "v.",
+    "meaning": "to ask people for their opinion or advice before you decide",
+    "km": "ពិគ្រោះយោបល់",
+    "example": "The ministry will consult market sellers before changing the rules."
+  },
+  {
+    "word": "authorise",
+    "pos": "v.",
+    "meaning": "to give official permission for something",
+    "km": "ផ្តល់សិទ្ធិ / អនុញ្ញាត",
+    "example": "Only the director can authorise payments over 1,000 dollars."
+  },
+  {
+    "word": "permit",
+    "pos": "n.",
+    "meaning": "an official document that allows you to do something",
+    "km": "លិខិតអនុញ្ញាត",
+    "example": "You need a building permit before you start work on a new house."
+  },
+  {
+    "word": "nationwide",
+    "pos": "adj.",
+    "meaning": "happening in all parts of a country",
+    "km": "ទូទាំងប្រទេស",
+    "example": "The ministry started a nationwide campaign to register every birth."
+  },
+  {
+    "word": "municipality",
+    "pos": "n.",
+    "meaning": "a city or town with its own local government",
+    "km": "ក្រុង",
+    "example": "Battambang municipality has opened a new public park."
+  },
+  {
+    "word": "procedure",
+    "pos": "n.",
+    "meaning": "the official steps for doing something",
+    "km": "នីតិវិធី",
+    "example": "The procedure for registering a business is now much simpler."
+  },
+  {
+    "word": "requirement",
+    "pos": "n.",
+    "meaning": "something that you must have or do",
+    "km": "លក្ខខណ្ឌតម្រូវ",
+    "example": "A university degree is a basic requirement for this position."
+  },
+  {
+    "word": "eligible",
+    "pos": "adj.",
+    "meaning": "having the right to do or receive something",
+    "km": "មានសិទ្ធិ / មានលក្ខណៈសម្បត្តិគ្រប់គ្រាន់",
+    "example": "Poor families with an IDPoor card are eligible for free health care."
+  },
+  {
+    "word": "register",
+    "pos": "v.",
+    "meaning": "to put your name or details on an official list",
+    "km": "ចុះឈ្មោះ / ចុះបញ្ជី",
+    "example": "All new businesses must register with the Ministry of Commerce."
+  },
+  {
+    "word": "complaint",
+    "pos": "n.",
+    "meaning": "a statement that something is wrong or not good enough",
+    "km": "ពាក្យបណ្តឹង / ការត្អូញត្អែរ",
+    "example": "Citizens can make a complaint if an officer asks for unofficial fees."
+  },
+  {
+    "word": "good governance",
+    "pos": "n.",
+    "meaning": "running a country or organisation in an honest, open and effective way",
+    "km": "អភិបាលកិច្ចល្អ",
+    "example": "Good governance means leaders listen to citizens and use money wisely."
+  },
+  {
+    "word": "mandate",
+    "pos": "n.",
+    "meaning": "the period of time and the power given to an elected government or council",
+    "km": "អាណត្តិ",
+    "example": "The council completed many projects during its five-year mandate."
+  },
+  {
+    "word": "delegate",
+    "pos": "v.",
+    "meaning": "to give part of your work or power to someone else",
+    "km": "ប្រគល់ភារកិច្ច / ផ្ទេរសិទ្ធិ",
+    "example": "A good manager knows how to delegate tasks to the team."
+  },
+  {
+    "word": "deconcentration",
+    "pos": "n.",
+    "meaning": "moving tasks from ministries in the capital to their offices in the provinces",
+    "km": "វិសហមជ្ឈការ",
+    "example": "Under deconcentration, provincial departments can now issue some licences themselves."
+  },
+  {
+    "word": "oversee",
+    "pos": "v.",
+    "meaning": "to watch and check work to make sure it is done correctly",
+    "km": "មើលការខុសត្រូវ / ត្រួតពិនិត្យ",
+    "example": "A senior official will oversee the building of the new school."
+  },
+  {
+    "word": "inspection",
+    "pos": "n.",
+    "meaning": "an official visit to check that rules are being followed",
+    "km": "អធិការកិច្ច / ការត្រួតពិនិត្យ",
+    "example": "The team carried out an inspection of food safety at the market."
+  },
+  {
+    "word": "launch",
+    "pos": "v.",
+    "meaning": "to start a new plan, service or product",
+    "km": "ដាក់ឱ្យដំណើរការ",
+    "example": "The government will launch a new online tax service next year."
+  },
+  {
+    "word": "colleague",
+    "pos": "n.",
+    "meaning": "a person you work with",
+    "km": "សហការី / មិត្តរួមការងារ",
+    "example": "My colleague helped me finish the report on time."
+  },
+  {
+    "word": "supervisor",
+    "pos": "n.",
+    "meaning": "a person who checks and directs your work",
+    "km": "អ្នកត្រួតពិនិត្យ / ប្រធានផ្ទាល់",
+    "example": "Ask your supervisor before you take any leave."
+  },
+  {
+    "word": "staff",
+    "pos": "n.",
+    "meaning": "all the people who work for an organisation",
+    "km": "បុគ្គលិក",
+    "example": "All staff must attend the meeting on Monday morning."
+  },
+  {
+    "word": "employee",
+    "pos": "n.",
+    "meaning": "a person who is paid to work for someone",
+    "km": "និយោជិត",
+    "example": "Every new employee receives a copy of the office rules."
+  },
+  {
+    "word": "employer",
+    "pos": "n.",
+    "meaning": "a person or organisation that pays people to work",
+    "km": "និយោជក",
+    "example": "Your employer must pay you at least the minimum wage."
+  },
+  {
+    "word": "agenda",
+    "pos": "n.",
+    "meaning": "a list of things to discuss at a meeting",
+    "km": "របៀបវារៈ",
+    "example": "The first item on the agenda is the annual budget."
+  },
+  {
+    "word": "minutes",
+    "pos": "n.",
+    "meaning": "a written record of what was said and decided at a meeting",
+    "km": "កំណត់ហេតុប្រជុំ",
+    "example": "The secretary took the minutes of the meeting."
+  },
+  {
+    "word": "chair",
+    "pos": "v.",
+    "meaning": "to lead a meeting",
+    "km": "ធ្វើជាប្រធានអង្គប្រជុំ",
+    "example": "The deputy director will chair the meeting this afternoon."
+  },
+  {
+    "word": "attend",
+    "pos": "v.",
+    "meaning": "to go to an event such as a meeting or a class",
+    "km": "ចូលរួម",
+    "example": "Thirty officials will attend the training in Kampot."
+  },
+  {
+    "word": "schedule",
+    "pos": "n.",
+    "meaning": "a plan that shows when things will happen",
+    "km": "កាលវិភាគ",
+    "example": "The minister has a very busy schedule this week."
+  },
+  {
+    "word": "appointment",
+    "pos": "n.",
+    "meaning": "an arranged time to meet someone",
+    "km": "ការណាត់ជួប",
+    "example": "I have an appointment with the governor at ten o’clock."
+  },
+  {
+    "word": "postpone",
+    "pos": "v.",
+    "meaning": "to move an event to a later time",
+    "km": "ពន្យារពេល",
+    "example": "We had to postpone the workshop because of the flood."
+  },
+  {
+    "word": "cancel",
+    "pos": "v.",
+    "meaning": "to decide that a planned event will not happen",
+    "km": "លុបចោល",
+    "example": "The director may cancel the trip if the budget is not approved."
+  },
+  {
+    "word": "arrange",
+    "pos": "v.",
+    "meaning": "to plan and prepare something",
+    "km": "រៀបចំ",
+    "example": "Can you arrange a car for the visitors from the ministry?"
+  },
+  {
+    "word": "submit",
+    "pos": "v.",
+    "meaning": "to formally give a document to someone in authority",
+    "km": "ដាក់ជូន / ប្រគល់",
+    "example": "Please submit your monthly report by Friday."
+  },
+  {
+    "word": "draft",
+    "pos": "n.",
+    "meaning": "a first version of a document that is not finished",
+    "km": "សេចក្តីព្រាង",
+    "example": "Please read the draft and send me your comments."
+  },
+  {
+    "word": "memo",
+    "pos": "n.",
+    "meaning": "a short written message sent to people inside an organisation",
+    "km": "លិខិតផ្ទៃក្នុង / កំណត់សម្គាល់",
+    "example": "The director sent a memo about the new office hours."
+  },
+  {
+    "word": "paperwork",
+    "pos": "n.",
+    "meaning": "the forms and documents needed for a job or process",
+    "km": "ការងារឯកសារ",
+    "example": "Officers spend too much time on paperwork."
+  },
+  {
+    "word": "fill in",
+    "pos": "phr. v.",
+    "meaning": "to write information in the spaces on a form",
+    "km": "បំពេញ (ទម្រង់បែបបទ)",
+    "example": "Please fill in this form in black ink."
+  },
+  {
+    "word": "signature",
+    "pos": "n.",
+    "meaning": "your name written in your own special way",
+    "km": "ហត្ថលេខា",
+    "example": "The letter is not valid without the director’s signature."
+  },
+  {
+    "word": "stamp",
+    "pos": "n.",
+    "meaning": "an official mark printed on a document",
+    "km": "ត្រា",
+    "example": "The certificate needs the official stamp of the ministry."
+  },
+  {
+    "word": "deal with",
+    "pos": "phr. v.",
+    "meaning": "to take action to solve a problem or finish a task",
+    "km": "ដោះស្រាយ",
+    "example": "This office was set up to deal with complaints from citizens."
+  },
+  {
+    "word": "hand in",
+    "pos": "phr. v.",
+    "meaning": "to give work or a document to a person in charge",
+    "km": "ប្រគល់ / ដាក់ជូន",
+    "example": "Trainees must hand in their assignments before Friday."
+  },
+  {
+    "word": "carry out",
+    "pos": "phr. v.",
+    "meaning": "to do a planned piece of work",
+    "km": "អនុវត្ត / ធ្វើ",
+    "example": "The team will carry out a survey in five provinces."
+  },
+  {
+    "word": "follow up",
+    "pos": "phr. v.",
+    "meaning": "to do more after a first action, to check or continue it",
+    "km": "តាមដាន",
+    "example": "I sent the letter last week, and I will follow up with a phone call."
+  },
+  {
+    "word": "set up",
+    "pos": "phr. v.",
+    "meaning": "to start or create an organisation or system",
+    "km": "បង្កើត / រៀបចំ",
+    "example": "The ministry plans to set up a help desk for farmers."
+  },
+  {
+    "word": "take over",
+    "pos": "phr. v.",
+    "meaning": "to start doing a job that someone else did before",
+    "km": "ទទួលបន្ត",
+    "example": "Mr Dara will take over as head of the office in May."
+  },
+  {
+    "word": "task",
+    "pos": "n.",
+    "meaning": "a piece of work that you must do",
+    "km": "ភារកិច្ច / កិច្ចការ",
+    "example": "Her first task is to check the attendance list."
+  },
+  {
+    "word": "duty",
+    "pos": "n.",
+    "meaning": "something you must do because of your job",
+    "km": "ភារកិច្ច / កាតព្វកិច្ច",
+    "example": "It is the duty of every officer to protect public property."
+  },
+  {
+    "word": "responsibility",
+    "pos": "n.",
+    "meaning": "a duty to take care of something or someone",
+    "km": "ការទទួលខុសត្រូវ",
+    "example": "Training new staff is the responsibility of the personnel office."
+  },
+  {
+    "word": "assign",
+    "pos": "v.",
+    "meaning": "to give someone a job or task",
+    "km": "ចាត់តាំង / ប្រគល់ភារកិច្ច",
+    "example": "The director will assign each officer to a district."
+  },
+  {
+    "word": "priority",
+    "pos": "n.",
+    "meaning": "something that is more important than other things",
+    "km": "អាទិភាព",
+    "example": "Clean water is a top priority for the commune."
+  },
+  {
+    "word": "workload",
+    "pos": "n.",
+    "meaning": "the amount of work a person has to do",
+    "km": "បន្ទុកការងារ",
+    "example": "Her workload increases at the end of every year."
+  },
+  {
+    "word": "overtime",
+    "pos": "n.",
+    "meaning": "extra time worked after normal working hours",
+    "km": "ម៉ោងបន្ថែម",
+    "example": "Staff who work overtime are paid an extra allowance."
+  },
+  {
+    "word": "shift",
+    "pos": "n.",
+    "meaning": "a fixed period of work, for example during the day or night",
+    "km": "វេន (ការងារ)",
+    "example": "Nurses at the hospital work an eight-hour shift."
+  },
+  {
+    "word": "annual leave",
+    "pos": "n.",
+    "meaning": "paid days off work that you get each year",
+    "km": "ច្បាប់ឈប់សម្រាកប្រចាំឆ្នាំ",
+    "example": "I plan to take my annual leave during Khmer New Year."
+  },
+  {
+    "word": "promotion",
+    "pos": "n.",
+    "meaning": "a move to a higher position at work",
+    "km": "ការដំឡើងឋានៈ / ការដំឡើងថ្នាក់",
+    "example": "She received a promotion after five years of good work."
+  },
+  {
+    "word": "recruit",
+    "pos": "v.",
+    "meaning": "to find and employ new people",
+    "km": "ជ្រើសរើស (បុគ្គលិក)",
+    "example": "The ministry plans to recruit 200 new teachers this year."
+  },
+  {
+    "word": "candidate",
+    "pos": "n.",
+    "meaning": "a person who is trying to get a job or to pass an exam",
+    "km": "បេក្ខជន",
+    "example": "Each candidate must bring a photo and an identity card."
+  },
+  {
+    "word": "interview",
+    "pos": "n.",
+    "meaning": "a formal meeting where you are asked questions for a job",
+    "km": "សម្ភាសន៍",
+    "example": "She was nervous before her job interview."
+  },
+  {
+    "word": "CV",
+    "pos": "n.",
+    "meaning": "a short document that lists your education and work experience",
+    "km": "ប្រវត្តិរូបសង្ខេប",
+    "example": "Please send your CV and a cover letter by Friday."
+  },
+  {
+    "word": "position",
+    "pos": "n.",
+    "meaning": "a job in an organisation",
+    "km": "មុខតំណែង",
+    "example": "He applied for a position in the Ministry of Commerce."
+  },
+  {
+    "word": "vacancy",
+    "pos": "n.",
+    "meaning": "a job that is free for someone to do",
+    "km": "តំណែងទំនេរ",
+    "example": "The office has a vacancy for an accountant."
+  },
+  {
+    "word": "contract",
+    "pos": "n.",
+    "meaning": "a written legal agreement between people or groups",
+    "km": "កិច្ចសន្យា",
+    "example": "New staff sign a one-year contract with the provincial department."
+  },
+  {
+    "word": "retire",
+    "pos": "v.",
+    "meaning": "to stop working because of your age",
+    "km": "ចូលនិវត្តន៍",
+    "example": "My father will retire next year after thirty years of service."
+  },
+  {
+    "word": "performance",
+    "pos": "n.",
+    "meaning": "how well a person does their work",
+    "km": "ការបំពេញការងារ",
+    "example": "Each officer’s performance is reviewed once a year."
+  },
+  {
+    "word": "feedback",
+    "pos": "n.",
+    "meaning": "comments about how well someone has done something",
+    "km": "មតិត្រឡប់ / មតិកែលម្អ",
+    "example": "The trainer gave us useful feedback on our presentations."
+  },
+  {
+    "word": "teamwork",
+    "pos": "n.",
+    "meaning": "working well together with other people",
+    "km": "ការងារជាក្រុម",
+    "example": "Good teamwork helped us finish the project early."
+  },
+  {
+    "word": "cooperate",
+    "pos": "v.",
+    "meaning": "to work together with others to reach the same goal",
+    "km": "សហការ",
+    "example": "The two ministries cooperate closely on food safety."
+  },
+  {
+    "word": "coordinate",
+    "pos": "v.",
+    "meaning": "to organise different people or groups so that they work well together",
+    "km": "សម្របសម្រួល",
+    "example": "Her job is to coordinate the work of five provincial offices."
+  },
+  {
+    "word": "efficient",
+    "pos": "adj.",
+    "meaning": "working well without wasting time or money",
+    "km": "មានប្រសិទ្ធភាព",
+    "example": "The new system is more efficient than the old paper forms."
+  },
+  {
+    "word": "punctual",
+    "pos": "adj.",
+    "meaning": "arriving or doing things at the right time; not late",
+    "km": "ទៀងពេល",
+    "example": "Please be punctual: the meeting starts at exactly 8 a.m."
+  },
+  {
+    "word": "urgent",
+    "pos": "adj.",
+    "meaning": "needing action immediately",
+    "km": "បន្ទាន់",
+    "example": "This letter is urgent, so please send it today."
+  },
+  {
+    "word": "confidential",
+    "pos": "adj.",
+    "meaning": "secret; only certain people may see it",
+    "km": "សម្ងាត់",
+    "example": "Staff records are confidential and kept in a locked room."
+  },
+  {
+    "word": "internal",
+    "pos": "adj.",
+    "meaning": "inside an organisation",
+    "km": "ផ្ទៃក្នុង",
+    "example": "The ministry has strict internal rules about using official cars."
+  },
+  {
+    "word": "administrative",
+    "pos": "adj.",
+    "meaning": "connected with organising and running an office or government",
+    "km": "ខាងរដ្ឋបាល",
+    "example": "Administrative staff help managers with planning and records."
+  },
+  {
+    "word": "assistant",
+    "pos": "n.",
+    "meaning": "a person who helps someone in their work",
+    "km": "ជំនួយការ",
+    "example": "The director’s assistant prepared the documents for the visit."
+  },
+  {
+    "word": "director",
+    "pos": "n.",
+    "meaning": "the person in charge of a department or organisation",
+    "km": "នាយក / ប្រធាន",
+    "example": "The director of the department signed the letter yesterday."
+  },
+  {
+    "word": "head office",
+    "pos": "n.",
+    "meaning": "the main office of an organisation",
+    "km": "ទីស្នាក់ការកណ្តាល",
+    "example": "All applications are sent to the head office in Phnom Penh."
+  },
+  {
+    "word": "branch",
+    "pos": "n.",
+    "meaning": "one office of a large organisation in a different place",
+    "km": "សាខា",
+    "example": "The bank has opened a new branch in Kampong Cham."
+  },
+  {
+    "word": "equipment",
+    "pos": "n.",
+    "meaning": "the tools and machines needed for a job",
+    "km": "បរិក្ខារ / ឧបករណ៍",
+    "example": "The health centre received new equipment from the ministry."
+  },
+  {
+    "word": "workshop",
+    "pos": "n.",
+    "meaning": "a meeting where people discuss and learn about a topic",
+    "km": "សិក្ខាសាលា",
+    "example": "Forty officials joined a two-day workshop on public finance."
+  },
+  {
+    "word": "conference",
+    "pos": "n.",
+    "meaning": "a large formal meeting where people discuss a subject",
+    "km": "សន្និសីទ",
+    "example": "Cambodia will host an ASEAN conference on education next year."
+  },
+  {
+    "word": "presentation",
+    "pos": "n.",
+    "meaning": "a talk that explains a subject to a group of people",
+    "km": "បទបង្ហាញ",
+    "example": "Each group gave a short presentation on its project."
+  },
+  {
+    "word": "participant",
+    "pos": "n.",
+    "meaning": "a person who takes part in an activity",
+    "km": "អ្នកចូលរួម",
+    "example": "Each participant received a certificate at the end of the course."
+  },
+  {
+    "word": "achieve",
+    "pos": "v.",
+    "meaning": "to succeed in doing something after a lot of effort",
+    "km": "សម្រេច",
+    "example": "The province hopes to achieve all its health goals by 2030."
+  },
+  {
+    "word": "progress",
+    "pos": "n.",
+    "meaning": "movement towards finishing or improving something",
+    "km": "វឌ្ឍនភាព",
+    "example": "The team reported good progress on the new road."
+  },
+  {
+    "word": "mission",
+    "pos": "n.",
+    "meaning": "an official work trip; also an important task",
+    "km": "បេសកកម្ម",
+    "example": "She is on a mission to Ratanakiri this week."
+  },
+  {
+    "word": "request",
+    "pos": "n.",
+    "meaning": "the act of asking politely or officially for something",
+    "km": "ការស្នើសុំ / សំណើ",
+    "example": "The department sent a request for more staff."
+  },
+  {
+    "word": "proposal",
+    "pos": "n.",
+    "meaning": "a plan or idea that is formally suggested",
+    "km": "សំណើ / គម្រោងស្នើ",
+    "example": "The committee accepted our proposal for a new training centre."
+  },
+  {
+    "word": "confirm",
+    "pos": "v.",
+    "meaning": "to say that something is true or will definitely happen",
+    "km": "បញ្ជាក់",
+    "example": "Please confirm your attendance at the meeting by Wednesday."
+  },
+  {
+    "word": "in charge of",
+    "pos": "phrase",
+    "meaning": "having control of and responsibility for something",
+    "km": "ទទួលបន្ទុក",
+    "example": "Mr Sophal is in charge of the finance unit."
+  },
+  {
+    "word": "public holiday",
+    "pos": "n.",
+    "meaning": "a day when offices close for a national celebration",
+    "km": "ថ្ងៃឈប់សម្រាកបុណ្យជាតិ",
+    "example": "Ministries close on every public holiday, such as Independence Day."
+  },
+  {
+    "word": "working hours",
+    "pos": "n.",
+    "meaning": "the times of day when people are at work",
+    "km": "ម៉ោងធ្វើការ",
+    "example": "The office is open to the public during working hours only."
+  },
+  {
+    "word": "discipline",
+    "pos": "n.",
+    "meaning": "following rules and behaving in a controlled way",
+    "km": "វិន័យ",
+    "example": "Discipline is important in every government office."
+  },
+  {
+    "word": "instruction",
+    "pos": "n.",
+    "meaning": "information that tells you how to do something",
+    "km": "សេចក្តីណែនាំ",
+    "example": "Follow every instruction on the back of the form."
+  },
+  {
+    "word": "guideline",
+    "pos": "n.",
+    "meaning": "official advice about how to do something",
+    "km": "គោលការណ៍ណែនាំ",
+    "example": "The ministry has issued a new guideline on school safety."
+  },
+  {
+    "word": "job description",
+    "pos": "n.",
+    "meaning": "a document that lists the duties of a job",
+    "km": "ការពិពណ៌នាការងារ",
+    "example": "Read the job description carefully before you apply."
+  },
+  {
+    "word": "role",
+    "pos": "n.",
+    "meaning": "the job or position someone has in an activity",
+    "km": "តួនាទី",
+    "example": "Communes play an important role in local development."
+  },
+  {
+    "word": "dismiss",
+    "pos": "v.",
+    "meaning": "to officially remove someone from their job",
+    "km": "បណ្តេញចេញពីការងារ",
+    "example": "The company can dismiss workers who break safety rules."
+  },
+  {
+    "word": "curriculum",
+    "pos": "n.",
+    "meaning": "all the subjects and content taught in a school or on a course",
+    "km": "កម្មវិធីសិក្សា",
+    "example": "The new curriculum includes more English and computer lessons."
+  },
+  {
+    "word": "enrol",
+    "pos": "v.",
+    "meaning": "to officially join a school, college or course",
+    "km": "ចុះឈ្មោះចូលរៀន",
+    "example": "Parents should enrol their children in school at the age of six."
+  },
+  {
+    "word": "tuition fee",
+    "pos": "n.",
+    "meaning": "money you pay to study at a school or university",
+    "km": "ថ្លៃសិក្សា",
+    "example": "The tuition fee for this university is 500 dollars a year."
+  },
+  {
+    "word": "scholarship",
+    "pos": "n.",
+    "meaning": "money given to a student to pay for their studies",
+    "km": "អាហារូបករណ៍",
+    "example": "She won a scholarship to study public administration in Japan."
+  },
+  {
+    "word": "degree",
+    "pos": "n.",
+    "meaning": "the qualification a university gives you when you finish your studies",
+    "km": "សញ្ញាបត្រ (សាកលវិទ្យាល័យ)",
+    "example": "He has a degree in economics from a university in Phnom Penh."
+  },
+  {
+    "word": "diploma",
+    "pos": "n.",
+    "meaning": "an official document that shows you have finished a course of study",
+    "km": "សញ្ញាបត្រ / ប័ណ្ណសញ្ញាបត្រ",
+    "example": "Students receive a diploma after two years at the technical college."
+  },
+  {
+    "word": "certificate",
+    "pos": "n.",
+    "meaning": "an official paper that shows you have done a course or passed an exam",
+    "km": "វិញ្ញាបនបត្រ",
+    "example": "All trainees will receive a certificate at the end of the course."
+  },
+  {
+    "word": "qualification",
+    "pos": "n.",
+    "meaning": "an exam you have passed or a course you have finished that shows your skills",
+    "km": "គុណវុឌ្ឍិ",
+    "example": "A master’s degree is the minimum qualification for this job."
+  },
+  {
+    "word": "graduate",
+    "pos": "v.",
+    "meaning": "to finish your studies at a school or university successfully",
+    "km": "បញ្ចប់ការសិក្សា",
+    "example": "She will graduate from the Royal School of Administration next year."
+  },
+  {
+    "word": "undergraduate",
+    "pos": "n.",
+    "meaning": "a university student who is studying for a first degree",
+    "km": "និស្សិតថ្នាក់បរិញ្ញាបត្រ",
+    "example": "As an undergraduate, he worked part-time in a bookshop."
+  },
+  {
+    "word": "primary school",
+    "pos": "n.",
+    "meaning": "a school for children aged about 6 to 12",
+    "km": "សាលាបឋមសិក្សា",
+    "example": "Every village in the district now has a primary school."
+  },
+  {
+    "word": "secondary school",
+    "pos": "n.",
+    "meaning": "a school for children after primary school, aged about 12 to 18",
+    "km": "សាលាមធ្យមសិក្សា",
+    "example": "More girls are now finishing secondary school in rural areas."
+  },
+  {
+    "word": "higher education",
+    "pos": "n.",
+    "meaning": "study at a university or college after secondary school",
+    "km": "ឧត្តមសិក្សា",
+    "example": "The government wants more young people to enter higher education."
+  },
+  {
+    "word": "vocational training",
+    "pos": "n.",
+    "meaning": "training that teaches the skills needed for a particular job",
+    "km": "ការបណ្តុះបណ្តាលវិជ្ជាជីវៈ",
+    "example": "Vocational training helps young people find jobs as electricians and mechanics."
+  },
+  {
+    "word": "literacy",
+    "pos": "n.",
+    "meaning": "the ability to read and write",
+    "km": "អក្ខរកម្ម / ការចេះអក្សរ",
+    "example": "Adult literacy classes are held in the pagoda every evening."
+  },
+  {
+    "word": "illiterate",
+    "pos": "adj.",
+    "meaning": "not able to read or write",
+    "km": "មិនចេះអក្សរ",
+    "example": "Officers read the form aloud to help illiterate villagers."
+  },
+  {
+    "word": "attendance",
+    "pos": "n.",
+    "meaning": "being present at school, work or an event",
+    "km": "វត្តមាន",
+    "example": "School attendance falls during the rice harvest."
+  },
+  {
+    "word": "drop out",
+    "pos": "phr. v.",
+    "meaning": "to leave school or a course before you finish it",
+    "km": "បោះបង់ការសិក្សា",
+    "example": "Some children drop out of school to work on the family farm."
+  },
+  {
+    "word": "entrance exam",
+    "pos": "n.",
+    "meaning": "an exam you take to be accepted into a school or institution",
+    "km": "ការប្រឡងចូល",
+    "example": "Many candidates prepare for months before the RSA entrance exam."
+  },
+  {
+    "word": "assignment",
+    "pos": "n.",
+    "meaning": "a piece of work given to a student",
+    "km": "កិច្ចការ (ដែលគ្រូដាក់ឱ្យធ្វើ)",
+    "example": "The lecturer asked us to finish the assignment in two weeks."
+  },
+  {
+    "word": "lecture",
+    "pos": "n.",
+    "meaning": "a talk given to students at a university",
+    "km": "ការបង្រៀន / បាឋកថា",
+    "example": "The lecture on public finance starts at 2 p.m."
+  },
+  {
+    "word": "lecturer",
+    "pos": "n.",
+    "meaning": "a person who teaches at a university",
+    "km": "សាស្ត្រាចារ្យ",
+    "example": "Our lecturer used to work at the Ministry of Economy and Finance."
+  },
+  {
+    "word": "semester",
+    "pos": "n.",
+    "meaning": "one of the two halves of a school or university year",
+    "km": "ឆមាស",
+    "example": "Final exams are held at the end of each semester."
+  },
+  {
+    "word": "academic year",
+    "pos": "n.",
+    "meaning": "the period of a year when schools and universities have classes",
+    "km": "ឆ្នាំសិក្សា",
+    "example": "The academic year is divided into two semesters."
+  },
+  {
+    "word": "timetable",
+    "pos": "n.",
+    "meaning": "a list that shows the times of classes, buses, etc.",
+    "km": "កាលវិភាគ",
+    "example": "Check the timetable to see when your English class starts."
+  },
+  {
+    "word": "subject",
+    "pos": "n.",
+    "meaning": "an area of knowledge studied at school, for example maths",
+    "km": "មុខវិជ្ជា",
+    "example": "Khmer literature is my favourite subject."
+  },
+  {
+    "word": "major",
+    "pos": "n.",
+    "meaning": "the main subject you study at university",
+    "km": "មុខជំនាញ (ឯកទេស)",
+    "example": "Her major is law, but she also studies English."
+  },
+  {
+    "word": "thesis",
+    "pos": "n.",
+    "meaning": "a long piece of writing based on your own research, done for a degree",
+    "km": "និក្ខេបបទ",
+    "example": "He wrote his thesis on local government in Cambodia."
+  },
+  {
+    "word": "skill",
+    "pos": "n.",
+    "meaning": "an ability to do something well, learned through practice",
+    "km": "ជំនាញ",
+    "example": "Writing reports is an important skill for every civil servant."
+  },
+  {
+    "word": "knowledge",
+    "pos": "n.",
+    "meaning": "information and understanding that you have learned",
+    "km": "ចំណេះដឹង",
+    "example": "The course will improve your knowledge of ASEAN history."
+  },
+  {
+    "word": "principal",
+    "pos": "n.",
+    "meaning": "the head of a school",
+    "km": "នាយកសាលា",
+    "example": "The principal welcomed the parents to the school meeting."
+  },
+  {
+    "word": "trainee",
+    "pos": "n.",
+    "meaning": "a person who is being trained for a job",
+    "km": "សិក្ខាកាម",
+    "example": "Each trainee must complete a three-month internship in a ministry."
+  },
+  {
+    "word": "trainer",
+    "pos": "n.",
+    "meaning": "a person who teaches people the skills for a job",
+    "km": "គ្រូបណ្តុះបណ្តាល",
+    "example": "The trainer showed us how to write a short report."
+  },
+  {
+    "word": "course",
+    "pos": "n.",
+    "meaning": "a set of lessons on a subject",
+    "km": "វគ្គសិក្សា",
+    "example": "I am taking an English course at the weekend."
+  },
+  {
+    "word": "textbook",
+    "pos": "n.",
+    "meaning": "a book used for studying a subject",
+    "km": "សៀវភៅសិក្សា",
+    "example": "Every pupil should have a textbook for each subject."
+  },
+  {
+    "word": "campus",
+    "pos": "n.",
+    "meaning": "the land and buildings of a university",
+    "km": "បរិវេណសាកលវិទ្យាល័យ",
+    "example": "Smoking is not allowed anywhere on campus."
+  },
+  {
+    "word": "faculty",
+    "pos": "n.",
+    "meaning": "a part of a university that teaches a group of related subjects",
+    "km": "មហាវិទ្យាល័យ",
+    "example": "She studies in the Faculty of Law."
+  },
+  {
+    "word": "institute",
+    "pos": "n.",
+    "meaning": "an organisation for education or research in a special area",
+    "km": "វិទ្យាស្ថាន",
+    "example": "The Institute of Technology of Cambodia trains many engineers."
+  },
+  {
+    "word": "preschool",
+    "pos": "n.",
+    "meaning": "a school for young children before they start primary school",
+    "km": "សាលាមត្តេយ្យ",
+    "example": "Children who go to preschool are often better prepared for grade 1."
+  },
+  {
+    "word": "compulsory",
+    "pos": "adj.",
+    "meaning": "required by a rule; you must do it",
+    "km": "ជាកាតព្វកិច្ច",
+    "example": "English is a compulsory subject in the RSA entrance exam."
+  },
+  {
+    "word": "optional",
+    "pos": "adj.",
+    "meaning": "you can choose to do it or not",
+    "km": "ជាជម្រើស / មិនបង្ខំ",
+    "example": "The evening computer class is optional for staff."
+  },
+  {
+    "word": "grade",
+    "pos": "n.",
+    "meaning": "one year or level of school",
+    "km": "ថ្នាក់ (ទី)",
+    "example": "Students sit the national exam at the end of grade 12."
+  },
+  {
+    "word": "score",
+    "pos": "n.",
+    "meaning": "the number of points you get in a test",
+    "km": "ពិន្ទុ",
+    "example": "Her score in the English test was 85 out of 100."
+  },
+  {
+    "word": "cheat",
+    "pos": "v.",
+    "meaning": "to act dishonestly, for example by copying answers in an exam",
+    "km": "បន្លំ / លួចចម្លង",
+    "example": "Candidates who cheat in the exam will lose their place."
+  },
+  {
+    "word": "practise",
+    "pos": "v.",
+    "meaning": "to do something again and again to get better at it",
+    "km": "ហាត់ / ហ្វឹកហាត់",
+    "example": "You should practise speaking English every day."
+  },
+  {
+    "word": "bilingual",
+    "pos": "adj.",
+    "meaning": "able to use two languages; using two languages",
+    "km": "ពីរភាសា",
+    "example": "The school offers bilingual classes in Khmer and English."
+  },
+  {
+    "word": "fluent",
+    "pos": "adj.",
+    "meaning": "able to speak or use a language easily and well",
+    "km": "ស្ទាត់ (ភាសា)",
+    "example": "Applicants must be fluent in English and Khmer."
+  },
+  {
+    "word": "lifelong learning",
+    "pos": "n.",
+    "meaning": "continuing to learn throughout your life",
+    "km": "ការរៀនសូត្រពេញមួយជីវិត",
+    "example": "Lifelong learning helps civil servants keep their skills up to date."
+  },
+  {
+    "word": "capacity building",
+    "pos": "n.",
+    "meaning": "training and support that improve people’s skills and an organisation’s ability",
+    "km": "ការកសាងសមត្ថភាព",
+    "example": "The project focuses on capacity building for commune officials."
+  },
+  {
+    "word": "internship",
+    "pos": "n.",
+    "meaning": "a period of work, often unpaid, to gain experience",
+    "km": "កម្មសិក្សា",
+    "example": "He did a three-month internship at the Ministry of Commerce."
+  },
+  {
+    "word": "educate",
+    "pos": "v.",
+    "meaning": "to teach someone, especially at a school",
+    "km": "អប់រំ",
+    "example": "The campaign aims to educate parents about the value of school."
+  },
+  {
+    "word": "numeracy",
+    "pos": "n.",
+    "meaning": "the ability to understand and work with numbers",
+    "km": "ការចេះគណនា (ចំណេះលេខ)",
+    "example": "The programme improves literacy and numeracy in rural schools."
+  },
+  {
+    "word": "award",
+    "pos": "v.",
+    "meaning": "to officially give a prize or money to someone",
+    "km": "ផ្តល់ (រង្វាន់ / អាហារូបករណ៍)",
+    "example": "The ministry will award 100 scholarships to poor students."
+  },
+  {
+    "word": "study abroad",
+    "pos": "phrase",
+    "meaning": "to go to another country to study",
+    "km": "សិក្សានៅបរទេស",
+    "example": "Many young Cambodians hope to study abroad after high school."
+  },
+  {
+    "word": "graduation",
+    "pos": "n.",
+    "meaning": "a ceremony where students receive their degrees",
+    "km": "ពិធីប្រគល់សញ្ញាបត្រ",
+    "example": "Her parents came from Takeo to attend her graduation."
+  },
+  {
+    "word": "mentor",
+    "pos": "n.",
+    "meaning": "an experienced person who advises a less experienced one",
+    "km": "អ្នកណែនាំ / គ្រូណែនាំ",
+    "example": "Each new officer is given a mentor for the first year."
+  },
+  {
+    "word": "pass",
+    "pos": "v.",
+    "meaning": "to succeed in an exam or test",
+    "km": "ប្រឡងជាប់",
+    "example": "You need 50 points to pass the test."
+  },
+  {
+    "word": "fail",
+    "pos": "v.",
+    "meaning": "to not succeed in an exam or test",
+    "km": "ប្រឡងធ្លាក់",
+    "example": "Candidates who fail the exam can try again next year."
+  },
+  {
+    "word": "extra class",
+    "pos": "n.",
+    "meaning": "a lesson outside normal school hours, usually paid for",
+    "km": "ថ្នាក់រៀនគួរ",
+    "example": "Many pupils take an extra class after school to prepare for exams."
+  },
+  {
+    "word": "teaching method",
+    "pos": "n.",
+    "meaning": "a way of teaching",
+    "km": "វិធីសាស្ត្របង្រៀន",
+    "example": "Group work is a popular teaching method in Cambodian schools."
+  },
+  {
+    "word": "patient",
+    "pos": "n.",
+    "meaning": "a person who is getting medical care",
+    "km": "អ្នកជំងឺ",
+    "example": "The patient waited two hours to see a doctor."
+  },
+  {
+    "word": "health centre",
+    "pos": "n.",
+    "meaning": "a small public clinic that gives basic care to people in a commune",
+    "km": "មណ្ឌលសុខភាព",
+    "example": "The health centre gives free vaccinations to children."
+  },
+  {
+    "word": "referral hospital",
+    "pos": "n.",
+    "meaning": "a bigger hospital where health centres send serious cases",
+    "km": "មន្ទីរពេទ្យបង្អែក",
+    "example": "The patient was sent to the provincial referral hospital for surgery."
+  },
+  {
+    "word": "clinic",
+    "pos": "n.",
+    "meaning": "a place where people go to see a doctor, smaller than a hospital",
+    "km": "គ្លីនិក",
+    "example": "She took her son to a private clinic near the market."
+  },
+  {
+    "word": "pharmacy",
+    "pos": "n.",
+    "meaning": "a shop where medicines are sold",
+    "km": "ឱសថស្ថាន",
+    "example": "You can buy this medicine at any pharmacy with a prescription."
+  },
+  {
+    "word": "prescription",
+    "pos": "n.",
+    "meaning": "a doctor’s written order for medicine",
+    "km": "វេជ្ជបញ្ជា",
+    "example": "Antibiotics should only be sold with a prescription."
+  },
+  {
+    "word": "symptom",
+    "pos": "n.",
+    "meaning": "a sign that you have an illness",
+    "km": "រោគសញ្ញា",
+    "example": "A high fever is a common symptom of dengue."
+  },
+  {
+    "word": "diagnose",
+    "pos": "v.",
+    "meaning": "to find out what illness a person has",
+    "km": "ធ្វើរោគវិនិច្ឆ័យ",
+    "example": "Doctors can diagnose malaria with a simple blood test."
+  },
+  {
+    "word": "treatment",
+    "pos": "n.",
+    "meaning": "medical care for an illness or injury",
+    "km": "ការព្យាបាល",
+    "example": "Treatment for tuberculosis is free at public health centres."
+  },
+  {
+    "word": "cure",
+    "pos": "v.",
+    "meaning": "to make a sick person healthy again",
+    "km": "ព្យាបាលឱ្យជា",
+    "example": "This medicine can cure most types of malaria if it is taken early."
+  },
+  {
+    "word": "recover",
+    "pos": "v.",
+    "meaning": "to become healthy again after an illness",
+    "km": "ជាសះស្បើយ",
+    "example": "It took him two weeks to recover from dengue fever."
+  },
+  {
+    "word": "disease",
+    "pos": "n.",
+    "meaning": "an illness, often a serious one",
+    "km": "ជំងឺ",
+    "example": "Heart disease is becoming more common in Cambodia."
+  },
+  {
+    "word": "infectious",
+    "pos": "adj.",
+    "meaning": "able to pass from one person to another",
+    "km": "ឆ្លង",
+    "example": "Tuberculosis is an infectious disease."
+  },
+  {
+    "word": "infection",
+    "pos": "n.",
+    "meaning": "an illness caused by bacteria or a virus entering the body",
+    "km": "ការឆ្លងមេរោគ",
+    "example": "Wash the cut well to prevent infection."
+  },
+  {
+    "word": "virus",
+    "pos": "n.",
+    "meaning": "a very small living thing that causes disease",
+    "km": "វីរុស / មេរោគ",
+    "example": "The flu virus spreads quickly in crowded places."
+  },
+  {
+    "word": "vaccine",
+    "pos": "n.",
+    "meaning": "a substance given to people to protect them from a disease",
+    "km": "វ៉ាក់សាំង",
+    "example": "The measles vaccine is free for all children."
+  },
+  {
+    "word": "vaccinate",
+    "pos": "v.",
+    "meaning": "to give someone a vaccine",
+    "km": "ចាក់វ៉ាក់សាំង",
+    "example": "Health workers plan to vaccinate every child in the district."
+  },
+  {
+    "word": "outbreak",
+    "pos": "n.",
+    "meaning": "the sudden start of a disease in an area",
+    "km": "ការផ្ទុះឡើង (នៃជំងឺ)",
+    "example": "The ministry acted quickly to control the outbreak of bird flu."
+  },
+  {
+    "word": "epidemic",
+    "pos": "n.",
+    "meaning": "a disease that spreads to many people in one area at the same time",
+    "km": "ជំងឺរាតត្បាត",
+    "example": "A dengue epidemic can fill hospitals during the rainy season."
+  },
+  {
+    "word": "pandemic",
+    "pos": "n.",
+    "meaning": "a disease that spreads across many countries of the world",
+    "km": "ជំងឺរាតត្បាតជាសកល",
+    "example": "Schools were closed for months during the COVID-19 pandemic."
+  },
+  {
+    "word": "dengue fever",
+    "pos": "n.",
+    "meaning": "a disease carried by mosquitoes that causes a high fever",
+    "km": "ជំងឺគ្រុនឈាម",
+    "example": "Dengue fever is common during the rainy season."
+  },
+  {
+    "word": "malaria",
+    "pos": "n.",
+    "meaning": "a serious disease spread by mosquito bites",
+    "km": "ជំងឺគ្រុនចាញ់",
+    "example": "Sleeping under a net helps protect people from malaria."
+  },
+  {
+    "word": "tuberculosis",
+    "pos": "n.",
+    "meaning": "a serious infectious disease of the lungs (TB)",
+    "km": "ជំងឺរបេង",
+    "example": "Patients with tuberculosis must take medicine for six months."
+  },
+  {
+    "word": "diarrhoea",
+    "pos": "n.",
+    "meaning": "an illness that makes you go to the toilet often, with watery waste",
+    "km": "ជំងឺរាគ",
+    "example": "Dirty water can cause diarrhoea in young children."
+  },
+  {
+    "word": "malnutrition",
+    "pos": "n.",
+    "meaning": "bad health caused by not eating enough good food",
+    "km": "កង្វះអាហារូបត្ថម្ភ",
+    "example": "Malnutrition can stop children from growing properly."
+  },
+  {
+    "word": "nutrition",
+    "pos": "n.",
+    "meaning": "the food you eat and how it affects your health",
+    "km": "អាហារូបត្ថម្ភ",
+    "example": "Good nutrition is important for pregnant women."
+  },
+  {
+    "word": "hygiene",
+    "pos": "n.",
+    "meaning": "keeping yourself and things clean in order to stay healthy",
+    "km": "អនាម័យ",
+    "example": "Teachers explain basic hygiene to young pupils."
+  },
+  {
+    "word": "sanitation",
+    "pos": "n.",
+    "meaning": "systems such as toilets and drains that keep places clean and healthy",
+    "km": "អនាម័យ (បង្គន់ និងប្រព័ន្ធលូ)",
+    "example": "Better sanitation in villages has reduced diarrhoea."
+  },
+  {
+    "word": "midwife",
+    "pos": "n.",
+    "meaning": "a trained person who helps women give birth",
+    "km": "ឆ្មប",
+    "example": "A midwife is on duty at the health centre day and night."
+  },
+  {
+    "word": "nurse",
+    "pos": "n.",
+    "meaning": "a person trained to care for sick people",
+    "km": "គិលានុបដ្ឋាក",
+    "example": "The nurse checked the patient’s blood pressure."
+  },
+  {
+    "word": "surgery",
+    "pos": "n.",
+    "meaning": "medical treatment in which a doctor cuts open the body",
+    "km": "ការវះកាត់",
+    "example": "He needs surgery on his knee."
+  },
+  {
+    "word": "injury",
+    "pos": "n.",
+    "meaning": "harm done to the body, for example in an accident",
+    "km": "របួស",
+    "example": "Wearing a helmet reduces the risk of head injury."
+  },
+  {
+    "word": "emergency",
+    "pos": "n.",
+    "meaning": "a sudden dangerous situation that needs action immediately",
+    "km": "គ្រាអាសន្ន / ករណីបន្ទាន់",
+    "example": "In an emergency, take the patient to the nearest hospital."
+  },
+  {
+    "word": "ambulance",
+    "pos": "n.",
+    "meaning": "a vehicle that takes sick or injured people to hospital",
+    "km": "រថយន្តសង្គ្រោះបន្ទាន់",
+    "example": "The ambulance arrived ten minutes after the accident."
+  },
+  {
+    "word": "first aid",
+    "pos": "n.",
+    "meaning": "simple help given to an injured person before a doctor comes",
+    "km": "ការសង្គ្រោះបឋម",
+    "example": "All drivers should learn basic first aid."
+  },
+  {
+    "word": "check-up",
+    "pos": "n.",
+    "meaning": "a medical examination to see if you are healthy",
+    "km": "ការពិនិត្យសុខភាព",
+    "example": "Staff over forty should have a check-up every year."
+  },
+  {
+    "word": "blood pressure",
+    "pos": "n.",
+    "meaning": "the force of the blood as it moves around your body",
+    "km": "សម្ពាធឈាម",
+    "example": "High blood pressure often has no symptoms."
+  },
+  {
+    "word": "diabetes",
+    "pos": "n.",
+    "meaning": "a disease in which there is too much sugar in the blood",
+    "km": "ជំងឺទឹកនោមផ្អែម",
+    "example": "Eating less sugar can lower the risk of diabetes."
+  },
+  {
+    "word": "diet",
+    "pos": "n.",
+    "meaning": "the kind of food that you usually eat",
+    "km": "របបអាហារ",
+    "example": "A healthy diet includes fruit, vegetables and fish."
+  },
+  {
+    "word": "mental health",
+    "pos": "n.",
+    "meaning": "the health of your mind and feelings",
+    "km": "សុខភាពផ្លូវចិត្ត",
+    "example": "Long working hours can harm your mental health."
+  },
+  {
+    "word": "health insurance",
+    "pos": "n.",
+    "meaning": "a plan that pays for your medical care",
+    "km": "ធានារ៉ាប់រងសុខភាព",
+    "example": "Health insurance helps families pay their hospital bills."
+  },
+  {
+    "word": "health equity fund",
+    "pos": "n.",
+    "meaning": "a Cambodian fund that pays the health costs of poor families",
+    "km": "មូលនិធិសមធម៌",
+    "example": "The health equity fund pays for treatment for families with an IDPoor card."
+  },
+  {
+    "word": "public health",
+    "pos": "n.",
+    "meaning": "the health of all the people in a community",
+    "km": "សុខភាពសាធារណៈ",
+    "example": "Clean water is essential for public health."
+  },
+  {
+    "word": "healthcare",
+    "pos": "n.",
+    "meaning": "the services that look after people’s health",
+    "km": "ការថែទាំសុខភាព",
+    "example": "The government wants to improve healthcare in remote areas."
+  },
+  {
+    "word": "maternal",
+    "pos": "adj.",
+    "meaning": "connected with a mother, especially during pregnancy and birth",
+    "km": "មាតា",
+    "example": "The programme aims to improve maternal health in rural areas."
+  },
+  {
+    "word": "newborn",
+    "pos": "n.",
+    "meaning": "a baby that was born very recently",
+    "km": "ទារកទើបនឹងកើត",
+    "example": "Every newborn should be checked by a nurse soon after birth."
+  },
+  {
+    "word": "infant",
+    "pos": "n.",
+    "meaning": "a baby or very young child",
+    "km": "ទារក",
+    "example": "Mothers should bring an infant to the health centre for regular vaccinations."
+  },
+  {
+    "word": "mortality",
+    "pos": "n.",
+    "meaning": "the number of deaths in a group during a period of time",
+    "km": "មរណភាព / អត្រាស្លាប់",
+    "example": "Infant mortality in Cambodia has fallen sharply since 2000."
+  },
+  {
+    "word": "life expectancy",
+    "pos": "n.",
+    "meaning": "the average number of years a person is expected to live",
+    "km": "អាយុកាលមធ្យម",
+    "example": "Life expectancy has increased as healthcare has improved."
+  },
+  {
+    "word": "prevent",
+    "pos": "v.",
+    "meaning": "to stop something from happening",
+    "km": "បង្ការ / ការពារ",
+    "example": "Mosquito nets help prevent malaria."
+  },
+  {
+    "word": "spread",
+    "pos": "v.",
+    "meaning": "to move to more people or places",
+    "km": "រីករាលដាល / ឆ្លងរាលដាល",
+    "example": "Flu can spread quickly in schools."
+  },
+  {
+    "word": "fever",
+    "pos": "n.",
+    "meaning": "a high body temperature caused by illness",
+    "km": "គ្រុនក្តៅ",
+    "example": "If your child has a fever for three days, see a doctor."
+  },
+  {
+    "word": "medical",
+    "pos": "adj.",
+    "meaning": "connected with medicine and the treatment of illness",
+    "km": "ផ្នែកវេជ្ជសាស្ត្រ",
+    "example": "You need a medical certificate if you are sick for more than three days."
+  },
+  {
+    "word": "pregnant",
+    "pos": "adj.",
+    "meaning": "having a baby growing inside the body",
+    "km": "មានផ្ទៃពោះ",
+    "example": "Pregnant women should visit the health centre at least four times."
+  },
+  {
+    "word": "give birth",
+    "pos": "phrase",
+    "meaning": "to have a baby",
+    "km": "សម្រាលកូន",
+    "example": "More women now give birth at health centres instead of at home."
+  },
+  {
+    "word": "contaminated",
+    "pos": "adj.",
+    "meaning": "made dirty or harmful by bacteria, chemicals, etc.",
+    "km": "ត្រូវបានបំពុល (ប្រឡាក់ដោយសារធាតុពុល ឬមេរោគ)",
+    "example": "People became sick after drinking contaminated water."
+  },
+  {
+    "word": "side effect",
+    "pos": "n.",
+    "meaning": "an extra, usually bad, effect of a medicine",
+    "km": "ផលរំខាន (របស់ថ្នាំ)",
+    "example": "A common side effect of this medicine is feeling sleepy."
+  },
+  {
+    "word": "health worker",
+    "pos": "n.",
+    "meaning": "a person whose job is to give health care",
+    "km": "បុគ្គលិកសុខាភិបាល",
+    "example": "A health worker visits the village every month."
+  },
+  {
+    "word": "chronic",
+    "pos": "adj.",
+    "meaning": "lasting a long time (used about an illness)",
+    "km": "រ៉ាំរ៉ៃ",
+    "example": "Diabetes is a chronic disease that needs long-term care."
+  },
+  {
+    "word": "well-being",
+    "pos": "n.",
+    "meaning": "the state of being healthy, comfortable and happy",
+    "km": "សុខុមាលភាព",
+    "example": "The ministry cares about the well-being of its staff."
+  },
+  {
+    "word": "economy",
+    "pos": "n.",
+    "meaning": "the system of money, trade and industry in a country",
+    "km": "សេដ្ឋកិច្ច",
+    "example": "Cambodia’s economy depends on garments, tourism and farming."
+  },
+  {
+    "word": "economic",
+    "pos": "adj.",
+    "meaning": "connected with trade, industry and money",
+    "km": "ខាងសេដ្ឋកិច្ច",
+    "example": "The new road will bring economic benefits to the province."
+  },
+  {
+    "word": "GDP",
+    "pos": "n.",
+    "meaning": "the total value of goods and services a country produces in a year",
+    "km": "ផលិតផលក្នុងស្រុកសរុប (ផ.ស.ស)",
+    "example": "Tourism makes up a large share of Cambodia’s GDP."
+  },
+  {
+    "word": "income",
+    "pos": "n.",
+    "meaning": "money that a person or family receives regularly",
+    "km": "ចំណូល",
+    "example": "Many rural families depend on rice for their main income."
+  },
+  {
+    "word": "revenue",
+    "pos": "n.",
+    "meaning": "money that a government or business receives, for example from taxes",
+    "km": "ចំណូល (រដ្ឋ ឬក្រុមហ៊ុន)",
+    "example": "Higher tax revenue allows the government to build more schools."
+  },
+  {
+    "word": "expenditure",
+    "pos": "n.",
+    "meaning": "the amount of money that is spent",
+    "km": "ចំណាយ",
+    "example": "Public expenditure on health has increased."
+  },
+  {
+    "word": "tax",
+    "pos": "n.",
+    "meaning": "money that people and businesses must pay to the government",
+    "km": "ពន្ធ",
+    "example": "Every business must pay tax on its profits."
+  },
+  {
+    "word": "taxpayer",
+    "pos": "n.",
+    "meaning": "a person or company that pays tax",
+    "km": "អ្នកជាប់ពន្ធ / អ្នកបង់ពន្ធ",
+    "example": "Every taxpayer can now file a tax return online."
+  },
+  {
+    "word": "customs",
+    "pos": "n.",
+    "meaning": "the government office that checks goods coming into a country",
+    "km": "គយ",
+    "example": "All imported goods must pass through customs at the port."
+  },
+  {
+    "word": "export",
+    "pos": "v.",
+    "meaning": "to sell goods to another country",
+    "km": "នាំចេញ",
+    "example": "Cambodia hopes to export more milled rice to Europe."
+  },
+  {
+    "word": "import",
+    "pos": "v.",
+    "meaning": "to buy goods from another country and bring them in",
+    "km": "នាំចូល",
+    "example": "Cambodia must import most of its fuel."
+  },
+  {
+    "word": "trade",
+    "pos": "n.",
+    "meaning": "the buying and selling of goods between people or countries",
+    "km": "ពាណិជ្ជកម្ម",
+    "example": "Trade between Cambodia and Vietnam has grown quickly."
+  },
+  {
+    "word": "investment",
+    "pos": "n.",
+    "meaning": "money put into a business in order to make a profit",
+    "km": "ការវិនិយោគ",
+    "example": "Foreign investment has created thousands of factory jobs."
+  },
+  {
+    "word": "investor",
+    "pos": "n.",
+    "meaning": "a person or company that puts money into a business",
+    "km": "វិនិយោគិន",
+    "example": "A foreign investor plans to build a new factory in Kampong Speu."
+  },
+  {
+    "word": "loan",
+    "pos": "n.",
+    "meaning": "money that you borrow and must pay back",
+    "km": "ប្រាក់កម្ចី",
+    "example": "He took out a loan to buy a motorbike."
+  },
+  {
+    "word": "borrow",
+    "pos": "v.",
+    "meaning": "to take money from someone and pay it back later",
+    "km": "ខ្ចី",
+    "example": "Many farmers borrow money to buy seeds and fertiliser."
+  },
+  {
+    "word": "lend",
+    "pos": "v.",
+    "meaning": "to give money to someone who will pay it back later",
+    "km": "ឱ្យខ្ចី",
+    "example": "Banks lend money to small businesses."
+  },
+  {
+    "word": "debt",
+    "pos": "n.",
+    "meaning": "money that you owe",
+    "km": "បំណុល",
+    "example": "Some families fall into debt after a poor harvest."
+  },
+  {
+    "word": "interest rate",
+    "pos": "n.",
+    "meaning": "the percentage you pay extra when you borrow money",
+    "km": "អត្រាការប្រាក់",
+    "example": "The bank lowered its interest rate on small loans."
+  },
+  {
+    "word": "inflation",
+    "pos": "n.",
+    "meaning": "a general rise in prices over time",
+    "km": "អតិផរណា",
+    "example": "High inflation makes food more expensive for poor families."
+  },
+  {
+    "word": "currency",
+    "pos": "n.",
+    "meaning": "the money used in a country",
+    "km": "រូបិយប័ណ្ណ",
+    "example": "The riel is Cambodia’s national currency."
+  },
+  {
+    "word": "exchange rate",
+    "pos": "n.",
+    "meaning": "how much one currency is worth in another currency",
+    "km": "អត្រាប្តូរប្រាក់",
+    "example": "The exchange rate is about 4,000 riels to one US dollar."
+  },
+  {
+    "word": "riel",
+    "pos": "n.",
+    "meaning": "the money of Cambodia",
+    "km": "រៀល",
+    "example": "The government encourages people to use the riel in daily life."
+  },
+  {
+    "word": "savings",
+    "pos": "n.",
+    "meaning": "money that you keep for the future",
+    "km": "ប្រាក់សន្សំ",
+    "example": "She used her savings to open a small shop."
+  },
+  {
+    "word": "deposit",
+    "pos": "v.",
+    "meaning": "to put money into a bank account",
+    "km": "ដាក់ប្រាក់ (ក្នុងធនាគារ)",
+    "example": "You can deposit cash at any branch of the bank."
+  },
+  {
+    "word": "withdraw",
+    "pos": "v.",
+    "meaning": "to take money out of a bank account",
+    "km": "ដកប្រាក់",
+    "example": "You can withdraw up to 500 dollars a day from this account."
+  },
+  {
+    "word": "bank account",
+    "pos": "n.",
+    "meaning": "an arrangement to keep your money at a bank",
+    "km": "គណនីធនាគារ",
+    "example": "Civil servants receive their salary directly into a bank account."
+  },
+  {
+    "word": "microfinance",
+    "pos": "n.",
+    "meaning": "small loans and other money services for people with low incomes",
+    "km": "មីក្រូហិរញ្ញវត្ថុ",
+    "example": "Microfinance helps rural women start small businesses."
+  },
+  {
+    "word": "salary",
+    "pos": "n.",
+    "meaning": "a fixed amount of money paid every month for your work",
+    "km": "ប្រាក់ខែ",
+    "example": "Her salary is paid on the last day of each month."
+  },
+  {
+    "word": "wage",
+    "pos": "n.",
+    "meaning": "money paid for work, usually by the hour, day or week",
+    "km": "ប្រាក់ឈ្នួល",
+    "example": "Construction workers earn a daily wage."
+  },
+  {
+    "word": "minimum wage",
+    "pos": "n.",
+    "meaning": "the lowest pay that the law allows",
+    "km": "ប្រាក់ឈ្នួលអប្បបរមា",
+    "example": "The minimum wage for garment workers is reviewed every year."
+  },
+  {
+    "word": "pension",
+    "pos": "n.",
+    "meaning": "money paid regularly to a person after they retire",
+    "km": "ប្រាក់សោធននិវត្តន៍",
+    "example": "Retired civil servants receive a monthly pension."
+  },
+  {
+    "word": "allowance",
+    "pos": "n.",
+    "meaning": "extra money given for a special purpose",
+    "km": "ប្រាក់ឧបត្ថម្ភ",
+    "example": "Officers on a mission receive a daily allowance for food."
+  },
+  {
+    "word": "bonus",
+    "pos": "n.",
+    "meaning": "extra money paid as a reward",
+    "km": "ប្រាក់រង្វាន់ / ប្រាក់លើកទឹកចិត្ត",
+    "example": "Workers received a bonus before Khmer New Year."
+  },
+  {
+    "word": "cost of living",
+    "pos": "n.",
+    "meaning": "the amount of money needed for food, housing and other basic needs",
+    "km": "ថ្លៃជីវភាពរស់នៅ",
+    "example": "The cost of living in Phnom Penh is higher than in the provinces."
+  },
+  {
+    "word": "afford",
+    "pos": "v.",
+    "meaning": "to have enough money to pay for something",
+    "km": "មានលទ្ធភាព (បង់ / ទិញ)",
+    "example": "Many families cannot afford private school fees."
+  },
+  {
+    "word": "affordable",
+    "pos": "adj.",
+    "meaning": "cheap enough for most people to buy",
+    "km": "មានតម្លៃសមរម្យ",
+    "example": "The project will build affordable housing for factory workers."
+  },
+  {
+    "word": "profit",
+    "pos": "n.",
+    "meaning": "money you make after paying all your costs",
+    "km": "ប្រាក់ចំណេញ",
+    "example": "The cooperative made a small profit this year."
+  },
+  {
+    "word": "loss",
+    "pos": "n.",
+    "meaning": "money that a business loses",
+    "km": "ការខាតបង់",
+    "example": "The company reported a loss because of the flood."
+  },
+  {
+    "word": "supply",
+    "pos": "n.",
+    "meaning": "the amount of something that is available to be sold or used",
+    "km": "ការផ្គត់ផ្គង់",
+    "example": "A poor harvest reduces the supply of rice."
+  },
+  {
+    "word": "demand",
+    "pos": "n.",
+    "meaning": "the need or wish of people to buy something",
+    "km": "តម្រូវការ",
+    "example": "Demand for electricity rises during the hot season."
+  },
+  {
+    "word": "consumer",
+    "pos": "n.",
+    "meaning": "a person who buys goods or services",
+    "km": "អ្នកប្រើប្រាស់",
+    "example": "The new law protects the consumer from fake products."
+  },
+  {
+    "word": "goods",
+    "pos": "n.",
+    "meaning": "things that are made to be sold",
+    "km": "ទំនិញ",
+    "example": "Goods from Thailand are sold in many local markets."
+  },
+  {
+    "word": "manufacture",
+    "pos": "v.",
+    "meaning": "to make goods in large numbers, usually in a factory",
+    "km": "ផលិត",
+    "example": "Factories in the zone manufacture bicycles and shoes."
+  },
+  {
+    "word": "garment factory",
+    "pos": "n.",
+    "meaning": "a factory that makes clothes",
+    "km": "រោងចក្រកាត់ដេរ",
+    "example": "She has worked in a garment factory in Phnom Penh for six years."
+  },
+  {
+    "word": "industry",
+    "pos": "n.",
+    "meaning": "the production of goods in factories; a type of business",
+    "km": "ឧស្សាហកម្ម",
+    "example": "The garment industry employs hundreds of thousands of workers."
+  },
+  {
+    "word": "tourism",
+    "pos": "n.",
+    "meaning": "the business of providing services for visitors on holiday",
+    "km": "ទេសចរណ៍",
+    "example": "Tourism brings many jobs to Siem Reap."
+  },
+  {
+    "word": "enterprise",
+    "pos": "n.",
+    "meaning": "a business or company",
+    "km": "សហគ្រាស",
+    "example": "Small and medium enterprises create most new jobs."
+  },
+  {
+    "word": "entrepreneur",
+    "pos": "n.",
+    "meaning": "a person who starts their own business",
+    "km": "សហគ្រិន",
+    "example": "She is a young entrepreneur who sells Cambodian coffee online."
+  },
+  {
+    "word": "poverty",
+    "pos": "n.",
+    "meaning": "the state of being very poor",
+    "km": "ភាពក្រីក្រ",
+    "example": "Cambodia has reduced poverty a lot in the last twenty years."
+  },
+  {
+    "word": "wealth",
+    "pos": "n.",
+    "meaning": "a large amount of money or property",
+    "km": "ទ្រព្យសម្បត្តិ",
+    "example": "Economic growth should help spread wealth to rural areas."
+  },
+  {
+    "word": "subsidy",
+    "pos": "n.",
+    "meaning": "money the government pays to keep a price low or to help a group",
+    "km": "ការឧបត្ថម្ភធន",
+    "example": "The government pays a subsidy to keep electricity prices low."
+  },
+  {
+    "word": "grant",
+    "pos": "n.",
+    "meaning": "money given by a government or organisation for a special purpose, which you do not pay back",
+    "km": "ជំនួយឥតសំណង / ថវិកាឧបត្ថម្ភ",
+    "example": "The school received a grant to build new toilets."
+  },
+  {
+    "word": "aid",
+    "pos": "n.",
+    "meaning": "money, food or other help given to a country or people in need",
+    "km": "ជំនួយ",
+    "example": "Japan gives aid to build roads and bridges in Cambodia."
+  },
+  {
+    "word": "donor",
+    "pos": "n.",
+    "meaning": "a country or organisation that gives money or help",
+    "km": "ម្ចាស់ជំនួយ",
+    "example": "Several donor countries support the health sector."
+  },
+  {
+    "word": "fund",
+    "pos": "n.",
+    "meaning": "an amount of money kept for a special purpose",
+    "km": "មូលនិធិ",
+    "example": "A special fund was set up to help flood victims."
+  },
+  {
+    "word": "financial",
+    "pos": "adj.",
+    "meaning": "connected with money",
+    "km": "ហិរញ្ញវត្ថុ",
+    "example": "The ministry publishes a financial report every year."
+  },
+  {
+    "word": "allocate",
+    "pos": "v.",
+    "meaning": "to give an amount of money or resources for a purpose",
+    "km": "បែងចែក (ថវិកា)",
+    "example": "The province will allocate more money to rural roads."
+  },
+  {
+    "word": "audit",
+    "pos": "n.",
+    "meaning": "an official check of financial records",
+    "km": "សវនកម្ម",
+    "example": "The National Audit Authority carries out an audit of each ministry."
+  },
+  {
+    "word": "accountant",
+    "pos": "n.",
+    "meaning": "a person whose job is to keep financial records",
+    "km": "គណនេយ្យករ",
+    "example": "The accountant checks every payment before it is made."
+  },
+  {
+    "word": "receipt",
+    "pos": "n.",
+    "meaning": "a piece of paper that shows you have paid",
+    "km": "បង្កាន់ដៃ",
+    "example": "Always ask for a receipt when you pay an official fee."
+  },
+  {
+    "word": "payment",
+    "pos": "n.",
+    "meaning": "an amount of money that is paid",
+    "km": "ការទូទាត់ / ការបង់ប្រាក់",
+    "example": "Payment can be made at the bank or by phone."
+  },
+  {
+    "word": "transaction",
+    "pos": "n.",
+    "meaning": "a single act of buying, selling or moving money",
+    "km": "ប្រតិបត្តិការ",
+    "example": "Every transaction is recorded in the system."
+  },
+  {
+    "word": "purchase",
+    "pos": "v.",
+    "meaning": "to buy something, especially in a formal situation",
+    "km": "ទិញ",
+    "example": "The department will purchase five new computers."
+  },
+  {
+    "word": "procurement",
+    "pos": "n.",
+    "meaning": "the process of buying goods and services for an organisation",
+    "km": "លទ្ធកម្ម",
+    "example": "Public procurement must follow open and fair rules."
+  },
+  {
+    "word": "recession",
+    "pos": "n.",
+    "meaning": "a period when a country’s economy becomes weaker",
+    "km": "ការធ្លាក់ចុះសេដ្ឋកិច្ច",
+    "example": "Many workers lost their jobs during the recession."
+  },
+  {
+    "word": "boost",
+    "pos": "v.",
+    "meaning": "to help something increase or improve",
+    "km": "ជំរុញ",
+    "example": "Lower taxes may boost small businesses."
+  },
+  {
+    "word": "free trade",
+    "pos": "n.",
+    "meaning": "trade between countries without high taxes or limits",
+    "km": "ពាណិជ្ជកម្មសេរី",
+    "example": "Cambodia has signed a free trade agreement with China."
+  },
+  {
+    "word": "tariff",
+    "pos": "n.",
+    "meaning": "a tax on goods coming into or leaving a country",
+    "km": "ពន្ធគយ",
+    "example": "The tariff on imported cars is very high."
+  },
+  {
+    "word": "labour",
+    "pos": "n.",
+    "meaning": "workers, or the work they do",
+    "km": "កម្លាំងពលកម្ម",
+    "example": "Cheap labour attracts many foreign factories."
+  },
+  {
+    "word": "unemployment",
+    "pos": "n.",
+    "meaning": "the state of not having a job; the number of people without jobs",
+    "km": "ភាពអត់ការងារធ្វើ",
+    "example": "Vocational training can help reduce unemployment among young people."
+  },
+  {
+    "word": "remittance",
+    "pos": "n.",
+    "meaning": "money sent home by a person working in another country",
+    "km": "ប្រាក់បញ្ញើ (ពីពលករនៅបរទេស)",
+    "example": "Each remittance from her son in Korea helps pay for school fees."
+  },
+  {
+    "word": "earn",
+    "pos": "v.",
+    "meaning": "to get money for the work you do",
+    "km": "រកបាន (ប្រាក់)",
+    "example": "Farmers earn more when they sell directly to buyers."
+  },
+  {
+    "word": "pay back",
+    "pos": "phr. v.",
+    "meaning": "to return money that you borrowed",
+    "km": "សងវិញ",
+    "example": "He needs three years to pay back the loan."
+  },
+  {
+    "word": "set aside",
+    "pos": "phr. v.",
+    "meaning": "to keep money or time for a special purpose",
+    "km": "ទុកដាក់ / បម្រុងទុក",
+    "example": "The commune set aside part of its budget for repairs."
+  },
+  {
+    "word": "cut down on",
+    "pos": "phr. v.",
+    "meaning": "to use or spend less of something",
+    "km": "កាត់បន្ថយ",
+    "example": "The office must cut down on electricity costs."
+  },
+  {
+    "word": "deficit",
+    "pos": "n.",
+    "meaning": "the amount by which money spent is more than money received",
+    "km": "ឱនភាព",
+    "example": "A budget deficit means the government spends more than it receives."
+  },
+  {
+    "word": "private sector",
+    "pos": "n.",
+    "meaning": "businesses that are not owned by the government",
+    "km": "វិស័យឯកជន",
+    "example": "The government works with the private sector to build new power plants."
+  },
+  {
+    "word": "special economic zone",
+    "pos": "n.",
+    "meaning": "an area with special rules and tax benefits for factories",
+    "km": "តំបន់សេដ្ឋកិច្ចពិសេស",
+    "example": "Many factories are located in the special economic zone in Sihanoukville."
+  },
+  {
+    "word": "fiscal year",
+    "pos": "n.",
+    "meaning": "the twelve-month period used for a government’s budget",
+    "km": "ឆ្នាំសារពើពន្ធ",
+    "example": "Cambodia’s fiscal year runs from January to December."
+  },
+  {
+    "word": "increase",
+    "pos": "v.",
+    "meaning": "to become bigger in number or amount",
+    "km": "កើនឡើង",
+    "example": "The number of tourists is expected to increase next year."
+  },
+  {
+    "word": "decrease",
+    "pos": "v.",
+    "meaning": "to become smaller in number or amount",
+    "km": "ថយចុះ",
+    "example": "Malaria cases continue to decrease in most provinces."
+  },
+  {
+    "word": "rise",
+    "pos": "v.",
+    "meaning": "to go up",
+    "km": "កើនឡើង",
+    "example": "Rice prices usually rise before the harvest."
+  },
+  {
+    "word": "fall",
+    "pos": "v.",
+    "meaning": "to go down",
+    "km": "ធ្លាក់ចុះ",
+    "example": "Prices fall when there is too much supply."
+  },
+  {
+    "word": "decline",
+    "pos": "v.",
+    "meaning": "to become less or worse over time",
+    "km": "ធ្លាក់ចុះ / ថយចុះ",
+    "example": "The number of children who leave school early continues to decline."
+  },
+  {
+    "word": "double",
+    "pos": "v.",
+    "meaning": "to become twice as big",
+    "km": "កើនឡើងទ្វេដង",
+    "example": "The number of students in the district is expected to double by 2030."
+  },
+  {
+    "word": "growth",
+    "pos": "n.",
+    "meaning": "an increase in size or amount",
+    "km": "កំណើន",
+    "example": "Cambodia’s economic growth was about 7 percent a year before 2020."
+  },
+  {
+    "word": "rapid",
+    "pos": "adj.",
+    "meaning": "happening very quickly",
+    "km": "ឆាប់រហ័ស",
+    "example": "Phnom Penh has seen rapid growth in new buildings."
+  },
+  {
+    "word": "gradual",
+    "pos": "adj.",
+    "meaning": "happening slowly over a long time",
+    "km": "បន្តិចម្តងៗ",
+    "example": "There has been a gradual increase in the number of female officials."
+  },
+  {
+    "word": "sharp",
+    "pos": "adj.",
+    "meaning": "sudden and large (used about a rise or fall)",
+    "km": "ខ្លាំង និងភ្លាមៗ",
+    "example": "There was a sharp rise in fuel prices last month."
+  },
+  {
+    "word": "slight",
+    "pos": "adj.",
+    "meaning": "small; not important",
+    "km": "បន្តិចបន្តួច",
+    "example": "There was only a slight change in the exchange rate."
+  },
+  {
+    "word": "steady",
+    "pos": "adj.",
+    "meaning": "developing at an even, regular speed",
+    "km": "ថេរ / ជាលំដាប់",
+    "example": "The province has seen steady growth in tourism."
+  },
+  {
+    "word": "fluctuate",
+    "pos": "v.",
+    "meaning": "to go up and down often",
+    "km": "ប្រែប្រួលឡើងចុះ",
+    "example": "Vegetable prices fluctuate from season to season."
+  },
+  {
+    "word": "stable",
+    "pos": "adj.",
+    "meaning": "not changing much; steady",
+    "km": "មានស្ថិរភាព",
+    "example": "The exchange rate has remained stable for many years."
+  },
+  {
+    "word": "peak",
+    "pos": "n.",
+    "meaning": "the highest point or level",
+    "km": "ចំណុចខ្ពស់បំផុត",
+    "example": "Tourist numbers reach their peak in December."
+  },
+  {
+    "word": "reach",
+    "pos": "v.",
+    "meaning": "to get to a certain level or amount",
+    "km": "ឈានដល់",
+    "example": "The project aims to reach 10,000 families by next year."
+  },
+  {
+    "word": "level off",
+    "pos": "phr. v.",
+    "meaning": "to stop rising or falling and stay at the same level",
+    "km": "នៅថេរ (ឈប់កើន ឬឈប់ថយ)",
+    "example": "After rising for three years, prices began to level off."
+  },
+  {
+    "word": "percentage",
+    "pos": "n.",
+    "meaning": "an amount shown as a part of 100",
+    "km": "ភាគរយ",
+    "example": "The percentage of girls in secondary school has increased."
+  },
+  {
+    "word": "proportion",
+    "pos": "n.",
+    "meaning": "a part of a whole",
+    "km": "សមាមាត្រ / ចំណែក",
+    "example": "A large proportion of the budget is spent on salaries."
+  },
+  {
+    "word": "average",
+    "pos": "n.",
+    "meaning": "the number you get when you add amounts together and divide by how many there are",
+    "km": "មធ្យម",
+    "example": "The class average was 72 points."
+  },
+  {
+    "word": "total",
+    "pos": "n.",
+    "meaning": "the whole number or amount",
+    "km": "សរុប",
+    "example": "A total of 120 officials attended the training."
+  },
+  {
+    "word": "approximately",
+    "pos": "adv.",
+    "meaning": "about; close to an exact number",
+    "km": "ប្រហែល",
+    "example": "The project will cost approximately two million dollars."
+  },
+  {
+    "word": "majority",
+    "pos": "n.",
+    "meaning": "more than half of a group",
+    "km": "ភាគច្រើន",
+    "example": "The majority of Cambodians live in rural areas."
+  },
+  {
+    "word": "quarter",
+    "pos": "n.",
+    "meaning": "one of four equal parts; a period of three months",
+    "km": "មួយភាគបួន / ត្រីមាស",
+    "example": "Exports rose in the first quarter of the year."
+  },
+  {
+    "word": "annual",
+    "pos": "adj.",
+    "meaning": "happening once a year",
+    "km": "ប្រចាំឆ្នាំ",
+    "example": "The ministry publishes an annual report every March."
+  },
+  {
+    "word": "decade",
+    "pos": "n.",
+    "meaning": "a period of ten years",
+    "km": "ទសវត្សរ៍",
+    "example": "Phnom Penh has changed a lot over the past decade."
+  },
+  {
+    "word": "period",
+    "pos": "n.",
+    "meaning": "a length of time",
+    "km": "រយៈពេល / កំឡុងពេល",
+    "example": "The road will be closed for a period of two weeks."
+  },
+  {
+    "word": "previous",
+    "pos": "adj.",
+    "meaning": "happening or existing before",
+    "km": "មុន",
+    "example": "Sales were higher than in the previous year."
+  },
+  {
+    "word": "current",
+    "pos": "adj.",
+    "meaning": "happening or existing now",
+    "km": "បច្ចុប្បន្ន",
+    "example": "The current director has been in the post since 2021."
+  },
+  {
+    "word": "recently",
+    "pos": "adv.",
+    "meaning": "not long ago",
+    "km": "ថ្មីៗនេះ",
+    "example": "The ministry has recently opened a new office in Kep."
+  },
+  {
+    "word": "meanwhile",
+    "pos": "adv.",
+    "meaning": "at the same time; while something else is happening",
+    "km": "ទន្ទឹមនឹងនោះ",
+    "example": "Rice exports rose; meanwhile, garment exports fell slightly."
+  },
+  {
+    "word": "eventually",
+    "pos": "adv.",
+    "meaning": "in the end, after a long time",
+    "km": "នៅទីបំផុត",
+    "example": "After many delays, the new market eventually opened."
+  },
+  {
+    "word": "in advance",
+    "pos": "phrase",
+    "meaning": "before something happens",
+    "km": "ជាមុន",
+    "example": "Please book the meeting room two days in advance."
+  },
+  {
+    "word": "on time",
+    "pos": "phrase",
+    "meaning": "at the correct time; not late",
+    "km": "ទាន់ពេល / ត្រូវពេល",
+    "example": "The project was finished on time and on budget."
+  },
+  {
+    "word": "so far",
+    "pos": "phrase",
+    "meaning": "until now",
+    "km": "រហូតមកដល់ពេលនេះ",
+    "example": "So far, 500 families have received support."
+  },
+  {
+    "word": "by the end of",
+    "pos": "phrase",
+    "meaning": "not later than the last part of a period",
+    "km": "ត្រឹមចុងបញ្ចប់នៃ",
+    "example": "All reports must be submitted by the end of March."
+  },
+  {
+    "word": "ahead of schedule",
+    "pos": "phrase",
+    "meaning": "earlier than planned",
+    "km": "មុនកាលកំណត់",
+    "example": "The new school was completed two months ahead of schedule."
+  },
+  {
+    "word": "temporary",
+    "pos": "adj.",
+    "meaning": "lasting only for a short time",
+    "km": "បណ្តោះអាសន្ន",
+    "example": "The office moved to a temporary building during the repairs."
+  },
+  {
+    "word": "permanent",
+    "pos": "adj.",
+    "meaning": "lasting for a long time or for ever",
+    "km": "អចិន្ត្រៃយ៍",
+    "example": "After one year, contract staff may get a permanent position."
+  },
+  {
+    "word": "frequent",
+    "pos": "adj.",
+    "meaning": "happening often",
+    "km": "ញឹកញាប់",
+    "example": "Frequent power cuts slowed down work at the office."
+  },
+  {
+    "word": "occasionally",
+    "pos": "adv.",
+    "meaning": "sometimes, but not often",
+    "km": "ម្តងម្កាល",
+    "example": "The minister occasionally visits the provincial offices without warning."
+  },
+  {
+    "word": "date back to",
+    "pos": "phr. v.",
+    "meaning": "to have existed since a certain time in the past",
+    "km": "មានតាំងពី",
+    "example": "Some temples at Angkor date back to the 12th century."
+  },
+  {
+    "word": "figure",
+    "pos": "n.",
+    "meaning": "a number, especially an official one",
+    "km": "តួលេខ",
+    "example": "The figure for this year is higher than last year’s."
+  },
+  {
+    "word": "statistics",
+    "pos": "n.",
+    "meaning": "numbers collected to show facts about something",
+    "km": "ស្ថិតិ",
+    "example": "The National Institute of Statistics publishes data on prices."
+  },
+  {
+    "word": "rate",
+    "pos": "n.",
+    "meaning": "a measure of how often something happens or how many people it affects",
+    "km": "អត្រា",
+    "example": "The literacy rate among young people is now very high."
+  },
+  {
+    "word": "estimate",
+    "pos": "v.",
+    "meaning": "to guess an amount using the information you have",
+    "km": "ប៉ាន់ស្មាន",
+    "example": "Experts estimate that the repairs will cost 50,000 dollars."
+  },
+  {
+    "word": "calculate",
+    "pos": "v.",
+    "meaning": "to find a number using maths",
+    "km": "គណនា",
+    "example": "Please calculate the total cost of the workshop."
+  },
+  {
+    "word": "census",
+    "pos": "n.",
+    "meaning": "an official count of all the people in a country",
+    "km": "ជំរឿន",
+    "example": "Cambodia held a national census in 2019."
+  },
+  {
+    "word": "population",
+    "pos": "n.",
+    "meaning": "the number of people who live in a place",
+    "km": "ចំនួនប្រជាជន",
+    "example": "Cambodia’s population is about 17 million."
+  },
+  {
+    "word": "target",
+    "pos": "n.",
+    "meaning": "a result that you plan to achieve",
+    "km": "គោលដៅ",
+    "example": "The ministry met its target of training 1,000 teachers."
+  },
+  {
+    "word": "trend",
+    "pos": "n.",
+    "meaning": "a general direction in which things are changing",
+    "km": "និន្នាការ",
+    "example": "There is a growing trend of young people moving to cities."
+  },
+  {
+    "word": "forecast",
+    "pos": "n.",
+    "meaning": "a statement about what will probably happen in the future",
+    "km": "ការព្យាករណ៍",
+    "example": "The bank’s forecast shows growth of 6 percent next year."
+  },
+  {
+    "word": "chart",
+    "pos": "n.",
+    "meaning": "a drawing that shows information as lines, bars or circles",
+    "km": "គំនូសតាង",
+    "example": "The chart shows rice exports from 2015 to 2025."
+  },
+  {
+    "word": "maximum",
+    "pos": "adj.",
+    "meaning": "the largest possible",
+    "km": "អតិបរមា",
+    "example": "The maximum number of participants is thirty."
+  },
+  {
+    "word": "minimum",
+    "pos": "adj.",
+    "meaning": "the smallest possible",
+    "km": "អប្បបរមា",
+    "example": "The minimum age for applicants is eighteen."
+  },
+  {
+    "word": "at least",
+    "pos": "phrase",
+    "meaning": "not less than",
+    "km": "យ៉ាងតិច",
+    "example": "Applicants must have at least two years of experience."
+  },
+  {
+    "word": "exceed",
+    "pos": "v.",
+    "meaning": "to be more than a certain number or amount",
+    "km": "លើស",
+    "example": "Spending must not exceed the approved budget."
+  },
+  {
+    "word": "overall",
+    "pos": "adj.",
+    "meaning": "including everything; general",
+    "km": "ទាំងមូល / ជារួម",
+    "example": "The overall cost of the project is three million dollars."
+  },
+  {
+    "word": "last",
+    "pos": "v.",
+    "meaning": "to continue for a period of time",
+    "km": "មានរយៈពេល",
+    "example": "The training course will last three weeks."
+  },
+  {
+    "word": "compared with",
+    "pos": "phrase",
+    "meaning": "used when you judge one thing against another",
+    "km": "បើប្រៀបធៀបនឹង",
+    "example": "Compared with last year, exports rose by 8 percent."
+  },
+  {
+    "word": "infrastructure",
+    "pos": "n.",
+    "meaning": "the basic systems a country needs, such as roads, bridges, ports and power lines",
+    "km": "ហេដ្ឋារចនាសម្ព័ន្ធ",
+    "example": "The government is spending more on rural infrastructure such as roads and bridges."
+  },
+  {
+    "word": "route",
+    "pos": "n.",
+    "meaning": "the way you travel from one place to another",
+    "km": "ផ្លូវធ្វើដំណើរ / ខ្សែផ្លូវ",
+    "example": "The new bus route links the city centre with the airport."
+  },
+  {
+    "word": "destination",
+    "pos": "n.",
+    "meaning": "the place someone or something is going to",
+    "km": "គោលដៅ (ទីកន្លែងដែលត្រូវទៅដល់)",
+    "example": "Siem Reap is the most popular destination for foreign visitors to Cambodia."
+  },
+  {
+    "word": "passenger",
+    "pos": "n.",
+    "meaning": "a person travelling in a car, bus, train, boat or plane who is not the driver",
+    "km": "អ្នកដំណើរ",
+    "example": "Each passenger must show a ticket before getting on the ferry."
+  },
+  {
+    "word": "vehicle",
+    "pos": "n.",
+    "meaning": "a machine such as a car, bus or truck that carries people or goods",
+    "km": "យានយន្ត",
+    "example": "Every vehicle must be registered with the Ministry of Public Works and Transport."
+  },
+  {
+    "word": "traffic jam",
+    "pos": "n.",
+    "meaning": "a long line of vehicles that cannot move or move very slowly",
+    "km": "ការកកស្ទះចរាចរណ៍",
+    "example": "A traffic jam on Monivong Boulevard made many officials late for work."
+  },
+  {
+    "word": "congestion",
+    "pos": "n.",
+    "meaning": "a situation in which a place is too full of traffic or people",
+    "km": "ភាពកកស្ទះ (ការកកកុញ)",
+    "example": "The new ring road should reduce congestion in central Phnom Penh."
+  },
+  {
+    "word": "expressway",
+    "pos": "n.",
+    "meaning": "a wide, fast road with few exits, often with a toll",
+    "km": "ផ្លូវល្បឿនលឿន",
+    "example": "The Phnom Penh–Sihanoukville expressway has cut the journey time to about two hours."
+  },
+  {
+    "word": "port",
+    "pos": "n.",
+    "meaning": "a town or place by the sea or a river where ships load and unload goods",
+    "km": "កំពង់ផែ",
+    "example": "Many of Cambodia’s exports leave from the port of Sihanoukville."
+  },
+  {
+    "word": "border crossing",
+    "pos": "n.",
+    "meaning": "an official place where people and goods can pass from one country to another",
+    "km": "ច្រកព្រំដែន",
+    "example": "The Poipet border crossing is very busy during the Khmer New Year holiday."
+  },
+  {
+    "word": "freight",
+    "pos": "n.",
+    "meaning": "goods carried by truck, train, ship or plane",
+    "km": "ការដឹកជញ្ជូនទំនិញ",
+    "example": "More freight now travels by train from Phnom Penh to the port."
+  },
+  {
+    "word": "visa",
+    "pos": "n.",
+    "meaning": "an official mark or paper that allows you to enter or stay in a country",
+    "km": "ទិដ្ឋាការ",
+    "example": "Citizens of most ASEAN countries do not need a visa for short visits to Cambodia."
+  },
+  {
+    "word": "itinerary",
+    "pos": "n.",
+    "meaning": "a plan of a journey, showing the places and times",
+    "km": "កម្មវិធីធ្វើដំណើរ",
+    "example": "The delegation’s itinerary includes meetings in Hanoi and Vientiane."
+  },
+  {
+    "word": "accommodation",
+    "pos": "n.",
+    "meaning": "a place to stay or live, such as a hotel or guesthouse",
+    "km": "កន្លែងស្នាក់នៅ",
+    "example": "The ministry will pay for accommodation during the three-day workshop in Battambang."
+  },
+  {
+    "word": "tourist attraction",
+    "pos": "n.",
+    "meaning": "a place that many visitors go to see",
+    "km": "កន្លែងទាក់ទាញភ្ញៀវទេសចរ",
+    "example": "The Royal Palace is a major tourist attraction in Phnom Penh."
+  },
+  {
+    "word": "heritage site",
+    "pos": "n.",
+    "meaning": "a place that is protected because of its history or culture",
+    "km": "តំបន់បេតិកភណ្ឌ",
+    "example": "Angkor became a World Heritage Site in 1992."
+  },
+  {
+    "word": "depart",
+    "pos": "v.",
+    "meaning": "to leave a place, especially to start a journey",
+    "km": "ចេញដំណើរ",
+    "example": "Buses to Kampot depart from the central station every hour."
+  },
+  {
+    "word": "arrival",
+    "pos": "n.",
+    "meaning": "the act of reaching a place",
+    "km": "ការមកដល់",
+    "example": "Please report to the reception desk on arrival at the conference hall."
+  },
+  {
+    "word": "delay",
+    "pos": "v.",
+    "meaning": "to make something happen later than planned",
+    "km": "ពន្យារពេល",
+    "example": "Heavy rain may delay the opening of the new bridge."
+  },
+  {
+    "word": "luggage",
+    "pos": "n.",
+    "meaning": "the bags and cases you take on a journey",
+    "km": "ឥវ៉ាន់",
+    "example": "Each passenger may take 20 kilograms of luggage on the flight."
+  },
+  {
+    "word": "book",
+    "pos": "v.",
+    "meaning": "to arrange to have a seat, room or ticket at a later time",
+    "km": "កក់ (សំបុត្រ បន្ទប់)",
+    "example": "Please book two rooms for the provincial delegation."
+  },
+  {
+    "word": "reservation",
+    "pos": "n.",
+    "meaning": "an arrangement to keep a seat, room or table for someone",
+    "km": "ការកក់ទុក",
+    "example": "Our hotel reservation was confirmed by email."
+  },
+  {
+    "word": "fare",
+    "pos": "n.",
+    "meaning": "the money you pay to travel by bus, train, boat or plane",
+    "km": "ថ្លៃធ្វើដំណើរ (ថ្លៃសំបុត្រ)",
+    "example": "The bus fare from Phnom Penh to Siem Reap is about ten dollars."
+  },
+  {
+    "word": "commute",
+    "pos": "v.",
+    "meaning": "to travel regularly between home and work",
+    "km": "ធ្វើដំណើរទៅមកកន្លែងធ្វើការជាប្រចាំ",
+    "example": "Many civil servants commute to Phnom Penh from Kandal province every day."
+  },
+  {
+    "word": "pedestrian",
+    "pos": "n.",
+    "meaning": "a person who is walking in the street, not driving",
+    "km": "អ្នកថ្មើរជើង",
+    "example": "Pedestrian crossings near schools will be painted again this month."
+  },
+  {
+    "word": "helmet",
+    "pos": "n.",
+    "meaning": "a hard hat that protects your head",
+    "km": "មួកសុវត្ថិភាព",
+    "example": "By law, motorbike passengers must also wear a helmet."
+  },
+  {
+    "word": "speed limit",
+    "pos": "n.",
+    "meaning": "the fastest speed you are allowed to drive on a road",
+    "km": "ល្បឿនកំណត់",
+    "example": "The speed limit in the city centre is 40 kilometres per hour."
+  },
+  {
+    "word": "road safety",
+    "pos": "n.",
+    "meaning": "ways of keeping people safe from accidents on the roads",
+    "km": "សុវត្ថិភាពចរាចរណ៍ផ្លូវគោក",
+    "example": "The ministry runs a road safety campaign every Khmer New Year."
+  },
+  {
+    "word": "collision",
+    "pos": "n.",
+    "meaning": "an accident in which two vehicles or people hit each other",
+    "km": "ការបុកទង្គិចគ្នា",
+    "example": "A collision between a truck and a bus closed National Road 5 for three hours."
+  },
+  {
+    "word": "overloaded",
+    "pos": "adj.",
+    "meaning": "carrying more people or goods than is safe or allowed",
+    "km": "ផ្ទុកលើសចំណុះ",
+    "example": "Overloaded trucks damage the roads, so their drivers will be fined."
+  },
+  {
+    "word": "maintenance",
+    "pos": "n.",
+    "meaning": "the work of keeping roads, buildings or machines in good condition",
+    "km": "ការថែទាំ",
+    "example": "Road maintenance is difficult during the rainy season."
+  },
+  {
+    "word": "upgrade",
+    "pos": "v.",
+    "meaning": "to improve something or make it more modern",
+    "km": "ធ្វើឲ្យប្រសើរឡើង / ដំឡើងកម្រិត",
+    "example": "The government plans to upgrade many rural roads in the next five years."
+  },
+  {
+    "word": "connectivity",
+    "pos": "n.",
+    "meaning": "how well places or systems are linked to each other",
+    "km": "ការតភ្ជាប់",
+    "example": "ASEAN wants better connectivity between its member states by road, rail and sea."
+  },
+  {
+    "word": "logistics",
+    "pos": "n.",
+    "meaning": "the organisation of moving and storing goods",
+    "km": "ភស្តុភារកម្ម",
+    "example": "Good logistics help farmers send fresh fruit to markets quickly."
+  },
+  {
+    "word": "cargo",
+    "pos": "n.",
+    "meaning": "the goods carried by a ship, plane or truck",
+    "km": "ទំនិញដឹកជញ្ជូន",
+    "example": "The ship was carrying cargo from Sihanoukville to Singapore."
+  },
+  {
+    "word": "railway",
+    "pos": "n.",
+    "meaning": "a track for trains, or the whole train system",
+    "km": "ផ្លូវដែក",
+    "example": "The railway between Phnom Penh and Poipet reopened in 2018."
+  },
+  {
+    "word": "terminal",
+    "pos": "n.",
+    "meaning": "a building at an airport, port or bus station where passengers arrive and leave",
+    "km": "អគារស្ថានីយ (អាកាសយានដ្ឋាន កំពង់ផែ)",
+    "example": "Passengers for domestic flights should go to the domestic terminal."
+  },
+  {
+    "word": "check in",
+    "pos": "phr. v.",
+    "meaning": "to show your ticket and give your bags at an airport, or to give your name on arrival at a hotel",
+    "km": "ចុះឈ្មោះ (នៅអាកាសយានដ្ឋាន ឬសណ្ឋាគារ)",
+    "example": "Please check in at least two hours before an international flight."
+  },
+  {
+    "word": "board",
+    "pos": "v.",
+    "meaning": "to get on a ship, plane, train or bus",
+    "km": "ឡើង (យន្តហោះ នាវា រថភ្លើង ឡានក្រុង)",
+    "example": "Passengers may board the plane thirty minutes before it leaves."
+  },
+  {
+    "word": "set off",
+    "pos": "phr. v.",
+    "meaning": "to start a journey",
+    "km": "ចេញដំណើរ",
+    "example": "The inspection team will set off for Kratie at six in the morning."
+  },
+  {
+    "word": "get around",
+    "pos": "phr. v.",
+    "meaning": "to travel from place to place within an area",
+    "km": "ធ្វើដំណើរទៅកន្លែងនានា",
+    "example": "Many visitors use tuk-tuks to get around the city."
+  },
+  {
+    "word": "pick up",
+    "pos": "phr. v.",
+    "meaning": "to go somewhere in a vehicle to collect someone",
+    "km": "ទៅទទួល (មនុស្ស)",
+    "example": "A driver will pick up the ASEAN delegates at the airport."
+  },
+  {
+    "word": "drop off",
+    "pos": "phr. v.",
+    "meaning": "to take someone to a place in a vehicle and leave them there",
+    "km": "ជូនទៅដល់ / ទម្លាក់ (មនុស្ស)",
+    "example": "The bus will drop off the participants at their hotel after the meeting."
+  },
+  {
+    "word": "public transport",
+    "pos": "n.",
+    "meaning": "buses, trains and boats that everyone can use if they pay a fare",
+    "km": "មធ្យោបាយដឹកជញ្ជូនសាធារណៈ",
+    "example": "Better public transport would reduce traffic in Phnom Penh."
+  },
+  {
+    "word": "ferry",
+    "pos": "n.",
+    "meaning": "a boat that carries people and vehicles across water",
+    "km": "សាឡាង",
+    "example": "Before the bridge was built, travellers crossed the Mekong by ferry."
+  },
+  {
+    "word": "remote",
+    "pos": "adj.",
+    "meaning": "far away from towns and difficult to reach",
+    "km": "ដាច់ស្រយាល",
+    "example": "New roads now reach remote villages in Mondulkiri and Ratanakiri."
+  },
+  {
+    "word": "rural",
+    "pos": "adj.",
+    "meaning": "of the countryside, not the city",
+    "km": "ជនបទ",
+    "example": "Rural roads become muddy and difficult to use in the rainy season."
+  },
+  {
+    "word": "urban",
+    "pos": "adj.",
+    "meaning": "of a town or city",
+    "km": "ទីក្រុង",
+    "example": "Urban areas such as Phnom Penh are growing very quickly."
+  },
+  {
+    "word": "immigration",
+    "pos": "n.",
+    "meaning": "the place where officials check the passports of people entering a country; people coming to live in a country",
+    "km": "អន្តោប្រវេសន៍",
+    "example": "Foreign visitors must show their passports at immigration when they arrive."
+  },
+  {
+    "word": "ecotourism",
+    "pos": "n.",
+    "meaning": "tourism to natural areas that protects the environment and helps local people",
+    "km": "ទេសចរណ៍ធម្មជាតិ (អេកូទេសចរណ៍)",
+    "example": "Ecotourism in the Cardamom Mountains gives jobs to local families."
+  },
+  {
+    "word": "landmark",
+    "pos": "n.",
+    "meaning": "a famous building or place that is easy to recognise",
+    "km": "ទីតាំងសម្គាល់ល្បីៗ",
+    "example": "The Independence Monument is a well-known landmark in Phnom Penh."
+  },
+  {
+    "word": "scenic",
+    "pos": "adj.",
+    "meaning": "having beautiful natural views",
+    "km": "មានទេសភាពស្រស់ស្អាត",
+    "example": "The scenic road to Bokor Mountain attracts many weekend visitors."
+  },
+  {
+    "word": "crowded",
+    "pos": "adj.",
+    "meaning": "full of people",
+    "km": "មានមនុស្សច្រើនកកកុញ",
+    "example": "Buses are very crowded before national holidays."
+  },
+  {
+    "word": "convenient",
+    "pos": "adj.",
+    "meaning": "easy to use, or suitable because it saves time",
+    "km": "ងាយស្រួល",
+    "example": "Buying tickets online is more convenient than queuing at the station."
+  },
+  {
+    "word": "accessible",
+    "pos": "adj.",
+    "meaning": "easy to reach, enter or use",
+    "km": "អាចចូលទៅដល់ ឬប្រើប្រាស់បានងាយ",
+    "example": "All new public buildings must be accessible to people in wheelchairs."
+  },
+  {
+    "word": "intersection",
+    "pos": "n.",
+    "meaning": "a place where two or more roads meet and cross",
+    "km": "ចំណុចប្រសព្វផ្លូវ",
+    "example": "Traffic police control the busy intersection near the Central Market."
+  },
+  {
+    "word": "lane",
+    "pos": "n.",
+    "meaning": "one part of a wide road, marked by lines, for one line of traffic",
+    "km": "គន្លងផ្លូវ",
+    "example": "Motorbikes must stay in the right-hand lane on this road."
+  },
+  {
+    "word": "toll road",
+    "pos": "n.",
+    "meaning": "a road that you must pay to use",
+    "km": "ផ្លូវបង់ថ្លៃ",
+    "example": "Drivers pay at the gate before they enter the toll road."
+  },
+  {
+    "word": "transit",
+    "pos": "n.",
+    "meaning": "the act of passing through a place on the way to another place",
+    "km": "ការឆ្លងកាត់ (ក្នុងពេលធ្វើដំណើរ)",
+    "example": "Passengers in transit to Bangkok do not need to leave the airport."
+  },
+  {
+    "word": "fuel",
+    "pos": "n.",
+    "meaning": "petrol, diesel or gas used to make vehicles move",
+    "km": "ប្រេងឥន្ធនៈ",
+    "example": "Higher fuel prices make transport more expensive for farmers."
+  },
+  {
+    "word": "climate change",
+    "pos": "n.",
+    "meaning": "long-term changes in the earth’s weather, mainly caused by human activity",
+    "km": "ការប្រែប្រួលអាកាសធាតុ",
+    "example": "Climate change is bringing longer dry seasons to many provinces of Cambodia."
+  },
+  {
+    "word": "pollution",
+    "pos": "n.",
+    "meaning": "damage to air, water or land by harmful substances",
+    "km": "ការបំពុល",
+    "example": "Air pollution in big cities is worse during the dry season."
+  },
+  {
+    "word": "dam",
+    "pos": "n.",
+    "meaning": "a wall built across a river to hold back water",
+    "km": "ទំនប់",
+    "example": "The dam on the Sesan River produces electricity."
+  },
+  {
+    "word": "deforestation",
+    "pos": "n.",
+    "meaning": "the cutting down of large areas of forest",
+    "km": "ការកាប់បំផ្លាញព្រៃឈើ",
+    "example": "Deforestation increases the risk of floods and landslides."
+  },
+  {
+    "word": "drought",
+    "pos": "n.",
+    "meaning": "a long period with little or no rain",
+    "km": "គ្រោះរាំងស្ងួត",
+    "example": "The drought destroyed rice crops in several provinces."
+  },
+  {
+    "word": "flooding",
+    "pos": "n.",
+    "meaning": "a situation in which water covers land that is usually dry",
+    "km": "ទឹកជំនន់ / ការលិចទឹក",
+    "example": "Heavy flooding closed many schools along the Mekong River."
+  },
+  {
+    "word": "irrigation",
+    "pos": "n.",
+    "meaning": "bringing water to land through canals or pipes so that crops can grow",
+    "km": "ធារាសាស្ត្រ",
+    "example": "New irrigation canals allow farmers to grow two rice crops a year."
+  },
+  {
+    "word": "harvest",
+    "pos": "n.",
+    "meaning": "the time when crops are collected, or the crops that are collected",
+    "km": "ការប្រមូលផល / ផលដំណាំ",
+    "example": "This year’s rice harvest was better than expected."
+  },
+  {
+    "word": "crop",
+    "pos": "n.",
+    "meaning": "a plant such as rice or maize that farmers grow for food or sale",
+    "km": "ដំណាំ",
+    "example": "Cassava is an important crop in the north-west of Cambodia."
+  },
+  {
+    "word": "yield",
+    "pos": "n.",
+    "meaning": "the amount of crops produced from an area of land",
+    "km": "ទិន្នផល",
+    "example": "Better seeds have raised the rice yield per hectare."
+  },
+  {
+    "word": "fertiliser",
+    "pos": "n.",
+    "meaning": "a substance added to soil to help plants grow",
+    "km": "ជី",
+    "example": "Using too much chemical fertiliser can harm the soil."
+  },
+  {
+    "word": "pesticide",
+    "pos": "n.",
+    "meaning": "a chemical used to kill insects that damage crops",
+    "km": "ថ្នាំសម្លាប់សត្វល្អិត",
+    "example": "Farmers must wear gloves when they spray pesticide."
+  },
+  {
+    "word": "livestock",
+    "pos": "n.",
+    "meaning": "farm animals such as cows, buffaloes, pigs and chickens",
+    "km": "បសុសត្វ (សត្វចិញ្ចឹម)",
+    "example": "Many rural families keep livestock as a kind of savings."
+  },
+  {
+    "word": "fisheries",
+    "pos": "n.",
+    "meaning": "the work and business of catching or farming fish",
+    "km": "ជលផល (វិស័យនេសាទ)",
+    "example": "The Fisheries Administration protects fish stocks in the Tonle Sap Lake."
+  },
+  {
+    "word": "paddy field",
+    "pos": "n.",
+    "meaning": "a field covered with water where rice is grown",
+    "km": "វាលស្រែ",
+    "example": "After the first rains, farmers plant young rice in the paddy field."
+  },
+  {
+    "word": "soil",
+    "pos": "n.",
+    "meaning": "the top layer of earth in which plants grow",
+    "km": "ដី",
+    "example": "The soil in this district is good for growing vegetables."
+  },
+  {
+    "word": "erosion",
+    "pos": "n.",
+    "meaning": "the slow removal of soil or rock by water or wind",
+    "km": "ការហូរច្រោះដី (ការហូរហិនដី)",
+    "example": "Trees along the riverbank help to prevent erosion."
+  },
+  {
+    "word": "biodiversity",
+    "pos": "n.",
+    "meaning": "the variety of plants and animals living in an area",
+    "km": "ជីវចម្រុះ",
+    "example": "The Cardamom Mountains are famous for their rich biodiversity."
+  },
+  {
+    "word": "endangered",
+    "pos": "adj.",
+    "meaning": "at risk of disappearing completely from the world",
+    "km": "ជិតផុតពូជ",
+    "example": "The Irrawaddy dolphin is an endangered species in the Mekong."
+  },
+  {
+    "word": "species",
+    "pos": "n.",
+    "meaning": "a group of animals or plants of the same type",
+    "km": "ប្រភេទ (សត្វ ឬរុក្ខជាតិ)",
+    "example": "Scientists have found several new species of frog in Cambodia’s forests."
+  },
+  {
+    "word": "habitat",
+    "pos": "n.",
+    "meaning": "the natural home of an animal or plant",
+    "km": "ទីជម្រកធម្មជាតិ",
+    "example": "Clearing forests destroys the habitat of elephants and birds."
+  },
+  {
+    "word": "wildlife",
+    "pos": "n.",
+    "meaning": "wild animals and plants living in nature",
+    "km": "សត្វព្រៃ",
+    "example": "It is illegal to sell wildlife in markets."
+  },
+  {
+    "word": "protected area",
+    "pos": "n.",
+    "meaning": "a place where nature is protected by law",
+    "km": "តំបន់ការពារធម្មជាតិ",
+    "example": "Hunting is not allowed in any protected area."
+  },
+  {
+    "word": "conservation",
+    "pos": "n.",
+    "meaning": "the protection of nature, animals and plants",
+    "km": "ការអភិរក្ស",
+    "example": "Local communities play a key role in forest conservation."
+  },
+  {
+    "word": "conserve",
+    "pos": "v.",
+    "meaning": "to protect something from harm, or to use less of it",
+    "km": "អភិរក្ស / សន្សំ",
+    "example": "Government offices are asked to conserve electricity by switching off air conditioners."
+  },
+  {
+    "word": "sustainable",
+    "pos": "adj.",
+    "meaning": "able to continue for a long time without harming the environment",
+    "km": "ប្រកបដោយចីរភាព",
+    "example": "The ministry promotes sustainable fishing in coastal provinces."
+  },
+  {
+    "word": "renewable energy",
+    "pos": "n.",
+    "meaning": "energy from sources that do not run out, such as the sun, wind and water",
+    "km": "ថាមពលកកើតឡើងវិញ",
+    "example": "Cambodia aims to produce more of its electricity from renewable energy."
+  },
+  {
+    "word": "solar power",
+    "pos": "n.",
+    "meaning": "electricity made from sunlight",
+    "km": "ថាមពលពន្លឺព្រះអាទិត្យ",
+    "example": "Many rural health centres now use solar power."
+  },
+  {
+    "word": "emission",
+    "pos": "n.",
+    "meaning": "gas or smoke that is sent into the air",
+    "km": "ការបញ្ចេញ (ឧស្ម័ន ផ្សែង)",
+    "example": "Every truck must pass an emission test once a year."
+  },
+  {
+    "word": "greenhouse gas",
+    "pos": "n.",
+    "meaning": "a gas, such as carbon dioxide, that traps heat around the earth",
+    "km": "ឧស្ម័នផ្ទះកញ្ចក់",
+    "example": "ASEAN countries have promised to cut greenhouse gas emissions."
+  },
+  {
+    "word": "waste management",
+    "pos": "n.",
+    "meaning": "the collection, transport and treatment of rubbish",
+    "km": "ការគ្រប់គ្រងសំណល់",
+    "example": "Better waste management is needed in fast-growing towns."
+  },
+  {
+    "word": "recycle",
+    "pos": "v.",
+    "meaning": "to treat used materials so that they can be used again",
+    "km": "កែច្នៃឡើងវិញ",
+    "example": "The provincial hall now has bins to recycle plastic bottles."
+  },
+  {
+    "word": "dispose of",
+    "pos": "phr. v.",
+    "meaning": "to get rid of something, especially waste",
+    "km": "បោះចោល / កម្ចាត់ចោល",
+    "example": "Hospitals must dispose of medical waste safely."
+  },
+  {
+    "word": "litter",
+    "pos": "n.",
+    "meaning": "rubbish that people leave on the ground in public places",
+    "km": "សំរាម (ដែលគេបោះចោលតាមទីសាធារណៈ)",
+    "example": "Volunteers collected litter from the beach in Kep."
+  },
+  {
+    "word": "landfill",
+    "pos": "n.",
+    "meaning": "a large area where rubbish is buried under the ground",
+    "km": "ទីលានចាក់សំរាម",
+    "example": "The city’s main landfill receives thousands of tonnes of rubbish every day."
+  },
+  {
+    "word": "natural resources",
+    "pos": "n.",
+    "meaning": "things in nature that people use, such as water, forests, minerals and fish",
+    "km": "ធនធានធម្មជាតិ",
+    "example": "Natural resources must be managed carefully for future generations."
+  },
+  {
+    "word": "run out of",
+    "pos": "phr. v.",
+    "meaning": "to use all of something so that none is left",
+    "km": "អស់ (ប្រើអស់)",
+    "example": "Some villages run out of clean water at the end of the dry season."
+  },
+  {
+    "word": "ecosystem",
+    "pos": "n.",
+    "meaning": "all the plants and animals in an area and how they affect each other",
+    "km": "ប្រព័ន្ធអេកូឡូស៊ី",
+    "example": "The Tonle Sap Lake has a unique ecosystem."
+  },
+  {
+    "word": "mangrove",
+    "pos": "n.",
+    "meaning": "a tree that grows in salty water along the coast",
+    "km": "ដើមកោងកាង",
+    "example": "Mangrove forests protect the coast of Koh Kong from storms."
+  },
+  {
+    "word": "flooded forest",
+    "pos": "n.",
+    "meaning": "a forest that is under water for part of every year",
+    "km": "ព្រៃលិចទឹក",
+    "example": "Fish lay their eggs in the flooded forest around the Tonle Sap."
+  },
+  {
+    "word": "reforestation",
+    "pos": "n.",
+    "meaning": "planting trees in an area where the forest was cut down",
+    "km": "ការដាំព្រៃឈើឡើងវិញ",
+    "example": "Students joined a reforestation project on National Tree Planting Day."
+  },
+  {
+    "word": "illegal logging",
+    "pos": "n.",
+    "meaning": "cutting down trees and selling the wood against the law",
+    "km": "ការកាប់ឈើខុសច្បាប់",
+    "example": "Rangers patrol the forest to stop illegal logging."
+  },
+  {
+    "word": "smallholder",
+    "pos": "n.",
+    "meaning": "a farmer who owns or rents a small piece of land",
+    "km": "កសិករខ្នាតតូច",
+    "example": "Most rice in Cambodia is grown by smallholder farmers."
+  },
+  {
+    "word": "agricultural cooperative",
+    "pos": "n.",
+    "meaning": "a group of farmers who work together and share the profits",
+    "km": "សហគមន៍កសិកម្ម",
+    "example": "The agricultural cooperative sells its members’ rice directly to the mill."
+  },
+  {
+    "word": "organic",
+    "pos": "adj.",
+    "meaning": "grown without chemical fertilisers or pesticides",
+    "km": "សរីរាង្គ (គ្មានជី ឬថ្នាំគីមី)",
+    "example": "Organic vegetables from Kampong Speu are sold in Phnom Penh supermarkets."
+  },
+  {
+    "word": "cultivate",
+    "pos": "v.",
+    "meaning": "to prepare land and grow crops on it",
+    "km": "ដាំដុះ",
+    "example": "Farmers in Battambang cultivate rice, maize and cassava."
+  },
+  {
+    "word": "rainfall",
+    "pos": "n.",
+    "meaning": "the amount of rain that falls in a place",
+    "km": "បរិមាណទឹកភ្លៀង",
+    "example": "Low rainfall this year has reduced water levels in reservoirs."
+  },
+  {
+    "word": "natural disaster",
+    "pos": "n.",
+    "meaning": "a sudden event in nature, such as a flood or storm, that causes great damage",
+    "km": "គ្រោះមហន្តរាយធម្មជាតិ",
+    "example": "The National Committee for Disaster Management helps people after a natural disaster."
+  },
+  {
+    "word": "vulnerable",
+    "pos": "adj.",
+    "meaning": "easily harmed or hurt",
+    "km": "ងាយរងគ្រោះ",
+    "example": "Poor farming families are the most vulnerable to climate change."
+  },
+  {
+    "word": "adapt",
+    "pos": "v.",
+    "meaning": "to change in order to deal with a new situation",
+    "km": "សម្របខ្លួន",
+    "example": "Farmers must adapt to hotter and drier weather."
+  },
+  {
+    "word": "resilient",
+    "pos": "adj.",
+    "meaning": "able to recover quickly from difficult conditions",
+    "km": "មានភាពធន់",
+    "example": "The project helps villages become more resilient to floods."
+  },
+  {
+    "word": "drainage",
+    "pos": "n.",
+    "meaning": "the system of pipes and channels that carries away extra water",
+    "km": "ប្រព័ន្ធរំដោះទឹក (លូ)",
+    "example": "Poor drainage causes flooding in city streets after heavy rain."
+  },
+  {
+    "word": "reservoir",
+    "pos": "n.",
+    "meaning": "a large lake used to store water",
+    "km": "អាងស្តុកទឹក",
+    "example": "The new reservoir will supply water to 3,000 hectares of rice fields."
+  },
+  {
+    "word": "groundwater",
+    "pos": "n.",
+    "meaning": "water that is held under the ground",
+    "km": "ទឹកក្រោមដី",
+    "example": "Many villages depend on groundwater from wells."
+  },
+  {
+    "word": "single-use",
+    "pos": "adj.",
+    "meaning": "made to be used once and then thrown away",
+    "km": "ប្រើតែម្ដង",
+    "example": "The ministry is asking shops to stop giving out single-use plastic bags."
+  },
+  {
+    "word": "hydropower",
+    "pos": "n.",
+    "meaning": "electricity made from the power of moving water",
+    "km": "វារីអគ្គិសនី",
+    "example": "Hydropower dams provide a large share of Cambodia’s electricity."
+  },
+  {
+    "word": "produce",
+    "pos": "n.",
+    "meaning": "food, especially fruit and vegetables, grown by farmers",
+    "km": "កសិផល",
+    "example": "Local produce is sold at the weekly market in the commune."
+  },
+  {
+    "word": "wetland",
+    "pos": "n.",
+    "meaning": "an area of land that is usually wet, such as a marsh",
+    "km": "តំបន់ដីសើម",
+    "example": "The Boeung Chhmar wetland is an important home for water birds."
+  },
+  {
+    "word": "global warming",
+    "pos": "n.",
+    "meaning": "the slow increase in the temperature of the earth’s air",
+    "km": "ការឡើងកម្ដៅផែនដី",
+    "example": "Global warming is causing sea levels to rise in coastal areas."
+  },
+  {
+    "word": "poaching",
+    "pos": "n.",
+    "meaning": "illegally hunting or catching animals",
+    "km": "ការបរបាញ់សត្វព្រៃខុសច្បាប់",
+    "example": "Poaching has reduced the number of wild elephants."
+  },
+  {
+    "word": "digital",
+    "pos": "adj.",
+    "meaning": "using computers and the internet",
+    "km": "ឌីជីថល",
+    "example": "The government is moving many services to digital platforms."
+  },
+  {
+    "word": "database",
+    "pos": "n.",
+    "meaning": "a large collection of information stored on a computer",
+    "km": "មូលដ្ឋានទិន្នន័យ",
+    "example": "The ministry keeps all business registrations in one database."
+  },
+  {
+    "word": "data protection",
+    "pos": "n.",
+    "meaning": "laws and actions that keep people’s personal information safe",
+    "km": "ការការពារទិន្នន័យ",
+    "example": "A new data protection law will control how companies use customer information."
+  },
+  {
+    "word": "cybersecurity",
+    "pos": "n.",
+    "meaning": "protecting computers and networks from attacks",
+    "km": "សន្តិសុខសាយប័រ",
+    "example": "All staff must attend cybersecurity training once a year."
+  },
+  {
+    "word": "password",
+    "pos": "n.",
+    "meaning": "a secret word you use to enter a computer system",
+    "km": "ពាក្យសម្ងាត់",
+    "example": "Never share your password with anyone, even a colleague."
+  },
+  {
+    "word": "software",
+    "pos": "n.",
+    "meaning": "the programs used by a computer",
+    "km": "កម្មវិធីកុំព្យូទ័រ (សូហ្វវែរ)",
+    "example": "The department bought new accounting software last month."
+  },
+  {
+    "word": "mobile app",
+    "pos": "n.",
+    "meaning": "a program you use on a smartphone",
+    "km": "កម្មវិធីទូរស័ព្ទដៃ",
+    "example": "Citizens can pay traffic fines through a mobile app."
+  },
+  {
+    "word": "download",
+    "pos": "v.",
+    "meaning": "to copy information from the internet onto your computer or phone",
+    "km": "ទាញយក",
+    "example": "You can download the application form from the ministry’s website."
+  },
+  {
+    "word": "upload",
+    "pos": "v.",
+    "meaning": "to send files from your computer or phone to the internet",
+    "km": "ផ្ទុកឡើង (បញ្ចូលទៅអនឡាញ)",
+    "example": "Applicants must upload a photo and a copy of their ID card."
+  },
+  {
+    "word": "install",
+    "pos": "v.",
+    "meaning": "to put new software or equipment in place so it is ready to use",
+    "km": "ដំឡើង",
+    "example": "The IT team will install the new system on every computer."
+  },
+  {
+    "word": "update",
+    "pos": "v.",
+    "meaning": "to add the newest information, or to make software newer",
+    "km": "ធ្វើបច្ចុប្បន្នភាព",
+    "example": "Please update your contact details on the staff website."
+  },
+  {
+    "word": "access",
+    "pos": "n.",
+    "meaning": "the right or chance to use something or enter a place",
+    "km": "សិទ្ធិ ឬលទ្ធភាពចូលប្រើ",
+    "example": "Only senior officials have access to the personnel files."
+  },
+  {
+    "word": "log in",
+    "pos": "phr. v.",
+    "meaning": "to enter your name and password to start using a computer system",
+    "km": "ចូលគណនី",
+    "example": "Staff must log in with their own username and password."
+  },
+  {
+    "word": "sign up",
+    "pos": "phr. v.",
+    "meaning": "to put your name on a list to join a service or activity",
+    "km": "ចុះឈ្មោះ",
+    "example": "More than 2,000 people sign up for the online course each month."
+  },
+  {
+    "word": "back up",
+    "pos": "phr. v.",
+    "meaning": "to make a copy of computer files in case the original is lost",
+    "km": "បម្រុងទុកទិន្នន័យ",
+    "example": "Remember to back up important files every Friday."
+  },
+  {
+    "word": "attachment",
+    "pos": "n.",
+    "meaning": "a file sent with an email",
+    "km": "ឯកសារភ្ជាប់",
+    "example": "Please send your CV as an attachment."
+  },
+  {
+    "word": "forward",
+    "pos": "v.",
+    "meaning": "to send an email or letter you received on to another person",
+    "km": "បញ្ជូនបន្ត",
+    "example": "Please forward this email to all heads of department."
+  },
+  {
+    "word": "broadcast",
+    "pos": "v.",
+    "meaning": "to send out programmes on television or radio",
+    "km": "ចាក់ផ្សាយ",
+    "example": "National television will broadcast the Prime Minister’s speech live."
+  },
+  {
+    "word": "coverage",
+    "pos": "n.",
+    "meaning": "(1) the area a phone network reaches; (2) the reporting of news",
+    "km": "ការគ្របដណ្ដប់ (បណ្ដាញ) / ការផ្សាយព័ត៌មាន",
+    "example": "Mobile coverage is still weak in some mountain areas."
+  },
+  {
+    "word": "signal",
+    "pos": "n.",
+    "meaning": "the radio waves that phones and TVs receive",
+    "km": "សញ្ញា (ទូរស័ព្ទ អ៊ីនធឺណិត)",
+    "example": "There is no phone signal in parts of the Cardamom Mountains."
+  },
+  {
+    "word": "broadband",
+    "pos": "n.",
+    "meaning": "a fast internet connection",
+    "km": "អ៊ីនធឺណិតល្បឿនលឿន",
+    "example": "The government wants every district office to have broadband."
+  },
+  {
+    "word": "network",
+    "pos": "n.",
+    "meaning": "a system of connected computers, phones or people",
+    "km": "បណ្ដាញ",
+    "example": "The ministry’s computer network was down for two hours."
+  },
+  {
+    "word": "device",
+    "pos": "n.",
+    "meaning": "a machine or tool made for a special purpose, such as a phone or tablet",
+    "km": "ឧបករណ៍",
+    "example": "Do not connect any personal device to the office network."
+  },
+  {
+    "word": "platform",
+    "pos": "n.",
+    "meaning": "a computer system or website where people can do something online",
+    "km": "វេទិកា (អនឡាញ)",
+    "example": "The new online platform lets businesses register in one day."
+  },
+  {
+    "word": "social media",
+    "pos": "n.",
+    "meaning": "websites and apps such as Facebook and Telegram that people use to share information",
+    "km": "បណ្ដាញសង្គម",
+    "example": "Many ministries share news with the public on social media."
+  },
+  {
+    "word": "post",
+    "pos": "v.",
+    "meaning": "to put a message or picture on a website or social media",
+    "km": "បង្ហោះ",
+    "example": "The ministry will post the exam results on its Facebook page."
+  },
+  {
+    "word": "fake news",
+    "pos": "n.",
+    "meaning": "false stories that look like real news",
+    "km": "ព័ត៌មានក្លែងក្លាយ",
+    "example": "Officials warned people not to share fake news about the flood."
+  },
+  {
+    "word": "misinformation",
+    "pos": "n.",
+    "meaning": "wrong information, often spread by people who think it is true",
+    "km": "ព័ត៌មានមិនពិត",
+    "example": "Misinformation about the new ID card fees spread quickly online."
+  },
+  {
+    "word": "verify",
+    "pos": "v.",
+    "meaning": "to check that something is true or correct",
+    "km": "ផ្ទៀងផ្ទាត់",
+    "example": "Always verify information before you share it."
+  },
+  {
+    "word": "press release",
+    "pos": "n.",
+    "meaning": "an official statement given to journalists",
+    "km": "សេចក្ដីប្រកាសព័ត៌មាន",
+    "example": "The ministry issued a press release about the new road project."
+  },
+  {
+    "word": "spokesperson",
+    "pos": "n.",
+    "meaning": "a person chosen to speak officially for a group or organisation",
+    "km": "អ្នកនាំពាក្យ",
+    "example": "The ministry’s spokesperson answered journalists’ questions."
+  },
+  {
+    "word": "announcement",
+    "pos": "n.",
+    "meaning": "an official public statement about something",
+    "km": "សេចក្ដីប្រកាស",
+    "example": "The announcement about the holiday was posted on the notice board."
+  },
+  {
+    "word": "journalist",
+    "pos": "n.",
+    "meaning": "a person who writes news for newspapers, TV or websites",
+    "km": "អ្នកសារព័ត៌មាន",
+    "example": "A journalist asked the minister about the new policy."
+  },
+  {
+    "word": "headline",
+    "pos": "n.",
+    "meaning": "the title of a news story, printed in large letters",
+    "km": "ចំណងជើងព័ត៌មាន",
+    "example": "The headline reported a big fall in road deaths."
+  },
+  {
+    "word": "media",
+    "pos": "n.",
+    "meaning": "newspapers, TV, radio and the internet as a group",
+    "km": "ប្រព័ន្ធផ្សព្វផ្សាយ",
+    "example": "The media play an important role in informing citizens."
+  },
+  {
+    "word": "publish",
+    "pos": "v.",
+    "meaning": "to make information available to the public in print or online",
+    "km": "បោះពុម្ពផ្សាយ / ចុះផ្សាយ",
+    "example": "The ministry will publish its annual report in March."
+  },
+  {
+    "word": "circulate",
+    "pos": "v.",
+    "meaning": "to send information to many people",
+    "km": "ចែកចាយ (ព័ត៌មាន ឯកសារ)",
+    "example": "Please circulate the meeting notes to all participants."
+  },
+  {
+    "word": "notify",
+    "pos": "v.",
+    "meaning": "to tell someone officially about something",
+    "km": "ជូនដំណឹង (ជាផ្លូវការ)",
+    "example": "The office will notify successful candidates by email."
+  },
+  {
+    "word": "inform",
+    "pos": "v.",
+    "meaning": "to tell someone facts or information",
+    "km": "ជូនដំណឹង / ផ្ដល់ព័ត៌មាន",
+    "example": "Please inform the director if you will be absent."
+  },
+  {
+    "word": "hotline",
+    "pos": "n.",
+    "meaning": "a special phone number people can call for help or information",
+    "km": "ខ្សែទូរស័ព្ទបន្ទាន់",
+    "example": "Citizens can call the hotline to report corruption."
+  },
+  {
+    "word": "get through",
+    "pos": "phr. v.",
+    "meaning": "to succeed in reaching someone by phone",
+    "km": "ទាក់ទងបាន (តាមទូរស័ព្ទ)",
+    "example": "I tried to call the provincial office, but I couldn’t get through."
+  },
+  {
+    "word": "hang up",
+    "pos": "phr. v.",
+    "meaning": "to end a phone call",
+    "km": "ដាក់ទូរស័ព្ទចុះ (បញ្ចប់ការហៅ)",
+    "example": "Please do not hang up until the officer has taken your details."
+  },
+  {
+    "word": "get in touch",
+    "pos": "phr. v.",
+    "meaning": "to contact someone",
+    "km": "ទាក់ទង",
+    "example": "Please get in touch with the human resources office if you have questions."
+  },
+  {
+    "word": "videoconference",
+    "pos": "n.",
+    "meaning": "a meeting in which people in different places see and hear each other through computers",
+    "km": "សន្និសីទតាមវីដេអូ",
+    "example": "The ASEAN ministers held a videoconference instead of meeting in person."
+  },
+  {
+    "word": "virtual",
+    "pos": "adj.",
+    "meaning": "done online, not in a real place",
+    "km": "និម្មិត (តាមប្រព័ន្ធអនឡាញ)",
+    "example": "The training was held as a virtual workshop because of the floods."
+  },
+  {
+    "word": "artificial intelligence",
+    "pos": "n.",
+    "meaning": "computer systems that can do tasks that normally need human thinking",
+    "km": "បញ្ញាសិប្បនិម្មិត",
+    "example": "Some ministries are testing artificial intelligence to answer simple questions from citizens."
+  },
+  {
+    "word": "automate",
+    "pos": "v.",
+    "meaning": "to make a process work by machines or computers instead of people",
+    "km": "ធ្វើឲ្យដំណើរការដោយស្វ័យប្រវត្តិ",
+    "example": "The new system will automate the payment of staff salaries."
+  },
+  {
+    "word": "innovation",
+    "pos": "n.",
+    "meaning": "a new idea, method or invention",
+    "km": "នវានុវត្តន៍",
+    "example": "Innovation in public services can save citizens time and money."
+  },
+  {
+    "word": "user-friendly",
+    "pos": "adj.",
+    "meaning": "easy for people to use or understand",
+    "km": "ងាយស្រួលប្រើ",
+    "example": "The new tax website is more user-friendly than the old one."
+  },
+  {
+    "word": "storage",
+    "pos": "n.",
+    "meaning": "space where information or things are kept",
+    "km": "ការផ្ទុក / កន្លែងរក្សាទុក",
+    "example": "The office needs more data storage for scanned documents."
+  },
+  {
+    "word": "hack",
+    "pos": "v.",
+    "meaning": "to get into someone’s computer system without permission",
+    "km": "លួចចូលប្រព័ន្ធកុំព្យូទ័រ",
+    "example": "Criminals tried to hack the ministry’s email system."
+  },
+  {
+    "word": "malware",
+    "pos": "n.",
+    "meaning": "software designed to damage a computer or steal information",
+    "km": "កម្មវិធីព្យាបាទ (មេរោគកុំព្យូទ័រ)",
+    "example": "Do not open attachments from unknown senders; they may contain malware."
+  },
+  {
+    "word": "privacy",
+    "pos": "n.",
+    "meaning": "the right to keep your personal life and information secret",
+    "km": "ឯកជនភាព",
+    "example": "Officials must respect the privacy of citizens’ personal data."
+  },
+  {
+    "word": "browse",
+    "pos": "v.",
+    "meaning": "to look at information on the internet",
+    "km": "រុករក (គេហទំព័រ)",
+    "example": "Visitors can browse the website to find the office opening hours."
+  },
+  {
+    "word": "telecommunications",
+    "pos": "n.",
+    "meaning": "sending information by phone, radio, TV or the internet",
+    "km": "ទូរគមនាគមន៍",
+    "example": "The Ministry of Posts and Telecommunications is in charge of phone and internet services."
+  },
+  {
+    "word": "digital literacy",
+    "pos": "n.",
+    "meaning": "the ability to use computers and the internet well",
+    "km": "ចំណេះដឹងផ្នែកឌីជីថល",
+    "example": "Digital literacy training is now part of the induction for new civil servants."
+  },
+  {
+    "word": "crash",
+    "pos": "v.",
+    "meaning": "(of a computer or system) to suddenly stop working",
+    "km": "គាំង (កុំព្យូទ័រ ប្រព័ន្ធ)",
+    "example": "The registration system may crash if too many people use it at once."
+  },
+  {
+    "word": "misunderstanding",
+    "pos": "n.",
+    "meaning": "a failure to understand something correctly",
+    "km": "ការយល់ច្រឡំ",
+    "example": "A clear email can prevent a misunderstanding between departments."
+  },
+  {
+    "word": "raise awareness",
+    "pos": "phrase",
+    "meaning": "to help people know more about a problem",
+    "km": "លើកកម្ពស់ការយល់ដឹង",
+    "example": "The campaign aims to raise awareness of online safety among young people."
+  },
+  {
+    "word": "scam",
+    "pos": "n.",
+    "meaning": "a dishonest plan to cheat people, usually to get their money",
+    "km": "ការបោកប្រាស់",
+    "example": "Police warned the public about a phone scam that uses a fake bank name."
+  },
+  {
+    "word": "legislation",
+    "pos": "n.",
+    "meaning": "a law or a group of laws",
+    "km": "ច្បាប់ (នីតិកម្ម)",
+    "example": "New legislation protects the rights of consumers."
+  },
+  {
+    "word": "constitution",
+    "pos": "n.",
+    "meaning": "the set of basic laws of a country",
+    "km": "រដ្ឋធម្មនុញ្ញ",
+    "example": "The Constitution of Cambodia was adopted in 1993."
+  },
+  {
+    "word": "court",
+    "pos": "n.",
+    "meaning": "the place where judges decide legal cases",
+    "km": "តុលាការ",
+    "example": "The case will be heard in the Phnom Penh Municipal Court."
+  },
+  {
+    "word": "judge",
+    "pos": "n.",
+    "meaning": "the person who decides cases in a court",
+    "km": "ចៅក្រម",
+    "example": "The judge listened carefully to both sides."
+  },
+  {
+    "word": "lawyer",
+    "pos": "n.",
+    "meaning": "a person whose job is to give legal advice and speak for people in court",
+    "km": "មេធាវី",
+    "example": "Everyone accused of a crime has the right to a lawyer."
+  },
+  {
+    "word": "prosecutor",
+    "pos": "n.",
+    "meaning": "the lawyer who represents the state and accuses someone in court",
+    "km": "ព្រះរាជអាជ្ញា",
+    "example": "The prosecutor asked the court to send the case to trial."
+  },
+  {
+    "word": "the accused",
+    "pos": "n.",
+    "meaning": "the person in a court case who is said to have committed a crime",
+    "km": "ជនជាប់ចោទ",
+    "example": "The accused said he was at home on the night of the robbery."
+  },
+  {
+    "word": "witness",
+    "pos": "n.",
+    "meaning": "a person who saw a crime or accident and tells what they saw",
+    "km": "សាក្សី",
+    "example": "A witness told police that the truck was driving too fast."
+  },
+  {
+    "word": "evidence",
+    "pos": "n.",
+    "meaning": "facts or objects that show something is true",
+    "km": "ភស្តុតាង",
+    "example": "There was not enough evidence to prove that the official took a bribe."
+  },
+  {
+    "word": "trial",
+    "pos": "n.",
+    "meaning": "the process in court of deciding whether someone is guilty",
+    "km": "ការជំនុំជម្រះក្ដី",
+    "example": "The trial of the three suspects will begin next month."
+  },
+  {
+    "word": "verdict",
+    "pos": "n.",
+    "meaning": "the decision of a court about whether someone is guilty",
+    "km": "សេចក្ដីសម្រេចរបស់តុលាការ (សាលក្រម)",
+    "example": "The court will announce its verdict on Friday."
+  },
+  {
+    "word": "sentence",
+    "pos": "v.",
+    "meaning": "(of a judge) to give a punishment to someone found guilty",
+    "km": "កាត់ទោស",
+    "example": "The court may sentence him to five years in prison."
+  },
+  {
+    "word": "fine",
+    "pos": "n.",
+    "meaning": "money you must pay as a punishment",
+    "km": "ប្រាក់ពិន័យ",
+    "example": "Drivers without a helmet must pay a fine."
+  },
+  {
+    "word": "penalty",
+    "pos": "n.",
+    "meaning": "a punishment for breaking a law or rule",
+    "km": "ទោស ឬការផាកពិន័យ",
+    "example": "The penalty for selling fake medicine is very heavy."
+  },
+  {
+    "word": "prison",
+    "pos": "n.",
+    "meaning": "a building where criminals are kept as punishment",
+    "km": "ពន្ធនាគារ",
+    "example": "He spent three years in prison for drug trafficking."
+  },
+  {
+    "word": "crime",
+    "pos": "n.",
+    "meaning": "an action that is against the law",
+    "km": "ឧក្រិដ្ឋកម្ម / បទល្មើស",
+    "example": "Crime in the city fell after more street lights were installed."
+  },
+  {
+    "word": "criminal",
+    "pos": "n.",
+    "meaning": "a person who has broken the law",
+    "km": "ឧក្រិដ្ឋជន",
+    "example": "Police work with Interpol to catch any criminal who escapes abroad."
+  },
+  {
+    "word": "offence",
+    "pos": "n.",
+    "meaning": "an illegal act; a crime",
+    "km": "បទល្មើស",
+    "example": "Driving without a licence is an offence."
+  },
+  {
+    "word": "commit",
+    "pos": "v.",
+    "meaning": "to do something illegal or wrong",
+    "km": "ប្រព្រឹត្ត (បទល្មើស)",
+    "example": "Young people who commit minor crimes may be sent to training instead of prison."
+  },
+  {
+    "word": "arrest",
+    "pos": "v.",
+    "meaning": "(of police) to take someone away because they may have broken the law",
+    "km": "ចាប់ខ្លួន",
+    "example": "Police can arrest anyone caught selling wildlife."
+  },
+  {
+    "word": "investigate",
+    "pos": "v.",
+    "meaning": "to try to find out the facts about a crime or problem",
+    "km": "ស៊ើបអង្កេត",
+    "example": "The Anti-Corruption Unit will investigate the complaint."
+  },
+  {
+    "word": "suspect",
+    "pos": "n.",
+    "meaning": "a person who police think may have committed a crime",
+    "km": "ជនសង្ស័យ",
+    "example": "Police questioned the suspect for six hours."
+  },
+  {
+    "word": "victim",
+    "pos": "n.",
+    "meaning": "a person who has been hurt or harmed by a crime or accident",
+    "km": "ជនរងគ្រោះ",
+    "example": "Every victim of trafficking can receive free legal help."
+  },
+  {
+    "word": "corruption",
+    "pos": "n.",
+    "meaning": "dishonest behaviour by people in power, such as taking money for favours",
+    "km": "អំពើពុករលួយ",
+    "example": "Cambodia’s Anti-Corruption Law was passed in 2010 to fight corruption."
+  },
+  {
+    "word": "bribe",
+    "pos": "n.",
+    "meaning": "money or a gift given to someone to make them do something dishonest",
+    "km": "សំណូក",
+    "example": "The officer was dismissed for accepting a bribe."
+  },
+  {
+    "word": "fraud",
+    "pos": "n.",
+    "meaning": "the crime of cheating people to get money",
+    "km": "ការឆបោក (ការបោកប្រាស់ ដើម្បីបានប្រាក់)",
+    "example": "The company director was charged with fraud."
+  },
+  {
+    "word": "smuggling",
+    "pos": "n.",
+    "meaning": "the crime of taking goods into or out of a country illegally",
+    "km": "ការរត់ពន្ធ",
+    "example": "Customs officers have stopped the smuggling of timber across the border."
+  },
+  {
+    "word": "human trafficking",
+    "pos": "n.",
+    "meaning": "the crime of buying, selling or moving people in order to force them to work",
+    "km": "ការជួញដូរមនុស្ស",
+    "example": "Cambodia works with Thailand to fight human trafficking."
+  },
+  {
+    "word": "enforce",
+    "pos": "v.",
+    "meaning": "to make sure that people obey a law or rule",
+    "km": "អនុវត្ត (ច្បាប់) ឲ្យបានម៉ឺងម៉ាត់",
+    "example": "Traffic police enforce the helmet law more strictly during holidays."
+  },
+  {
+    "word": "comply with",
+    "pos": "phr. v.",
+    "meaning": "to obey a rule, law or order",
+    "km": "អនុលោមតាម / គោរពតាម",
+    "example": "All factories must comply with the new safety standards."
+  },
+  {
+    "word": "obey",
+    "pos": "v.",
+    "meaning": "to do what a law, rule or person tells you to do",
+    "km": "គោរព (ច្បាប់ បញ្ជា)",
+    "example": "Drivers must obey traffic signals."
+  },
+  {
+    "word": "violate",
+    "pos": "v.",
+    "meaning": "to break a law, rule or agreement",
+    "km": "រំលោភ / បំពាន",
+    "example": "Companies that violate the labour law can lose their licence."
+  },
+  {
+    "word": "illegal",
+    "pos": "adj.",
+    "meaning": "not allowed by law",
+    "km": "ខុសច្បាប់",
+    "example": "It is illegal to cut trees in a protected area."
+  },
+  {
+    "word": "legal",
+    "pos": "adj.",
+    "meaning": "(1) allowed by law; (2) connected with the law",
+    "km": "ស្របច្បាប់ / ផ្នែកច្បាប់",
+    "example": "The ministry offers free legal advice to poor families."
+  },
+  {
+    "word": "human rights",
+    "pos": "n.",
+    "meaning": "the basic rights that every person should have",
+    "km": "សិទ្ធិមនុស្ស",
+    "example": "The constitution protects the human rights of all Khmer citizens."
+  },
+  {
+    "word": "freedom of expression",
+    "pos": "n.",
+    "meaning": "the right to say what you think",
+    "km": "សេរីភាពនៃការបញ្ចេញមតិ",
+    "example": "Freedom of expression is protected in the constitution."
+  },
+  {
+    "word": "gender equality",
+    "pos": "n.",
+    "meaning": "the situation in which men and women have the same rights and chances",
+    "km": "សមភាពយេនឌ័រ",
+    "example": "The Ministry of Women’s Affairs promotes gender equality in the workplace."
+  },
+  {
+    "word": "discrimination",
+    "pos": "n.",
+    "meaning": "treating a person or group unfairly because of who they are",
+    "km": "ការរើសអើង",
+    "example": "The law forbids discrimination against people with disabilities."
+  },
+  {
+    "word": "justice",
+    "pos": "n.",
+    "meaning": "fair treatment in which people get what they deserve",
+    "km": "យុត្តិធម៌",
+    "example": "Victims want justice and fair compensation."
+  },
+  {
+    "word": "fair",
+    "pos": "adj.",
+    "meaning": "treating people equally and in the right way",
+    "km": "ដោយយុត្តិធម៌ / ត្រឹមត្រូវ",
+    "example": "Everyone has the right to a fair trial."
+  },
+  {
+    "word": "democracy",
+    "pos": "n.",
+    "meaning": "a system of government in which people choose their leaders by voting",
+    "km": "លទ្ធិប្រជាធិបតេយ្យ",
+    "example": "Free elections are the basis of democracy."
+  },
+  {
+    "word": "treaty",
+    "pos": "n.",
+    "meaning": "a formal written agreement between countries",
+    "km": "សន្ធិសញ្ញា",
+    "example": "The ASEAN countries signed a treaty on legal cooperation."
+  },
+  {
+    "word": "vote",
+    "pos": "v.",
+    "meaning": "to show your choice officially, for example in an election",
+    "km": "បោះឆ្នោត",
+    "example": "Citizens vote at polling stations near their homes."
+  },
+  {
+    "word": "embassy",
+    "pos": "n.",
+    "meaning": "the office of a country’s representative in another country",
+    "km": "ស្ថានទូត",
+    "example": "Cambodians working in Korea can renew their passports at the embassy in Seoul."
+  },
+  {
+    "word": "parliament",
+    "pos": "n.",
+    "meaning": "the group of elected people who make the laws of a country",
+    "km": "សភា",
+    "example": "In Cambodia, parliament is made up of the National Assembly and the Senate."
+  },
+  {
+    "word": "law-abiding",
+    "pos": "adj.",
+    "meaning": "always obeying the law",
+    "km": "គោរពច្បាប់",
+    "example": "Most citizens are law-abiding and pay their taxes on time."
+  },
+  {
+    "word": "dispute",
+    "pos": "n.",
+    "meaning": "a serious disagreement between people or groups",
+    "km": "វិវាទ",
+    "example": "The commune council helped settle a land dispute between two families."
+  },
+  {
+    "word": "resolve",
+    "pos": "v.",
+    "meaning": "to find an answer to a problem or disagreement",
+    "km": "ដោះស្រាយ",
+    "example": "The two companies tried to resolve the disagreement without going to court."
+  },
+  {
+    "word": "mediation",
+    "pos": "n.",
+    "meaning": "help from a neutral person to end a disagreement",
+    "km": "ការសម្រុះសម្រួល",
+    "example": "Many small disputes are settled by mediation at the commune office."
+  },
+  {
+    "word": "member state",
+    "pos": "n.",
+    "meaning": "a country that belongs to an international organisation",
+    "km": "រដ្ឋជាសមាជិក",
+    "example": "Each member state of ASEAN sends a minister to the meeting."
+  },
+  {
+    "word": "sue",
+    "pos": "v.",
+    "meaning": "to take legal action against someone to get money for harm they caused",
+    "km": "ប្ដឹង (ទៅតុលាការ)",
+    "example": "The farmers plan to sue the company for polluting their rice fields."
+  },
+  {
+    "word": "compensation",
+    "pos": "n.",
+    "meaning": "money paid to someone for loss, damage or injury",
+    "km": "សំណង",
+    "example": "Families who lost land to the new road received compensation."
+  },
+  {
+    "word": "property",
+    "pos": "n.",
+    "meaning": "things that someone owns, especially land or buildings",
+    "km": "ទ្រព្យសម្បត្តិ",
+    "example": "Damaging public property is a criminal offence."
+  },
+  {
+    "word": "land title",
+    "pos": "n.",
+    "meaning": "an official document that shows who owns a piece of land",
+    "km": "ប័ណ្ណកម្មសិទ្ធិដីធ្លី",
+    "example": "Thousands of rural families received a land title through the national registration programme."
+  },
+  {
+    "word": "ownership",
+    "pos": "n.",
+    "meaning": "the legal right to own something",
+    "km": "កម្មសិទ្ធិ",
+    "example": "The court will decide the ownership of the land."
+  },
+  {
+    "word": "stability",
+    "pos": "n.",
+    "meaning": "a calm situation in which there are no sudden changes or dangers",
+    "km": "ស្ថិរភាព",
+    "example": "Peace and stability have helped Cambodia develop."
+  },
+  {
+    "word": "valid",
+    "pos": "adj.",
+    "meaning": "legally or officially acceptable, often for a fixed time",
+    "km": "មានសុពលភាព",
+    "example": "Your ID card is valid for ten years."
+  },
+  {
+    "word": "prohibit",
+    "pos": "v.",
+    "meaning": "to officially forbid something",
+    "km": "ហាមឃាត់",
+    "example": "The new rule will prohibit smoking in all government buildings."
+  },
+  {
+    "word": "ban",
+    "pos": "n.",
+    "meaning": "an official rule that says something is not allowed",
+    "km": "បម្រាម / ការហាមប្រាម",
+    "example": "The government introduced a ban on fishing during the breeding season."
+  },
+  {
+    "word": "restriction",
+    "pos": "n.",
+    "meaning": "a rule that limits what you can do",
+    "km": "ការរឹតត្បិត",
+    "example": "The restriction on heavy trucks applies from 6 a.m. to 9 p.m."
+  },
+  {
+    "word": "security",
+    "pos": "n.",
+    "meaning": "protection from danger or crime",
+    "km": "សន្តិសុខ",
+    "example": "Security was tight during the ASEAN Summit in Phnom Penh."
+  },
+  {
+    "word": "public order",
+    "pos": "n.",
+    "meaning": "the situation in which people obey the law and life is peaceful",
+    "km": "សណ្ដាប់ធ្នាប់សាធារណៈ",
+    "example": "Local police are responsible for keeping public order during festivals."
+  },
+  {
+    "word": "community",
+    "pos": "n.",
+    "meaning": "the people living in one area, or a group with shared interests",
+    "km": "សហគមន៍",
+    "example": "The community built a new well with help from an NGO."
+  },
+  {
+    "word": "inequality",
+    "pos": "n.",
+    "meaning": "an unfair difference between groups, for example in money or opportunities",
+    "km": "វិសមភាព",
+    "example": "Inequality between urban and rural areas is still a challenge."
+  },
+  {
+    "word": "migrant worker",
+    "pos": "n.",
+    "meaning": "a person who moves to another place or country to find work",
+    "km": "ពលករចំណាកស្រុក",
+    "example": "Every migrant worker should have a valid passport and work permit."
+  },
+  {
+    "word": "ethnic minority",
+    "pos": "n.",
+    "meaning": "a small group of people with a different culture or language from most people in a country",
+    "km": "ជនជាតិភាគតិច",
+    "example": "The Bunong are an ethnic minority living mainly in Mondulkiri."
+  },
+  {
+    "word": "indigenous",
+    "pos": "adj.",
+    "meaning": "belonging to the first people who lived in a place",
+    "km": "ដើមកំណើត (ជនជាតិដើមភាគតិច)",
+    "example": "Indigenous communities can register their land as communal land."
+  },
+  {
+    "word": "disability",
+    "pos": "n.",
+    "meaning": "a condition that makes it difficult to see, hear, move or learn",
+    "km": "ពិការភាព",
+    "example": "People with a disability can get support from the provincial social affairs office."
+  },
+  {
+    "word": "elderly",
+    "pos": "adj.",
+    "meaning": "old (a polite word)",
+    "km": "វ័យចំណាស់",
+    "example": "The commune gives monthly support to elderly people who live alone."
+  },
+  {
+    "word": "youth",
+    "pos": "n.",
+    "meaning": "young people as a group",
+    "km": "យុវជន",
+    "example": "The youth of Cambodia make up a large part of the population."
+  },
+  {
+    "word": "volunteer",
+    "pos": "n.",
+    "meaning": "a person who does work without being paid",
+    "km": "អ្នកស្ម័គ្រចិត្ត",
+    "example": "A volunteer from the Cambodian Red Cross helped families after the flood."
+  },
+  {
+    "word": "charity",
+    "pos": "n.",
+    "meaning": "an organisation that collects money to help people in need",
+    "km": "អង្គការសប្បុរសធម៌",
+    "example": "The charity gives free meals to poor children."
+  },
+  {
+    "word": "NGO",
+    "pos": "n.",
+    "meaning": "non-governmental organisation: a group that does social work and is not part of the government",
+    "km": "អង្គការក្រៅរដ្ឋាភិបាល",
+    "example": "An NGO trained commune officials in record keeping."
+  },
+  {
+    "word": "civil society",
+    "pos": "n.",
+    "meaning": "groups of citizens, such as NGOs and associations, that work for the public good",
+    "km": "សង្គមស៊ីវិល",
+    "example": "The ministry invited civil society to comment on the draft law."
+  },
+  {
+    "word": "domestic violence",
+    "pos": "n.",
+    "meaning": "violence by one family member against another at home",
+    "km": "អំពើហិង្សាក្នុងគ្រួសារ",
+    "example": "Victims of domestic violence can call a free hotline for help."
+  },
+  {
+    "word": "tradition",
+    "pos": "n.",
+    "meaning": "a custom or belief that has existed for a long time",
+    "km": "ប្រពៃណី",
+    "example": "It is a tradition to visit pagodas during Pchum Ben."
+  },
+  {
+    "word": "rule of law",
+    "pos": "n.",
+    "meaning": "the principle that everyone, including leaders, must obey the law",
+    "km": "នីតិរដ្ឋ",
+    "example": "The rule of law means that no one is above the law."
+  },
+  {
+    "word": "guilty",
+    "pos": "adj.",
+    "meaning": "having done something illegal",
+    "km": "មានពិរុទ្ធភាព (មានទោស)",
+    "example": "The court found the official guilty of corruption."
+  },
+  {
+    "word": "innocent",
+    "pos": "adj.",
+    "meaning": "not having done anything illegal",
+    "km": "គ្មានទោស (គ្មានពិរុទ្ធភាព)",
+    "example": "A person is innocent until the court decides otherwise."
+  },
+  {
+    "word": "appeal",
+    "pos": "v.",
+    "meaning": "to ask a higher court to change a decision",
+    "km": "ប្ដឹងឧទ្ធរណ៍",
+    "example": "He plans to appeal against the decision of the provincial court."
+  },
+  {
+    "word": "confident",
+    "pos": "adj.",
+    "meaning": "sure of your own abilities",
+    "km": "មានទំនុកចិត្ត (លើខ្លួនឯង)",
+    "example": "After the training, she felt confident speaking English at ASEAN meetings."
+  },
+  {
+    "word": "anxious",
+    "pos": "adj.",
+    "meaning": "worried and nervous",
+    "km": "ថប់បារម្ភ (ភ័យបារម្ភ)",
+    "example": "Many candidates feel anxious before the RSA entrance exam."
+  },
+  {
+    "word": "frustrated",
+    "pos": "adj.",
+    "meaning": "annoyed because you cannot do or get what you want",
+    "km": "ធុញថប់ និងខកចិត្ត",
+    "example": "Citizens get frustrated when they have to wait all day for a simple document."
+  },
+  {
+    "word": "disappointed",
+    "pos": "adj.",
+    "meaning": "sad because something was not as good as you hoped",
+    "km": "ខកចិត្ត",
+    "example": "He was disappointed with his exam score, but he decided to try again."
+  },
+  {
+    "word": "satisfied",
+    "pos": "adj.",
+    "meaning": "pleased because you got what you wanted",
+    "km": "ពេញចិត្ត",
+    "example": "Most citizens were satisfied with the new one-window service."
+  },
+  {
+    "word": "grateful",
+    "pos": "adj.",
+    "meaning": "wanting to thank someone for something",
+    "km": "ដឹងគុណ",
+    "example": "The villagers were grateful for the help after the flood."
+  },
+  {
+    "word": "proud",
+    "pos": "adj.",
+    "meaning": "feeling pleased about something good you or others have done",
+    "km": "មានមោទនភាព",
+    "example": "We are proud of our team’s work on the new law."
+  },
+  {
+    "word": "embarrassed",
+    "pos": "adj.",
+    "meaning": "feeling shy or uncomfortable in front of others",
+    "km": "អៀនខ្មាស",
+    "example": "She felt embarrassed when she forgot the minister’s name."
+  },
+  {
+    "word": "nervous",
+    "pos": "adj.",
+    "meaning": "worried or a little afraid about something that will happen",
+    "km": "ភ័យ",
+    "example": "He was nervous before his first presentation to the director."
+  },
+  {
+    "word": "relieved",
+    "pos": "adj.",
+    "meaning": "happy because a worry or problem has gone",
+    "km": "ធូរចិត្ត",
+    "example": "The family was relieved when the missing boy was found."
+  },
+  {
+    "word": "upset",
+    "pos": "adj.",
+    "meaning": "unhappy or worried because something bad has happened",
+    "km": "មិនសប្បាយចិត្ត (ខូចចិត្ត)",
+    "example": "The farmer was upset when floodwater destroyed his crops."
+  },
+  {
+    "word": "annoyed",
+    "pos": "adj.",
+    "meaning": "a little angry",
+    "km": "មួម៉ៅ / ទាស់ចិត្ត",
+    "example": "The director was annoyed that the report was late again."
+  },
+  {
+    "word": "motivated",
+    "pos": "adj.",
+    "meaning": "wanting to do something and ready to work hard at it",
+    "km": "មានកម្លាំងចិត្ត (មានចំណង់ធ្វើការ)",
+    "example": "Staff are more motivated when their work is recognised."
+  },
+  {
+    "word": "enthusiastic",
+    "pos": "adj.",
+    "meaning": "showing great interest and excitement",
+    "km": "មានចិត្តសាទរ / ស្វាហាប់",
+    "example": "The young volunteers were enthusiastic about the tree-planting project."
+  },
+  {
+    "word": "tolerant",
+    "pos": "adj.",
+    "meaning": "willing to accept beliefs or behaviour that are different from your own",
+    "km": "អត់ឱន",
+    "example": "A tolerant society respects people of all religions."
+  },
+  {
+    "word": "honest",
+    "pos": "adj.",
+    "meaning": "telling the truth and not cheating",
+    "km": "ស្មោះត្រង់",
+    "example": "An honest official never asks for unofficial payments."
+  },
+  {
+    "word": "reliable",
+    "pos": "adj.",
+    "meaning": "able to be trusted to do what is expected",
+    "km": "អាចទុកចិត្តបាន",
+    "example": "We need a reliable person to look after the office keys."
+  },
+  {
+    "word": "hard-working",
+    "pos": "adj.",
+    "meaning": "putting a lot of effort into your work",
+    "km": "ឧស្សាហ៍ព្យាយាម",
+    "example": "The hard-working staff finished all the forms before the deadline."
+  },
+  {
+    "word": "cheer up",
+    "pos": "phr. v.",
+    "meaning": "to become happier, or to make someone happier",
+    "km": "ធ្វើឲ្យសប្បាយចិត្តឡើងវិញ",
+    "example": "The good news helped to cheer up the flood victims."
+  },
+  {
+    "word": "respectful",
+    "pos": "adj.",
+    "meaning": "showing respect for other people",
+    "km": "ដែលបង្ហាញការគោរព",
+    "example": "Officers must be respectful to every citizen who visits the office."
+  },
+  {
+    "word": "generous",
+    "pos": "adj.",
+    "meaning": "happy to give money, time or help to others",
+    "km": "ចិត្តទូលាយ / សប្បុរស",
+    "example": "A generous donor paid for the new library in the district."
+  },
+  {
+    "word": "selfish",
+    "pos": "adj.",
+    "meaning": "thinking only of yourself and not of others",
+    "km": "អាត្មានិយម",
+    "example": "It is selfish to park in front of the hospital entrance."
+  },
+  {
+    "word": "arrogant",
+    "pos": "adj.",
+    "meaning": "thinking you are better or more important than other people",
+    "km": "ក្រអឺតក្រទម / អំនួត",
+    "example": "An arrogant manager does not listen to his team."
+  },
+  {
+    "word": "humble",
+    "pos": "adj.",
+    "meaning": "not thinking that you are better than others",
+    "km": "រាបសា",
+    "example": "Despite her high position, the minister remained humble and friendly."
+  },
+  {
+    "word": "supportive",
+    "pos": "adj.",
+    "meaning": "giving help and encouragement",
+    "km": "ដែលគាំទ្រ (ជួយលើកទឹកចិត្ត)",
+    "example": "My supervisor was very supportive when I returned to study."
+  },
+  {
+    "word": "sympathetic",
+    "pos": "adj.",
+    "meaning": "showing that you understand and care about someone’s problems",
+    "km": "ដែលយល់ចិត្ត និងអាណិតអាសូរ",
+    "example": "The officer was sympathetic to the old woman who had lost her documents."
+  },
+  {
+    "word": "empathy",
+    "pos": "n.",
+    "meaning": "the ability to understand how another person feels",
+    "km": "ការយល់ចិត្ត",
+    "example": "Good public servants show empathy towards people with problems."
+  },
+  {
+    "word": "trust",
+    "pos": "n.",
+    "meaning": "the belief that someone is honest and reliable",
+    "km": "ការជឿទុកចិត្ត",
+    "example": "Corruption damages public trust in the government."
+  },
+  {
+    "word": "attitude",
+    "pos": "n.",
+    "meaning": "the way you think and feel about something",
+    "km": "អាកប្បកិរិយា",
+    "example": "A positive attitude helps staff learn new systems quickly."
+  },
+  {
+    "word": "behaviour",
+    "pos": "n.",
+    "meaning": "the way someone acts",
+    "km": "ឥរិយាបថ",
+    "example": "The code of conduct describes the behaviour expected of civil servants."
+  },
+  {
+    "word": "personality",
+    "pos": "n.",
+    "meaning": "the qualities that make up a person’s character",
+    "km": "បុគ្គលិកលក្ខណៈ",
+    "example": "She has a friendly personality, so she works well with the public."
+  },
+  {
+    "word": "mood",
+    "pos": "n.",
+    "meaning": "the way you feel at a particular time",
+    "km": "អារម្មណ៍ (នៅពេលណាមួយ)",
+    "example": "The director is in a good mood today because the project was approved."
+  },
+  {
+    "word": "emotion",
+    "pos": "n.",
+    "meaning": "a strong feeling such as love, fear or anger",
+    "km": "អារម្មណ៍ / មនោសញ្ចេតនា",
+    "example": "Fear is a strong emotion that can stop people from asking for help."
+  },
+  {
+    "word": "stress",
+    "pos": "n.",
+    "meaning": "a feeling of worry caused by difficult situations",
+    "km": "ភាពតានតឹង (ស្ត្រេស)",
+    "example": "Too much work can cause stress among staff."
+  },
+  {
+    "word": "pressure",
+    "pos": "n.",
+    "meaning": "a feeling that you must do something, often in a short time",
+    "km": "សម្ពាធ",
+    "example": "Staff are under pressure to finish the annual plan this week."
+  },
+  {
+    "word": "cope with",
+    "pos": "phr. v.",
+    "meaning": "to deal successfully with something difficult",
+    "km": "ទប់ទល់ / ដោះស្រាយ (ស្ថានភាពលំបាក)",
+    "example": "New staff often find it hard to cope with so much paperwork."
+  },
+  {
+    "word": "calm down",
+    "pos": "phr. v.",
+    "meaning": "to become less angry, excited or upset",
+    "km": "ស្ងប់ចិត្ត",
+    "example": "The officer asked the angry visitor to calm down and explain the problem."
+  },
+  {
+    "word": "get along with",
+    "pos": "phr. v.",
+    "meaning": "to have a friendly relationship with someone",
+    "km": "ចុះសម្រុងជាមួយ",
+    "example": "It is important to get along with your colleagues."
+  },
+  {
+    "word": "look up to",
+    "pos": "phr. v.",
+    "meaning": "to admire and respect someone",
+    "km": "គោរពកោតសរសើរ",
+    "example": "Many young officials look up to the director as a role model."
+  },
+  {
+    "word": "rely on",
+    "pos": "phr. v.",
+    "meaning": "to trust or depend on someone or something",
+    "km": "ពឹងផ្អែកលើ",
+    "example": "Most farmers rely on rain to water their crops."
+  },
+  {
+    "word": "put up with",
+    "pos": "phr. v.",
+    "meaning": "to accept something unpleasant without complaining",
+    "km": "ទ្រាំ (នឹងអ្វីដែលមិនល្អ)",
+    "example": "Residents should not have to put up with noise from the factory at night."
+  },
+  {
+    "word": "give up",
+    "pos": "phr. v.",
+    "meaning": "to stop trying to do something",
+    "km": "បោះបង់",
+    "example": "Don’t give up if you fail the exam the first time."
+  },
+  {
+    "word": "lose your temper",
+    "pos": "phrase",
+    "meaning": "to suddenly become very angry",
+    "km": "ខឹងខ្លាំង (បាត់បង់ការអត់ធ្មត់)",
+    "example": "Never lose your temper with a member of the public."
+  },
+  {
+    "word": "appreciate",
+    "pos": "v.",
+    "meaning": "to be grateful for something",
+    "km": "ដឹងគុណ / ឲ្យតម្លៃ",
+    "example": "We really appreciate your help with the workshop."
+  },
+  {
+    "word": "admire",
+    "pos": "v.",
+    "meaning": "to respect and like someone for what they have done",
+    "km": "កោតសរសើរ",
+    "example": "Many people admire the teachers who work in remote villages."
+  },
+  {
+    "word": "encourage",
+    "pos": "v.",
+    "meaning": "to give someone support so that they feel able to do something",
+    "km": "លើកទឹកចិត្ត",
+    "example": "The ministry wants to encourage women to apply for senior positions."
+  },
+  {
+    "word": "blame",
+    "pos": "v.",
+    "meaning": "to say that someone is responsible for something bad",
+    "km": "បន្ទោស",
+    "example": "Do not blame the new staff for problems in the old system."
+  },
+  {
+    "word": "apologise",
+    "pos": "v.",
+    "meaning": "to say you are sorry",
+    "km": "សុំទោស",
+    "example": "The officer had to apologise for the long delay."
+  },
+  {
+    "word": "forgive",
+    "pos": "v.",
+    "meaning": "to stop being angry with someone who has done something wrong",
+    "km": "អភ័យទោស / លើកលែងទោស",
+    "example": "Please forgive me for the mistake in the report."
+  },
+  {
+    "word": "regret",
+    "pos": "v.",
+    "meaning": "to feel sorry about something you did or did not do",
+    "km": "សោកស្ដាយ",
+    "example": "Many officials regret not studying English earlier."
+  },
+  {
+    "word": "hesitate",
+    "pos": "v.",
+    "meaning": "to stop or wait before doing something because you are not sure",
+    "km": "ស្ទាក់ស្ទើរ",
+    "example": "Do not hesitate to contact us if you need more information."
+  },
+  {
+    "word": "lonely",
+    "pos": "adj.",
+    "meaning": "unhappy because you are alone",
+    "km": "ឯកោ",
+    "example": "Elderly people who live alone often feel lonely."
+  },
+  {
+    "word": "optimistic",
+    "pos": "adj.",
+    "meaning": "believing that good things will happen",
+    "km": "មានសុទិដ្ឋិនិយម",
+    "example": "The minister is optimistic about the future of rice exports."
+  },
+  {
+    "word": "determined",
+    "pos": "adj.",
+    "meaning": "having firmly decided to do something",
+    "km": "មានការប្ដេជ្ញាចិត្ត",
+    "example": "She is determined to pass the RSA exam this year."
+  },
+  {
+    "word": "ambitious",
+    "pos": "adj.",
+    "meaning": "wanting very much to be successful",
+    "km": "មានមហិច្ឆតា",
+    "example": "The ambitious young officer studies English every evening."
+  },
+  {
+    "word": "curious",
+    "pos": "adj.",
+    "meaning": "wanting to know or learn about something",
+    "km": "ចង់ដឹងចង់ឃើញ",
+    "example": "Curious children asked the visitors many questions."
+  },
+  {
+    "word": "reputation",
+    "pos": "n.",
+    "meaning": "the opinion that people have about someone or something",
+    "km": "កេរ្តិ៍ឈ្មោះ",
+    "example": "The provincial office has a good reputation for fast service."
+  },
+  {
+    "word": "concerned",
+    "pos": "adj.",
+    "meaning": "worried about something",
+    "km": "ព្រួយបារម្ភ",
+    "example": "Officials are concerned about the rise in road accidents."
+  },
+  {
+    "word": "willing",
+    "pos": "adj.",
+    "meaning": "happy or ready to do something",
+    "km": "សុខចិត្ត / មានឆន្ទៈ",
+    "example": "Are you willing to work in a province far from home?"
+  },
+  {
+    "word": "reluctant",
+    "pos": "adj.",
+    "meaning": "not wanting to do something",
+    "km": "មិនសូវចង់ (ស្ទាក់ស្ទើរ)",
+    "example": "Some villagers are reluctant to report crimes to the police."
+  },
+  {
+    "word": "analyse",
+    "pos": "v.",
+    "meaning": "to study something carefully in order to understand it",
+    "km": "វិភាគ",
+    "example": "The team will analyse the survey results next week."
+  },
+  {
+    "word": "factor",
+    "pos": "n.",
+    "meaning": "one of the things that cause or influence a situation",
+    "km": "កត្តា",
+    "example": "Weather is an important factor in rice production."
+  },
+  {
+    "word": "significant",
+    "pos": "adj.",
+    "meaning": "large or important enough to be noticed",
+    "km": "សំខាន់ / គួរឲ្យកត់សម្គាល់",
+    "example": "There has been a significant improvement in road safety."
+  },
+  {
+    "word": "approach",
+    "pos": "n.",
+    "meaning": "a way of dealing with something",
+    "km": "វិធីសាស្ត្រ / របៀបដោះស្រាយ",
+    "example": "The ministry is trying a new approach to reducing waste."
+  },
+  {
+    "word": "aspect",
+    "pos": "n.",
+    "meaning": "one part or feature of a situation",
+    "km": "ទិដ្ឋភាព",
+    "example": "Training is an important aspect of public administration reform."
+  },
+  {
+    "word": "assess",
+    "pos": "v.",
+    "meaning": "to judge the quality, size or value of something",
+    "km": "វាយតម្លៃ",
+    "example": "Experts will assess the damage caused by the storm."
+  },
+  {
+    "word": "assume",
+    "pos": "v.",
+    "meaning": "to think that something is true without proof",
+    "km": "សន្មត់",
+    "example": "Do not assume that every citizen can use the internet."
+  },
+  {
+    "word": "benefit",
+    "pos": "n.",
+    "meaning": "an advantage or good result",
+    "km": "អត្ថប្រយោជន៍",
+    "example": "One benefit of the new system is shorter waiting times."
+  },
+  {
+    "word": "challenge",
+    "pos": "n.",
+    "meaning": "a difficult problem or task",
+    "km": "បញ្ហាប្រឈម",
+    "example": "Finding enough clean water is a challenge for many villages."
+  },
+  {
+    "word": "consequence",
+    "pos": "n.",
+    "meaning": "a result of something, often a bad one",
+    "km": "ផលវិបាក",
+    "example": "One consequence of deforestation is more serious flooding."
+  },
+  {
+    "word": "contribute",
+    "pos": "v.",
+    "meaning": "to help to cause something, or to give something to a shared effort",
+    "km": "រួមចំណែក",
+    "example": "Tourism can contribute to local development."
+  },
+  {
+    "word": "crucial",
+    "pos": "adj.",
+    "meaning": "extremely important",
+    "km": "សំខាន់ខ្លាំង (មិនអាចខ្វះបាន)",
+    "example": "Clean water is crucial for public health."
+  },
+  {
+    "word": "define",
+    "pos": "v.",
+    "meaning": "to explain the exact meaning of something",
+    "km": "កំណត់និយមន័យ",
+    "example": "The first article of the law will define who is a civil servant."
+  },
+  {
+    "word": "demonstrate",
+    "pos": "v.",
+    "meaning": "to show clearly that something is true",
+    "km": "បង្ហាញ (ឲ្យឃើញច្បាស់)",
+    "example": "The results demonstrate that the training was useful."
+  },
+  {
+    "word": "emphasise",
+    "pos": "v.",
+    "meaning": "to give special importance to something",
+    "km": "សង្កត់ធ្ងន់",
+    "example": "The minister will emphasise the need for honest service."
+  },
+  {
+    "word": "establish",
+    "pos": "v.",
+    "meaning": "to start or create an organisation or system",
+    "km": "បង្កើត",
+    "example": "The government plans to establish a new office for consumer protection."
+  },
+  {
+    "word": "evaluate",
+    "pos": "v.",
+    "meaning": "to judge how good or useful something is",
+    "km": "វាយតម្លៃ",
+    "example": "At the end of each year, we evaluate every project."
+  },
+  {
+    "word": "feature",
+    "pos": "n.",
+    "meaning": "an important part or quality of something",
+    "km": "លក្ខណៈពិសេស",
+    "example": "A key feature of the new phone is its long battery life."
+  },
+  {
+    "word": "focus on",
+    "pos": "phr. v.",
+    "meaning": "to give most of your attention to something",
+    "km": "ផ្ដោតលើ",
+    "example": "This year the ministry will focus on rural roads."
+  },
+  {
+    "word": "identify",
+    "pos": "v.",
+    "meaning": "to find or recognise something",
+    "km": "កំណត់ / រកឃើញ",
+    "example": "The study tries to identify the main causes of traffic accidents."
+  },
+  {
+    "word": "impact",
+    "pos": "n.",
+    "meaning": "a strong effect",
+    "km": "ផលប៉ះពាល់",
+    "example": "The new road has had a positive impact on local trade."
+  },
+  {
+    "word": "indicate",
+    "pos": "v.",
+    "meaning": "to show or suggest that something is true",
+    "km": "បង្ហាញ / ចង្អុលបង្ហាញ",
+    "example": "Early reports indicate that the flood damage is serious."
+  },
+  {
+    "word": "interpret",
+    "pos": "v.",
+    "meaning": "to explain or decide the meaning of something",
+    "km": "បកស្រាយ",
+    "example": "Lawyers sometimes interpret the same article in different ways."
+  },
+  {
+    "word": "involve",
+    "pos": "v.",
+    "meaning": "to include something as a necessary part",
+    "km": "ពាក់ព័ន្ធ / តម្រូវឲ្យមាន",
+    "example": "The job may involve travel to the provinces."
+  },
+  {
+    "word": "maintain",
+    "pos": "v.",
+    "meaning": "to keep something in the same good condition",
+    "km": "រក្សា",
+    "example": "The government wants to maintain peace and stability."
+  },
+  {
+    "word": "method",
+    "pos": "n.",
+    "meaning": "a way of doing something",
+    "km": "វិធីសាស្ត្រ",
+    "example": "Interviews were the main method used to collect information."
+  },
+  {
+    "word": "obtain",
+    "pos": "v.",
+    "meaning": "to get something, especially by making an effort",
+    "km": "ទទួលបាន",
+    "example": "You must obtain permission before using the meeting hall."
+  },
+  {
+    "word": "occur",
+    "pos": "v.",
+    "meaning": "to happen",
+    "km": "កើតឡើង",
+    "example": "Some road accidents occur at night."
+  },
+  {
+    "word": "outcome",
+    "pos": "n.",
+    "meaning": "the final result of an action or process",
+    "km": "លទ្ធផល",
+    "example": "The outcome of the meeting was a joint statement."
+  },
+  {
+    "word": "participate",
+    "pos": "v.",
+    "meaning": "to take part in an activity",
+    "km": "ចូលរួម",
+    "example": "All ASEAN member states participate in the annual meeting."
+  },
+  {
+    "word": "perspective",
+    "pos": "n.",
+    "meaning": "a way of thinking about something",
+    "km": "ទស្សនៈ",
+    "example": "The report looks at the issue from a citizen’s perspective."
+  },
+  {
+    "word": "potential",
+    "pos": "adj.",
+    "meaning": "possible in the future",
+    "km": "ដែលអាចកើតមាន",
+    "example": "Officials discussed the potential risks of the new dam."
+  },
+  {
+    "word": "principle",
+    "pos": "n.",
+    "meaning": "a basic rule or belief",
+    "km": "គោលការណ៍",
+    "example": "Equality is a key principle of the constitution."
+  },
+  {
+    "word": "process",
+    "pos": "n.",
+    "meaning": "a series of actions done to achieve a result",
+    "km": "ដំណើរការ / នីតិវិធី",
+    "example": "The registration process now takes only three days."
+  },
+  {
+    "word": "promote",
+    "pos": "v.",
+    "meaning": "to help something grow, develop or become popular",
+    "km": "លើកកម្ពស់ / ផ្សព្វផ្សាយ",
+    "example": "The ministry works to promote Khmer handicrafts abroad."
+  },
+  {
+    "word": "propose",
+    "pos": "v.",
+    "meaning": "to suggest a plan or idea formally",
+    "km": "ស្នើ",
+    "example": "The committee will propose changes to the working hours."
+  },
+  {
+    "word": "require",
+    "pos": "v.",
+    "meaning": "to need something, or to make something necessary by law",
+    "km": "តម្រូវ",
+    "example": "The job will require good English skills."
+  },
+  {
+    "word": "relevant",
+    "pos": "adj.",
+    "meaning": "connected with what is being discussed",
+    "km": "ពាក់ព័ន្ធ",
+    "example": "Please attach all relevant documents to your application."
+  },
+  {
+    "word": "respond",
+    "pos": "v.",
+    "meaning": "to answer or react",
+    "km": "ឆ្លើយតប",
+    "example": "The ministry should respond to every complaint quickly."
+  },
+  {
+    "word": "effective",
+    "pos": "adj.",
+    "meaning": "working well and producing the result you want",
+    "km": "មានប្រសិទ្ធភាព",
+    "example": "Mediation is an effective way to settle small disputes."
+  },
+  {
+    "word": "sufficient",
+    "pos": "adj.",
+    "meaning": "enough for a purpose",
+    "km": "គ្រប់គ្រាន់",
+    "example": "The district does not have sufficient staff to process all the applications."
+  },
+  {
+    "word": "summarise",
+    "pos": "v.",
+    "meaning": "to give the main points briefly",
+    "km": "សង្ខេប",
+    "example": "Please summarise the report in one page for the minister."
+  },
+  {
+    "word": "survey",
+    "pos": "n.",
+    "meaning": "a set of questions asked to many people to find out their opinions",
+    "km": "ការស្ទង់មតិ",
+    "example": "A survey of 1,000 citizens shows high satisfaction with the service."
+  },
+  {
+    "word": "conclude",
+    "pos": "v.",
+    "meaning": "to decide something after considering the facts",
+    "km": "សន្និដ្ឋាន",
+    "example": "From these results, we conclude that the project was successful."
+  },
+  {
+    "word": "conduct",
+    "pos": "v.",
+    "meaning": "to organise and do an activity, such as a survey or study",
+    "km": "ធ្វើ / ដឹកនាំ (ការសិក្សា ការស្ទង់មតិ)",
+    "example": "The ministry will conduct a survey of rural households."
+  },
+  {
+    "word": "consist of",
+    "pos": "phr. v.",
+    "meaning": "to be made of different parts or people",
+    "km": "មាន / ផ្សំឡើងពី",
+    "example": "The committee will consist of seven members."
+  },
+  {
+    "word": "context",
+    "pos": "n.",
+    "meaning": "the situation in which something happens, which helps you understand it",
+    "km": "បរិបទ",
+    "example": "You can often guess the meaning of a new word from its context."
+  },
+  {
+    "word": "criteria",
+    "pos": "n.",
+    "meaning": "the standards used to judge something (plural of criterion)",
+    "km": "លក្ខណៈវិនិច្ឆ័យ",
+    "example": "The selection criteria are listed in the job announcement."
+  },
+  {
+    "word": "distinguish",
+    "pos": "v.",
+    "meaning": "to see or show the difference between things",
+    "km": "បែងចែក (ភាពខុសគ្នា)",
+    "example": "Readers must learn to distinguish facts from opinions."
+  },
+  {
+    "word": "enable",
+    "pos": "v.",
+    "meaning": "to make it possible for someone to do something",
+    "km": "ធ្វើឲ្យអាច",
+    "example": "The new app will enable citizens to pay fees online."
+  },
+  {
+    "word": "ensure",
+    "pos": "v.",
+    "meaning": "to make certain that something happens",
+    "km": "ធានា",
+    "example": "Managers must ensure that all staff follow the rules."
+  },
+  {
+    "word": "essential",
+    "pos": "adj.",
+    "meaning": "completely necessary",
+    "km": "ចាំបាច់បំផុត",
+    "example": "A good knowledge of English is essential for ASEAN meetings."
+  },
+  {
+    "word": "framework",
+    "pos": "n.",
+    "meaning": "a set of rules or ideas that shape a plan or system",
+    "km": "ក្របខ័ណ្ឌ",
+    "example": "The law gives a legal framework for online business."
+  },
+  {
+    "word": "highlight",
+    "pos": "v.",
+    "meaning": "to make people notice something important",
+    "km": "លើកយកមកបង្ហាញជាពិសេស (គូសបញ្ជាក់)",
+    "example": "The report will highlight the need for better roads in rural areas."
+  },
+  {
+    "word": "illustrate",
+    "pos": "v.",
+    "meaning": "to explain something by giving examples or pictures",
+    "km": "បង្ហាញ (ដោយឧទាហរណ៍ ឬរូបភាព)",
+    "example": "The chart helps to illustrate the growth of tourism."
+  },
+  {
+    "word": "initiative",
+    "pos": "n.",
+    "meaning": "a new plan or action to solve a problem",
+    "km": "គំនិតផ្ដួចផ្ដើម",
+    "example": "The clean city initiative has made the streets much tidier."
+  },
+  {
+    "word": "justify",
+    "pos": "v.",
+    "meaning": "to give good reasons for a decision or action",
+    "km": "ផ្ដល់ហេតុផលត្រឹមត្រូវ",
+    "example": "Officials must justify every request for extra spending."
+  },
+  {
+    "word": "objective",
+    "pos": "n.",
+    "meaning": "something you plan to achieve",
+    "km": "គោលបំណង",
+    "example": "The main objective of the project is to improve the water supply."
+  },
+  {
+    "word": "obvious",
+    "pos": "adj.",
+    "meaning": "easy to see or understand",
+    "km": "ច្បាស់ / ជាក់ស្ដែង",
+    "example": "It was obvious that the old system was too slow."
+  },
+  {
+    "word": "concept",
+    "pos": "n.",
+    "meaning": "an idea or principle",
+    "km": "គោលគំនិត",
+    "example": "Good governance is a key concept in public administration."
+  },
+  {
+    "word": "range",
+    "pos": "n.",
+    "meaning": "a number of different things of the same general kind",
+    "km": "ភាពចម្រុះ (ជួរនៃប្រភេទជាច្រើន)",
+    "example": "The centre offers a wide range of public services."
+  },
+  {
+    "word": "reveal",
+    "pos": "v.",
+    "meaning": "to show or make known something that was hidden",
+    "km": "បង្ហាញ (អ្វីដែលលាក់)",
+    "example": "The investigation may reveal who leaked the documents."
+  },
+  {
+    "word": "source",
+    "pos": "n.",
+    "meaning": "the place, person or thing that something comes from",
+    "km": "ប្រភព",
+    "example": "Always check the source of the information."
+  },
+  {
+    "word": "specific",
+    "pos": "adj.",
+    "meaning": "exact and detailed",
+    "km": "ជាក់លាក់",
+    "example": "Please give specific examples in your answer."
+  },
+  {
+    "word": "strategy",
+    "pos": "n.",
+    "meaning": "a long-term plan to achieve a goal",
+    "km": "យុទ្ធសាស្ត្រ",
+    "example": "The national strategy aims to reduce road deaths by half."
+  },
+  {
+    "word": "structure",
+    "pos": "n.",
+    "meaning": "the way the parts of something are organised",
+    "km": "រចនាសម្ព័ន្ធ",
+    "example": "The new structure of the ministry has five departments."
+  },
+  {
+    "word": "consequently",
+    "pos": "adv.",
+    "meaning": "as a result",
+    "km": "ជាលទ្ធផល / ដូច្នេះ",
+    "example": "The road was flooded; consequently, the meeting was postponed."
+  },
+  {
+    "word": "furthermore",
+    "pos": "adv.",
+    "meaning": "in addition; also (used to add another point)",
+    "km": "លើសពីនេះទៀត",
+    "example": "The new system is faster. Furthermore, it is cheaper to run."
+  },
+  {
+    "word": "nevertheless",
+    "pos": "adv.",
+    "meaning": "in spite of what was just said",
+    "km": "ទោះជាយ៉ាងណាក៏ដោយ",
+    "example": "The project faced many problems. Nevertheless, it was finished on time."
+  },
+  {
+    "word": "particularly",
+    "pos": "adv.",
+    "meaning": "especially",
+    "km": "ជាពិសេស",
+    "example": "Road safety is a problem, particularly during holidays."
+  },
+  {
+    "word": "mainly",
+    "pos": "adv.",
+    "meaning": "mostly; in most cases",
+    "km": "ភាគច្រើន / ជាចម្បង",
+    "example": "The visitors were mainly from ASEAN countries."
+  },
+  {
+    "word": "in terms of",
+    "pos": "phrase",
+    "meaning": "when thinking about a particular subject",
+    "km": "ទាក់ទងនឹង / ចំពោះ (ផ្នែក)",
+    "example": "In terms of cost, the new system is much cheaper."
+  },
+  {
+    "word": "on the other hand",
+    "pos": "phrase",
+    "meaning": "used to give a different or opposite point",
+    "km": "ម្យ៉ាងវិញទៀត",
+    "example": "Cars are comfortable; on the other hand, they cause traffic jams."
+  },
+  {
+    "word": "take into account",
+    "pos": "phrase",
+    "meaning": "to consider something when making a decision",
+    "km": "យកមកពិចារណា",
+    "example": "The plan must take into account the needs of people with disabilities."
+  },
+  {
+    "word": "point out",
+    "pos": "phr. v.",
+    "meaning": "to tell someone a fact they had not noticed",
+    "km": "ចង្អុលបង្ហាញ / លើកឡើង",
+    "example": "The auditor will point out any errors in the report."
+  },
+  {
+    "word": "theory",
+    "pos": "n.",
+    "meaning": "an idea that tries to explain something",
+    "km": "ទ្រឹស្ដី",
+    "example": "In theory, the plan is simple, but it is hard to put into practice."
+  },
+  {
+    "word": "contrast",
+    "pos": "n.",
+    "meaning": "a clear difference between two things",
+    "km": "ភាពផ្ទុយគ្នា",
+    "example": "There is a sharp contrast between city life and village life."
+  },
+  {
+    "word": "complex",
+    "pos": "adj.",
+    "meaning": "having many parts and difficult to understand",
+    "km": "ស្មុគស្មាញ",
+    "example": "Land law is a complex subject."
+  },
+  {
+    "word": "alternative",
+    "pos": "n.",
+    "meaning": "another possible choice",
+    "km": "ជម្រើស (ផ្សេងទៀត)",
+    "example": "Solar power is a clean alternative to diesel generators."
+  },
+  {
+    "word": "appropriate",
+    "pos": "adj.",
+    "meaning": "suitable for a particular situation",
+    "km": "សមស្រប",
+    "example": "Please wear appropriate clothes when you visit the ministry."
   }
 ]

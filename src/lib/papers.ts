@@ -5,7 +5,7 @@ import path from "node:path";
 import list from "@data/papers.json";
 
 export type Paper = { file: string; href: string; label: string; title: string; level: string; key: string; real: boolean };
-export type PaperGroup = { title: string; note: string; papers: Paper[] };
+export type PaperGroup = { slug: string; title: string; note: string; papers: Paper[] };
 
 function readPaper(name: string): Paper {
   const file = `${name}.html`;
@@ -20,11 +20,16 @@ function readPaper(name: string): Paper {
 
 export function getPaperGroups(): PaperGroup[] {
   const groups: PaperGroup[] = [];
-  if (list.pastPapers.length) groups.push({ title: "Real past papers", note: "Real RSA exams from earlier years, with a corrected answer key.", papers: list.pastPapers.map(readPaper) });
+  if (list.pastPapers.length) groups.push({ slug: "past-papers", title: "Real past papers", note: "Real RSA exams from earlier years, with a corrected answer key.", papers: list.pastPapers.map(readPaper) });
   for (const y of [...list.years].sort((a, b) => b.year - a.year)) {
-    groups.push({ title: String(y.year), note: `Practice papers written in ${y.year}, with up-to-date topics and words.`, papers: y.papers.map(readPaper) });
+    groups.push({ slug: String(y.year), title: String(y.year), note: `Practice papers written in ${y.year}, with up-to-date topics and words.`, papers: y.papers.map(readPaper) });
   }
   return groups;
+}
+
+/** One folder (a year, or the real past papers), or null. */
+export function getPaperGroup(slug: string): PaperGroup | null {
+  return getPaperGroups().find((g) => g.slug === slug) ?? null;
 }
 
 /** All papers, in display order. */

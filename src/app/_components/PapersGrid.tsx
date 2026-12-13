@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import type { Paper, PaperGroup } from "@/lib/papers";
 import type { ProgressStore } from "@/lib/progress/store";
 import { useStore } from "@/lib/progress/useStore";
@@ -32,20 +33,25 @@ export function PapersGrid({ papers, store: injected }: { papers: Paper[]; store
   );
 }
 
-/** Papers in groups: the real past papers first, then one group per year (newest first). */
-export function PapersByYear({ groups, store: injected }: { groups: PaperGroup[]; store?: ProgressStore }) {
+/** One folder card per year (and one for the real past papers), linking to its own page. */
+export function PaperFolders({ groups, store: injected }: { groups: PaperGroup[]; store?: ProgressStore }) {
   const store = useStore(injected);
   return (
-    <>
-      {groups.map((g) => (
-        <section key={g.title} className={styles.year}>
-          <h3 className={styles.yearHead}>
-            {g.title} <span className={styles.yearCount}>{g.papers.length} paper{g.papers.length === 1 ? "" : "s"}</span>
-          </h3>
-          <p className={styles.yearNote}>{g.note}</p>
-          <PapersGrid papers={g.papers} store={store ?? undefined} />
-        </section>
-      ))}
-    </>
+    <div className={styles.folders}>
+      {groups.map((g) => {
+        const taken = store ? g.papers.filter((p) => status(store, p.key).done).length : 0;
+        return (
+          <Link key={g.slug} href={`/practice/${g.slug}`} className={`${styles.folder} ${g.slug === "past-papers" ? styles.folderReal : ""}`}>
+            <span className={styles.folderIco} aria-hidden="true">{g.slug === "past-papers" ? "★" : "📁"}</span>
+            <span className={styles.folderTitle}>{g.title}</span>
+            <span className={styles.folderNote}>{g.note}</span>
+            <span className={styles.folderFoot}>
+              <span>{g.papers.length} paper{g.papers.length === 1 ? "" : "s"}</span>
+              <span>{taken} taken</span>
+            </span>
+          </Link>
+        );
+      })}
+    </div>
   );
 }

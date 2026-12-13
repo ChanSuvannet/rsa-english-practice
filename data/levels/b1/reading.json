@@ -181,5 +181,935 @@
         "why": "The writer explains the problem, the One Window reform, its benefits and its challenges, so the purpose is <b>to explain a reform and its results</b>. Phones are mentioned only once, and the tone is not a complaint."
       }
     ]
+  },
+  {
+    "id": "order-of-events",
+    "title": "A Flood in One Commune",
+    "skill": "Order of events",
+    "goal": "Follow the order in which things happen in a passage, using time words such as before, after, then and by the time.",
+    "goalKm": "តាមដានលំដាប់នៃព្រឹត្តិការណ៍ក្នុងអត្ថបទ ដោយប្រើពាក្យបង្ហាញពេលវេលា ដូចជា before, after, then និង by the time។",
+    "learn": "<p>Many passages tell a story or describe a process. Exam questions often ask <b>what happened first</b>, <b>what happened next</b>\nor <b>what happened before or after</b> something else.</p>\n<p><b>How to follow the order:</b></p>\n<ul>\n<li>Look for <b>time words</b>: <i>first, then, next, after that, later, finally, before, after, while, when, by the time, as soon as</i>.</li>\n<li>Look for <b>days and times</b>: <i>on Monday, in the afternoon, the next morning, two weeks later</i>.</li>\n<li>Be careful: the order in the text is <b>not always</b> the order in time. In <i>“Before the meeting started, she had printed\nthe reports”</i>, the printing happened first, although it comes second in the sentence.</li>\n<li>Notice the <b>past perfect</b> (<i>had + past participle</i>). It shows an action that happened <b>earlier</b> than another past action.</li>\n</ul>\n<p>Look at this sentence: <i>“The officer checked the list after the villagers had arrived, and then he called the district office.”</i></p>",
+    "learnKm": "លំដាប់ក្នុងអត្ថបទ មិនតែងតែដូចលំដាប់ពេលវេលាពិតទេ។ ចូរមើលពាក្យបង្ហាញពេលវេលា (before, after, then, by the time) និង past perfect (had + V3) ដែលបង្ហាញសកម្មភាពដែលកើតឡើងមុន។",
+    "examples": [
+      [
+        "<b>1st:</b> <i>the villagers had arrived</i>",
+        "past perfect – this happened earliest"
+      ],
+      [
+        "<b>2nd:</b> <i>The officer checked the list</i>",
+        "<i>after</i> the villagers arrived"
+      ],
+      [
+        "<b>3rd:</b> <i>he called the district office</i>",
+        "<i>and then</i> shows the next action"
+      ],
+      [
+        "<b>Wrong order:</b> <i>He called the office before he checked the list.</i>",
+        "<i>then</i> shows that the call came later"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – text order is not time order.</b> The writer mentions an event later in the text, but it happened earlier.\nCheck words like <i>before</i>, <i>had already</i> and <i>earlier</i>.</p>\n<p><b class=\"t\">Trap 2 – “before” and “after” mixed up.</b> In <i>“After A, B”</i>, A happened first. Read the whole sentence slowly.</p>\n<p><b class=\"t\">Trap 3 – a step that did not happen.</b> An option may describe a step the passage never mentions, or a plan for the\nfuture that has not happened yet. Find the words in the text for each step.</p>",
+    "passage": "<h3>A Flood in One Commune</h3>\n<p><span class=\"pn\">[1]</span> Every rainy season, the river near one commune in Prey Veng province rises. Usually the water stays in the\nrice fields, but three years ago it came much higher. This is the story of how the commune council responded, and what it learned.</p>\n<p><span class=\"pn\">[2]</span> The first warning came on a Sunday evening, when the provincial office sent a message to the commune chief.\nIt said that heavy rain upstream would raise the river within two days. Before he went to bed, the chief had already called the\nvillage leaders and asked them to check which families lived closest to the water.</p>\n<p><span class=\"pn\">[3]</span> On Monday morning, the village leaders visited every house on the riverbank. They wrote down the names of\nelderly people, pregnant women and people with disabilities, because these families would need help first. In the afternoon, the\ncouncil met at the pagoda, which stands on higher ground, and agreed to use it as a shelter. Volunteers then carried rice, drinking\nwater and mats there.</p>\n<p><span class=\"pn\">[4]</span> The water reached the first houses on Tuesday night. By the time it arrived, most of the families on the\nlist had already moved to the pagoda. A few men stayed behind to protect their animals, but they left by boat the next morning when\nthe water kept rising. Nobody in the commune was seriously hurt.</p>\n<p><span class=\"pn\">[5]</span> After the water went down two weeks later, the council held a meeting to discuss what had gone well and what\nhad not. People agreed that the early list of families had saved time. However, the shelter had too few toilets, and some messages\nhad not reached families without phones. The council decided to build more toilets at the pagoda and to use a loudspeaker on a\nmotorbike in the future. Today, the commune practises its flood plan every year before the rainy season begins.</p>",
+    "words": [
+      [
+        "rainy season",
+        "the months of the year with a lot of rain",
+        "រដូវវស្សា"
+      ],
+      [
+        "commune council",
+        "the elected local government of a commune",
+        "ក្រុមប្រឹក្សាឃុំ"
+      ],
+      [
+        "upstream",
+        "further up a river, nearer to where it starts",
+        "ផ្នែកខាងលើនៃទន្លេ"
+      ],
+      [
+        "riverbank",
+        "the land along the side of a river",
+        "មាត់ទន្លេ"
+      ],
+      [
+        "disability",
+        "a condition that makes some activities difficult, e.g. walking or seeing",
+        "ពិការភាព"
+      ],
+      [
+        "shelter",
+        "a safe place where people stay during danger",
+        "ទីជម្រក"
+      ],
+      [
+        "volunteer",
+        "a person who helps without being paid",
+        "អ្នកស្ម័គ្រចិត្ត"
+      ],
+      [
+        "loudspeaker",
+        "a device that makes a voice much louder",
+        "ឧបករណ៍បំពងសំឡេង"
+      ],
+      [
+        "practise",
+        "to do something again and again so you can do it well",
+        "ហាត់សម"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which of these events happened first?",
+        "options": [
+          "The village leaders visited houses on the riverbank.",
+          "The council met at the pagoda.",
+          "The provincial office sent a message to the commune chief.",
+          "The chief called the village leaders."
+        ],
+        "answer": 2,
+        "why": "Paragraph 2 says “<b>The first warning</b> came on a Sunday evening, when the provincial office sent a message” → <b>C</b>. The chief called the leaders after this, the same evening; the visits and the meeting were on Monday."
+      },
+      {
+        "q": "When did the chief call the village leaders?",
+        "options": [
+          "on Sunday evening, after he received the warning",
+          "on Monday morning, before the house visits",
+          "on Tuesday night, when the water arrived",
+          "two weeks later, at the council meeting"
+        ],
+        "answer": 0,
+        "why": "“Before he went to bed, the chief <i>had already called</i> the village leaders” – this was the same Sunday evening, after the message came → <b>A</b>. On Monday morning the leaders were already visiting houses."
+      },
+      {
+        "q": "What did the council do on Monday afternoon?",
+        "options": [
+          "It visited every house on the riverbank.",
+          "It agreed to use the pagoda as a shelter.",
+          "It built more toilets at the pagoda.",
+          "It sent boats to collect the men."
+        ],
+        "answer": 1,
+        "why": "“In the afternoon, the council met at the pagoda … and <b>agreed to use it as a shelter</b>.” A was done by the village leaders on Monday <i>morning</i>; C was a decision made after the flood; D is not stated."
+      },
+      {
+        "q": "What happened immediately after the council agreed to use the pagoda as a shelter?",
+        "options": [
+          "The village leaders wrote down the names of families.",
+          "The water reached the first houses.",
+          "Volunteers carried rice, water and mats to the pagoda.",
+          "The chief received a message from the province."
+        ],
+        "answer": 2,
+        "why": "“Volunteers <b>then</b> carried rice, drinking water and mats there” – <i>then</i> shows the next step → <b>C</b>. The water came later, on Tuesday night; A and D happened earlier."
+      },
+      {
+        "q": "“By the time it arrived, most of the families on the list had already moved to the pagoda.” This sentence means that most families moved",
+        "options": [
+          "after the water came",
+          "before the water came",
+          "at the same moment as the water came",
+          "only when the men left by boat"
+        ],
+        "answer": 1,
+        "why": "<i>By the time</i> + <i>had already moved</i> (past perfect) shows the moving happened <b>before</b> the water arrived → <b>B</b>. Only a few men left later, by boat."
+      },
+      {
+        "q": "When did the men who stayed behind leave their homes?",
+        "options": [
+          "on Monday afternoon",
+          "on Tuesday night, before the water arrived",
+          "two weeks after the flood",
+          "on the morning after the water reached the first houses"
+        ],
+        "answer": 3,
+        "why": "The water came on Tuesday night, and the men “left by boat <b>the next morning</b> when the water kept rising” → <b>D</b>. Two weeks later is when the water went down."
+      },
+      {
+        "q": "Put these events in the correct order. (1) The council discussed what had gone well. (2) Village leaders listed elderly people and pregnant women. (3) The water reached the first houses. (4) The shelter was prepared with food and mats.",
+        "options": [
+          "2 – 4 – 3 – 1",
+          "4 – 2 – 3 – 1",
+          "2 – 3 – 4 – 1",
+          "2 – 4 – 1 – 3"
+        ],
+        "answer": 0,
+        "why": "The list was made on Monday morning (2), the shelter was prepared on Monday afternoon (4), the water came on Tuesday night (3) and the discussion was “after the water went down” (1) → <b>2 – 4 – 3 – 1</b>."
+      },
+      {
+        "q": "When did the council hold its meeting to discuss the response?",
+        "options": [
+          "before the rainy season began",
+          "on the Tuesday night when the water arrived",
+          "on the Sunday evening of the warning",
+          "after the water went down"
+        ],
+        "answer": 3,
+        "why": "“<b>After the water went down</b> two weeks later, the council held a meeting to discuss what had gone well” → <b>D</b>. “Before the rainy season” is when the commune practises its plan today, not when this meeting happened."
+      },
+      {
+        "q": "Which of these is a plan for the future, NOT something that happened during the flood?",
+        "options": [
+          "using a loudspeaker on a motorbike to share messages",
+          "moving families to the pagoda",
+          "making a list of families who need help first",
+          "carrying drinking water to the shelter"
+        ],
+        "answer": 0,
+        "why": "The council decided “to use a loudspeaker on a motorbike <b>in the future</b>” → <b>A</b>. B, C and D all happened before or during the flood (paragraphs 3 and 4)."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "why rivers in Cambodia flood every year",
+          "how one commune prepared for a flood, responded to it and learned from it",
+          "how to build toilets at a pagoda",
+          "the work of the provincial office during the rainy season"
+        ],
+        "answer": 1,
+        "why": "Paragraph 1 says this is “the story of how the commune council responded, and what it learned” → <b>B</b>. A is too broad and not explained; C and D are small details."
+      }
+    ]
+  },
+  {
+    "id": "summary-matching",
+    "title": "Paying by Phone",
+    "skill": "Summary matching",
+    "goal": "Choose the sentence that best summarises a paragraph, and reject summaries that are too narrow, from another paragraph or not stated.",
+    "goalKm": "ជ្រើសរើសប្រយោគដែលសង្ខេបកថាខណ្ឌមួយបានល្អបំផុត ហើយបដិសេធសេចក្ដីសង្ខេបដែលតូចពេក មកពីកថាខណ្ឌផ្សេង ឬមិនមានក្នុងអត្ថបទ។",
+    "learn": "<p>A <b>summary</b> gives the main point of a paragraph in one short sentence, often in <b>different words</b> from the text.\nIn the RSA exam you may have to match each paragraph with its summary.</p>\n<p><b>How to match a summary:</b></p>\n<ul>\n<li>Read the paragraph and say its main point to yourself in a few words <b>before</b> you look at the options.</li>\n<li>A good summary covers the <b>whole</b> paragraph: the topic sentence and what the details have in common.</li>\n<li>Expect <b>paraphrase</b>: <i>“costs less”</i> may appear as <i>“is cheaper”</i>; <i>“people are not sure how to use it”</i> may appear as\n<i>“some users lack confidence”</i>.</li>\n<li>Check every key word of the summary against the paragraph. If one part is not there, the summary is wrong.</li>\n</ul>\n<p>Look at this paragraph: <i>“Mobile banking saves time. Customers do not need to queue at the bank, and they can pay bills at night\nor at weekends.”</i></p>",
+    "learnKm": "សេចក្ដីសង្ខេបល្អ ត្រូវគ្របដណ្ដប់កថាខណ្ឌទាំងមូល ហើយច្រើនតែប្រើពាក្យផ្សេងពីអត្ថបទ។ ចូរពិនិត្យពាក្យគន្លឹះនីមួយៗក្នុងសេចក្ដីសង្ខេប ជាមួយកថាខណ្ឌ។",
+    "examples": [
+      [
+        "<b>Good summary:</b> <i>Mobile banking lets people manage money whenever they want, without going to a bank.</i>",
+        "covers the whole paragraph, in new words"
+      ],
+      [
+        "<b>Too narrow:</b> <i>Customers can pay bills at weekends.</i>",
+        "true, but only one detail"
+      ],
+      [
+        "<b>Not stated:</b> <i>Mobile banking is cheaper than going to the bank.</i>",
+        "sounds sensible, but the paragraph says nothing about cost"
+      ],
+      [
+        "<b>Wrong focus:</b> <i>Banks have long queues.</i>",
+        "the paragraph mentions queues, but they are not its main point"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – too narrow.</b> The sentence is true, but it only gives one detail from the paragraph.</p>\n<p><b class=\"t\">Trap 2 – from another paragraph.</b> The sentence is a good summary – of a <b>different</b> paragraph. Check that it\nmatches the paragraph number in the question.</p>\n<p><b class=\"t\">Trap 3 – not stated.</b> The sentence uses words from the text, but adds an idea the writer never gives\n(for example, a reason, a result or a word like <i>all</i>).</p>",
+    "passage": "<h3>Paying by Phone</h3>\n<p><span class=\"pn\">[1]</span> Only a few years ago, most people in Cambodia paid for almost everything with cash. Shoppers at markets\ncarried bundles of riel and US dollar notes, and shop owners had to keep enough small notes to give change. Today, a growing number\nof small shops, market stalls and even street sellers display a QR code next to their goods. Customers simply scan the code with a\nbanking app on their phone, and the money moves in a few seconds.</p>\n<p><span class=\"pn\">[2]</span> For sellers, the change has several advantages. A noodle seller in one Phnom Penh market explains that\nshe no longer worries about counting change or receiving damaged notes. She also keeps less cash at her stall, so she feels safer\nwhen she goes home at night. At the end of each day, the app shows her a full list of her sales, which helps her plan what to buy\nthe next morning.</p>\n<p><span class=\"pn\">[3]</span> The government also sees benefits. When payments are digital, there is a clear record of each one.\nThis makes it easier for public offices to collect fees correctly, and it helps citizens to show exactly what they have paid.\nSeveral public services already allow people to pay fees with a QR code instead of handing cash to an officer.</p>\n<p><span class=\"pn\">[4]</span> Not everyone has joined the change, however. Many older people in rural areas do not own a smartphone,\nor they do not feel confident using banking apps. Others worry about losing their money if they press the wrong button or if a\nstranger tricks them into sending money. In places where the internet connection is weak, payments can also fail.</p>\n<p><span class=\"pn\">[5]</span> For these reasons, experts say that cash will not disappear soon. They suggest that banks and local\nauthorities should offer simple training, especially for older people, and teach everyone how to recognise common tricks.\nIf people feel safe and confident, they say, more of them will choose to pay by phone.</p>",
+    "words": [
+      [
+        "cash",
+        "money in notes and coins",
+        "សាច់ប្រាក់"
+      ],
+      [
+        "change",
+        "the money you get back when you pay more than the price",
+        "ប្រាក់អាប់"
+      ],
+      [
+        "stall",
+        "a small table or shop in a market",
+        "តូប"
+      ],
+      [
+        "scan",
+        "to read a code with a phone camera or a machine",
+        "ស្កេន"
+      ],
+      [
+        "digital",
+        "using computers, phones or the internet",
+        "ឌីជីថល"
+      ],
+      [
+        "record",
+        "written information kept about something that happened",
+        "កំណត់ត្រា"
+      ],
+      [
+        "confident",
+        "sure that you can do something well",
+        "មានទំនុកចិត្ត"
+      ],
+      [
+        "trick",
+        "a dishonest way to make someone do something",
+        "ល្បិចបោកប្រាស់"
+      ],
+      [
+        "summarise",
+        "to give the main points in a few words",
+        "សង្ខេប"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which sentence best summarises paragraph 1?",
+        "options": [
+          "Cash is no longer used anywhere in Cambodia.",
+          "Shop owners must keep many small notes.",
+          "Payment by QR code has become common in a country where people once used mostly cash.",
+          "Older people find banking apps difficult."
+        ],
+        "answer": 2,
+        "why": "Paragraph 1 moves from “most people … paid … with cash” to “a growing number of … sellers display a QR code” → <b>C</b>. A is not stated (paragraph 5 says cash “will not disappear soon”); B is one detail about the past; D belongs to paragraph 4."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 2?",
+        "options": [
+          "QR payments make sellers’ daily work easier and safer.",
+          "A noodle seller buys her goods every morning.",
+          "Digital payments leave a clear record for the government.",
+          "Sellers earn more money when they use QR codes."
+        ],
+        "answer": 0,
+        "why": "The topic sentence is “For sellers, the change has several advantages”: no counting change, feeling safer, a list of sales → <b>A</b>. B is too narrow, C is from paragraph 3, and D (earning more) is never stated."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 3?",
+        "options": [
+          "Public offices no longer accept cash.",
+          "Digital payments help public offices and citizens keep clear records of fees.",
+          "Citizens should pay all their fees by phone.",
+          "Shop owners can see a list of their sales."
+        ],
+        "answer": 1,
+        "why": "Paragraph 3 says “there is a clear record of each one”, which helps offices “collect fees correctly” and helps citizens “show exactly what they have paid” → <b>B</b>. A and C go further than the text (“<i>Several</i> public services”); D is from paragraph 2."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 4?",
+        "options": [
+          "The internet connection is weak in some places.",
+          "Strangers steal money from older people every day.",
+          "Banks should train older people to use apps.",
+          "Some people cannot or will not pay by phone, for several reasons."
+        ],
+        "answer": 3,
+        "why": "“Not everyone has joined the change” – because of no smartphone, low confidence, fear of tricks and weak internet → <b>D</b>. A is only one of the reasons (too narrow); B is not stated; C is the advice in paragraph 5."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 5?",
+        "options": [
+          "Cash will stay for some time, but training could help more people to pay by phone.",
+          "Experts want to stop people from using cash.",
+          "Older people do not trust banks.",
+          "Even street sellers now use QR codes."
+        ],
+        "answer": 0,
+        "why": "Paragraph 5 says “cash will not disappear soon” and suggests “simple training” so that “more of them will choose to pay by phone” → <b>A</b>. B and C are not stated; D is from paragraph 1."
+      },
+      {
+        "q": "“Payments can fail where the internet connection is weak.” This is a poor summary of paragraph 4 because it is",
+        "options": [
+          "from another paragraph",
+          "too narrow – it gives only one of the problems",
+          "not stated anywhere in the passage",
+          "the opposite of what the paragraph says"
+        ],
+        "answer": 1,
+        "why": "The sentence is true – it is the last sentence of paragraph 4 – but the paragraph gives several problems (no smartphone, low confidence, fear of tricks), so it is <b>too narrow</b>."
+      },
+      {
+        "q": "Which paragraph does this summary match best? “Sellers find QR payments safer and more convenient, and they can keep track of their sales.”",
+        "options": [
+          "Paragraph 1",
+          "Paragraph 2",
+          "Paragraph 3",
+          "Paragraph 4"
+        ],
+        "answer": 1,
+        "why": "<b>Paragraph 2</b> is about sellers: “she feels safer”, “no longer worries about counting change” and “a full list of her sales”. Paragraph 3 is about records for the <i>government</i>, not sellers."
+      },
+      {
+        "q": "Which sentence is a poor summary of paragraph 5 because it adds an idea that is NOT in the paragraph?",
+        "options": [
+          "Experts believe that cash will be used for some time yet.",
+          "Experts recommend training and advice about common tricks.",
+          "Experts say banks should give free smartphones to older people.",
+          "Experts think that feeling safe will lead more people to pay by phone."
+        ],
+        "answer": 2,
+        "why": "Paragraph 5 suggests “simple training”, not free phones, so <b>C</b> adds an idea that is not stated. A (“will not disappear soon”), B (“training … recognise common tricks”) and D (“If people feel safe and confident …”) are all in the paragraph."
+      },
+      {
+        "q": "According to paragraph 2, how does the banking app help the noodle seller to plan?",
+        "options": [
+          "It tells her the price of noodles in other markets.",
+          "It reminds her to go home early.",
+          "It sends money to the people she buys from.",
+          "It shows her a full list of her sales at the end of each day."
+        ],
+        "answer": 3,
+        "why": "“At the end of each day, the app shows her <b>a full list of her sales</b>, which helps her plan what to buy the next morning” → <b>D</b>. The other options are not mentioned."
+      },
+      {
+        "q": "Which sentence is the best summary of the whole passage?",
+        "options": [
+          "Paying by phone is growing in Cambodia and brings benefits, but some people still have difficulties with it.",
+          "Cambodia should stop using US dollars.",
+          "Street sellers in Phnom Penh have become rich.",
+          "Banking apps are too dangerous for older people."
+        ],
+        "answer": 0,
+        "why": "The passage describes the growth of QR payments [1], benefits [2]–[3] and problems and solutions [4]–[5] → <b>A</b>. B and C are not stated; D is too strong – the passage says some people <i>worry</i>, not that apps are too dangerous."
+      }
+    ]
+  },
+  {
+    "id": "best-ending",
+    "title": "English for ASEAN Work",
+    "skill": "Best ending",
+    "goal": "Choose the best ending for an unfinished sentence about a passage, so that the whole sentence is true and matches the text.",
+    "goalKm": "ជ្រើសរើសចុងបញ្ចប់ដ៏ល្អបំផុតសម្រាប់ប្រយោគមិនទាន់ចប់ ដើម្បីឲ្យប្រយោគទាំងមូលត្រឹមត្រូវ និងស្របនឹងអត្ថបទ។",
+    "learn": "<p>In a <b>best ending</b> question you read the beginning of a sentence about the passage, for example\n<i>“The ministry started the club because …”</i>, and choose the option that completes it correctly.</p>\n<p><b>How to choose:</b></p>\n<ul>\n<li>Find the <b>part of the passage</b> that the sentence beginning talks about. Use names, days and key words to find it quickly.</li>\n<li>Read the beginning carefully. Words like <i>because</i>, <i>although</i>, <i>so that</i>, <i>but</i> and <i>after</i> tell you what\n<b>kind</b> of ending you need: a reason, a contrast, a purpose or a time.</li>\n<li>Join the beginning to each option and read the <b>whole</b> sentence. The right ending is true according to the passage\n<b>and</b> fits the beginning.</li>\n</ul>\n<p>Look at this text: <i>“The training was moved online because many staff work in the provinces. Although this saved money,\nsome officers had a poor internet connection.”</i></p>",
+    "learnKm": "ភ្ជាប់ផ្នែកដើមនៃប្រយោគ ជាមួយចម្លើយនីមួយៗ ហើយអានប្រយោគទាំងមូល។ ចុងបញ្ចប់ត្រឹមត្រូវ ត្រូវតែពិតតាមអត្ថបទ និងស្របនឹងពាក្យដូចជា because ឬ although។",
+    "examples": [
+      [
+        "<i>The training was moved online because</i> <b>many staff work in the provinces</b>.",
+        "<i>because</i> → the ending must be a reason"
+      ],
+      [
+        "<i>Although moving online saved money,</i> <b>some officers had a poor connection</b>.",
+        "<i>although</i> → the ending must be a contrast"
+      ],
+      [
+        "<b>Wrong:</b> <i>The training was moved online because some officers had a poor connection.</i>",
+        "a true detail, but it is not the reason"
+      ],
+      [
+        "<b>Wrong:</b> <i>Moving online saved money, so all officers liked it.</i>",
+        "not stated in the text"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – true but does not fit.</b> The ending is a true fact from the passage, but it does not complete the\nbeginning correctly (for example, a result when the beginning asks for a reason).</p>\n<p><b class=\"t\">Trap 2 – words from the wrong part.</b> The ending copies words from the passage, but from a part about something else.</p>\n<p><b class=\"t\">Trap 3 – too strong.</b> The ending says <i>all</i>, <i>always</i> or <i>never</i>, while the passage says <i>some</i>,\n<i>often</i> or <i>not every</i>.</p>",
+    "passage": "<h3>English for ASEAN Work</h3>\n<p><span class=\"pn\">[1]</span> Cambodia joined ASEAN in 1999, and since then its civil servants have taken part in many regional meetings.\nOfficials from countries with many different national languages need a common language at these meetings, and the ASEAN Charter\nnames English as the working language of the organisation. As a result, English has become an important skill for officers whose\nwork involves regional cooperation.</p>\n<p><span class=\"pn\">[2]</span> However, many officers find these meetings difficult. Some can read reports in English quite well but feel\nnervous when they have to speak. Others understand a speaker who talks slowly, but they lose the meaning when people speak fast or\nuse unfamiliar accents. A deputy director in one ministry remembers her first regional meeting: she had prepared a short speech,\nbut when other delegates asked questions, she could not answer them clearly.</p>\n<p><span class=\"pn\">[3]</span> To help officers like her, her ministry started a weekly English club. Every Thursday afternoon, staff meet\nfor one hour to practise real tasks: introducing themselves, giving a short report, asking for clarification and writing polite\nemails. Participants take turns to lead the session, so everyone gets a chance to speak. The club costs very little, because\nexperienced staff teach the newer members.</p>\n<p><span class=\"pn\">[4]</span> After a year, the results were encouraging. Members said they felt more confident in meetings, and several\nof them began to chair small sessions with foreign partners. The deputy director noticed that she now asks questions instead of\nstaying silent. Still, the club has not solved every problem. Busy officers often miss sessions, and one hour a week is not enough\nto improve quickly.</p>\n<p><span class=\"pn\">[5]</span> The ministry now plans to record short practice videos so that staff can study at home when they cannot\nattend. Its message to young officers is simple: English is not only a subject for an exam, but a tool for doing your job well.</p>",
+    "words": [
+      [
+        "regional",
+        "about an area that includes several countries",
+        "ថ្នាក់តំបន់"
+      ],
+      [
+        "working language",
+        "the language used for meetings and documents in an organisation",
+        "ភាសាធ្វើការ"
+      ],
+      [
+        "deputy director",
+        "the person just below the director",
+        "នាយករង"
+      ],
+      [
+        "delegate",
+        "a person sent to a meeting to represent a country or group",
+        "ប្រតិភូ"
+      ],
+      [
+        "accent",
+        "the way people from one place pronounce words",
+        "សំនៀង"
+      ],
+      [
+        "clarification",
+        "an explanation that makes something easier to understand",
+        "ការបំភ្លឺ"
+      ],
+      [
+        "chair",
+        "to lead a meeting",
+        "ដឹកនាំកិច្ចប្រជុំ"
+      ],
+      [
+        "encouraging",
+        "giving hope that things will go well",
+        "គួរឲ្យលើកទឹកចិត្ត"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "English is the working language at ASEAN meetings because",
+        "options": [
+          "Cambodia joined ASEAN in 1999",
+          "the ASEAN Charter names it as the working language",
+          "most ASEAN officials studied in English-speaking countries",
+          "the meetings are always held in English-speaking countries"
+        ],
+        "answer": 1,
+        "why": "Paragraph 1: “the ASEAN Charter <b>names English as the working language</b> of the organisation” → <b>B</b>. A is true but it is not the reason; C and D are not stated."
+      },
+      {
+        "q": "Some officers can read reports in English quite well, but",
+        "options": [
+          "they feel nervous when they have to speak",
+          "they cannot write polite emails",
+          "they never attend regional meetings",
+          "they do not need English for their work"
+        ],
+        "answer": 0,
+        "why": "“Some can read reports in English quite well but <b>feel nervous when they have to speak</b>” → <b>A</b>. Emails are a task practised in the club; C and D are not stated."
+      },
+      {
+        "q": "At her first regional meeting, the deputy director",
+        "options": [
+          "refused to give her speech",
+          "asked the other delegates many questions",
+          "could not answer the other delegates’ questions clearly",
+          "chaired a session with foreign partners"
+        ],
+        "answer": 2,
+        "why": "“When other delegates asked questions, <b>she could not answer them clearly</b>” → <b>C</b>. Asking questions is what she does <i>now</i>, after the club (paragraph 4); D is what some members did later."
+      },
+      {
+        "q": "The English club costs very little because",
+        "options": [
+          "it meets only once a month",
+          "participants pay a small fee",
+          "it uses free videos from the internet",
+          "experienced staff teach the newer members"
+        ],
+        "answer": 3,
+        "why": "“The club costs very little, because <b>experienced staff teach the newer members</b>” → <b>D</b>. The club meets every week, not monthly; the videos are only a future plan and are made by the ministry."
+      },
+      {
+        "q": "Participants take turns to lead the session so that",
+        "options": [
+          "the director does not need to attend",
+          "everyone gets a chance to speak",
+          "the club can finish early",
+          "they can write more emails"
+        ],
+        "answer": 1,
+        "why": "“Participants take turns to lead the session, so <b>everyone gets a chance to speak</b>” → <b>B</b>. The other endings are not in the passage."
+      },
+      {
+        "q": "One of the real tasks that the club practises is",
+        "options": [
+          "translating laws into English",
+          "taking the RSA entrance exam",
+          "asking for clarification",
+          "travelling to other ASEAN countries"
+        ],
+        "answer": 2,
+        "why": "The list of tasks is “introducing themselves, giving a short report, <b>asking for clarification</b> and writing polite emails” → <b>C</b>. The others are not in the list."
+      },
+      {
+        "q": "After a year in the club, the deputy director",
+        "options": [
+          "asks questions instead of staying silent",
+          "stopped going to regional meetings",
+          "still could not speak in meetings",
+          "became the leader of every session"
+        ],
+        "answer": 0,
+        "why": "“The deputy director noticed that <b>she now asks questions instead of staying silent</b>” → <b>A</b>. C is the opposite; B and D are not stated (participants <i>take turns</i> to lead)."
+      },
+      {
+        "q": "Although the results were encouraging, the club",
+        "options": [
+          "was closed after one year",
+          "made all its members fluent in English",
+          "has not solved every problem; for example, busy officers often miss sessions",
+          "became too expensive for the ministry"
+        ],
+        "answer": 2,
+        "why": "<i>Although</i> needs a contrast: “Still, the club has not solved every problem. Busy officers often miss sessions” – the passage gives missed sessions as an example of a remaining problem → <b>C</b>. B is too strong; A and D are not stated (the club “costs very little”)."
+      },
+      {
+        "q": "The ministry plans to record practice videos so that",
+        "options": [
+          "it can sell them to other ministries",
+          "foreign partners can learn Khmer",
+          "the club no longer needs to meet",
+          "staff can study at home when they cannot attend"
+        ],
+        "answer": 3,
+        "why": "“… record short practice videos <b>so that staff can study at home when they cannot attend</b>” → <b>D</b>. The videos help people who miss sessions; they do not replace the club."
+      },
+      {
+        "q": "The passage is mainly about",
+        "options": [
+          "the history of ASEAN since 1999",
+          "how one ministry helps its officers improve their English for regional work",
+          "why English is difficult for all Cambodians",
+          "how to write polite emails"
+        ],
+        "answer": 1,
+        "why": "The passage explains why officers need English [1], their difficulties [2], the ministry’s club [3], its results [4] and plans [5] → <b>B</b>. A is only background; C is too broad and too strong; D is one small detail."
+      }
+    ]
+  },
+  {
+    "id": "simple-inference",
+    "title": "Dara’s First Month",
+    "skill": "Simple inference",
+    "goal": "Understand what the writer suggests but does not say directly, using clear clues in the passage.",
+    "goalKm": "យល់អំពីអ្វីដែលអ្នកនិពន្ធបង្កប់ន័យ ប៉ុន្តែមិននិយាយត្រង់ៗ ដោយប្រើតម្រុយច្បាស់លាស់ក្នុងអត្ថបទ។",
+    "learn": "<p>Writers do not always say everything directly. An <b>inference</b> is something you can <b>work out</b> from clues in the text.\nQuestions often use the words <i>suggest</i>, <i>imply</i>, <i>probably</i> or <i>most likely</i>.</p>\n<p><b>How to make a safe inference:</b></p>\n<ul>\n<li>Find the <b>clues</b>: actions, feelings, results and small details.</li>\n<li>Ask: <i>What must be true if these words are true?</i> A good inference follows <b>clearly</b> from the clues.</li>\n<li>Do not go too far. If you need to imagine extra facts to make the option true, it is <b>not</b> a safe inference.</li>\n</ul>\n<p>Look at this text: <i>“When the director walked in, everyone stopped talking and opened their files. Nobody looked up until\nshe had left the room.”</i></p>",
+    "learnKm": "ការសន្និដ្ឋាន (inference) គឺជាអ្វីដែលយើងអាចដឹងបានពីតម្រុយក្នុងអត្ថបទ ទោះបីអ្នកនិពន្ធមិនបាននិយាយត្រង់ៗក៏ដោយ។ កុំសន្និដ្ឋានហួសពីអ្វីដែលអត្ថបទគាំទ្រ។",
+    "examples": [
+      [
+        "<b>Safe inference:</b> <i>The staff were careful about how they behaved in front of the director.</i>",
+        "clues: they stopped talking, opened their files and did not look up"
+      ],
+      [
+        "<b>Stated, not inferred:</b> <i>The director walked in.</i>",
+        "the text says this directly"
+      ],
+      [
+        "<b>Too far:</b> <i>The director is cruel to her staff.</i>",
+        "the text gives no clue about how she treats them"
+      ],
+      [
+        "<b>Not supported:</b> <i>The staff were working on a budget.</i>",
+        "nothing in the text tells us what they were working on"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – going too far.</b> The option might be true in real life, but the clues in the passage are not strong\nenough to show it.</p>\n<p><b class=\"t\">Trap 2 – the opposite.</b> The option uses words from the passage but reverses the meaning, for example\n<i>“he was relaxed”</i> when the clues show he was nervous.</p>\n<p><b class=\"t\">Trap 3 – your own opinion.</b> The option is what <i>you</i> think, not what the writer’s clues show.\nAlways point to the words that support your inference.</p>",
+    "passage": "<h3>Dara’s First Month</h3>\n<p><span class=\"pn\">[1]</span> Dara passed the civil service entrance exam last year and was sent to the planning office of a provincial\ndepartment in Kampot. On his first morning, he arrived forty minutes before the office opened. He sat in the empty corridor holding\na new notebook and three pens, and he checked his shirt twice to make sure it had no marks.</p>\n<p><span class=\"pn\">[2]</span> His supervisor, Ms Sreymom, gave him a desk by the window and a pile of old reports. “Read these first,”\nshe said. “You cannot plan for the future if you do not know what happened in the past.” Dara read every report carefully and\nfilled half of his notebook with questions. On Friday, he asked Ms Sreymom if they could talk for ten minutes. She stayed for an hour.</p>\n<p><span class=\"pn\">[3]</span> In his second week, Dara had to collect data from five districts for a report on school buildings. Two\ndistricts sent their numbers quickly, but the other three did not reply to his emails. A colleague, Mr Vibol, laughed kindly when\nhe heard this. “Here, people answer the telephone,” he said, “and they answer it faster if they already know your voice.” The next\nday, Dara phoned each district office, introduced himself and asked about their families before asking for the data. All three\nreplied within two days.</p>\n<p><span class=\"pn\">[4]</span> At the end of the month, Ms Sreymom read Dara’s first report. She returned it with only a few small\ncorrections and asked him to present it at the next staff meeting. That evening, Dara called his mother in Takeo, who had sold two\ncows to pay for his studies. He talked about the rice harvest first, and then, near the end of the call, he told her the news.</p>\n<p><span class=\"pn\">[5]</span> Dara still keeps the notebook from his first week. Many of the questions in it now have answers written\nbeside them, in his own handwriting.</p>",
+    "words": [
+      [
+        "corridor",
+        "a long passage inside a building with doors to rooms",
+        "ច្រករបៀង"
+      ],
+      [
+        "supervisor",
+        "the person who manages your work",
+        "ប្រធានផ្ទាល់"
+      ],
+      [
+        "data",
+        "facts and numbers collected for a study or report",
+        "ទិន្នន័យ"
+      ],
+      [
+        "colleague",
+        "a person you work with",
+        "សហការី"
+      ],
+      [
+        "correction",
+        "a change that makes something right",
+        "ការកែតម្រូវ"
+      ],
+      [
+        "present",
+        "to show and explain something to a group",
+        "ធ្វើបទបង្ហាញ"
+      ],
+      [
+        "harvest",
+        "the time when crops such as rice are collected",
+        "ការប្រមូលផល"
+      ],
+      [
+        "infer",
+        "to understand something from clues, not from direct words",
+        "សន្និដ្ឋាន"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What does paragraph 1 suggest about Dara on his first morning?",
+        "options": [
+          "He was nervous and wanted to make a good impression.",
+          "He did not want to work in Kampot.",
+          "He was late for his first day.",
+          "He had worked in an office many times before."
+        ],
+        "answer": 0,
+        "why": "Clues: he “arrived forty minutes before the office opened”, had a “new notebook and three pens” and “checked his shirt twice” → <b>A</b>. C is the opposite; B and D have no clues in the text."
+      },
+      {
+        "q": "Ms Sreymom says, “You cannot plan for the future if you do not know what happened in the past.” This suggests she believes that",
+        "options": [
+          "old reports are no longer useful",
+          "understanding past work is necessary for good planning",
+          "Dara should stop reading and start writing",
+          "the planning office has made many mistakes"
+        ],
+        "answer": 1,
+        "why": "She gives Dara old reports to read <i>first</i>, because knowing the past helps planning → <b>B</b>. A is the opposite; C and D have no support in the text."
+      },
+      {
+        "q": "Dara asked for ten minutes, but Ms Sreymom “stayed for an hour.” What does this suggest?",
+        "options": [
+          "She was angry about Dara’s questions.",
+          "She had nothing else to do that day.",
+          "She was willing to give her time to help Dara learn.",
+          "Dara’s questions were too difficult to answer."
+        ],
+        "answer": 2,
+        "why": "She gave six times more time than he asked for to talk about his questions, so she <b>was willing to help him learn</b> → <b>C</b>. Nothing suggests anger, free time or questions she could not answer."
+      },
+      {
+        "q": "Why did three districts probably not reply to Dara’s emails at first?",
+        "options": [
+          "They did not have any data about school buildings.",
+          "Their offices were closed for a holiday.",
+          "They were angry with the provincial department.",
+          "In those offices, people respond better to a phone call from someone they know."
+        ],
+        "answer": 3,
+        "why": "Mr Vibol says “people answer the telephone … faster if they already know your voice”, and after Dara phoned and introduced himself, “All three replied within two days” → <b>D</b>. A is wrong because they did send data later; B and C have no clues."
+      },
+      {
+        "q": "What can we infer from the fact that all three districts replied after Dara phoned them?",
+        "options": [
+          "Email is never used in Cambodian offices.",
+          "Building a friendly personal connection helped Dara to get the information.",
+          "The districts had already sent the data before he called.",
+          "Dara had to visit each district in person."
+        ],
+        "answer": 1,
+        "why": "He “introduced himself and asked about their families before asking for the data”, and then they replied → <b>B</b>. A goes too far (two districts answered his emails); C and D contradict the text."
+      },
+      {
+        "q": "Mr Vibol “laughed kindly” when he heard about the emails. This suggests that he",
+        "options": [
+          "wanted to help Dara, not to make fun of him",
+          "thought Dara’s report was very poor",
+          "did not believe that Dara had sent the emails",
+          "was Dara’s supervisor"
+        ],
+        "answer": 0,
+        "why": "<i>Kindly</i> and his useful advice show he <b>wanted to help</b> → <b>A</b>. The report was not written yet; D is wrong because Ms Sreymom is the supervisor."
+      },
+      {
+        "q": "What does Ms Sreymom’s reaction to Dara’s first report suggest?",
+        "options": [
+          "She was unhappy because it was late.",
+          "She had to rewrite most of it.",
+          "She thought it was good work.",
+          "She did not have time to read it."
+        ],
+        "answer": 2,
+        "why": "She returned it “with only a few small corrections” and asked him “to present it at the next staff meeting” → she <b>thought it was good</b>. B and D are the opposite of the text; A has no clue."
+      },
+      {
+        "q": "The detail that Dara’s mother “had sold two cows to pay for his studies” suggests that",
+        "options": [
+          "his family is rich",
+          "his education was a real sacrifice for his family",
+          "his mother wanted him to become a farmer",
+          "cows are cheap in Takeo"
+        ],
+        "answer": 1,
+        "why": "His mother gave up valuable animals to pay for his studies, so his education <b>cost the family a lot</b> → <b>B</b>. A is the opposite idea; C and D have no clues in the passage."
+      },
+      {
+        "q": "The last paragraph suggests that since his first week, Dara has",
+        "options": [
+          "lost his first notebook",
+          "stopped asking questions",
+          "moved to another office",
+          "learned a lot about his job"
+        ],
+        "answer": 3,
+        "why": "“Many of the questions in it now have answers written beside them, in his own handwriting” – he found the answers himself → <b>D</b>. A is the opposite (“still keeps the notebook”); B and C have no clues."
+      },
+      {
+        "q": "Which sentence best describes the passage as a whole?",
+        "options": [
+          "A young officer learns to do his new job well through hard work and help from colleagues.",
+          "Provincial offices in Cambodia never answer emails.",
+          "School buildings in Kampot need to be repaired.",
+          "Dara’s mother is a rice farmer in Takeo."
+        ],
+        "answer": 0,
+        "why": "Each paragraph shows Dara’s effort and the help of Ms Sreymom and Mr Vibol during his first month → <b>A</b>. B is too strong; C is not stated; D is a small detail."
+      }
+    ]
+  },
+  {
+    "id": "main-idea-2",
+    "title": "Less Plastic, Cleaner Towns",
+    "skill": "Main idea",
+    "goal": "Practise finding the main idea again, including when it is not in the first sentence, and separate it from examples and details.",
+    "goalKm": "ហាត់ស្វែងរកគំនិតចម្បងម្ដងទៀត ទោះបីវាមិននៅប្រយោគទីមួយក៏ដោយ ហើយបំបែកវាចេញពីឧទាហរណ៍ និងព័ត៌មានលម្អិត។",
+    "learn": "<p>You already know that the <b>main idea</b> is often in the first sentence of a paragraph. But this is not always true.\nSometimes the writer begins with a <b>story</b>, a <b>question</b> or a <b>problem</b>, and gives the main point <b>later</b> –\nin the middle or at the end.</p>\n<p><b>How to find a main idea that is not first:</b></p>\n<ul>\n<li>If the paragraph begins with a question, the main idea is often the <b>answer</b> to that question.</li>\n<li>Look for signal words that introduce the writer’s point: <i>however</i>, <i>in fact</i>, <i>the real problem is</i>, <i>so</i>,\n<i>in short</i>.</li>\n<li>Test your choice: do <b>all</b> the other sentences explain, support or lead to it? If yes, it is the main idea.</li>\n</ul>\n<p>Look at this paragraph: <i>“Why do drains in town flood so quickly? Leaves and mud are part of the reason. In fact, the real\nproblem is plastic bags, which block the drains so water cannot pass.”</i></p>",
+    "learnKm": "គំនិតចម្បងមិនតែងតែនៅប្រយោគទីមួយទេ។ ពេលខ្លះ អ្នកនិពន្ធចាប់ផ្ដើមដោយរឿង ឬសំណួរ ហើយដាក់ចំណុចសំខាន់នៅកណ្ដាល ឬចុងកថាខណ្ឌ។",
+    "examples": [
+      [
+        "<b>Main idea:</b> <i>Plastic bags are the main cause of blocked drains.</i>",
+        "the answer to the opening question, after <i>In fact</i>"
+      ],
+      [
+        "<b>Opening question:</b> <i>Why do drains in town flood so quickly?</i>",
+        "introduces the topic, but is not the writer’s point"
+      ],
+      [
+        "<b>Too narrow:</b> <i>Leaves block drains.</i>",
+        "a small detail that the writer puts aside"
+      ],
+      [
+        "<b>Too broad:</b> <i>Pollution is a problem all over the world.</i>",
+        "much bigger than the paragraph"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the first sentence is not always the main idea.</b> If a paragraph starts with a story or a question,\nkeep reading to find the writer’s point.</p>\n<p><b class=\"t\">Trap 2 – a strong example.</b> A detail with a number or a place name is easy to remember, but it usually\n<b>supports</b> the main idea; it is not the main idea.</p>\n<p><b class=\"t\">Trap 3 – too broad.</b> The option talks about the whole world or “all problems”, while the passage talks\nabout something smaller.</p>",
+    "passage": "<h3>Less Plastic, Cleaner Towns</h3>\n<p><span class=\"pn\">[1]</span> Walk through almost any market in Cambodia in the morning and you will see the same thing: a customer buys\na few vegetables, and the seller puts them into a thin plastic bag. The customer then buys meat, rice and fruit, and each one goes\ninto another bag. By the time the customer goes home, he may be carrying six or seven bags that will be single-use.</p>\n<p><span class=\"pn\">[2]</span> Why does this matter? A single bag seems harmless. However, millions of bags used every day create a\nserious problem. Many of them end up in drains, rivers and fields. In the rainy season, bags block the drains in towns, so streets\nflood after heavy rain. In the countryside, animals sometimes eat plastic, and burning rubbish produces smoke that is bad for\npeople’s health. In short, plastic bags cause damage that is much bigger than they are.</p>\n<p><span class=\"pn\">[3]</span> Some communities have already started to act. In one town in Siem Reap province, a group of women\ncollects plastic from the streets and sells it for recycling. Several schools ask students to bring their own water bottles, and\nsome cafés give a small discount to customers who bring their own cups. Government campaigns have also asked shops to charge for\nplastic bags, so that people think before they take one.</p>\n<p><span class=\"pn\">[4]</span> Still, changing habits is not easy. Plastic bags are cheap and convenient, and many sellers fear that\ncustomers will go to another stall if they do not offer them. Reusable bags cost more at first, and people often forget to bring them.</p>\n<p><span class=\"pn\">[5]</span> The examples above show that change is possible when people, businesses and the government work together.\nThe most important step, many experts agree, is the simplest one: each person can say “no, thank you” when they do not need a bag.</p>",
+    "words": [
+      [
+        "single-use",
+        "made to be used only once and then thrown away",
+        "ប្រើតែម្ដង"
+      ],
+      [
+        "harmless",
+        "not causing any damage",
+        "គ្មានគ្រោះថ្នាក់"
+      ],
+      [
+        "drain",
+        "a pipe or channel that carries rainwater away",
+        "លូ"
+      ],
+      [
+        "rubbish",
+        "things that people throw away",
+        "សំរាម"
+      ],
+      [
+        "recycling",
+        "making used materials into new things",
+        "ការកែច្នៃឡើងវិញ"
+      ],
+      [
+        "discount",
+        "a lower price than usual",
+        "ការបញ្ចុះតម្លៃ"
+      ],
+      [
+        "campaign",
+        "a planned set of activities to change what people do",
+        "យុទ្ធនាការ"
+      ],
+      [
+        "habit",
+        "something you do often, almost without thinking",
+        "ទម្លាប់"
+      ],
+      [
+        "reusable",
+        "can be used again and again",
+        "អាចប្រើឡើងវិញបាន"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What is the main idea of the whole passage?",
+        "options": [
+          "Markets in Cambodia sell many kinds of food.",
+          "Plastic bags cause serious harm, and reducing them needs everyone’s effort.",
+          "All plastic rubbish should be burned.",
+          "Women in Siem Reap earn money from recycling."
+        ],
+        "answer": 1,
+        "why": "The passage shows the problem [1]–[2], actions [3], difficulties [4] and the need for people, businesses and government to “work together” [5] → <b>B</b>. A and D are details; C is the opposite – burning produces harmful smoke."
+      },
+      {
+        "q": "Paragraph 1 is mainly",
+        "options": [
+          "a picture of how many plastic bags are used in everyday shopping",
+          "a list of food prices at the market",
+          "an explanation of how plastic is made",
+          "a complaint about lazy sellers"
+        ],
+        "answer": 0,
+        "why": "Paragraph 1 describes a customer who ends up with “six or seven bags that will be used only once” → <b>A</b>. Prices, how plastic is made and lazy sellers are not mentioned."
+      },
+      {
+        "q": "Paragraph 2 begins with a question. Which sentence best gives the main idea of the paragraph?",
+        "options": [
+          "Why does this matter?",
+          "A single bag seems harmless.",
+          "In the rainy season, bags block the drains in towns.",
+          "In short, plastic bags cause damage that is much bigger than they are."
+        ],
+        "answer": 3,
+        "why": "The opening question only introduces the topic. The sentence after <i>In short</i> sums up all the examples of damage → <b>D</b>. B is the idea the writer argues against (<i>However</i>), and C is only one example."
+      },
+      {
+        "q": "In paragraph 2, “animals sometimes eat plastic” is",
+        "options": [
+          "the main idea of the paragraph",
+          "one example of the damage that plastic bags cause",
+          "the writer’s solution to the problem",
+          "the reason why streets flood"
+        ],
+        "answer": 1,
+        "why": "It is one of several examples (drains, animals, smoke) that <b>support</b> the main idea about damage → <b>B</b>. Streets flood because bags block drains, not because of animals."
+      },
+      {
+        "q": "Paragraph 3 is mainly about",
+        "options": [
+          "how cafés make money",
+          "why recycling is difficult",
+          "different ways in which people have started to reduce plastic waste",
+          "the problems of Siem Reap province"
+        ],
+        "answer": 2,
+        "why": "The topic sentence is “Some communities have already started to act”, followed by examples: collecting plastic, bottles, cups and charging for bags → <b>C</b>. The others are not the topic of the paragraph."
+      },
+      {
+        "q": "Which option is TOO NARROW to be the main idea of paragraph 3?",
+        "options": [
+          "People in different places have begun to use less plastic.",
+          "Several groups are already taking action against plastic waste.",
+          "Efforts to reduce plastic have started in some places.",
+          "Some cafés give a discount to customers who bring their own cups."
+        ],
+        "answer": 3,
+        "why": "The café discount is only one of four examples in paragraph 3, so <b>D</b> is too narrow. A, B and C all describe the paragraph as a whole."
+      },
+      {
+        "q": "What is the main idea of paragraph 4?",
+        "options": [
+          "Using fewer plastic bags is hard because of habits, cost and convenience.",
+          "Reusable bags are better for health than plastic bags.",
+          "Sellers do not like their customers.",
+          "Customers always forget to bring their bags."
+        ],
+        "answer": 0,
+        "why": "The topic sentence is “Still, changing habits is not easy”, and the paragraph gives the reasons → <b>A</b>. B and C are not stated; D is too strong – the text says “often”, not “always”."
+      },
+      {
+        "q": "Which option is TOO BROAD to be the main idea of the passage?",
+        "options": [
+          "Plastic bags are a problem, and people can work together to use fewer of them.",
+          "Environmental problems around the world",
+          "The harm caused by single-use plastic bags and ways to reduce it",
+          "Using fewer plastic bags in Cambodia"
+        ],
+        "answer": 1,
+        "why": "The passage is about plastic bags, mainly in Cambodia, not all <b>environmental problems around the world</b> → <b>B</b> is too broad. A, C and D match the passage."
+      },
+      {
+        "q": "According to paragraph 5, what is the most important step?",
+        "options": [
+          "building more recycling centres",
+          "passing new laws against plastic",
+          "each person refusing a bag when they do not need one",
+          "buying expensive reusable bags"
+        ],
+        "answer": 2,
+        "why": "“The most important step … is the simplest one: <b>each person can say ‘no, thank you’</b> when they do not need a bag” → <b>C</b>. The other options are not mentioned in paragraph 5."
+      },
+      {
+        "q": "Why does the writer begin the passage with a scene at a market?",
+        "options": [
+          "to show readers a familiar, everyday example of the problem",
+          "to advertise one market",
+          "to explain how to choose fresh vegetables",
+          "to describe the history of markets"
+        ],
+        "answer": 0,
+        "why": "The scene (“almost any market … you will see the same thing”) shows the problem in a way every reader knows, before paragraph 2 explains why it matters → <b>A</b>. The scene is not an advert, a cooking tip or history."
+      }
+    ]
   }
 ]
