@@ -1561,7 +1561,1178 @@
       "why": "<b>accused of</b> + -ing."
     }
   ],
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "id": "v-001",
+      "tag": "accountability",
+      "q": "Public officials must show greater <u>accountability</u> for how public money is spent. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "responsibility to explain their actions",
+        "freedom to spend without checks",
+        "skill in managing money",
+        "permission to keep records secret"
+      ],
+      "answer": 0,
+      "why": "<b>accountability</b> = being responsible and having to explain your actions (គណនេយ្យភាព). The other options describe the opposite of being answerable."
+    },
+    {
+      "id": "v-002",
+      "tag": "jurisdiction",
+      "q": "The land case falls outside the court’s <u>jurisdiction</u>. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "building or address",
+        "yearly budget",
+        "legal authority over a matter",
+        "list of judges"
+      ],
+      "answer": 2,
+      "why": "<b>jurisdiction</b> = the area or subject over which a court has legal power (សមត្ថកិច្ច). A case outside it cannot be heard by that court."
+    },
+    {
+      "id": "v-003",
+      "tag": "stakeholder",
+      "q": "All ______ were invited to comment on the draft plan, including farmers, traders and local officials.",
+      "options": [
+        "strangers",
+        "stakeholders",
+        "competitors",
+        "inspectors"
+      ],
+      "answer": 1,
+      "why": "<b>stakeholders</b> are people or groups with an interest in a decision (ភាគីពាក់ព័ន្ធ). Farmers and traders are not strangers or competitors, and not all of them are inspectors."
+    },
+    {
+      "id": "v-004",
+      "tag": "ratify",
+      "q": "A treaty becomes binding only after parliament votes to ______ it.",
+      "options": [
+        "breach",
+        "imitate",
+        "postpone",
+        "ratify"
+      ],
+      "answer": 3,
+      "why": "<b>ratify</b> = officially approve a treaty so that it becomes valid. A treaty cannot become binding by being breached, imitated or postponed."
+    },
+    {
+      "id": "v-005",
+      "tag": "impartial",
+      "q": "A judge must remain <u>impartial</u> during the whole trial. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "strict and severe",
+        "well known",
+        "polite and friendly",
+        "fair and not taking sides"
+      ],
+      "answer": 3,
+      "why": "<b>impartial</b> = fair, not supporting either side (មិនលម្អៀង). A judge may be strict or polite, but that is not the meaning."
+    },
+    {
+      "id": "v-006",
+      "tag": "discretion",
+      "q": "Local officers have some <u>discretion</u> in how they apply this rule. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "duty to report",
+        "freedom to decide",
+        "fear of punishment",
+        "need for training"
+      ],
+      "answer": 1,
+      "why": "<b>discretion</b> = the freedom or power to decide what to do (ឆន្ទានុសិទ្ធិ). It is not a duty, a fear or a training need."
+    },
+    {
+      "id": "v-007",
+      "tag": "streamline",
+      "q": "The ministry plans to <u>streamline</u> the licensing process. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "make longer and slower",
+        "make more expensive",
+        "make simpler and more efficient",
+        "make public"
+      ],
+      "answer": 2,
+      "why": "<b>streamline</b> = make a process simpler and more efficient. <i>make longer</i> is the opposite."
+    },
+    {
+      "id": "v-008",
+      "tag": "mandatory",
+      "q": "Fire safety training is <u>mandatory</u> for all new staff. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "required by rule",
+        "free of charge",
+        "open to anyone",
+        "very advanced"
+      ],
+      "answer": 0,
+      "why": "<b>mandatory</b> = required, not optional (ជាកាតព្វកិច្ច). The other options do not say anything about being required."
+    },
+    {
+      "id": "v-009",
+      "tag": "waive",
+      "q": "Because the family had no income, the office agreed to ______ the fee.",
+      "options": [
+        "double",
+        "waive",
+        "collect",
+        "print"
+      ],
+      "answer": 1,
+      "why": "<b>waive</b> = choose not to ask for a fee (លើកលែង). A family with no income would not be asked to double or collect it."
+    },
+    {
+      "id": "v-010",
+      "tag": "impose",
+      "q": "Authorities may ______ heavy fines on factories that pollute the river.",
+      "options": [
+        "impose",
+        "enjoy",
+        "owe",
+        "deserve"
+      ],
+      "answer": 0,
+      "why": "<b>impose</b> a fine = officially order that it must be paid. Authorities do not enjoy, owe or deserve fines on others."
+    },
+    {
+      "id": "v-011",
+      "tag": "revoke",
+      "q": "The authority threatened to <u>revoke</u> the factory’s licence. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "officially renew",
+        "carefully print",
+        "slowly extend",
+        "officially cancel"
+      ],
+      "answer": 3,
+      "why": "<b>revoke</b> = officially cancel (ដកហូត). <i>renew</i> and <i>extend</i> are opposite in effect."
+    },
+    {
+      "id": "v-012",
+      "tag": "red tape",
+      "q": "Business owners complain that too much <u>red tape</u> slows down registration. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "low taxes and fees",
+        "political parties",
+        "unnecessary official rules and paperwork",
+        "friendly advice"
+      ],
+      "answer": 2,
+      "why": "<b>red tape</b> = excessive official rules that slow action. Low taxes or friendly advice would not slow registration."
+    },
+    {
+      "id": "v-013",
+      "tag": "surplus",
+      "q": "The country recorded a trade <u>surplus</u> this year, so exports were higher than imports. The underlined word is closest in meaning to",
+      "options": [
+        "sudden loss",
+        "tax on goods",
+        "amount above what is needed",
+        "serious debt"
+      ],
+      "answer": 2,
+      "why": "<b>surplus</b> = an amount greater than needed, here exports exceeding imports. A loss or debt is the opposite."
+    },
+    {
+      "id": "v-014",
+      "tag": "levy",
+      "q": "The government will ______ a small tax on plastic bags next year.",
+      "options": [
+        "borrow",
+        "inherit",
+        "pardon",
+        "levy"
+      ],
+      "answer": 3,
+      "why": "<b>levy</b> a tax = officially charge it. You cannot borrow, inherit or pardon a tax in this sense."
+    },
+    {
+      "id": "v-015",
+      "tag": "collateral",
+      "q": "The bank asked for land as <u>collateral</u> for the loan. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "property promised if the loan is not repaid",
+        "a monthly fee",
+        "a letter of thanks",
+        "an interest payment"
+      ],
+      "answer": 0,
+      "why": "<b>collateral</b> = property a lender can take if you fail to repay (ទ្រព្យធានា). Fees and interest are payments, not security."
+    },
+    {
+      "id": "v-016",
+      "tag": "bankruptcy",
+      "q": "Many tour companies faced <u>bankruptcy</u> during the crisis. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "paying higher wages",
+        "being unable to pay debts",
+        "getting larger profits",
+        "opening branches"
+      ],
+      "answer": 1,
+      "why": "<b>bankruptcy</b> = the legal state of being unable to pay your debts (ការក្ស័យធន). A crisis causes losses, not bigger profits."
+    },
+    {
+      "id": "v-017",
+      "tag": "diversify",
+      "q": "To reduce risk, the country is trying to <u>diversify</u> its economy. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "develop a wider range of activities",
+        "make it smaller",
+        "protect one industry only",
+        "hide its figures"
+      ],
+      "answer": 0,
+      "why": "<b>diversify</b> = develop more kinds of products or activities (ធ្វើពិពិធកម្ម). Relying on one industry is the opposite."
+    },
+    {
+      "id": "v-018",
+      "tag": "slump",
+      "q": "A <u>slump</u> in tourism hurt hotels and restaurants. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "steady rise",
+        "slight change",
+        "sudden big fall",
+        "new law"
+      ],
+      "answer": 2,
+      "why": "<b>slump</b> = a sudden fall in sales or activity. A steady rise would help hotels, not hurt them."
+    },
+    {
+      "id": "v-019",
+      "tag": "austerity",
+      "q": "<u>Austerity</u> measures forced several ministries to reduce their budgets. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "generous spending plans",
+        "strict policies that cut spending",
+        "new taxes on imports",
+        "help for farmers"
+      ],
+      "answer": 1,
+      "why": "<b>austerity</b> = strict government policies to cut spending. Ministries would not reduce budgets under generous spending."
+    },
+    {
+      "id": "v-020",
+      "tag": "monopoly",
+      "q": "The law stops any single company from holding a <u>monopoly</u> in the cement market. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "shared ownership",
+        "a temporary licence",
+        "a low price",
+        "complete control with no competition"
+      ],
+      "answer": 3,
+      "why": "<b>monopoly</b> = control of a market by one company, with no competitors. The law is meant to protect competition."
+    },
+    {
+      "id": "v-021",
+      "tag": "shortfall",
+      "q": "A ______ in tax revenue forced the ministry to delay the new school.",
+      "options": [
+        "surplus",
+        "windfall",
+        "stimulus",
+        "shortfall"
+      ],
+      "answer": 3,
+      "why": "<b>shortfall</b> = an amount that is less than needed. A surplus or windfall would help pay for the school, not delay it."
+    },
+    {
+      "id": "v-022",
+      "tag": "outsource",
+      "q": "The ministry decided to <u>outsource</u> the printing of forms to a private firm. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "stop doing the work",
+        "pay another company to do the work",
+        "do the work faster",
+        "do the work abroad"
+      ],
+      "answer": 1,
+      "why": "<b>outsource</b> = pay another company to do a job for you. The sentence names a private firm, so it is not stopping or speeding up."
+    },
+    {
+      "id": "v-023",
+      "tag": "acquit",
+      "q": "The court <u>acquitted</u> her because the evidence was weak. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "sentenced her to prison",
+        "questioned her again",
+        "decided she was not guilty",
+        "fined her heavily"
+      ],
+      "answer": 2,
+      "why": "<b>acquit</b> = decide officially that someone is not guilty (រួចទោស). Weak evidence leads to release, not punishment."
+    },
+    {
+      "id": "v-024",
+      "tag": "prosecute",
+      "q": "Officials who take bribes can be <u>prosecuted</u>. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "taken to court to face charges",
+        "given a promotion",
+        "paid more money",
+        "ignored by the police"
+      ],
+      "answer": 0,
+      "why": "<b>prosecute</b> = bring a legal case against someone. The other options do not fit bribery."
+    },
+    {
+      "id": "v-025",
+      "tag": "custody",
+      "q": "The suspect remained in ______ until the trial began.",
+      "options": [
+        "comfort",
+        "custody",
+        "fashion",
+        "adoption"
+      ],
+      "answer": 1,
+      "why": "<b>custody</b> = being held by the police. Suspects are not held in comfort, fashion or adoption."
+    },
+    {
+      "id": "v-026",
+      "tag": "liable",
+      "q": "The company is <u>liable</u> for the pollution it caused. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "legally responsible",
+        "proud",
+        "unaware",
+        "free from blame"
+      ],
+      "answer": 0,
+      "why": "<b>liable</b> = legally responsible (ទទួលខុសត្រូវតាមផ្លូវច្បាប់). <i>free from blame</i> is the opposite."
+    },
+    {
+      "id": "v-027",
+      "tag": "breach",
+      "q": "Late payment is a ______ of the contract.",
+      "options": [
+        "pleasure",
+        "witness",
+        "copy",
+        "breach"
+      ],
+      "answer": 3,
+      "why": "A <b>breach</b> of a contract = breaking it. Late payment cannot be a pleasure, witness or copy of a contract."
+    },
+    {
+      "id": "v-028",
+      "tag": "loophole",
+      "q": "Some companies used a <u>loophole</u> in the law to avoid paying tax. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "strict punishment",
+        "official order",
+        "gap that lets people avoid a rule",
+        "public holiday"
+      ],
+      "answer": 2,
+      "why": "<b>loophole</b> = a gap in a law that people can use to avoid its rules. It is not a punishment or an order."
+    },
+    {
+      "id": "v-029",
+      "tag": "contagious",
+      "q": "Measles is highly <u>contagious</u> among young children. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "very painful",
+        "completely harmless",
+        "easily passed to others",
+        "rare in cities"
+      ],
+      "answer": 2,
+      "why": "<b>contagious</b> = able to pass from one person to another. A disease that spreads among children is not harmless."
+    },
+    {
+      "id": "v-030",
+      "tag": "immunisation",
+      "q": "The <u>immunisation</u> campaign reached ninety percent of children. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "free school meals",
+        "road safety lessons",
+        "help after floods",
+        "protection from disease by vaccines"
+      ],
+      "answer": 3,
+      "why": "<b>immunisation</b> = protecting people against disease using vaccines (ការចាក់វ៉ាក់សាំងការពារ). The other options are different programmes."
+    },
+    {
+      "id": "v-031",
+      "tag": "referral",
+      "q": "The health centre gave her a <u>referral</u> to the provincial hospital. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "a request to send a patient elsewhere",
+        "a bill for treatment",
+        "a prescription for pain",
+        "a sick note for work"
+      ],
+      "answer": 0,
+      "why": "<b>referral</b> = sending a patient to a specialist or a higher hospital (ការបញ្ជូនបន្ត). It is not a bill, a prescription or a sick note."
+    },
+    {
+      "id": "v-032",
+      "tag": "destitute",
+      "q": "The charity helps <u>destitute</u> families after the floods. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "very famous",
+        "having no money or home",
+        "highly educated",
+        "fairly wealthy"
+      ],
+      "answer": 1,
+      "why": "<b>destitute</b> = extremely poor, with nothing. Flood victims who need charity are not wealthy."
+    },
+    {
+      "id": "v-033",
+      "tag": "invigilate",
+      "q": "Two teachers will <u>invigilate</u> the entrance exam in the main hall. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "supervise students during the exam",
+        "write the exam questions",
+        "mark the answer sheets",
+        "teach the exam lesson"
+      ],
+      "answer": 0,
+      "why": "<b>invigilate</b> = watch students during an exam to prevent cheating. Writing and marking are done at other times."
+    },
+    {
+      "id": "v-034",
+      "tag": "plagiarism",
+      "q": "<u>Plagiarism</u> can lead to a student being expelled. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "arriving late to class",
+        "missing an exam",
+        "copying another person’s work as your own",
+        "working in a group"
+      ],
+      "answer": 2,
+      "why": "<b>plagiarism</b> = using someone else’s words or ideas without saying so (ការលួចចម្លង). Being late does not usually cause expulsion."
+    },
+    {
+      "id": "v-035",
+      "tag": "vocational",
+      "q": "<u>Vocational</u> schools teach practical skills such as welding. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "related to ancient history",
+        "related to training for a specific job",
+        "related to sports only",
+        "related to art only"
+      ],
+      "answer": 1,
+      "why": "<b>vocational</b> = relating to skills for a particular job. Welding is a practical job skill."
+    },
+    {
+      "id": "v-036",
+      "tag": "proficiency",
+      "q": "A test will measure her <u>proficiency</u> in English. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "wish to travel",
+        "fear of mistakes",
+        "family background",
+        "level of skill"
+      ],
+      "answer": 3,
+      "why": "<b>proficiency</b> = a high level of skill, especially in a language. A test measures skill, not fear or background."
+    },
+    {
+      "id": "v-037",
+      "tag": "upskill",
+      "q": "Officers can <u>upskill</u> by taking short courses in data analysis. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "lose their old jobs",
+        "move to a new office",
+        "reduce their hours",
+        "learn new job skills"
+      ],
+      "answer": 3,
+      "why": "<b>upskill</b> = learn new skills for your job. Taking courses is learning, not losing a job."
+    },
+    {
+      "id": "v-038",
+      "tag": "revise",
+      "q": "Candidates should ______ the grammar notes every evening before the exam.",
+      "options": [
+        "reject",
+        "revise",
+        "invent",
+        "borrow"
+      ],
+      "answer": 1,
+      "why": "<b>revise</b> = study again what you have learned. Candidates do not reject, invent or borrow notes before an exam."
+    },
+    {
+      "id": "v-039",
+      "tag": "look into",
+      "q": "The committee will <u>look into</u> the complaints about the clinic. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "ignore",
+        "approve",
+        "investigate",
+        "forget"
+      ],
+      "answer": 2,
+      "why": "<b>look into</b> = investigate. A committee dealing with complaints does not ignore or forget them."
+    },
+    {
+      "id": "v-040",
+      "tag": "put off",
+      "q": "The meeting was <u>put off</u> until next week. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "delayed",
+        "held early",
+        "cancelled for ever",
+        "made shorter"
+      ],
+      "answer": 0,
+      "why": "<b>put off</b> = delay until later. <i>until next week</i> shows it still happens, so it is not cancelled for ever."
+    },
+    {
+      "id": "v-041",
+      "tag": "call off",
+      "q": "They had to <u>call off</u> the ceremony because of heavy rain. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "begin",
+        "cancel",
+        "decorate",
+        "film"
+      ],
+      "answer": 1,
+      "why": "<b>call off</b> = cancel something planned. Heavy rain is a reason to cancel, not to begin or decorate."
+    },
+    {
+      "id": "v-042",
+      "tag": "draw up",
+      "q": "Lawyers will <u>draw up</u> the contract by Friday. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "prepare in writing",
+        "sign and send back",
+        "read aloud",
+        "refuse to accept"
+      ],
+      "answer": 0,
+      "why": "<b>draw up</b> = prepare a document. A contract must be written before it is signed."
+    },
+    {
+      "id": "v-043",
+      "tag": "turn down",
+      "q": "The board <u>turned down</u> the proposal because of the cost. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "accepted",
+        "printed",
+        "explained",
+        "refused"
+      ],
+      "answer": 3,
+      "why": "<b>turn down</b> = refuse an offer or proposal. <i>because of the cost</i> shows the board did not accept it."
+    },
+    {
+      "id": "v-044",
+      "tag": "phase out",
+      "q": "The ministry will <u>phase out</u> paper forms by 2030. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "start using suddenly",
+        "print more of",
+        "stop using gradually",
+        "hide from staff"
+      ],
+      "answer": 2,
+      "why": "<b>phase out</b> = stop using something step by step. By 2030 the forms will no longer be used."
+    },
+    {
+      "id": "v-045",
+      "tag": "make up for",
+      "q": "Extra staff will <u>make up for</u> the time lost during the flood. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "forget about",
+        "pay attention to",
+        "compensate for",
+        "be afraid of"
+      ],
+      "answer": 2,
+      "why": "<b>make up for</b> = compensate for a loss. Extra staff cover the lost time."
+    },
+    {
+      "id": "v-046",
+      "tag": "mitigate",
+      "q": "Planting trees along the coast can <u>mitigate</u> the damage from storms. The underlined word is closest in meaning to",
+      "options": [
+        "increase the cost of",
+        "measure",
+        "reduce the harm of",
+        "predict"
+      ],
+      "answer": 2,
+      "why": "<b>mitigate</b> = make something harmful less serious (កាត់បន្ថយ). <i>increase</i> is the opposite; <i>measure</i> and <i>predict</i> do not describe reducing harm."
+    },
+    {
+      "id": "v-047",
+      "tag": "deplete",
+      "q": "Overfishing may <u>deplete</u> the fish stocks of the lake. The underlined word is closest in meaning to",
+      "options": [
+        "use up",
+        "protect",
+        "study",
+        "move"
+      ],
+      "answer": 0,
+      "why": "<b>deplete</b> = use up so little is left. Overfishing does not protect, study or move the fish stocks."
+    },
+    {
+      "id": "v-048",
+      "tag": "arid",
+      "q": "Farmers in the <u>arid</u> region struggle to grow crops. The underlined word is closest in meaning to",
+      "options": [
+        "very cold",
+        "very crowded",
+        "very fertile",
+        "very dry"
+      ],
+      "answer": 3,
+      "why": "<b>arid</b> = very dry, with little rain. <i>fertile</i> is the opposite, which would make farming easy."
+    },
+    {
+      "id": "v-049",
+      "tag": "toxic",
+      "q": "Workers must not pour <u>toxic</u> chemicals into the river. The underlined word is closest in meaning to",
+      "options": [
+        "poisonous",
+        "expensive",
+        "ordinary",
+        "liquid"
+      ],
+      "answer": 0,
+      "why": "<b>toxic</b> = poisonous (មានជាតិពុល). A chemical may be expensive or liquid, but those words do not explain why pouring it into a river is forbidden."
+    },
+    {
+      "id": "v-050",
+      "tag": "biodegradable",
+      "q": "The shop now uses <u>biodegradable</u> bags. The underlined word is closest in meaning to",
+      "options": [
+        "brightly coloured",
+        "able to break down naturally",
+        "very strong",
+        "cheap to make"
+      ],
+      "answer": 1,
+      "why": "<b>biodegradable</b> = able to rot naturally without harming nature. Strength, colour and cost are not part of its meaning."
+    },
+    {
+      "id": "v-051",
+      "tag": "hazardous",
+      "q": "Hospitals must store <u>hazardous</u> waste in locked rooms. The underlined word is closest in meaning to",
+      "options": [
+        "dangerous",
+        "heavy",
+        "ordinary",
+        "valuable"
+      ],
+      "answer": 0,
+      "why": "<b>hazardous</b> = dangerous to health or safety. Waste that is locked away is treated as risky, not valuable or ordinary."
+    },
+    {
+      "id": "v-052",
+      "tag": "fossil fuel",
+      "q": "The Government hopes to cut the use of ______ fuel such as coal and oil.",
+      "options": [
+        "solar",
+        "rapid",
+        "migratory",
+        "fossil"
+      ],
+      "answer": 3,
+      "why": "<b>fossil fuel</b> is the fixed phrase for coal, oil and gas. <i>solar fuel</i>, <i>rapid fuel</i> and <i>migratory fuel</i> are not used."
+    },
+    {
+      "id": "v-053",
+      "tag": "bilateral",
+      "q": "The two countries signed a <u>bilateral</u> trade agreement. The underlined word is closest in meaning to",
+      "options": [
+        "between many countries",
+        "between two parties",
+        "secret",
+        "temporary"
+      ],
+      "answer": 1,
+      "why": "<b>bilateral</b> = involving two sides. <i>between many countries</i> describes <i>multilateral</i>."
+    },
+    {
+      "id": "v-054",
+      "tag": "ratify",
+      "q": "The Assembly voted to <u>ratify</u> the treaty. The underlined word is closest in meaning to",
+      "options": [
+        "refuse to sign",
+        "translate",
+        "officially approve",
+        "publish"
+      ],
+      "answer": 2,
+      "why": "<b>ratify</b> = approve officially so that it becomes valid (ផ្តល់សច្ចាប័ន). <i>refuse</i> is the opposite."
+    },
+    {
+      "id": "v-055",
+      "tag": "sovereignty",
+      "q": "Every member state must respect the <u>sovereignty</u> of the others. The underlined word is closest in meaning to",
+      "options": [
+        "wealth",
+        "right to govern itself",
+        "military size",
+        "population"
+      ],
+      "answer": 1,
+      "why": "<b>sovereignty</b> = the right of a country to rule itself (អធិបតេយ្យភាព). Wealth, army size and population are not the meaning."
+    },
+    {
+      "id": "v-056",
+      "tag": "mediate",
+      "q": "A neutral country agreed to <u>mediate</u> between the two sides. The underlined word is closest in meaning to",
+      "options": [
+        "take one side",
+        "ignore the dispute",
+        "punish both sides",
+        "help them reach agreement"
+      ],
+      "answer": 3,
+      "why": "<b>mediate</b> = act as a go-between to help settle a dispute. A neutral country would not take a side, ignore it or punish."
+    },
+    {
+      "id": "v-057",
+      "tag": "ceasefire",
+      "q": "The two armies agreed to a ______ and stopped fighting at midnight.",
+      "options": [
+        "boycott",
+        "ceasefire",
+        "summit",
+        "embargo"
+      ],
+      "answer": 1,
+      "why": "<b>ceasefire</b> = an agreement to stop fighting. A <i>boycott</i> is a refusal to take part; a <i>summit</i> is a meeting; an <i>embargo</i> is a trade ban."
+    },
+    {
+      "id": "v-058",
+      "tag": "consensus",
+      "q": "ASEAN decisions are usually taken by <u>consensus</u>. The underlined word is closest in meaning to",
+      "options": [
+        "a vote of two thirds",
+        "a secret ballot",
+        "general agreement",
+        "a long delay"
+      ],
+      "answer": 2,
+      "why": "<b>consensus</b> = general agreement among all members. A vote, even by two thirds, means some members disagree."
+    },
+    {
+      "id": "v-059",
+      "tag": "escalate",
+      "q": "Leaders fear the dispute could <u>escalate</u>. The underlined word is closest in meaning to",
+      "options": [
+        "become more serious",
+        "end quickly",
+        "be forgotten",
+        "become private"
+      ],
+      "answer": 0,
+      "why": "<b>escalate</b> = become more intense or serious. <i>end quickly</i> is the opposite."
+    },
+    {
+      "id": "v-060",
+      "tag": "refugee",
+      "q": "The agency gave food to every <u>refugee</u> family at the border camp. The underlined word is closest in meaning to",
+      "options": [
+        "foreign tourist",
+        "local official",
+        "border guard",
+        "person forced to flee from danger"
+      ],
+      "answer": 3,
+      "why": "<b>refugee</b> = a person who has fled war or danger (ជនភៀសខ្លួន). A tourist travels by choice."
+    },
+    {
+      "id": "v-061",
+      "tag": "phishing",
+      "q": "Never click a link in a <u>phishing</u> email. The underlined word is closest in meaning to",
+      "options": [
+        "a fast email",
+        "an email that tricks you into giving private details",
+        "a long email",
+        "an official email"
+      ],
+      "answer": 1,
+      "why": "<b>phishing</b> = false messages meant to steal passwords or money. The other options describe ordinary emails."
+    },
+    {
+      "id": "v-062",
+      "tag": "encryption",
+      "q": "<u>Encryption</u> protects personal data when it is sent online. The underlined word is closest in meaning to",
+      "options": [
+        "deleting old files",
+        "printing documents",
+        "turning information into secret code",
+        "measuring speed"
+      ],
+      "answer": 2,
+      "why": "<b>encryption</b> = changing data into a secret code so others cannot read it."
+    },
+    {
+      "id": "v-063",
+      "tag": "obsolete",
+      "q": "Paper forms are becoming <u>obsolete</u> in many offices. The underlined word is closest in meaning to",
+      "options": [
+        "no longer used",
+        "more colourful",
+        "more expensive",
+        "easier to read"
+      ],
+      "answer": 0,
+      "why": "<b>obsolete</b> = outdated and no longer used (ហួសសម័យ). The other options are not what becomes of old methods."
+    },
+    {
+      "id": "v-064",
+      "tag": "disinformation",
+      "q": "Officials warned the public about <u>disinformation</u> during the election. The underlined word is closest in meaning to",
+      "options": [
+        "helpful advice",
+        "official results",
+        "old news",
+        "false information spread on purpose"
+      ],
+      "answer": 3,
+      "why": "<b>disinformation</b> = deliberately false information. Advice and results are true or neutral."
+    },
+    {
+      "id": "v-065",
+      "tag": "fact-check",
+      "q": "The journalist must ______ every claim before publishing the story.",
+      "options": [
+        "escalate",
+        "fact-check",
+        "relocate",
+        "incinerate"
+      ],
+      "answer": 1,
+      "why": "<b>fact-check</b> = check whether a claim is true. The other verbs do not fit news work."
+    },
+    {
+      "id": "v-066",
+      "tag": "credibility",
+      "q": "One false report can damage a newspaper’s <u>credibility</u>. The underlined word is closest in meaning to",
+      "options": [
+        "number of pages",
+        "price",
+        "how much it is trusted",
+        "colour"
+      ],
+      "answer": 2,
+      "why": "<b>credibility</b> = being believed and trusted (ភាពជឿជាក់). Pages and price are not damaged by one false report."
+    },
+    {
+      "id": "v-067",
+      "tag": "cutting-edge",
+      "q": "The hospital bought <u>cutting-edge</u> equipment. The underlined word is closest in meaning to",
+      "options": [
+        "very modern",
+        "very old",
+        "very cheap",
+        "very heavy"
+      ],
+      "answer": 0,
+      "why": "<b>cutting-edge</b> = using the newest, most advanced methods. <i>very old</i> is the opposite."
+    },
+    {
+      "id": "v-068",
+      "tag": "breakthrough",
+      "q": "Scientists announced a <u>breakthrough</u> in making cheap solar panels. The underlined word is closest in meaning to",
+      "options": [
+        "a small problem",
+        "a long delay",
+        "a final warning",
+        "an important new discovery"
+      ],
+      "answer": 3,
+      "why": "<b>breakthrough</b> = an important discovery that opens new possibilities. A problem, delay or warning is not good news."
+    },
+    {
+      "id": "v-069",
+      "tag": "urbanisation",
+      "q": "Rapid <u>urbanisation</u> puts pressure on housing in the capital. The underlined word is closest in meaning to",
+      "options": [
+        "loss of forests",
+        "growth of cities",
+        "increase in prices",
+        "fall in birth rate"
+      ],
+      "answer": 1,
+      "why": "<b>urbanisation</b> = the growth of towns and cities as people move into them (នគរូបនីយកម្ម). The other options are different trends."
+    },
+    {
+      "id": "v-070",
+      "tag": "relocate",
+      "q": "Some families had to <u>relocate</u> when the new dam was built. The underlined word is closest in meaning to",
+      "options": [
+        "earn more money",
+        "sell their land",
+        "move to a new place",
+        "build a house"
+      ],
+      "answer": 2,
+      "why": "<b>relocate</b> = move to a different place. Families may sell land or build houses later, but the word means move."
+    },
+    {
+      "id": "v-071",
+      "tag": "eviction",
+      "q": "The court stopped the <u>eviction</u> of the families from their land. The underlined word is closest in meaning to",
+      "options": [
+        "forced removal from a home",
+        "sale of a house",
+        "repair of a house",
+        "payment of rent"
+      ],
+      "answer": 0,
+      "why": "<b>eviction</b> = the legal removal of people from their home or land. Sale, repair and rent do not force people to leave."
+    },
+    {
+      "id": "v-072",
+      "tag": "demolish",
+      "q": "The council plans to ______ the old market and build a new one on the same site.",
+      "options": [
+        "conform",
+        "undermine",
+        "mourn",
+        "demolish"
+      ],
+      "answer": 3,
+      "why": "<b>demolish</b> = destroy a building completely. <i>conform</i>, <i>undermine</i> and <i>mourn</i> cannot take a building as the object in this sense."
+    },
+    {
+      "id": "v-073",
+      "tag": "livelihood",
+      "q": "Fishing is the main <u>livelihood</u> of the villagers. The underlined word is closest in meaning to",
+      "options": [
+        "hobby",
+        "way of earning a living",
+        "festival",
+        "punishment"
+      ],
+      "answer": 1,
+      "why": "<b>livelihood</b> = the way a person earns money to live (មធ្យោបាយចិញ្ចឹមជីវិត). A hobby or festival does not support a family."
+    },
+    {
+      "id": "v-074",
+      "tag": "bottleneck",
+      "q": "The narrow bridge is a <u>bottleneck</u> for traffic in the district. The underlined word is closest in meaning to",
+      "options": [
+        "a place to park",
+        "a safe route",
+        "a point that slows everything down",
+        "a tourist site"
+      ],
+      "answer": 2,
+      "why": "<b>bottleneck</b> = a narrow point that slows movement. A safe route or parking place would not hold traffic up."
+    },
+    {
+      "id": "v-075",
+      "tag": "stereotype",
+      "q": "It is a <u>stereotype</u> that all young people dislike tradition. The underlined word is closest in meaning to",
+      "options": [
+        "an oversimplified fixed idea",
+        "a proven fact",
+        "a law",
+        "a custom"
+      ],
+      "answer": 0,
+      "why": "<b>stereotype</b> = a fixed, oversimplified idea about a group. A proven fact would be true, which the sentence denies."
+    },
+    {
+      "id": "v-076",
+      "tag": "etiquette",
+      "q": "Business <u>etiquette</u> requires you to arrive on time. The underlined word is closest in meaning to",
+      "options": [
+        "price lists",
+        "office furniture",
+        "travel plans",
+        "rules of polite behaviour"
+      ],
+      "answer": 3,
+      "why": "<b>etiquette</b> = formal rules of polite behaviour (សុជីវធម៌). The other options are not rules for behaviour."
+    },
+    {
+      "id": "v-077",
+      "tag": "hospitality",
+      "q": "Visitors often praise the <u>hospitality</u> of Cambodian people. The underlined word is closest in meaning to",
+      "options": [
+        "cooking skill",
+        "friendly treatment of guests",
+        "business success",
+        "religious belief"
+      ],
+      "answer": 1,
+      "why": "<b>hospitality</b> = friendly and generous treatment of guests. Cooking skill may be part of it but is not the meaning."
+    },
+    {
+      "id": "v-078",
+      "tag": "integrity",
+      "q": "A public official must act with <u>integrity</u> at all times. The underlined word is closest in meaning to",
+      "options": [
+        "great speed",
+        "high rank",
+        "honesty and strong moral principles",
+        "good health"
+      ],
+      "answer": 2,
+      "why": "<b>integrity</b> = being honest and having strong principles (សុចរិតភាព). Speed, rank and health are not moral qualities."
+    },
+    {
+      "id": "v-079",
+      "tag": "hypocrisy",
+      "q": "Criticising bribery while accepting it is pure ______.",
+      "options": [
+        "hypocrisy",
+        "etiquette",
+        "courtesy",
+        "nostalgia"
+      ],
+      "answer": 0,
+      "why": "<b>hypocrisy</b> = saying one thing and doing another. <i>courtesy</i> is politeness and <i>nostalgia</i> is longing for the past; neither describes this behaviour. <i>Etiquette</i> means rules of polite behaviour."
+    },
+    {
+      "id": "v-080",
+      "tag": "substantial",
+      "q": "The project received a <u>substantial</u> grant from the government. The underlined word is closest in meaning to",
+      "options": [
+        "late",
+        "secret",
+        "small",
+        "large"
+      ],
+      "answer": 3,
+      "why": "<b>substantial</b> = large in amount or importance. <i>small</i> is the opposite."
+    },
+    {
+      "id": "v-081",
+      "tag": "prevalent",
+      "q": "Dengue fever is most <u>prevalent</u> during the rainy season. The underlined word is closest in meaning to",
+      "options": [
+        "rare",
+        "common",
+        "harmless",
+        "dangerous only to adults"
+      ],
+      "answer": 1,
+      "why": "<b>prevalent</b> = common and widespread. <i>rare</i> is the opposite; the sentence says nothing about who it affects."
+    },
+    {
+      "id": "v-082",
+      "tag": "undermine",
+      "q": "Corruption can <u>undermine</u> public trust in the government. The underlined word is closest in meaning to",
+      "options": [
+        "completely replace",
+        "quickly increase",
+        "slowly weaken",
+        "clearly explain"
+      ],
+      "answer": 2,
+      "why": "<b>undermine</b> = weaken gradually. Corruption does not increase trust."
+    },
+    {
+      "id": "v-083",
+      "tag": "albeit",
+      "q": "The plan was approved, ______ with some changes.",
+      "options": [
+        "albeit",
+        "hence",
+        "namely",
+        "merely"
+      ],
+      "answer": 0,
+      "why": "<b>albeit</b> = although, introducing a limit on the main statement. <i>hence</i> means therefore; <i>namely</i> introduces an example; <i>merely</i> means only. Only <i>albeit</i> fits “approved ... with some changes”."
+    },
+    {
+      "id": "v-084",
+      "tag": "arguably",
+      "q": "Rice is ______ the most important crop in the region, although some experts disagree.",
+      "options": [
+        "inevitably",
+        "virtually",
+        "simultaneously",
+        "arguably"
+      ],
+      "answer": 3,
+      "why": "<b>arguably</b> = it can be argued that. The clause “some experts disagree” shows it is an opinion, so a certain word like <i>inevitably</i> or <i>virtually</i> does not fit."
+    },
+    {
+      "id": "v-085",
+      "tag": "subsequently",
+      "q": "The law was passed in March and <u>subsequently</u> signed by the King. The underlined word is closest in meaning to",
+      "options": [
+        "before that",
+        "afterwards",
+        "at the same time",
+        "instead"
+      ],
+      "answer": 1,
+      "why": "<b>subsequently</b> = later, after something else. <i>before that</i> and <i>at the same time</i> give the wrong order."
+    },
+    {
+      "id": "v-086",
+      "tag": "discrepancy",
+      "q": "The auditor found a <u>discrepancy</u> between the two sets of figures. The underlined word is closest in meaning to",
+      "options": [
+        "agreement",
+        "copy",
+        "difference",
+        "total"
+      ],
+      "answer": 2,
+      "why": "<b>discrepancy</b> = a difference between things that should be the same. <i>agreement</i> is the opposite."
+    },
+    {
+      "id": "v-087",
+      "tag": "enhance",
+      "q": "Training courses <u>enhance</u> the skills of public servants. The underlined word is closest in meaning to",
+      "options": [
+        "improve",
+        "replace",
+        "measure",
+        "hide"
+      ],
+      "answer": 0,
+      "why": "<b>enhance</b> = improve the quality of something (លើកកម្ពស់). Courses do not replace or hide skills."
+    },
+    {
+      "id": "v-088",
+      "tag": "foster",
+      "q": "The programme aims to <u>foster</u> cooperation between neighbouring villages. The underlined word is closest in meaning to",
+      "options": [
+        "prevent",
+        "record",
+        "punish",
+        "encourage to grow"
+      ],
+      "answer": 3,
+      "why": "<b>foster</b> = help something develop. <i>prevent</i> is the opposite."
+    },
+    {
+      "id": "v-089",
+      "tag": "unprecedented",
+      "q": "The floods caused <u>unprecedented</u> damage. The underlined word is closest in meaning to",
+      "options": [
+        "expected",
+        "never seen before",
+        "slight",
+        "repeated"
+      ],
+      "answer": 1,
+      "why": "<b>unprecedented</b> = never having happened before. <i>expected</i> and <i>repeated</i> suggest it had happened."
+    },
+    {
+      "id": "v-090",
+      "tag": "viable",
+      "q": "Solar power is now a <u>viable</u> option for remote villages. The underlined word is closest in meaning to",
+      "options": [
+        "dangerous",
+        "illegal",
+        "workable",
+        "temporary"
+      ],
+      "answer": 2,
+      "why": "<b>viable</b> = able to work successfully. The sentence presents solar power as a good choice, so <i>dangerous</i> and <i>illegal</i> are wrong."
+    }
+  ],
   "reading": [
     {
       "id": "r-01",
