@@ -1,29 +1,36 @@
-.hero { position: relative; color: #fff; padding: 56px 0 72px; background: var(--hero); }
+.hero { position: relative; overflow: hidden; color: #fff; padding: 60px 0 84px;
+  background: radial-gradient(800px 380px at 88% -12%, rgba(227, 167, 47, .22), transparent 62%),
+              radial-gradient(700px 480px at -8% 118%, rgba(58, 111, 207, .30), transparent 60%), var(--hero); }
 .heroIn { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 48px; align-items: center; }
-.kicker { display: inline-block; font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #A9BCE6; }
-.heroText h1 { font-size: clamp(2rem, 4.6vw, 3rem); line-height: 1.12; margin: 12px 0 14px; color: #fff; letter-spacing: -.02em; }
-.hl { color: #A9C4FF; }
-.heroText p { margin: 0; color: rgba(255,255,255,.82); font-size: 1.05rem; max-width: 58ch; }
-.km { margin-top: 8px !important; font-size: 1rem !important; }
-.ctas { display: flex; gap: 12px; flex-wrap: wrap; margin: 26px 0 30px; }
-.cta { background: #fff; color: var(--hero); font-weight: 700; text-decoration: none; padding: 12px 22px; border-radius: 8px; }
-.cta:hover { background: #E9EFFB; }
-.ctaGhost { color: #fff; font-weight: 600; text-decoration: none; padding: 12px 20px; border-radius: 8px; border: 1px solid rgba(255,255,255,.35); }
+.kicker { display: inline-flex; align-items: center; gap: 6px; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #F3D28C; background: rgba(227, 167, 47, .12); border: 1px solid rgba(227, 167, 47, .35); border-radius: 999px; padding: 5px 12px; }
+.heroText h1 { font-size: clamp(2.1rem, 5vw, 3.35rem); line-height: 1.1; margin: 16px 0 16px; color: #fff; letter-spacing: -.015em; }
+.hl { color: var(--sun); font-style: italic; }
+.heroText p { margin: 0; color: rgba(255,255,255,.82); font-size: 1.07rem; max-width: 58ch; }
+.km { margin-top: 8px !important; font-size: 1rem !important; color: rgba(255,255,255,.7) !important; }
+.ctas { display: flex; gap: 12px; flex-wrap: wrap; margin: 26px 0 0; }
+.cta { background: var(--sun); color: #1A1406; font-weight: 700; text-decoration: none; padding: 13px 24px; border-radius: 10px; box-shadow: 0 6px 18px rgba(227, 167, 47, .3); transition: transform .15s ease, filter .15s ease; }
+.cta:hover { filter: brightness(1.06); transform: translateY(-1px); }
+.ctaGhost { color: #fff; font-weight: 600; text-decoration: none; padding: 13px 20px; border-radius: 10px; border: 1px solid rgba(255,255,255,.35); }
 .ctaGhost:hover { background: rgba(255,255,255,.08); }
-.stats { list-style: none; margin: 0; padding: 18px 0 0; display: flex; flex-wrap: wrap; gap: 8px 28px; border-top: 1px solid rgba(255,255,255,.15); }
-.stats li { display: grid; font-size: .85rem; color: rgba(255,255,255,.7); }
-.stats b { font-size: 1.35rem; color: #fff; font-weight: 700; }
-.journey { list-style: none; margin: 0; padding: 8px 20px; display: grid; position: relative; border-radius: 12px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.12); }
-.journey::before { content: ""; position: absolute; left: 41px; top: 34px; bottom: 34px; width: 2px; background: rgba(255,255,255,.2); }
-.stop, .stopGoal { position: relative; display: flex; align-items: center; gap: 14px; padding: 12px 0; }
-.stop + .stop, .stopGoal { border-top: 1px solid rgba(255,255,255,.08); }
-.stopBadge { flex: none; width: 2.6rem; height: 2.6rem; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: .9rem; color: #fff; background: var(--hero); border: 2px solid var(--lv, #fff); z-index: 1; }
-.stopGoal .stopBadge { border-color: #fff; }
+.place { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 16px 0 26px !important; color: rgba(255,255,255,.78) !important; font-size: .95rem !important; }
+.place a { color: #fff; font-weight: 600; }
+.stats { list-style: none; margin: 0; padding: 20px 0 0; display: grid; grid-template-columns: repeat(2, auto); justify-content: start; gap: 16px 48px; border-top: 1px solid rgba(255,255,255,.14); }
+.stats li { display: flex; align-items: center; gap: 10px; font-size: .84rem; color: rgba(255,255,255,.7); }
+.stats li > span:last-child { display: grid; line-height: 1.25; }
+.statIco { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; background: rgba(255,255,255,.08); color: var(--sun); }
+.stats b { font-size: 1.3rem; color: #fff; font-weight: 700; }
+.journeyCard { border-radius: 16px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.13); padding: 18px 20px 10px; backdrop-filter: none; }
+.journeyHead { margin: 0 0 4px !important; font-size: .74rem !important; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #F3D28C !important; }
+.journey { list-style: none; margin: 0; padding: 0; display: grid; position: relative; }
+.journey::before { content: ""; position: absolute; left: 21px; top: 30px; bottom: 30px; width: 2px; background: linear-gradient(var(--jade), var(--sky), var(--saffron), var(--lotus), var(--sun)); opacity: .7; }
+.stop, .stopGoal { position: relative; display: flex; align-items: center; gap: 14px; padding: 11px 0; }
+.stop + .stop, .stopGoal { border-top: 1px solid rgba(255,255,255,.07); }
+.stopBadge { flex: none; width: 2.75rem; height: 2.75rem; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: .9rem; color: #fff; background: var(--lv, var(--hero)); box-shadow: 0 0 0 4px var(--hero); z-index: 1; }
+.stopGoal .stopBadge { background: var(--sun); color: #1A1406; }
 .stopText { display: grid; }
 .stopText b { font-size: 1rem; font-weight: 600; }
-.stopText small { color: rgba(255,255,255,.65); }
-.h2 { font-size: clamp(1.4rem, 3.4vw, 1.75rem); margin: 52px 0 4px; }
+.stopText small { color: rgba(255,255,255,.62); }
+.h2 { font-size: clamp(1.5rem, 3.4vw, 1.9rem); margin: 52px 0 4px; }
 .sub { margin: 0 0 18px; color: var(--pencil); max-width: 72ch; }
-@media (max-width: 860px) { .heroIn { grid-template-columns: 1fr; } .journey { display: none; } .hero { padding: 40px 0 56px; } }
-.place { margin: 12px 0 0; color: rgba(255,255,255,.8); font-size: .95rem; }
-.place a { color: #fff; font-weight: 600; }
+@media (max-width: 860px) { .heroIn { grid-template-columns: 1fr; } .journeyCard { display: none; } .hero { padding: 44px 0 64px; } }
+@media (max-width: 520px) { .stats { grid-template-columns: 1fr 1fr; gap: 12px 18px; } }

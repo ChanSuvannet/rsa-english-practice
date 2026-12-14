@@ -10,6 +10,7 @@ import { buildModules, examStatus, isUnitDone } from "@/lib/progress/course";
 import { longestStreak, streakDays } from "@/lib/progress/streak";
 import { GOALS, dailyGoal, daysUntil, getProfile, goalDays, rankOf, readXp, setDailyGoal, setProfile, weekStrip, RANKS } from "@/lib/progress/xp";
 import { BADGES, earnedBadges, type BadgeCtx } from "@/lib/progress/badges";
+import { Icon, type IconName } from "@/components/Icon";
 import styles from "./desk.module.css";
 
 export type DailyWord = { word: string; pos: string; meaning: string; km: string; example: string; href: string };
@@ -110,7 +111,7 @@ export function StudyDesk({ levels, words, store: injected, now: injectedNow }: 
 
       <div className={styles.grid}>
         <div className={styles.card}>
-          <div className={styles.cardHead}><span className={styles.lab}>Today</span><span className={styles.meta}>Streak: <b>{streak} day{streak === 1 ? "" : "s"}</b></span></div>
+          <div className={styles.cardHead}><span className={styles.lab}><Ico n="target" />Today</span><span className={styles.meta}>Streak: <b>{streak} day{streak === 1 ? "" : "s"}</b></span></div>
           <p className={styles.big}><b>{today} / {goal}</b> <span>questions</span></p>
           <div className={styles.bar} role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={goalPct} aria-label={`${today} of ${goal} questions today`}><i style={{ width: `${goalPct}%` }} /></div>
           <p className={styles.small}>{nudge(today, goal)}</p>
@@ -132,7 +133,7 @@ export function StudyDesk({ levels, words, store: injected, now: injectedNow }: 
         </div>
 
         <div className={styles.card}>
-          <div className={styles.cardHead}><span className={styles.lab}>Your rank</span><span className={styles.meta}><b>{ctx.xp}</b> XP</span></div>
+          <div className={styles.cardHead}><span className={styles.lab}><Ico n="rank" />Your rank</span><span className={styles.meta}><b>{ctx.xp}</b> XP</span></div>
           <p className={styles.big}><b>{rank.title}</b> <span lang="km">{rank.km}</span></p>
           <div className={styles.bar} role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={pct} aria-label="Progress to the next rank"><i style={{ width: `${pct}%` }} /></div>
           <p className={styles.small}>{next ? `${next.xp - ctx.xp} XP to ${next.title}` : "Top rank reached."}</p>
@@ -140,7 +141,7 @@ export function StudyDesk({ levels, words, store: injected, now: injectedNow }: 
         </div>
 
         <div className={styles.card}>
-          <div className={styles.cardHead}><span className={styles.lab}>RSA exam</span></div>
+          <div className={styles.cardHead}><span className={styles.lab}><Ico n="calendar" />RSA exam</span></div>
           {left !== null && !editDate ? (
             <>
               {left > 0 ? (
@@ -168,7 +169,7 @@ export function StudyDesk({ levels, words, store: injected, now: injectedNow }: 
       <div className={styles.grid2}>
         {word && (
           <section className={styles.card} aria-label="Word of the day">
-            <div className={styles.cardHead}><span className={styles.lab}>Word of the day</span><Link className={styles.link} href={word.href}>Study its set</Link></div>
+            <div className={styles.cardHead}><span className={styles.lab}><Ico n="words" />Word of the day</span><Link className={styles.link} href={word.href}>Study its set</Link></div>
             <p className={styles.wordMain}><b>{word.word}</b> <i>{word.pos}</i></p>
             <p className={styles.small}>{word.meaning}</p>
             <p className={styles.example}>“{word.example}”</p>
@@ -177,7 +178,7 @@ export function StudyDesk({ levels, words, store: injected, now: injectedNow }: 
           </section>
         )}
         <section className={styles.card} aria-label="Milestones">
-          <div className={styles.cardHead}><span className={styles.lab}>Milestones</span><span className={styles.meta}>{earned.length} of {BADGES.length}</span></div>
+          <div className={styles.cardHead}><span className={styles.lab}><Ico n="trophy" />Milestones</span><span className={styles.meta}>{earned.length} of {BADGES.length}</span></div>
           <ul className={styles.miles}>
             {BADGES.filter((b) => allMiles || earned.includes(b.id) || BADGES.filter((x) => !earned.includes(x.id)).slice(0, 3).includes(b)).map((b) => {
               const has = earned.includes(b.id);
@@ -197,4 +198,8 @@ export function StudyDesk({ levels, words, store: injected, now: injectedNow }: 
       </div>
     </section>
   );
+}
+
+function Ico({ n }: { n: IconName }) {
+  return <span className={styles.labIco}><Icon name={n} size={14} /></span>;
 }

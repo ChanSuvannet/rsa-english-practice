@@ -6,14 +6,15 @@
 .sylBtn:hover { background: rgba(255,255,255,.2); }
 .body { max-width: 1080px; }
 .panel { max-width: 100%; }
-.title { font-size: clamp(1.7rem, 5vw, 2.5rem); margin: 24px 0 14px; letter-spacing: -.02em; }
-.tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
-.tab { display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: var(--sheet); border-radius: 8px; padding: 6px 14px 6px 6px; font-weight: 600; font-size: .9rem; color: var(--pencil); cursor: pointer; }
-.tab:hover { border-color: var(--accent); }
-.num { width: 1.6rem; height: 1.6rem; border-radius: 6px; display: grid; place-items: center; background: var(--paper); font-size: .8rem; }
-.on { border-color: var(--accent); color: var(--ink); background: var(--accent-soft); }
-.on .num { background: var(--accent); color: var(--accent-ink); }
-.past .num { background: var(--mark); color: var(--sheet); }
+.title { font-size: clamp(1.7rem, 5vw, 2.5rem); margin: 26px 0 16px; letter-spacing: -.01em; padding-left: 14px; border-left: 5px solid var(--lv, var(--accent)); }
+.tabs { display: flex; gap: 4px; padding: 4px; margin-bottom: 10px; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; overflow-x: auto; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab { flex: 1 0 auto; display: flex; align-items: center; justify-content: center; gap: 8px; border: 0; background: transparent; border-radius: 9px; padding: 8px 14px 8px 8px; font-weight: 600; font-size: .9rem; color: var(--pencil); cursor: pointer; white-space: nowrap; }
+.tab:hover { color: var(--ink); background: color-mix(in srgb, var(--sheet) 60%, transparent); }
+.num { width: 1.6rem; height: 1.6rem; border-radius: 999px; display: grid; place-items: center; background: var(--sheet); border: 1px solid var(--line); font-size: .78rem; }
+.on { color: var(--ink); background: var(--sheet); box-shadow: 0 1px 3px rgba(16, 24, 40, .12); }
+.on .num { background: var(--lv, var(--accent)); border-color: var(--lv, var(--accent)); color: #fff; }
+.past .num { background: var(--mark); border-color: var(--mark); color: var(--sheet); }
 .panel { margin-top: 22px; }
 .nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); }
 .overlay { position: fixed; inset: 0; z-index: 50; background: rgba(8, 14, 30, .45); display: flex; justify-content: flex-start; }

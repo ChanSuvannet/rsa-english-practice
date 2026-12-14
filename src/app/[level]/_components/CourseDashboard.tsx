@@ -10,10 +10,11 @@ import type { UnitRecord } from "@/lib/progress/keys";
 import { ProgressBar } from "@/components/ProgressBar";
 import { ProgressRing } from "@/components/ProgressRing";
 import { LockNotice } from "./LockNotice";
+import { Icon } from "@/components/Icon";
 import styles from "./dashboard.module.css";
 
 const COLUMN = { vocab: "Vocabulary", grammar: "Grammar", reading: "Reading" } as const;
-const KIND = { vocab: { icon: "Aa", label: "Words" }, grammar: { icon: "G", label: "Grammar" }, reading: { icon: "R", label: "Reading" } } as const;
+const KIND = { vocab: { icon: "words", label: "Words" }, grammar: { icon: "grammar", label: "Grammar" }, reading: { icon: "reading", label: "Reading" } } as const;
 
 export function CourseDashboard({ summary, levels, store: injected, children }: { summary: LevelSummary; levels: LevelInfo[]; store?: ProgressStore; children?: React.ReactNode }) {
   const store = useStore(injected);
@@ -49,7 +50,7 @@ export function CourseDashboard({ summary, levels, store: injected, children }: 
 
   return (
     <div className={`lv-${slug}`}>
-      <header className={styles.hero}>
+      <header className={styles.hero} data-code={summary.info.id}>
         <div className={`wrap ${styles.heroIn}`}>
           <div className={styles.heroText}>
             <Link href="/#course" className={styles.crumb}>← All courses</Link>
@@ -76,7 +77,7 @@ export function CourseDashboard({ summary, levels, store: injected, children }: 
         <LockNotice level={info} levels={levels} store={store ?? undefined} />
         {children}
         <h2 className={styles.h2}>Your learning path</h2>
-        <p className={styles.legend}><span className={styles.k}>Aa</span> words <span className={styles.k}>G</span> grammar <span className={styles.k}>R</span> reading · tap a lesson to open it</p>
+        <p className={styles.legend}><span className={`${styles.k} ${styles.vocab}`}><Icon name="words" size={14} /></span> words <span className={`${styles.k} ${styles.grammar}`}><Icon name="grammar" size={14} /></span> grammar <span className={`${styles.k} ${styles.reading}`}><Icon name="reading" size={14} /></span> reading · tap a lesson to open it</p>
         {modules.length === 0 && <p className={styles.soon}>This course is coming soon.</p>}
         <ol className={styles.path}>
           {modules.map((m) => {
@@ -98,7 +99,7 @@ export function CourseDashboard({ summary, levels, store: injected, children }: 
                     {cols.map(({ k, units: list }) => (
                       <div key={k} className={`${styles.col} ${styles[k]}`}>
                         <h4 className={styles.colHead}>
-                          <span className={styles.chipIco} aria-hidden="true">{KIND[k].icon}</span>{COLUMN[k]}
+                          <span className={styles.chipIco}><Icon name={KIND[k].icon} size={15} /></span>{COLUMN[k]}
                           <span className={styles.colCount}>{list.filter(done).length}/{list.length}</span>
                         </h4>
                         {list.length === 0 && <p className={styles.none}>–</p>}
@@ -140,7 +141,7 @@ export function CourseDashboard({ summary, levels, store: injected, children }: 
           )}
         </ol>
         {soon.map((s) => (
-          <div key={s.n} className={styles.soonRow}><span className={styles.k}>Aa</span><span>Vocabulary part {s.n}</span><span>Coming soon ({s.count ?? 0}/20 words)</span></div>
+          <div key={s.n} className={styles.soonRow}><span className={styles.k}><Icon name="words" size={14} /></span><span>Vocabulary part {s.n}</span><span>Coming soon ({s.count ?? 0}/20 words)</span></div>
         ))}
       </div>
     </div>

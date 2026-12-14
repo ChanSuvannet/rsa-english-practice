@@ -1,26 +1,31 @@
-.go { position: relative; margin: -36px 0 8px; display: flex; gap: 18px; align-items: center; flex-wrap: wrap; background: var(--sheet); color: var(--ink); border: 1px solid var(--line); border-left: 4px solid var(--lv, var(--accent)); border-radius: 12px; padding: 20px 22px; box-shadow: 0 4px 16px rgba(20, 33, 61, .08); z-index: 2; }
-.goTxt { flex: 1; min-width: 220px; }
-.goLab { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; font-weight: 700; color: var(--pencil); }
-.goWhat { font-size: 1.35rem; font-weight: 700; line-height: 1.25; margin-top: 2px; }
+.go { position: relative; margin: -40px 0 8px; display: flex; gap: 18px; align-items: center; flex-wrap: wrap; background: var(--sheet); color: var(--ink); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; box-shadow: var(--shadow-up); z-index: 2; }
+.goIco { flex: none; width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; color: #fff; background: var(--lv, var(--accent)); }
+.goTxt { flex: 1; min-width: 200px; }
+.goLab { font-size: .74rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 700; color: var(--gold); }
+.goWhat { font-family: var(--serif); font-size: 1.45rem; font-weight: 700; line-height: 1.2; margin-top: 2px; }
 .goSub { color: var(--pencil); font-size: .9rem; margin-top: 2px; }
-.goBtn { background: var(--accent); color: var(--accent-ink); font-weight: 700; text-decoration: none; padding: 12px 22px; border-radius: 8px; white-space: nowrap; }
+.goBtn { background: var(--accent); color: var(--accent-ink); font-weight: 700; text-decoration: none; padding: 13px 24px; border-radius: 10px; white-space: nowrap; }
 .goBtn:hover { filter: brightness(1.08); }
-.h2 { font-size: 1.5rem; margin: 44px 0 4px; }
+.h2 { font-size: clamp(1.5rem, 3.4vw, 1.9rem); margin: 44px 0 4px; }
 .sub { margin: 0 0 18px; color: var(--pencil); max-width: 72ch; }
-.levels { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
-.level { position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 6px; background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 20px 18px 18px; text-decoration: none; color: var(--ink); box-shadow: var(--shadow); transition: border-color .15s; --ring: var(--lv); }
-.level::before { content: ""; position: absolute; inset: 0 0 auto; height: 3px; background: var(--lv); }
-.level:hover { border-color: var(--accent); }
-.locked { opacity: .75; }
-.lvTop { display: flex; justify-content: space-between; align-items: center; }
-.badge { width: 2.6rem; height: 2.6rem; border-radius: 8px; background: var(--lv, var(--accent)); color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 1rem; }
-.locked .badge { background: var(--lock); color: #fff; }
-.tag { font-size: .75rem; font-weight: 700; color: var(--pencil); background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
-.tagOk { color: var(--mark); border-color: var(--mark); }
-.lvName { margin: 8px 0 0; font-size: 1.2rem; }
+.levels { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+.level { position: relative; overflow: hidden; display: flex; flex-direction: column; background: var(--sheet); border: 1px solid var(--line); border-radius: 16px; text-decoration: none; color: var(--ink); box-shadow: var(--shadow); --ring: var(--lv); }
+.lvHead { position: relative; display: flex; justify-content: space-between; align-items: flex-start; height: 92px; padding: 16px; overflow: hidden;
+  background: linear-gradient(135deg, var(--lv), color-mix(in srgb, var(--lv) 70%, #0B1426)); }
+.lvHead::after { content: attr(data-code); position: absolute; right: -6px; bottom: -26px; font-family: var(--serif); font-size: 5.6rem; font-weight: 700; line-height: 1; color: rgba(255,255,255,.16); pointer-events: none; }
+.locked .lvHead { background: linear-gradient(135deg, var(--lock), color-mix(in srgb, var(--lock) 70%, #0B1426)); }
+.badge { width: 2.6rem; height: 2.6rem; border-radius: 10px; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.35); color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 1rem; }
+.tag { display: inline-flex; align-items: center; gap: 4px; font-size: .72rem; font-weight: 700; color: #fff; background: rgba(11, 20, 38, .35); border-radius: 999px; padding: 4px 10px; position: relative; z-index: 1; }
+.tagOk { background: rgba(255,255,255,.9); color: var(--mark); }
+.lvBody { display: flex; flex-direction: column; gap: 6px; padding: 14px 18px 18px; flex: 1; }
+.lvName { margin: 0; font-family: var(--serif); font-size: 1.3rem; }
 .blurb { margin: 0; color: var(--pencil); font-size: .92rem; flex: 1; }
-.lvFoot { display: flex; align-items: center; gap: 12px; margin-top: 10px; }
+.tracks { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.tracks li { display: inline-flex; align-items: center; gap: 5px; font-size: .8rem; font-weight: 600; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px 3px 8px; }
+.tracks svg { color: var(--lv); }
+.lvFoot { display: flex; align-items: center; gap: 12px; margin-top: 10px; padding-top: 12px; border-top: 1px solid var(--line); }
 .lvMeta { font-size: .85rem; color: var(--pencil); font-weight: 600; }
+.locked .blurb, .locked .lvName { color: var(--pencil); }
 .papers { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
 .paper { display: grid; gap: 2px; padding: 16px; background: var(--sheet); border: 1px solid var(--line); border-radius: 14px; text-decoration: none; color: inherit; box-shadow: var(--shadow); }
 .paper:hover { border-color: var(--accent); }
@@ -58,3 +63,6 @@
 .roadDone .roadStatus { color: var(--mark); }
 .roadNext .roadNode { background: var(--accent); border-color: var(--accent); color: #fff; }
 .roadNext .roadCard { border-color: var(--accent); }
+
+.folderIco { width: 28px; height: 28px; border-radius: 8px; display: inline-grid; place-items: center; margin-right: 8px; color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); vertical-align: middle; }
+.folderReal .folderIco { color: var(--gold); background: color-mix(in srgb, var(--gold) 14%, transparent); }

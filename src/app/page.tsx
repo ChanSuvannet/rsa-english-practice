@@ -5,6 +5,7 @@ import { getPaperGroups } from "@/lib/papers";
 import { HomeCourse } from "./_components/HomeCourse";
 import { PaperFolders } from "./_components/PapersGrid";
 import { StudyDesk, type DailyWord } from "./_components/StudyDesk";
+import { Icon, type IconName } from "@/components/Icon";
 import styles from "./page.module.css";
 
 export default async function Home() {
@@ -13,11 +14,11 @@ export default async function Home() {
   const sum = (f: (l: (typeof levels)[number]) => number) => levels.reduce((s, l) => s + f(l), 0);
   const words = sum((l) => l.sets.reduce((s, x) => s + (x.count ?? 0), 0));
   const papers = paperGroups.reduce((s, g) => s + g.papers.length, 0);
-  const stats: [string, string][] = [
-    [words.toLocaleString("en-US"), "words with Khmer"],
-    [String(sum((l) => l.topics.length)), "grammar topics"],
-    [String(sum((l) => l.passages.length)), "reading passages"],
-    [String(papers), "full practice papers"],
+  const stats: [string, string, IconName][] = [
+    [words.toLocaleString("en-US"), "words with Khmer", "words"],
+    [String(sum((l) => l.topics.length)), "grammar topics", "grammar"],
+    [String(sum((l) => l.passages.length)), "reading passages", "reading"],
+    [String(papers), "full practice papers", "exam"],
   ];
   // Word of the day: an even sample of the course words (the browser picks today's one).
   const all: DailyWord[] = (await Promise.all(levels.map(async (l) => (await getWords(l.info.slug)).map((w, i) => ({
@@ -30,7 +31,7 @@ export default async function Home() {
       <section className={styles.hero}>
         <div className={`wrap ${styles.heroIn}`}>
           <div className={styles.heroText}>
-            <span className={styles.kicker}>Free · Open source · For RSA candidates</span>
+            <span className={styles.kicker}><Icon name="star" size={14} /> Free · Open source · For RSA candidates</span>
             <h1>
               Pass the RSA English exam, <span className={styles.hl}>one small step</span> at a time.
             </h1>
@@ -40,11 +41,13 @@ export default async function Home() {
               <Link className={styles.cta} href="/b1">Start B1 →</Link>
               <a className={styles.ctaGhost} href="#papers">Take a practice paper</a>
             </div>
-            <p className={styles.place}>Not sure of your level? <Link href="/placement">Take the 15-minute placement test →</Link></p>
+            <p className={styles.place}><Icon name="compass" size={18} className="ico" /> Not sure of your level? <Link href="/placement">Take the 15-minute placement test →</Link></p>
             <ul className={styles.stats}>
-              {stats.map(([n, l]) => <li key={l}><b>{n}</b>{l}</li>)}
+              {stats.map(([n, l, i]) => <li key={l}><span className={styles.statIco}><Icon name={i} size={18} /></span><span><b>{n}</b>{l}</span></li>)}
             </ul>
           </div>
+          <div className={styles.journeyCard}>
+            <p className={styles.journeyHead}>Your path to the RSA exam</p>
           <ol className={styles.journey} aria-label="Your journey">
             {levels.map((l, i) => (
               <li key={l.info.slug} className={`lv-${l.info.slug} ${styles.stop}`} style={{ ["--i" as string]: i }}>
@@ -52,14 +55,16 @@ export default async function Home() {
                 <span className={styles.stopText}><b>{l.info.name}</b><small>{l.units.length ? `${l.units.length} lessons + exam` : "coming soon"}</small></span>
               </li>
             ))}
-            <li className={styles.stopGoal}><span className={styles.stopBadge}>★</span><span className={styles.stopText}><b>RSA exam</b><small>you are ready</small></span></li>
+            <li className={styles.stopGoal}><span className={styles.stopBadge}><Icon name="star" size={16} /></span><span className={styles.stopText}><b>RSA exam</b><small>you are ready</small></span></li>
           </ol>
+          </div>
         </div>
       </section>
       <main className="wrap">
         <HomeCourse levels={levels}>
           <StudyDesk levels={levels} words={daily} />
         </HomeCourse>
+        <p className="eyebrow">03 · Practise the full exam</p>
         <h2 id="papers" className={styles.h2}>Practice papers</h2>
         <p className={styles.sub}>The full exam: 100 questions in 90 minutes, with explanations after you submit. Open a folder: the real past papers, or the papers written each year.</p>
         <PaperFolders groups={paperGroups} />

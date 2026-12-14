@@ -15,7 +15,7 @@
 
 .card { background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 .cardHead { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-.lab { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--pencil); }
+.lab { display: inline-flex; align-items: center; gap: 8px; font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--pencil); }
 .meta { font-size: .85rem; color: var(--pencil); }
 .meta b { color: var(--ink); }
 .small { margin: 0; color: var(--pencil); font-size: .9rem; }
@@ -54,3 +54,5 @@
 .mileText b { font-size: .88rem; font-weight: 600; }
 .mileText small { font-size: .74rem; color: var(--pencil); }
 .new { font-style: normal; font-size: .66rem; font-weight: 700; text-transform: uppercase; color: var(--mark); background: var(--mark-soft); border-radius: 4px; padding: 2px 6px; }
+
+.labIco { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }

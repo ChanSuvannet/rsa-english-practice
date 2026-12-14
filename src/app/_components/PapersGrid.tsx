@@ -4,6 +4,7 @@ import type { Paper, PaperGroup } from "@/lib/papers";
 import type { ProgressStore } from "@/lib/progress/store";
 import { useStore } from "@/lib/progress/useStore";
 import styles from "./home.module.css";
+import { Icon } from "@/components/Icon";
 
 type PaperRecord = { score?: [number, number, number, number]; answers?: Record<string, number> };
 
@@ -41,8 +42,8 @@ export function PaperFolders({ groups, store: injected }: { groups: PaperGroup[]
       {groups.map((g) => {
         const taken = store ? g.papers.filter((p) => status(store, p.key).done).length : 0;
         return (
-          <Link key={g.slug} href={`/practice/${g.slug}`} className={`${styles.folder} ${g.slug === "past-papers" ? styles.folderReal : ""}`}>
-            <span className={styles.folderKind}>{g.slug === "past-papers" ? "Real exam" : "Practice set"}</span>
+          <Link key={g.slug} href={`/practice/${g.slug}`} className={`${styles.folder} lift ${g.slug === "past-papers" ? styles.folderReal : ""}`}>
+            <span className={styles.folderKind}><span className={styles.folderIco}><Icon name={g.slug === "past-papers" ? "star" : "folder"} size={16} /></span>{g.slug === "past-papers" ? "Real exam" : "Practice set"}</span>
             <span className={styles.folderTitle}>{g.title}</span>
             <span className={styles.folderNote}>{g.note}</span>
             <span className={styles.folderFoot}>

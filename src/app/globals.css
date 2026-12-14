@@ -1,33 +1,36 @@
-/* Shared look for the whole site: calm, professional, easy to read. */
+/* Shared look for the whole site: professional and warm – serif headlines, navy and gold, clear cards. */
 :root {
-  --paper: #F6F7F9; --sheet: #FFFFFF; --ink: #1B2333; --pencil: #5A6375; --line: #E2E5EB;
+  --paper: #F7F5F0; --sheet: #FFFFFF; --ink: #1A2233; --pencil: #5B6272; --line: #E7E2D8;
   --mark: #13795B; --mark-soft: #E3F3EC; --wrong: #C23B4C; --wrong-soft: #FBE9EB;
-  --gold: #8F5F00; --gold-soft: #FBF3E1; --hero: #14213D; --lock: #A0A6B4;
+  --gold: #8F5F00; --gold-soft: #FBF3E1; --hero: #13223F; --lock: #A0A6B4; --sun: #E3A72F;
   --accent: #1F4FBF; --accent-soft: #E9EFFB; --accent-ink: #FFFFFF;
   --saffron: #C98A1B; --lotus: #B4506C; --jade: #2C8A6E; --sky: #3A6FCF;
   --shadow: 0 1px 2px rgba(20, 33, 61, .05), 0 2px 8px rgba(20, 33, 61, .04);
+  --shadow-up: 0 2px 4px rgba(20, 33, 61, .06), 0 10px 24px rgba(20, 33, 61, .09);
   --serif: var(--font-literata), Georgia, "Times New Roman", serif;
   --sans: var(--font-public-sans), "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --display: var(--sans);
+  --display: var(--serif);
   --km: var(--font-khmer), var(--sans);
   --lattice: none;
 }
 /* Dark: chosen with the theme switch, or the system setting when nothing is chosen. */
 :root[data-theme="dark"] {
-  --paper: #0F141F; --sheet: #171D2A; --ink: #E5E8EE; --pencil: #9AA2B3; --line: #273041;
+  --paper: #0E1320; --sheet: #161D2B; --ink: #E5E8EE; --pencil: #9AA2B3; --line: #273041;
   --mark: #46C29A; --mark-soft: #12302A; --wrong: #F07C8A; --wrong-soft: #3A1C23;
-  --gold: #E2B45C; --gold-soft: #2F2715; --hero: #111A2E; --lock: #5E6678;
+  --gold: #E2B45C; --gold-soft: #2F2715; --hero: #0B1426; --lock: #5E6678; --sun: #E9B54A;
   --accent: #82A6FF; --accent-soft: #1B2846; --accent-ink: #0F141F;
   --shadow: 0 1px 2px rgba(0, 0, 0, .3);
+  --shadow-up: 0 8px 24px rgba(0, 0, 0, .35);
   color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --paper: #0F141F; --sheet: #171D2A; --ink: #E5E8EE; --pencil: #9AA2B3; --line: #273041;
+    --paper: #0E1320; --sheet: #161D2B; --ink: #E5E8EE; --pencil: #9AA2B3; --line: #273041;
   --mark: #46C29A; --mark-soft: #12302A; --wrong: #F07C8A; --wrong-soft: #3A1C23;
-  --gold: #E2B45C; --gold-soft: #2F2715; --hero: #111A2E; --lock: #5E6678;
+  --gold: #E2B45C; --gold-soft: #2F2715; --hero: #0B1426; --lock: #5E6678; --sun: #E9B54A;
   --accent: #82A6FF; --accent-soft: #1B2846; --accent-ink: #0F141F;
   --shadow: 0 1px 2px rgba(0, 0, 0, .3);
+  --shadow-up: 0 8px 24px rgba(0, 0, 0, .35);
   color-scheme: dark;
   }
 }
@@ -43,7 +46,16 @@ a { color: var(--mark); }
 button { font: inherit; color: inherit; }
 :focus-visible { outline: 3px solid var(--mark); outline-offset: 2px; }
 [lang="km"] { font-family: var(--km); line-height: 1.8; }
-h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.2; letter-spacing: -.015em; }
+h1, h2 { font-family: var(--display); font-weight: 700; line-height: 1.18; letter-spacing: -.01em; }
+h3 { font-family: var(--sans); font-weight: 700; line-height: 1.25; }
+/* Section label above a heading: "01 · Your study desk" */
+.eyebrow { display: flex; align-items: center; gap: 10px; margin: 52px 0 2px; font-size: .74rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
+.eyebrow::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.eyebrow + h2 { margin-top: 4px !important; }
+/* Cards that are links lift a little on hover */
+.lift { transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease; }
+.lift:hover { transform: translateY(-2px); box-shadow: var(--shadow-up); }
+.ico { flex: none; vertical-align: -3px; }
 .wrap { max-width: 1040px; margin: 0 auto; padding: 0 18px; }
 .narrow { max-width: 780px; margin: 0 auto; padding: 0 18px; }
 .muted { color: var(--pencil); }
