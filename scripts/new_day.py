@@ -16,10 +16,10 @@ year = int(sys.argv[2]) if len(sys.argv) > 2 else datetime.date.today().year
 name = f"day-{n:02d}" if year == FIRST_YEAR else f"{year}-day-{n:02d}"
 
 data = (root / f"data/{name}.js").read_text(encoding="utf-8")
-head = (root / "template/head.html").read_text(encoding="utf-8").replace("{{N}}", str(n))
+head = (root / "template/head.html").read_text(encoding="utf-8").replace("{{N}}", str(n)).replace("{{YEAR}}", str(year))
 if year != FIRST_YEAR:
     head = head.replace(f'const KEY = "rsa-english-day{n}"', f'const KEY = "rsa-english-{year}-day{n}"')
-    head = head.replace(f"<title>Example Exam Day {n} ", f"<title>Practice Paper {year} · Day {n} ")
+    head = head.replace(f"<title>Practice Paper {n} ", f"<title>Practice Paper {n} ({year}) ")
 tail = (root / "template/tail.html").read_text(encoding="utf-8")
 out = root / f"public/papers/{name}.html"
 out.write_text(head + data + "\n" + tail, encoding="utf-8", newline="\n")

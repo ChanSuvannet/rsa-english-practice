@@ -15,9 +15,13 @@ describe("practice papers", () => {
     expect(readdirSync(DIR)).toEqual(expect.arrayContaining(files));
   });
 
-  it.each(files)("%s is byte-identical to the published paper", (f) => {
-    const before = execFileSync("git", ["show", `${ORIGINAL}:papers/${f}`], { cwd: ROOT });
-    expect(readFileSync(path.join(DIR, f)).equals(before)).toBe(true);
+  // Only the visible name changed ("Day N" → "Practice N", owner request); questions, answers and keys must not.
+  const rename = (s: string) => s
+    .replace(/<title>Example Exam Day (\d+)/, "<title>Practice Paper $1")
+    .replace(/<div class="day">Day (\d+)<small>of 30/, '<div class="day">Practice $1<small>2026');
+  it.each(files)("%s is identical to the published paper except for its name", (f) => {
+    const before = rename(execFileSync("git", ["show", `${ORIGINAL}:papers/${f}`], { cwd: ROOT }).toString("utf8"));
+    expect(readFileSync(path.join(DIR, f), "utf8")).toBe(before);
   });
 
   it.each(files)("%s keeps its storage key", (f) => {

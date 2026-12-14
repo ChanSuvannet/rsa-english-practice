@@ -55,3 +55,28 @@ export function PaperFolders({ groups, store: injected }: { groups: PaperGroup[]
     </div>
   );
 }
+
+/** Papers of one folder as a road: each paper is a stop; taken papers show their score, the next one glows. */
+export function PaperRoad({ papers, store: injected }: { papers: Paper[]; store?: ProgressStore }) {
+  const store = useStore(injected);
+  const next = store ? papers.find((p) => !status(store, p.key).done) : papers[0];
+  return (
+    <ol className={styles.road}>
+      {papers.map((p, i) => {
+        const st = status(store, p.key);
+        const isNext = next?.key === p.key;
+        return (
+          <li key={p.file} className={`${styles.roadStop} ${i % 2 ? styles.roadRight : styles.roadLeft} ${st.done ? styles.roadDone : ""} ${isNext ? styles.roadNext : ""}`}>
+            <span className={styles.roadNode} aria-hidden="true">{st.done ? "✓" : p.real ? "★" : i + 1}</span>
+            <a className={styles.roadCard} href={p.href} data-key={p.key}>
+              <span className={styles.roadTop}><b>{p.label}</b>{isNext && !st.done && <em>Next</em>}</span>
+              <span className={styles.roadTitle}>{p.title}</span>
+              <span className={styles.roadMeta}>{p.level} · 100 questions · 90 min</span>
+              <span className={styles.roadStatus}>{st.text}</span>
+            </a>
+          </li>
+        );
+      })}
+    </ol>
+  );
+}

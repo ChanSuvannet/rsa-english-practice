@@ -10,12 +10,16 @@ export type PaperGroup = { slug: string; title: string; note: string; papers: Pa
 function readPaper(name: string): Paper {
   const file = `${name}.html`;
   const html = readFileSync(path.join(process.cwd(), "public", "papers", file), "utf8");
-  const title = (html.match(/<title>(.*?)<\/title>/)?.[1] ?? file).split(" – ")[0];
+  const pageTitle = (html.match(/<title>(.*?)<\/title>/)?.[1] ?? file).split(" – ")[0];
   const key = html.match(/const KEY = "([^"]+)"/)?.[1] ?? "";
   const day = name.match(/day-(\d+)$/);
   const real = name.includes("past-paper");
-  const level = real ? "Real past paper" : /Hard/.test(title) ? "Hard" : "Real-exam level";
-  return { file, href: `/papers/${file}`, label: day ? `Day ${parseInt(day[1], 10)}` : (name.match(/\d{4}/)?.[0] ?? name), title, level, key, real };
+  const level = real ? "Real past paper" : /Hard/.test(pageTitle) ? "Hard" : "Real-exam level";
+  // Practice papers are shown as "Practice 1, 2, 3 …" (the files keep their original names and keys).
+  const n = day ? parseInt(day[1], 10) : 0;
+  const label = day ? `Practice ${n}` : (name.match(/\d{4}/)?.[0] ?? name);
+  const title = day ? `Practice paper ${n}` : pageTitle;
+  return { file, href: `/papers/${file}`, label, title, level, key, real };
 }
 
 export function getPaperGroups(): PaperGroup[] {

@@ -38,3 +38,23 @@ describe("practice papers grouped by year", () => {
     expect(screen.getByText("Score 70/100 · G 30 · V 20 · R 20")).toBeInTheDocument();
   });
 });
+
+describe("papers as a road", () => {
+  it("names papers Practice 1, 2, 3 … (not Day 1) and keeps the real past paper's name", () => {
+    const [past, y2026] = getPaperGroups();
+    expect(y2026.papers.map((p) => p.label)).toEqual([1, 2, 3, 4, 5, 6, 7, 8].map((n) => `Practice ${n}`));
+    expect(y2026.papers[0].title).toBe("Practice paper 1");
+    expect(y2026.papers[2].level).toBe("Hard");
+    expect(past.papers[0].label).toBe("2016");
+  });
+
+  it("shows each paper as a stop on a road: done with its score, and the next one marked", async () => {
+    const { PaperRoad } = await import("@/app/_components/PapersGrid");
+    render(<PaperRoad papers={getPaperGroup("2026")!.papers} store={memoryStore({ "rsa-english-day1": { score: [81, 30, 25, 26] } })} />);
+    const first = screen.getByRole("link", { name: /Practice 1/ });
+    expect(first).toHaveAttribute("href", "/papers/day-01.html");
+    expect(first).toHaveTextContent("81/100");
+    expect(screen.getByRole("link", { name: /Practice 2/ })).toHaveTextContent(/Next/);
+    expect(screen.queryByText(/Day 1/)).toBeNull();
+  });
+});

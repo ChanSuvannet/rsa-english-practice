@@ -39,6 +39,39 @@
 .folderReal { border-left: 4px solid var(--gold); }
 .folderIco { font-size: 1.6rem; line-height: 1; }
 .folderReal .folderIco { color: var(--gold); }
-.folderTitle { font-family: var(--serif); font-size: 1.7rem; font-weight: 700; }
+.folderTitle { font-family: var(--display); font-size: 1.7rem; font-weight: 800; letter-spacing: -.01em; }
 .folderNote { color: var(--pencil); font-size: .9rem; flex: 1; }
 .folderFoot { display: flex; justify-content: space-between; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); font-size: .85rem; font-weight: 700; color: var(--pencil); }
+.road { list-style: none; margin: 8px 0 0; padding: 0; position: relative; display: grid; gap: 16px; }
+.road::before { content: ""; position: absolute; left: 50%; top: 10px; bottom: 10px; width: 4px; transform: translateX(-50%); border-radius: 4px;
+  background: repeating-linear-gradient(var(--saffron) 0 14px, transparent 14px 24px); opacity: .6; }
+.roadStop { position: relative; display: grid; grid-template-columns: 1fr 64px 1fr; align-items: center; }
+@media (min-width: 761px) { .roadStop + .roadStop { margin-top: -56px; } }
+.roadNode { grid-column: 2; justify-self: center; width: 3rem; height: 3rem; border-radius: 50%; display: grid; place-items: center; z-index: 1;
+  background: var(--sheet); border: 3px solid var(--line); font-family: var(--display); font-weight: 800; color: var(--pencil); }
+.roadLeft .roadCard { grid-column: 1; grid-row: 1; }
+.roadRight .roadCard { grid-column: 3; grid-row: 1; }
+.roadCard { display: grid; gap: 2px; background: var(--sheet); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; text-decoration: none; color: var(--ink); box-shadow: var(--shadow); transition: transform .12s; }
+.roadCard:hover { transform: translateY(-2px); border-color: var(--accent); }
+.roadTop { display: flex; justify-content: space-between; align-items: center; }
+.roadTop b { font-family: var(--display); font-size: 1.35rem; color: var(--accent); }
+.roadTop em { font-style: normal; font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: #241400; background: var(--saffron); border-radius: 999px; padding: 3px 10px; }
+.roadTitle { font-weight: 700; }
+.roadMeta { font-size: .85rem; color: var(--pencil); }
+.roadStatus { margin-top: 6px; font-size: .88rem; font-weight: 700; color: var(--pencil); }
+.roadDone .roadNode { background: var(--mark); border-color: var(--mark); color: #fff; }
+.roadDone .roadCard { background: color-mix(in srgb, var(--mark) 7%, var(--sheet)); }
+.roadDone .roadStatus { color: var(--mark); }
+.roadNext .roadNode { background: var(--saffron); border-color: var(--saffron); color: #241400; box-shadow: 0 0 0 6px color-mix(in srgb, var(--saffron) 25%, transparent); }
+.roadNext .roadCard { border-color: var(--saffron); }
+/* the folder cards on the home page sit on a road too */
+.folders { position: relative; }
+.folders::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 4px; border-radius: 4px; background: repeating-linear-gradient(90deg, var(--saffron) 0 14px, transparent 14px 24px); opacity: .5; z-index: 0; }
+.folder { position: relative; z-index: 1; }
+@media (max-width: 760px) {
+  .road::before { left: 24px; }
+  .roadStop { grid-template-columns: 48px 1fr; gap: 10px; }
+  .roadNode { grid-column: 1; width: 2.6rem; height: 2.6rem; }
+  .roadLeft .roadCard, .roadRight .roadCard { grid-column: 2; }
+  .folders::before { display: none; }
+}
