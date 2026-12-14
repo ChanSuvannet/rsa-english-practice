@@ -1,6 +1,526 @@
 {
   "grammar": [
     {
+      "id": "g-041",
+      "tag": "reported-speech",
+      "q": "“I haven’t received the invoice,” the supplier said. The supplier said that he ______ the invoice.",
+      "options": [
+        "hadn’t received",
+        "wouldn’t receive",
+        "wasn’t receiving",
+        "not had received"
+      ],
+      "answer": 0,
+      "why": "The present perfect moves back to the past perfect: <b>hadn’t received</b>. <i>wouldn’t receive</i> is future; <i>wasn’t receiving</i> is continuous; <i>not had received</i> is ungrammatical."
+    },
+    {
+      "id": "g-042",
+      "tag": "reported-speech",
+      "q": "“Where will the ceremony take place?” the journalist asked. The journalist asked where the ceremony ______.",
+      "options": [
+        "will it take place",
+        "would take place",
+        "did take place",
+        "would it take place"
+      ],
+      "answer": 1,
+      "why": "<i>will</i> becomes <b>would</b> and the order stays that of a statement. <i>would it take place</i> keeps the question order; <i>did take place</i> loses the future meaning."
+    },
+    {
+      "id": "g-043",
+      "tag": "reported-speech",
+      "q": "“Please keep the receipt,” the cashier said to me. The cashier asked me ______ the receipt.",
+      "options": [
+        "that keep",
+        "keeping",
+        "to keep",
+        "keep"
+      ],
+      "answer": 2,
+      "why": "A request is reported as <i>asked + person + to + verb</i>: <b>to keep</b>. The other forms cannot follow <i>asked me</i>."
+    },
+    {
+      "id": "g-044",
+      "tag": "reported-speech",
+      "q": "He said to me, “I’ll call you tomorrow.” A week later, reporting this, you say: He told me he would call me ______.",
+      "options": [
+        "tomorrow",
+        "yesterday",
+        "the day before",
+        "the next day"
+      ],
+      "answer": 3,
+      "why": "When the report is made later, <i>tomorrow</i> becomes <b>the next day</b>. <i>tomorrow</i> is wrong from the new point of view; <i>yesterday</i> and <i>the day before</i> point to the past."
+    },
+    {
+      "id": "g-045",
+      "tag": "reported-speech",
+      "q": "“Do you work for the Ministry of Planning?” she asked. She asked me ______ for the Ministry of Planning.",
+      "options": [
+        "did I work",
+        "that I worked",
+        "do I work",
+        "whether I worked"
+      ],
+      "answer": 3,
+      "why": "A yes/no question is reported with <i>if/whether</i> and statement order: <b>whether I worked</b>. <i>that</i> is for statements; <i>did I work</i> and <i>do I work</i> keep the question form."
+    },
+    {
+      "id": "g-046",
+      "tag": "reported-speech",
+      "q": "“Don’t touch the equipment,” the technician told the visitors. The technician told the visitors ______ the equipment.",
+      "options": [
+        "not touching",
+        "don’t touch",
+        "not to touch",
+        "no touch"
+      ],
+      "answer": 2,
+      "why": "A negative command is reported as <b>not to + verb</b>. <i>don’t touch</i> is direct speech; the other options are not correct patterns after <i>told</i>."
+    },
+    {
+      "id": "g-047",
+      "tag": "reported-speech",
+      "q": "“We can’t approve the loan without a guarantor,” the bank manager told us. The manager told us that they ______ the loan without a guarantor.",
+      "options": [
+        "can’t to approve",
+        "couldn’t approve",
+        "didn’t can approve",
+        "don’t approve"
+      ],
+      "answer": 1,
+      "why": "<i>can’t</i> becomes <b>couldn’t</b> after the past reporting verb <i>told</i>. <i>can’t to</i> and <i>didn’t can</i> are ungrammatical, and <i>don’t approve</i> loses the meaning of ability."
+    },
+    {
+      "id": "g-048",
+      "tag": "reported-speech",
+      "q": "“Who has signed the contract?” the lawyer asked. The lawyer asked who ______ the contract.",
+      "options": [
+        "had signed",
+        "has he signed",
+        "did sign",
+        "had been sign"
+      ],
+      "answer": 0,
+      "why": "The present perfect becomes the past perfect: <b>had signed</b>, with no inversion. <i>has he signed</i> and <i>did sign</i> keep question forms; <i>had been sign</i> is ungrammatical."
+    },
+    {
+      "id": "g-049",
+      "tag": "reporting-verbs",
+      "q": "The mayor thanked the volunteers ______ the flood victims.",
+      "options": [
+        "to help",
+        "for helping",
+        "of helping",
+        "helping"
+      ],
+      "answer": 1,
+      "why": "<i>thank sb for + -ing</i>: <b>for helping</b>. <i>to help</i>, <i>of helping</i> and <i>helping</i> are not the pattern of <i>thank</i>."
+    },
+    {
+      "id": "g-050",
+      "tag": "reporting-verbs",
+      "q": "The police officer warned the drivers ______ the speed limit.",
+      "options": [
+        "not to exceed",
+        "not exceeding",
+        "don’t exceed",
+        "to not exceeding"
+      ],
+      "answer": 0,
+      "why": "<i>warn + person + not to + verb</i>: <b>not to exceed</b>. <i>not exceeding</i> and <i>don’t exceed</i> are the wrong forms; <i>to not exceeding</i> is ungrammatical."
+    },
+    {
+      "id": "g-051",
+      "tag": "reporting-verbs",
+      "q": "The consultant suggested ______ the training budget by 15 per cent.",
+      "options": [
+        "us to increase",
+        "to increase",
+        "increase",
+        "increasing"
+      ],
+      "answer": 3,
+      "why": "<i>suggest + -ing</i>: <b>increasing</b>. <i>suggest</i> is not followed by <i>to</i> + verb, with or without a person."
+    },
+    {
+      "id": "g-052",
+      "tag": "reporting-verbs",
+      "q": "Mr Bora ______ that he had never seen the document before.",
+      "options": [
+        "told",
+        "persuaded",
+        "claimed",
+        "reminded"
+      ],
+      "answer": 2,
+      "why": "<b>claimed</b> takes a <i>that</i> clause directly. <i>told</i>, <i>persuaded</i> and <i>reminded</i> need a person before <i>that</i>."
+    },
+    {
+      "id": "g-053",
+      "tag": "reporting-verbs",
+      "q": "The board members criticised the director ______ the deadline without consulting them.",
+      "options": [
+        "of changing",
+        "to change",
+        "for changing",
+        "on changing"
+      ],
+      "answer": 2,
+      "why": "<i>criticise sb for + -ing</i>: <b>for changing</b>. <i>of</i> and <i>on</i> are the wrong prepositions, and <i>to change</i> does not follow <i>criticise</i>."
+    },
+    {
+      "id": "g-054",
+      "tag": "reporting-verbs",
+      "q": "The head of the department invited the interns ______ the annual conference.",
+      "options": [
+        "attend",
+        "attending",
+        "that attend",
+        "to attend"
+      ],
+      "answer": 3,
+      "why": "<i>invite + person + to-infinitive</i>: <b>to attend</b>. A bare verb or an <i>-ing</i> form cannot follow <i>invited the interns</i>."
+    },
+    {
+      "id": "g-055",
+      "tag": "reporting-verbs",
+      "q": "She denied ______ any bribe from the supplier.",
+      "options": [
+        "accepting",
+        "to accept",
+        "accept",
+        "that accept"
+      ],
+      "answer": 0,
+      "why": "<i>deny + -ing</i>: <b>accepting</b>. <i>to accept</i> and the bare verb do not follow <i>deny</i>; <i>that accept</i> is not a correct clause."
+    },
+    {
+      "id": "g-056",
+      "tag": "reporting-verbs",
+      "q": "The secretary insisted ______ the meeting minutes herself.",
+      "options": [
+        "to write",
+        "on writing",
+        "in writing",
+        "for write"
+      ],
+      "answer": 1,
+      "why": "<i>insist on + -ing</i>: <b>on writing</b>. <i>to write</i> does not follow <i>insist</i>; <i>in</i> and <i>for</i> are the wrong prepositions."
+    },
+    {
+      "id": "g-057",
+      "tag": "relative-clauses-advanced",
+      "q": "The Mekong, ______ flows through six countries, supports millions of farmers.",
+      "options": [
+        "that",
+        "what",
+        "who",
+        "which"
+      ],
+      "answer": 3,
+      "why": "After a comma a thing takes <b>which</b>. <i>that</i> is not allowed in a non-defining clause, <i>what</i> is wrong, and <i>who</i> is for people."
+    },
+    {
+      "id": "g-058",
+      "tag": "relative-clauses-advanced",
+      "q": "The woman ______ daughter won the scholarship is our neighbour.",
+      "options": [
+        "whose",
+        "who",
+        "whom",
+        "which"
+      ],
+      "answer": 0,
+      "why": "<i>whose</i> + noun shows possession: <b>whose</b> daughter. <i>who</i>, <i>whom</i> and <i>which</i> cannot stand before a noun in this way."
+    },
+    {
+      "id": "g-059",
+      "tag": "relative-clauses-advanced",
+      "q": "The conference, ______ about 300 delegates from ASEAN took part, ended on Friday.",
+      "options": [
+        "which",
+        "that",
+        "in which",
+        "whom"
+      ],
+      "answer": 2,
+      "why": "We take part <i>in</i> a conference, so the preposition stays: <b>in which</b>. <i>which</i> alone leaves <i>in</i> missing; <i>that</i> is not used after a comma; <i>whom</i> is for people."
+    },
+    {
+      "id": "g-060",
+      "tag": "relative-clauses-advanced",
+      "q": "The letters ______ yesterday have not yet been answered.",
+      "options": [
+        "sending",
+        "sent",
+        "were sent",
+        "to sent"
+      ],
+      "answer": 1,
+      "why": "The letters were sent, so the reduced passive is <b>sent</b>. <i>sending</i> is active, <i>were sent</i> would give two main verbs, and <i>to sent</i> is ungrammatical."
+    },
+    {
+      "id": "g-061",
+      "tag": "relative-clauses-advanced",
+      "q": "The officer ______ you spoke yesterday is on leave today.",
+      "options": [
+        "whom",
+        "to whom",
+        "who",
+        "which"
+      ],
+      "answer": 1,
+      "why": "We speak <i>to</i> someone, so the preposition must come with the pronoun: <b>to whom</b>. <i>whom</i> and <i>who</i> alone leave out <i>to</i>; <i>which</i> is for things."
+    },
+    {
+      "id": "g-062",
+      "tag": "relative-clauses-advanced",
+      "q": "The ministry has 12 departments, ______ is headed by a director-general.",
+      "options": [
+        "each of that",
+        "every of which",
+        "each of which",
+        "which each"
+      ],
+      "answer": 2,
+      "why": "A quantity word + preposition + relative word: <b>each of which</b>. <i>each of that</i> and <i>every of which</i> are ungrammatical, and <i>which each</i> has the wrong order."
+    },
+    {
+      "id": "g-063",
+      "tag": "relative-clauses-advanced",
+      "q": "Anyone ______ the registration form after Friday will have to pay a late fee.",
+      "options": [
+        "submitting",
+        "who submit",
+        "submitted",
+        "to submitting"
+      ],
+      "answer": 0,
+      "why": "The reduced active clause is <b>submitting</b> (= who submits). <i>who submit</i> does not agree with <i>anyone</i>, and <i>submitted</i> and <i>to submitting</i> do not fit."
+    },
+    {
+      "id": "g-064",
+      "tag": "relative-clauses-advanced",
+      "q": "The reason ______ the project was delayed has not been explained.",
+      "options": [
+        "when",
+        "where",
+        "what",
+        "why"
+      ],
+      "answer": 3,
+      "why": "After <i>reason</i> we use <b>why</b>. <i>when</i> is for times, <i>where</i> is for places, and <i>what</i> is not a relative word here."
+    },
+    {
+      "id": "g-065",
+      "tag": "verbs-change-meaning",
+      "q": "I remember ______ the form last week, so it must be in the file.",
+      "options": [
+        "to send",
+        "send",
+        "sending",
+        "sent"
+      ],
+      "answer": 2,
+      "why": "A memory of a past action: <b>sending</b>. <i>to send</i> would be a duty, and the other forms are wrong."
+    },
+    {
+      "id": "g-066",
+      "tag": "verbs-change-meaning",
+      "q": "Please remember ______ the lights before you leave the office.",
+      "options": [
+        "turning off",
+        "turn off",
+        "to turning off",
+        "to turn off"
+      ],
+      "answer": 3,
+      "why": "A duty for the future: <b>to turn off</b>. <i>turning off</i> would be a memory of a past action."
+    },
+    {
+      "id": "g-067",
+      "tag": "verbs-change-meaning",
+      "q": "The committee stopped ______ the proposal when the chairman entered the room.",
+      "options": [
+        "discussing",
+        "to discuss",
+        "discuss",
+        "to discussing"
+      ],
+      "answer": 0,
+      "why": "The discussion was interrupted: <b>discussing</b>. <i>to discuss</i> would mean they stopped something else in order to discuss it."
+    },
+    {
+      "id": "g-068",
+      "tag": "verbs-change-meaning",
+      "q": "We stopped at the market ______ some fruit on the way to the provincial office.",
+      "options": [
+        "buying",
+        "to buy",
+        "buy",
+        "bought"
+      ],
+      "answer": 1,
+      "why": "The stop was made for a purpose: <b>to buy</b>. <i>buying</i> would mean they gave up buying fruit."
+    },
+    {
+      "id": "g-069",
+      "tag": "verbs-change-meaning",
+      "q": "I regret ______ you that the training course is full.",
+      "options": [
+        "informing",
+        "to inform",
+        "inform",
+        "to informing"
+      ],
+      "answer": 1,
+      "why": "Bad news given now: <b>to inform</b>. <i>informing</i> would mean regret about something done earlier."
+    },
+    {
+      "id": "g-070",
+      "tag": "verbs-change-meaning",
+      "q": "He regretted ______ the confidential email to the wrong person.",
+      "options": [
+        "sending",
+        "to send",
+        "send",
+        "to sending"
+      ],
+      "answer": 0,
+      "why": "He is sorry about a past action: <b>sending</b>. <i>to send</i> would announce news, not express regret."
+    },
+    {
+      "id": "g-071",
+      "tag": "verbs-change-meaning",
+      "q": "After he finished the introduction, the lecturer went on ______ the research methods.",
+      "options": [
+        "described",
+        "describe",
+        "to describing",
+        "to describe"
+      ],
+      "answer": 3,
+      "why": "After one part, he moved on to the next part: <b>to describe</b> (<i>go on to do</i> = do something new next). <i>described</i> and <i>describe</i> cannot follow <i>went on</i> here, and <i>to describing</i> is not a correct form."
+    },
+    {
+      "id": "g-072",
+      "tag": "verbs-change-meaning",
+      "q": "Try ______ the filter in the system settings; it may solve the problem.",
+      "options": [
+        "to change",
+        "change",
+        "changing",
+        "to changing"
+      ],
+      "answer": 2,
+      "why": "A test to see what happens: <b>changing</b>. <i>to change</i> would mean only making an effort."
+    },
+    {
+      "id": "g-073",
+      "tag": "modals-deduction-past",
+      "q": "The office is dark and the door is locked. Everyone ______ gone home.",
+      "options": [
+        "needn’t have",
+        "should have",
+        "can’t have",
+        "must have"
+      ],
+      "answer": 3,
+      "why": "Strong evidence: <b>must have gone</b>. <i>can’t have</i> says the opposite; <i>should have</i> and <i>needn’t have</i> are not deductions."
+    },
+    {
+      "id": "g-074",
+      "tag": "modals-deduction-past",
+      "q": "Dara ______ approved the plan; he was on leave all that month.",
+      "options": [
+        "must have",
+        "can’t have",
+        "should have",
+        "needn’t have"
+      ],
+      "answer": 1,
+      "why": "If he was on leave he could not have approved it: <b>can’t have approved</b>. <i>must have</i> says the opposite."
+    },
+    {
+      "id": "g-075",
+      "tag": "modals-deduction-past",
+      "q": "The bridge collapsed because the engineers ignored the warnings. They ______ to the warnings.",
+      "options": [
+        "needn’t have listened",
+        "mustn’t have listened",
+        "should have listened",
+        "can’t have listened"
+      ],
+      "answer": 2,
+      "why": "It was the right thing to do but they did not do it: <b>should have listened</b>. <i>can’t have listened</i> is a deduction, and the others do not fit the criticism."
+    },
+    {
+      "id": "g-076",
+      "tag": "modals-deduction-past",
+      "q": "The tickets were free, so you ______ paid; now you can’t get your money back.",
+      "options": [
+        "needn’t have",
+        "mustn’t have",
+        "can’t have",
+        "must have"
+      ],
+      "answer": 0,
+      "why": "You paid, but it was not necessary: <b>needn’t have paid</b>. <i>can’t have</i> and <i>must have</i> are deductions about whether you paid."
+    },
+    {
+      "id": "g-077",
+      "tag": "modals-deduction-past",
+      "q": "I don’t know why the system crashed. It ______ have been caused by a power cut, but the technicians are still checking.",
+      "options": [
+        "might",
+        "must",
+        "can’t",
+        "needn’t"
+      ],
+      "answer": 0,
+      "why": "Nobody is sure yet, so a possibility is needed: <b>might have been</b>. <i>must</i> is too certain; <i>can’t</i> excludes it; <i>needn’t</i> is about necessity."
+    },
+    {
+      "id": "g-078",
+      "tag": "modals-deduction-past",
+      "q": "Mr Heng paid in cash and there is no bank record, so he ______ used his card.",
+      "options": [
+        "must have",
+        "should have",
+        "can’t have",
+        "needn’t have"
+      ],
+      "answer": 2,
+      "why": "No record is strong evidence that he did not use the card: <b>can’t have used</b>. <i>must have</i> says the opposite."
+    },
+    {
+      "id": "g-079",
+      "tag": "modals-deduction-past",
+      "q": "You are wet and your umbrella is closed. It ______ rained heavily.",
+      "options": [
+        "can’t have",
+        "must have",
+        "needn’t have",
+        "shouldn’t have"
+      ],
+      "answer": 1,
+      "why": "Being wet is evidence: <b>must have rained</b>. <i>can’t have</i> says the opposite; the other forms are not deductions."
+    },
+    {
+      "id": "g-080",
+      "tag": "modals-deduction-past",
+      "q": "The report was full of errors. The assistant ______ more careful.",
+      "options": [
+        "must have been",
+        "can’t have been",
+        "needn’t have been",
+        "should have been"
+      ],
+      "answer": 3,
+      "why": "The errors show that care was needed but missing: <b>should have been</b>. <i>must have been</i> says he was careful, which contradicts the errors."
+    },
+    {
       "id": "g-081",
       "tag": "used-to-would",
       "q": "Many officials in the provincial office ______ walk to work, but now most ride motorbikes.",
@@ -522,5 +1042,220 @@
     }
   ],
   "vocabulary": [],
-  "reading": []
+  "reading": [
+    {
+      "id": "r-02",
+      "title": "Sharing a Heritage Site Without Damaging It",
+      "skill": "Finding details",
+      "passage": "<h3>Sharing a Heritage Site Without Damaging It</h3>\n<p><span class=\"pn\">[1]</span> Heritage sites such as old temples, wooden houses and traditional markets attract visitors from many countries. Tourism brings income, but it also creates pressure. Stone steps wear down under thousands of feet, visitors touch carvings, and large crowds make noise that disturbs people who live nearby. Managers therefore face a difficult question: how can a site be shared without being damaged?</p>\n<p><span class=\"pn\">[2]</span> One common answer is to control numbers. Some sites sell a limited number of tickets for each morning, which spreads visitors across the day and prevents the busiest hours from becoming dangerous. Others close a fragile area for a few months each year so that it can be repaired and left to rest. A manager at one provincial site explained that the second method was unpopular at first, but guides soon noticed that returning visitors appreciated the improvements.</p>\n<p><span class=\"pn\">[3]</span> Money is the second concern. Entry fees are often used to pay for cleaning, guards and repairs, yet many local residents complain that they see little of this income. To address the complaint, some sites reserve a share of the revenue for the neighbouring village, for example to repair a school roof or a well. Others train residents as guides or encourage them to sell crafts inside the site boundary, so that the income stays in the community.</p>\n<p><span class=\"pn\">[4]</span> Finally, managers must teach visitors. Signs explain that climbing on walls is forbidden, and guides remind groups to speak softly near places of worship. Experts say that rules are accepted more readily when the reason is explained: a visitor who understands that oils from the skin damage old stone is more likely to keep his hands to himself than one who is simply told “do not touch”. In this way, a site can protect its past while still welcoming people who want to learn from it.</p>",
+      "questions": [
+        {
+          "q": "Which of the following is mentioned as a problem caused by tourism?",
+          "options": [
+            "Ticket prices rise every year.",
+            "Crowds make noise that disturbs people who live nearby.",
+            "Guides leave to work in other provinces.",
+            "Old markets are replaced by hotels."
+          ],
+          "answer": 1,
+          "why": "Paragraph 1: “large crowds make <b>noise that disturbs people who live nearby</b>.” The other problems are not mentioned."
+        },
+        {
+          "q": "Why do some sites sell a limited number of tickets for each morning?",
+          "options": [
+            "to earn more money from each visitor",
+            "to give guides more work",
+            "to reserve places for local residents",
+            "to spread visitors across the day and avoid dangerous busy hours"
+          ],
+          "answer": 3,
+          "why": "Paragraph 2: limited tickets “spreads visitors across the day and <b>prevents the busiest hours from becoming dangerous</b>.” The other reasons are not given."
+        },
+        {
+          "q": "Why do some sites close a fragile area for a few months each year?",
+          "options": [
+            "so that it can be repaired and left to rest",
+            "so that guides can take a holiday",
+            "so that residents can use it",
+            "so that fees can be collected"
+          ],
+          "answer": 0,
+          "why": "Paragraph 2: “so that <b>it can be repaired and left to rest</b>.” The other purposes are not mentioned."
+        },
+        {
+          "q": "What did guides notice after the closures?",
+          "options": [
+            "Local residents refused to work.",
+            "Fewer visitors came in the busy season.",
+            "Returning visitors appreciated the improvements.",
+            "Visitors preferred the closed area."
+          ],
+          "answer": 2,
+          "why": "Paragraph 2: guides “noticed that <b>returning visitors appreciated the improvements</b>.” The closures were “unpopular at first”, but B is not stated."
+        },
+        {
+          "q": "According to paragraph 3, entry fees are often used to pay for",
+          "options": [
+            "school books for the village",
+            "cleaning, guards and repairs",
+            "salaries of provincial officials",
+            "advertising abroad"
+          ],
+          "answer": 1,
+          "why": "Paragraph 3: “Entry fees are often used to pay for <b>cleaning, guards and repairs</b>.” A school roof is an example of what some sites pay from a <i>share</i> of revenue, not the main use of fees."
+        },
+        {
+          "q": "What do many local residents complain about?",
+          "options": [
+            "They see little of the income from entry fees.",
+            "The site is closed too often.",
+            "Guides are not polite.",
+            "Foreign visitors do not buy crafts."
+          ],
+          "answer": 0,
+          "why": "Paragraph 3: “many local residents complain that <b>they see little of this income</b>.” The others are not mentioned."
+        },
+        {
+          "q": "How do some sites try to make sure that income stays in the community?",
+          "options": [
+            "by raising the entry fee",
+            "by limiting the number of visitors",
+            "by closing the site for repairs",
+            "by training residents as guides or encouraging them to sell crafts"
+          ],
+          "answer": 3,
+          "why": "Paragraph 3: some sites “train residents as guides or encourage them to sell crafts … so that <b>the income stays in the community</b>.” A, B and C are not described as ways to do this."
+        },
+        {
+          "q": "According to experts, rules are accepted more readily when",
+          "options": [
+            "they are written on large signs",
+            "the penalty is severe",
+            "the reason is explained",
+            "a guide checks every visitor"
+          ],
+          "answer": 2,
+          "why": "Paragraph 4: “rules are accepted more readily <b>when the reason is explained</b>.” Signs and guides are mentioned, but not as the reason rules are accepted."
+        },
+        {
+          "q": "Which of the following is NOT mentioned in the passage as a way of managing a heritage site?",
+          "options": [
+            "raising ticket prices for local residents",
+            "limiting the number of tickets each morning",
+            "giving part of the revenue to a neighbouring village",
+            "explaining rules to visitors"
+          ],
+          "answer": 0,
+          "why": "Raising prices for residents is never mentioned, so <b>A is the answer</b>. B is in paragraph 2, C in paragraph 3 and D in paragraph 4."
+        }
+      ]
+    },
+    {
+      "id": "r-07",
+      "title": "How a National Statistics Survey Is Prepared and Carried Out",
+      "skill": "Order of events",
+      "passage": "<h3>How a National Statistics Survey Is Prepared and Carried Out</h3>\n<p><span class=\"pn\">[1]</span> Before a national household survey begins, the statistics office spends many months on preparation. First, a team of planners decides which questions to ask and writes them in a questionnaire. Only then is the questionnaire tested, because it is easy to write a question that sounds clear to experts but confuses ordinary families.</p>\n<p><span class=\"pn\">[2]</span> The test, called a pilot, takes place in a few villages and one neighbourhood in a town. Interviewers visit about a hundred households, and afterwards the planners meet to discuss which questions caused difficulty. In one earlier survey, for example, the word “income” had to be replaced with a simpler phrase after respondents asked what it meant. After the questionnaire is corrected, a second, smaller test is held to be sure that the changes work.</p>\n<p><span class=\"pn\">[3]</span> Next comes the training of interviewers. Before they leave for the field, they spend ten days in a classroom practising how to introduce themselves, how to ask each question exactly as written, and how to record answers on a tablet. At the end of the course, they take a short test, and those who fail it are given extra lessons before being allowed to work.</p>\n<p><span class=\"pn\">[4]</span> The fieldwork itself usually lasts several months. Each household is first visited to explain the purpose of the survey and to ask for permission; the interview takes place only after the family agrees. Supervisors then check a sample of the completed interviews by telephoning or revisiting families. Mistakes that are found are corrected before the data are sent to the central office.</p>\n<p><span class=\"pn\">[5]</span> Back at the office, specialists clean the data, removing impossible entries such as a child aged three who is listed as the head of a household. Only when this work is finished do they calculate the results. A first report is released to the government, and a few months later a full version is published for the public so that students and researchers can use it.</p>",
+      "questions": [
+        {
+          "q": "What is the first step in preparing the survey?",
+          "options": [
+            "Testing the questionnaire in a few villages",
+            "Training the interviewers",
+            "Planners decide the questions and write the questionnaire",
+            "Visiting households to ask for permission"
+          ],
+          "answer": 2,
+          "why": "Paragraph 1: “<b>First</b>, a team of planners decides which questions to ask and writes them in a questionnaire.” Testing comes “only then”."
+        },
+        {
+          "q": "What happens immediately after the questionnaire is written?",
+          "options": [
+            "It is tested in a pilot.",
+            "Interviewers are trained.",
+            "The results are calculated.",
+            "The data are cleaned."
+          ],
+          "answer": 0,
+          "why": "Paragraph 1: “<b>Only then</b> is the questionnaire tested”, and paragraph 2 calls the test a pilot."
+        },
+        {
+          "q": "In one earlier survey, what was done after respondents asked what “income” meant?",
+          "options": [
+            "The question was deleted.",
+            "Interviewers explained the word to every family.",
+            "The survey was cancelled.",
+            "The word was replaced with a simpler phrase."
+          ],
+          "answer": 3,
+          "why": "Paragraph 2: “the word ‘income’ had to be <b>replaced with a simpler phrase</b> after respondents asked what it meant.”"
+        },
+        {
+          "q": "What happens after the questionnaire has been corrected?",
+          "options": [
+            "Interviewers go to the field.",
+            "A second, smaller test is held.",
+            "The data are published.",
+            "The first report is released."
+          ],
+          "answer": 1,
+          "why": "Paragraph 2: “After the questionnaire is corrected, <b>a second, smaller test is held</b> to be sure that the changes work.” Training and fieldwork come later."
+        },
+        {
+          "q": "When do interviewers take a short test?",
+          "options": [
+            "before the pilot",
+            "after the fieldwork",
+            "at the end of the training course",
+            "during the interviews"
+          ],
+          "answer": 2,
+          "why": "Paragraph 3: “<b>At the end of the course</b>, they take a short test.” The course comes before they leave for the field."
+        },
+        {
+          "q": "During the fieldwork, what must happen before an interview takes place in a household?",
+          "options": [
+            "The family is visited to explain the survey and to ask for permission.",
+            "The supervisors check the answers.",
+            "The data are cleaned.",
+            "The questionnaire is tested."
+          ],
+          "answer": 0,
+          "why": "Paragraph 4: each household “is first visited to explain the purpose of the survey and to ask for permission; the interview takes place <b>only after the family agrees</b>.”"
+        },
+        {
+          "q": "When are the mistakes found by supervisors corrected?",
+          "options": [
+            "after the report is published",
+            "when the pilot is held",
+            "during the interviewers’ training",
+            "before the data are sent to the central office"
+          ],
+          "answer": 3,
+          "why": "Paragraph 4: “Mistakes that are found are corrected <b>before the data are sent to the central office</b>.”"
+        },
+        {
+          "q": "When do the specialists calculate the results?",
+          "options": [
+            "before the data are cleaned",
+            "only after the data have been cleaned",
+            "during the fieldwork",
+            "before the supervisors check interviews"
+          ],
+          "answer": 1,
+          "why": "Paragraph 5: “<b>Only when this work is finished</b> [cleaning the data] do they calculate the results.”"
+        },
+        {
+          "q": "Which is the last step described in the passage?",
+          "options": [
+            "A full version of the report is published for the public.",
+            "A first report is released to the government.",
+            "Specialists clean the data.",
+            "Supervisors check a sample of interviews."
+          ],
+          "answer": 0,
+          "why": "Paragraph 5: a first report goes to the government, “and <b>a few months later a full version is published for the public</b>” – the last step. The others come earlier."
+        }
+      ]
+    }
+  ]
 }

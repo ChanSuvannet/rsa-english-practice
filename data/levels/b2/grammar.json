@@ -1,5 +1,1430 @@
 [
   {
+    "id": "reported-speech",
+    "title": "Reported speech: statements, questions and commands",
+    "goal": "Report what someone said: back-shift the tense, change the time words and keep statement word order in reported questions.",
+    "goalKm": "ប្តូរពាក្យដើមទៅជាសម្ដីដោយប្រយោលឲ្យត្រឹមត្រូវ៖ ប្តូរកិរិយាសព្ទ ពេលវេលា និងលំដាប់ពាក្យ។",
+    "learn": "<p>When the reporting verb is in the <b>past</b> (<i>said, told, asked</i>), the tense of the original words usually moves <b>one step back</b>. Pronouns and time/place words change too, because the speaker’s point of view has changed.</p>\n<table><thead><tr><th>Direct speech</th><th>Reported speech</th></tr></thead><tbody>\n<tr><td>am/is/are, do/does</td><td>was/were, did</td></tr>\n<tr><td>will, can, may</td><td>would, could, might</td></tr>\n<tr><td>has/have done, did</td><td>had done</td></tr>\n<tr><td>must</td><td>had to</td></tr>\n<tr><td>tomorrow / yesterday / today / now</td><td>the next (following) day / the day before / that day / then</td></tr>\n<tr><td>here, this</td><td>there, that</td></tr>\n</tbody></table>\n<p><b>Questions:</b> use <i>asked / wanted to know</i> + normal statement order (no do/does/did, no inversion, no question mark). Yes/no questions take <i>if</i> or <i>whether</i>. <b>Commands:</b> <i>told/asked + person + (not) to + verb</i>.</p>",
+    "learnKm": "ពេលកិរិយាសព្ទនាំសម្ដី (said, asked) ជាអតីតកាល ត្រូវប្តូរកិរិយាសព្ទថយក្រោយមួយជំហាន (will → would, has done → had done)។\nសំណួរដែលនិយាយតាមក្រោយ ប្រើលំដាប់ពាក្យធម្មតា មិនមាន do/does/did ទេ។",
+    "examples": [
+      [
+        "The minister said, “We will open the office tomorrow.” → The minister said that they <b>would open</b> the office <b>the next day</b>.",
+        "will → would; tomorrow → the next day"
+      ],
+      [
+        "“Where do you work?” → She asked me where I <b>worked</b>.",
+        "no do/does/did and no inversion in a reported question"
+      ],
+      [
+        "“Have you finished?” → He asked <b>whether</b> I <b>had finished</b>.",
+        "yes/no question → if / whether; present perfect → past perfect"
+      ],
+      [
+        "“Don’t be late.” → The manager told us <b>not to be</b> late.",
+        "command → told + person + (not) to + verb"
+      ],
+      [
+        "Sokha says, “I am busy.” → Sokha says that he <b>is</b> busy.",
+        "the reporting verb is in the present → no back-shift"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – question word order.</b> A reported question keeps statement order: “He asked where <u>I kept</u> the files”, not “where did I keep”. Do not add <i>do/does/did</i>.</p>\n<p><b class=\"t\">Trap 2 – the reporting verb.</b> Back-shift only after a past reporting verb. After <i>says / has said</i> the tense stays the same.</p>\n<p><b class=\"t\">Trap 3 – time words.</b> <i>tomorrow, yesterday, ago, here</i> become <i>the next day, the day before, before, there</i>. An exam option that keeps <i>tomorrow</i> or <i>ago</i> in a past report is wrong.</p>\n<p><b class=\"t\">Trap 4 – say or tell.</b> <i>say</i> has no person after it; <i>tell</i> needs one: “He told me that …”, “He said that …”.</p>",
+    "words": [
+      [
+        "announce",
+        "to say something officially and publicly",
+        "ប្រកាស"
+      ],
+      [
+        "enquiry",
+        "a question asking for information",
+        "ការសាកសួរ"
+      ],
+      [
+        "deadline",
+        "the last day or time to finish something",
+        "ថ្ងៃកំណត់"
+      ],
+      [
+        "postpone",
+        "to move an event to a later time",
+        "ពន្យារពេល"
+      ],
+      [
+        "confirm",
+        "to say that something is definitely true",
+        "បញ្ជាក់"
+      ],
+      [
+        "attend",
+        "to be present at a meeting or event",
+        "ចូលរួម"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "“We have completed the audit,” the team leader said. The team leader said that they ______ the audit.",
+        "options": [
+          "completes",
+          "had completed",
+          "would complete",
+          "were completing"
+        ],
+        "answer": 1,
+        "why": "The reporting verb <i>said</i> is past, so the present perfect moves back to the past perfect <b>had completed</b>. <i>would complete</i> refers to the future; <i>completes</i> is not back-shifted."
+      },
+      {
+        "q": "The inspector asked me, “Where do you keep the original contracts?” The inspector asked me where I ______ the original contracts.",
+        "options": [
+          "did I keep",
+          "do I keep",
+          "kept",
+          "have I kept"
+        ],
+        "answer": 2,
+        "why": "A reported question uses statement word order and a back-shifted tense: <b>kept</b>. <i>did I keep</i> and <i>do I keep</i> keep the question order; <i>have I kept</i> changes the meaning."
+      },
+      {
+        "q": "“Is the new database working?” the minister asked. The minister asked ______ the new database was working.",
+        "options": [
+          "whether",
+          "that",
+          "what",
+          "did"
+        ],
+        "answer": 0,
+        "why": "A yes/no question is reported with <i>if</i> or <b>whether</b>. <i>that</i> is for statements, <i>what</i> asks for information, and <i>did</i> is not used in reported questions."
+      },
+      {
+        "q": "“Can you attend the ASEAN meeting next week?” she asked me. She asked me if I ______ the ASEAN meeting the following week.",
+        "options": [
+          "can to attend",
+          "attend to",
+          "to attend",
+          "could attend"
+        ],
+        "answer": 3,
+        "why": "<i>can</i> becomes <b>could</b> after the past reporting verb <i>asked</i>, and <i>the following week</i> confirms the past point of view. The other options are not correct verb forms here."
+      },
+      {
+        "q": "“We must finish the translation by noon,” he said. He said that they ______ the translation by noon.",
+        "options": [
+          "must to finish",
+          "had to finish",
+          "had finish",
+          "has to finish"
+        ],
+        "answer": 1,
+        "why": "After <i>said</i>, <i>must</i> becomes <b>had to</b>. <i>must to</i> and <i>had finish</i> are ungrammatical, and <i>has to</i> is present tense and does not agree with <i>they</i>."
+      },
+      {
+        "q": "“I met the governor here yesterday,” the delegate said. He said that he had met the governor ______.",
+        "options": [
+          "there the day before",
+          "here yesterday",
+          "here the day before",
+          "there yesterday"
+        ],
+        "answer": 0,
+        "why": "In a past report, <i>here → there</i> and <i>yesterday → the day before</i>. Each of the other options leaves one of the two words unchanged."
+      },
+      {
+        "q": "“Please send me the figures by Monday,” Ms Dara said to the assistant. Ms Dara asked the assistant ______ her the figures by Monday.",
+        "options": [
+          "send",
+          "sending",
+          "to send",
+          "that he send"
+        ],
+        "answer": 2,
+        "why": "A request is reported with <i>asked + person + to + verb</i>: <b>to send</b>. A bare verb, an <i>-ing</i> form or a <i>that</i> clause does not follow <i>asked</i> in this pattern."
+      },
+      {
+        "q": "“My team will visit your office tomorrow,” said Mr Vireak to us. Mr Vireak told us that ______ team would visit our office the next day.",
+        "options": [
+          "my",
+          "our",
+          "your",
+          "his"
+        ],
+        "answer": 3,
+        "why": "The speaker is Mr Vireak, so <i>my</i> becomes <b>his</b>. <i>our</i> and <i>your</i> would point to the wrong people; <i>my</i> is not changed from the new speaker’s view."
+      },
+      {
+        "q": "“Have you ever worked in a provincial office?” the interviewer asked. The interviewer asked me if I ______ in a provincial office.",
+        "options": [
+          "have ever worked",
+          "had ever worked",
+          "would ever work",
+          "did ever work"
+        ],
+        "answer": 1,
+        "why": "A present perfect question becomes the past perfect: <b>had ever worked</b>. <i>would work</i> changes the time reference, and <i>did ever work</i> is a question form."
+      },
+      {
+        "q": "“What time does the training start?” a participant asked. A participant asked what time the training ______.",
+        "options": [
+          "started",
+          "did start",
+          "starting",
+          "would be started"
+        ],
+        "answer": 0,
+        "why": "A reported question has statement order and a back-shifted verb: <b>started</b>. <i>did start</i> keeps the auxiliary of the question; <i>starting</i> has no tense; <i>would be started</i> is passive and wrong."
+      },
+      {
+        "q": "The chief of the office ______ us that the meeting had been postponed.",
+        "options": [
+          "said",
+          "spoke",
+          "told",
+          "talked"
+        ],
+        "answer": 2,
+        "why": "<i>tell</i> needs a person after it: <b>told us that</b>. <i>said</i> would need <i>said that</i> without <i>us</i>; <i>spoke</i> and <i>talked</i> are not followed by a <i>that</i> clause."
+      },
+      {
+        "q": "“Why didn’t you report the error?” the supervisor asked him. The supervisor asked him why he ______ the error.",
+        "options": [
+          "didn’t he report",
+          "did he not report",
+          "not reported",
+          "had not reported"
+        ],
+        "answer": 3,
+        "why": "The past simple question becomes <b>had not reported</b> in statement order. The other options keep question order or have no auxiliary verb."
+      },
+      {
+        "q": "“Don’t be late for the briefing,” the manager warned them. The manager warned them ______ late for the briefing.",
+        "options": [
+          "not to be",
+          "don’t be",
+          "not be",
+          "to being not"
+        ],
+        "answer": 0,
+        "why": "A negative command is reported with <b>not to + verb</b>. <i>don’t be</i> keeps the direct form; <i>not be</i> lacks <i>to</i>; <i>to being not</i> is ungrammatical."
+      },
+      {
+        "q": "“I am going to resign next month,” the clerk said. The clerk said he ______ the following month.",
+        "options": [
+          "is going to resign",
+          "was going to resign",
+          "were going to resign",
+          "going to resign"
+        ],
+        "answer": 1,
+        "why": "<i>am going to</i> becomes <b>was going to</b> after <i>said</i>; the pronoun is <i>he</i>, so <i>were</i> is wrong. <i>is going to</i> and <i>going to</i> do not suit <i>the following month</i>."
+      },
+      {
+        "q": "“Who is responsible for the delay?” the minister asked. The minister wanted to know who ______ for the delay.",
+        "options": [
+          "responsible was",
+          "were responsible",
+          "was responsible",
+          "did responsible"
+        ],
+        "answer": 2,
+        "why": "A reported question uses statement order: <b>who was responsible</b>. <i>responsible was</i> reverses the order; <i>were</i> does not agree with <i>who</i> here; <i>did</i> is not used with <i>be</i>."
+      },
+      {
+        "q": "“You should apply before the deadline,” the HR officer said to me. The HR officer said that I ______ before the deadline.",
+        "options": [
+          "shall apply",
+          "should to apply",
+          "should applied",
+          "should apply"
+        ],
+        "answer": 3,
+        "why": "<i>should</i> does not change in reported speech: <b>should apply</b>. <i>shall</i> is a different modal, and the other two options are ungrammatical."
+      },
+      {
+        "q": "“The law was passed two years ago,” he said. He said that the law had been passed two years ______.",
+        "options": [
+          "before",
+          "ago",
+          "after",
+          "later"
+        ],
+        "answer": 0,
+        "why": "In a past report, <i>ago</i> becomes <b>before</b> (or <i>earlier</i>). <i>ago</i> measures time from the present; <i>after</i> and <i>later</i> point forward, not back."
+      },
+      {
+        "q": "“Will the new system reduce costs?” the Minister asked. The Minister asked if the new system ______ costs.",
+        "options": [
+          "was reducing",
+          "would reduce",
+          "did reduce",
+          "would it reduce"
+        ],
+        "answer": 1,
+        "why": "<i>will</i> becomes <b>would</b> after <i>asked</i>, and the order is that of a statement. <i>would it reduce</i> keeps the question order; <i>did reduce</i> changes the time."
+      },
+      {
+        "q": "Sokha says, “I am preparing the speech.” Sokha says that he ______ the speech.",
+        "options": [
+          "was preparing",
+          "had been preparing",
+          "is preparing",
+          "would prepare"
+        ],
+        "answer": 2,
+        "why": "The reporting verb <i>says</i> is present, so there is no back-shift: <b>is preparing</b>. The other options are past forms, which need a past reporting verb."
+      },
+      {
+        "q": "“I saw the minister at the airport last night,” she said. She said that she ______ the minister at the airport the night before.",
+        "options": [
+          "sees",
+          "has seen",
+          "would see",
+          "had seen"
+        ],
+        "answer": 3,
+        "why": "A past event becomes the past perfect in a report: <b>had seen</b>. <i>sees</i> and <i>has seen</i> are present forms, and <i>would see</i> is a future-in-the-past form."
+      }
+    ]
+  },
+  {
+    "id": "reporting-verbs",
+    "title": "Reporting verbs and their patterns",
+    "goal": "Use verbs such as advise, warn, deny, suggest, accuse and insist with the correct pattern after them.",
+    "goalKm": "ប្រើកិរិយាសព្ទនាំសម្ដី (advise, deny, suggest, accuse…) ជាមួយរចនាសម្ព័ន្ធត្រឹមត្រូវ។",
+    "learn": "<p>Each reporting verb has its own pattern. Learn the verb together with what follows it.</p>\n<table><thead><tr><th>Pattern</th><th>Verbs</th></tr></thead><tbody>\n<tr><td>verb + <b>person + to + verb</b></td><td>advise, warn, remind, urge, invite, persuade, tell, order</td></tr>\n<tr><td>verb + <b>to + verb</b></td><td>promise, refuse, agree, offer, threaten</td></tr>\n<tr><td>verb + <b>-ing</b></td><td>deny, admit, suggest, recommend, mention</td></tr>\n<tr><td>verb + <b>person + preposition + -ing</b></td><td>accuse sb <i>of</i>, blame sb <i>for</i>, thank sb <i>for</i>, congratulate sb <i>on</i></td></tr>\n<tr><td>verb + <b>preposition + -ing</b></td><td>insist <i>on</i>, apologise <i>for</i>, complain <i>about</i>, warn <i>against</i></td></tr>\n<tr><td>verb + <b>that</b> clause</td><td>announce, claim, explain, insist, suggest (that sb <i>should</i> do)</td></tr>\n</tbody></table>",
+    "learnKm": "កិរិយាសព្ទនីមួយៗមានរបៀបតាមក្រោយរៀងៗខ្លួន៖ advise someone to do, deny doing, suggest doing, accuse someone of doing។\nត្រូវចងចាំកិរិយាសព្ទជាមួយរចនាសម្ព័ន្ធរបស់វាជាក្រុម។",
+    "examples": [
+      [
+        "The manager <b>advised</b> us <b>to submit</b> the form early.",
+        "advise + person + to-infinitive"
+      ],
+      [
+        "The driver <b>denied breaking</b> the speed limit.",
+        "deny + -ing (never deny to do)"
+      ],
+      [
+        "She <b>suggested holding</b> the meeting online.",
+        "suggest + -ing (never suggest sb to do)"
+      ],
+      [
+        "The auditor <b>accused</b> the clerk <b>of altering</b> the records.",
+        "accuse + person + of + -ing"
+      ],
+      [
+        "The director <b>insisted on</b> checking every invoice.",
+        "insist + on + -ing"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – suggest.</b> Say “suggested <u>doing</u>” or “suggested that we <u>should do</u>”. Never “suggested me to do”.</p>\n<p><b class=\"t\">Trap 2 – the preposition.</b> <i>accuse … <u>of</u></i>, <i>blame … <u>for</u></i>, <i>congratulate … <u>on</u></i>, <i>insist <u>on</u></i>, <i>apologise <u>for</u></i>. A wrong preposition makes the option wrong.</p>\n<p><b class=\"t\">Trap 3 – person or no person.</b> <i>tell, advise, warn, remind</i> need a person; <i>say, suggest, explain, announce</i> do not take a person directly (explain <u>to</u> sb).</p>\n<p><b class=\"t\">Trap 4 – -ing or to.</b> <i>deny, admit, recommend</i> + -ing; <i>promise, refuse, agree</i> + to-infinitive.</p>",
+    "words": [
+      [
+        "deny",
+        "to say that you did not do something",
+        "បដិសេធ"
+      ],
+      [
+        "admit",
+        "to agree that something bad is true",
+        "ទទួលស្គាល់"
+      ],
+      [
+        "accuse",
+        "to say that someone did something wrong",
+        "ចោទប្រកាន់"
+      ],
+      [
+        "insist",
+        "to say firmly that something must happen",
+        "ទទូចឲ្យ"
+      ],
+      [
+        "warn",
+        "to tell someone about a danger or problem",
+        "ព្រមាន"
+      ],
+      [
+        "persuade",
+        "to make someone agree to do something",
+        "បញ្ចុះបញ្ចូល"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "The officer denied ______ the confidential file to the journalist.",
+        "options": [
+          "to give",
+          "give",
+          "giving",
+          "to giving"
+        ],
+        "answer": 2,
+        "why": "<i>deny</i> is followed by an <i>-ing</i> form: <b>denied giving</b>. <i>to give</i> and <i>give</i> do not follow <i>deny</i>; <i>to giving</i> is ungrammatical."
+      },
+      {
+        "q": "The minister warned the staff ______ personal phones in the examination hall.",
+        "options": [
+          "against using",
+          "not use",
+          "to not using",
+          "for using"
+        ],
+        "answer": 0,
+        "why": "<i>warn sb against + -ing</i>: <b>against using</b>. <i>not use</i> lacks <i>to</i>; <i>to not using</i> mixes two patterns; <i>for</i> is the wrong preposition."
+      },
+      {
+        "q": "The ombudsman accused the contractor ______ false invoices.",
+        "options": [
+          "for submitting",
+          "of submit",
+          "to submit",
+          "of submitting"
+        ],
+        "answer": 3,
+        "why": "<i>accuse sb of + -ing</i>: <b>of submitting</b>. <i>for</i> is the pattern of <i>blame</i>, <i>of submit</i> needs the <i>-ing</i> form, and <i>to submit</i> does not follow <i>accuse</i>."
+      },
+      {
+        "q": "The deputy governor insisted ______ a written report before any payment was made.",
+        "options": [
+          "to have",
+          "on having",
+          "in having",
+          "for having"
+        ],
+        "answer": 1,
+        "why": "<i>insist on + -ing</i>: <b>on having</b>. <i>to have</i> does not follow <i>insist</i>; <i>in</i> and <i>for</i> are the wrong prepositions."
+      },
+      {
+        "q": "My supervisor advised me ______ the application early.",
+        "options": [
+          "submit",
+          "submitting",
+          "to submit",
+          "that submit"
+        ],
+        "answer": 2,
+        "why": "<i>advise + person + to-infinitive</i>: <b>to submit</b>. A bare verb or an <i>-ing</i> form cannot follow <i>advised me</i>, and <i>that submit</i> is not a correct clause."
+      },
+      {
+        "q": "The spokesperson ______ that the new visa rules would take effect in January.",
+        "options": [
+          "announced",
+          "told",
+          "reminded",
+          "convinced"
+        ],
+        "answer": 0,
+        "why": "<b>announced</b> can be followed directly by a <i>that</i> clause. <i>told</i>, <i>reminded</i> and <i>convinced</i> need a person (<i>told us that…</i>)."
+      },
+      {
+        "q": "The committee members ______ the chairman on his re-election.",
+        "options": [
+          "accused",
+          "warned",
+          "thanked",
+          "congratulated"
+        ],
+        "answer": 3,
+        "why": "Only <b>congratulated</b> takes <i>sb on</i>. <i>accuse</i> takes <i>of</i>, <i>warn</i> takes <i>against / to</i>, and <i>thank</i> takes <i>for</i>."
+      },
+      {
+        "q": "She promised ______ the complaints before the end of the month.",
+        "options": [
+          "investigating",
+          "to investigate",
+          "investigate",
+          "that investigate"
+        ],
+        "answer": 1,
+        "why": "<i>promise + to-infinitive</i>: <b>to investigate</b>. <i>investigating</i> and the bare verb are not used after <i>promise</i>, and <i>that investigate</i> is not a correct clause."
+      },
+      {
+        "q": "The audit team recommended that the ministry ______ its procurement procedures.",
+        "options": [
+          "should review",
+          "to review",
+          "reviewing",
+          "reviews"
+        ],
+        "answer": 0,
+        "why": "<i>recommend that + sb + should + verb</i>: <b>should review</b>. <i>to review</i> and <i>reviewing</i> do not fit after <i>that</i> with a subject, and <i>reviews</i> is the wrong verb form."
+      },
+      {
+        "q": "The manager refused ______ the leave request without a doctor’s letter.",
+        "options": [
+          "approving",
+          "approve",
+          "to approve",
+          "for approve"
+        ],
+        "answer": 2,
+        "why": "<i>refuse + to-infinitive</i>: <b>to approve</b>. <i>refuse</i> is never followed by an <i>-ing</i> form or a bare verb."
+      },
+      {
+        "q": "The trainer reminded the participants ______ their certificates at the end of the course.",
+        "options": [
+          "collect",
+          "to collect",
+          "collecting",
+          "that to collect"
+        ],
+        "answer": 1,
+        "why": "<i>remind + person + to-infinitive</i>: <b>to collect</b>. The bare verb and <i>-ing</i> form are wrong, and <i>that to collect</i> mixes two patterns."
+      },
+      {
+        "q": "The clerk apologised ______ the wrong form to me.",
+        "options": [
+          "to give",
+          "giving",
+          "for to give",
+          "for giving"
+        ],
+        "answer": 3,
+        "why": "<i>apologise for + -ing</i>: <b>for giving</b>. <i>to give</i> and <i>giving</i> lack the preposition; <i>for to give</i> is ungrammatical."
+      },
+      {
+        "q": "The ministry urged citizens ______ their tax returns before the deadline.",
+        "options": [
+          "to file",
+          "filing",
+          "file",
+          "that file"
+        ],
+        "answer": 0,
+        "why": "<i>urge + person + to-infinitive</i>: <b>to file</b>. The other options cannot follow <i>urged citizens</i>."
+      },
+      {
+        "q": "The director suggested ______ the meeting until the following week.",
+        "options": [
+          "to postpone",
+          "us to postpone",
+          "postponing",
+          "postpone"
+        ],
+        "answer": 2,
+        "why": "<i>suggest + -ing</i>: <b>postponing</b>. <i>suggest</i> is never followed by <i>to</i> + verb, with or without a person, and not by a bare verb."
+      },
+      {
+        "q": "The inspector blamed the delay ______ poor communication between departments.",
+        "options": [
+          "of",
+          "in",
+          "by",
+          "on"
+        ],
+        "answer": 3,
+        "why": "<i>blame something on something</i>: <b>on</b>. (<i>blame sb for something</i> is the other pattern.) <i>of</i>, <i>in</i> and <i>by</i> do not combine with <i>blame</i>."
+      },
+      {
+        "q": "The mayor ______ the residents that the market would be rebuilt.",
+        "options": [
+          "suggested",
+          "assured",
+          "said",
+          "mentioned"
+        ],
+        "answer": 1,
+        "why": "<i>assure + person + that</i>: <b>assured</b>. <i>suggested</i>, <i>said</i> and <i>mentioned</i> cannot be followed directly by a person (<i>said to the residents</i>)."
+      },
+      {
+        "q": "The new employee admitted ______ the deadline because he had misread the schedule.",
+        "options": [
+          "missing",
+          "to miss",
+          "miss",
+          "that miss"
+        ],
+        "answer": 0,
+        "why": "<i>admit + -ing</i>: <b>missing</b>. <i>to miss</i> and the bare verb do not follow <i>admit</i>; <i>that miss</i> is not a correct clause."
+      },
+      {
+        "q": "The officials ______ the visitors not to take photographs inside the archive.",
+        "options": [
+          "suggested",
+          "said",
+          "explained",
+          "told"
+        ],
+        "answer": 3,
+        "why": "<i>tell + person + not to + verb</i>: <b>told</b>. <i>suggested</i>, <i>said</i> and <i>explained</i> are not followed directly by a person plus an infinitive."
+      },
+      {
+        "q": "The delegation agreed ______ the joint statement after three days of talks.",
+        "options": [
+          "signing",
+          "sign",
+          "to sign",
+          "that sign"
+        ],
+        "answer": 2,
+        "why": "<i>agree + to-infinitive</i>: <b>to sign</b>. <i>agree</i> is not followed by an <i>-ing</i> form or a bare verb."
+      },
+      {
+        "q": "Several staff complained ______ the heavy workload to the head of department.",
+        "options": [
+          "on",
+          "about",
+          "at",
+          "with"
+        ],
+        "answer": 1,
+        "why": "<i>complain about</i>: <b>about</b>. <i>on</i>, <i>at</i> and <i>with</i> are not the preposition used with <i>complain</i> for the thing you are unhappy with."
+      }
+    ]
+  },
+  {
+    "id": "relative-clauses-advanced",
+    "title": "Relative clauses: non-defining, whose, preposition + which/whom, reduced clauses",
+    "goal": "Choose the right relative word, add extra information with commas, and shorten relative clauses with -ing and -ed.",
+    "goalKm": "ប្រើឃ្លាសព្ទសម្ព័ន្ធកម្រិតខ្ពស់៖ ឃ្លាបន្ថែមព័ត៌មាន whose, preposition + which/whom និងឃ្លាខ្លី។",
+    "learn": "<p>A <b>defining</b> clause says which person or thing we mean (no commas). A <b>non-defining</b> clause only adds extra information: it has <b>commas</b>, and you must use <i>who / whom / which / whose</i> – never <i>that</i>.</p>\n<table><thead><tr><th>Type</th><th>Example</th></tr></thead><tbody>\n<tr><td>Non-defining</td><td>The Governor, <b>who</b> was elected in 2022, opened the school.</td></tr>\n<tr><td>whose + noun</td><td>The village <b>whose</b> road was repaired is happy.</td></tr>\n<tr><td>preposition + which / whom</td><td>The meeting <b>at which</b> we agreed … / the officer <b>to whom</b> I wrote …</td></tr>\n<tr><td>quantity + of which / whom</td><td>…200 staff, <b>most of whom</b> work in the provinces.</td></tr>\n<tr><td>which = the whole clause</td><td>He passed the exam, <b>which</b> surprised everyone.</td></tr>\n<tr><td>reduced clause</td><td>The staff <b>working</b> in the provinces … / the report <b>approved</b> by the Council …</td></tr>\n</tbody></table>\n<p>Use <i>where</i> for places, <i>when</i> for times, <i>why</i> after <i>reason</i>.</p>",
+    "learnKm": "ឃ្លាបន្ថែមព័ត៌មាន (មានក្បៀស) មិនប្រើ that ទេ ប្រើ who/which។ whose បង្ហាញភាពជាម្ចាស់។ preposition អាចនៅមុខ which/whom (to whom, in which)។ ឃ្លាខ្លីប្រើ -ing (សកម្ម) ឬ -ed (អកម្ម)។",
+    "examples": [
+      [
+        "The report, <b>which</b> was published last week, criticises the old system.",
+        "non-defining → commas and which (not that)"
+      ],
+      [
+        "The village <b>whose</b> road was repaired is happy.",
+        "whose = of the village"
+      ],
+      [
+        "The officer <b>to whom</b> I wrote has been transferred.",
+        "preposition + whom"
+      ],
+      [
+        "The staff <b>working</b> in remote areas get an allowance.",
+        "reduced active: who work → working"
+      ],
+      [
+        "The documents <b>approved</b> by the Council are online.",
+        "reduced passive: which were approved → approved"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – that after a comma.</b> After a comma never use <i>that</i>: “The report, <u>which</u> …”.</p>\n<p><b class=\"t\">Trap 2 – preposition position.</b> With <i>preposition + which/whom</i> do not add the pronoun again: “the officer to whom I wrote”, not “to whom I wrote <u>him</u>”.</p>\n<p><b class=\"t\">Trap 3 – whose vs who’s.</b> <i>whose</i> + noun shows possession (the man <u>whose</u> car …).</p>\n<p><b class=\"t\">Trap 4 – reduced clauses.</b> Use <i>-ing</i> for an active meaning (staff <u>working</u>) and <i>-ed</i> for a passive meaning (funds <u>allocated</u>). Do not keep <i>which/who</i> and drop the verb: “which approved”.</p>",
+    "words": [
+      [
+        "headquarters",
+        "the main office of an organisation",
+        "ទីស្នាក់ការកណ្តាល"
+      ],
+      [
+        "allocate",
+        "to give an amount of money or resources for a purpose",
+        "បែងចែក (ថវិកា)"
+      ],
+      [
+        "proposal",
+        "a plan or suggestion put forward for discussion",
+        "សំណើ"
+      ],
+      [
+        "delegate",
+        "a person sent to represent others at a meeting",
+        "សមាជិកគណៈប្រតិភូ"
+      ],
+      [
+        "tender",
+        "a formal offer to do work for a fixed price",
+        "ការដេញថ្លៃ"
+      ],
+      [
+        "donor",
+        "a person or country that gives money or aid",
+        "ម្ចាស់ជំនួយ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "My uncle, ______ works at the Ministry of Interior, will retire next year.",
+        "options": [
+          "that",
+          "which",
+          "what",
+          "who"
+        ],
+        "answer": 3,
+        "why": "A non-defining clause about a person uses <b>who</b>. <i>that</i> cannot be used after a comma; <i>which</i> is for things; <i>what</i> is not a relative word here."
+      },
+      {
+        "q": "The report, ______ was published last week, criticises the old procurement system.",
+        "options": [
+          "that",
+          "which",
+          "who",
+          "what"
+        ],
+        "answer": 1,
+        "why": "After a comma we use <b>which</b> for a thing. <i>that</i> is not allowed in a non-defining clause, <i>who</i> is for people, and <i>what</i> is wrong."
+      },
+      {
+        "q": "The officer to ______ the complaint was addressed has been transferred.",
+        "options": [
+          "whom",
+          "who",
+          "which",
+          "whose"
+        ],
+        "answer": 0,
+        "why": "After a preposition, a person needs <b>whom</b>. <i>who</i> cannot follow a preposition, <i>which</i> is for things, and <i>whose</i> shows possession."
+      },
+      {
+        "q": "The only candidate ______ passed all three tests was Ms Chantha.",
+        "options": [
+          "whom",
+          "which",
+          "who",
+          "whose"
+        ],
+        "answer": 2,
+        "why": "The clause needs a subject for <i>passed</i>, and the noun is a person: <b>who</b>. <i>whom</i> is for objects, <i>which</i> is for things, and <i>whose</i> needs a noun after it."
+      },
+      {
+        "q": "The documents ______ by the Council of Ministers are available on the ministry’s website.",
+        "options": [
+          "approved",
+          "approving",
+          "which approving",
+          "who approved"
+        ],
+        "answer": 0,
+        "why": "The documents <i>were approved</i>, so the reduced passive is <b>approved</b>. <i>approving</i> is active; <i>which approving</i> has no auxiliary; <i>who</i> cannot refer to documents."
+      },
+      {
+        "q": "The staff ______ in the rural districts receive an extra allowance.",
+        "options": [
+          "worked",
+          "to work",
+          "have working",
+          "working"
+        ],
+        "answer": 3,
+        "why": "The staff do the working, so the reduced active clause is <b>working</b> (= who work). <i>worked</i> would be passive in meaning, and <i>have working</i> is ungrammatical."
+      },
+      {
+        "q": "The workshop, ______ I learned a great deal, was organised by the Royal School of Administration.",
+        "options": [
+          "that",
+          "which",
+          "in which",
+          "whose"
+        ],
+        "answer": 2,
+        "why": "We learn <i>in</i> a workshop, so the preposition must stay: <b>in which</b>. <i>which</i> alone leaves <i>in</i> missing, <i>that</i> is not used after a comma, and <i>whose</i> does not fit."
+      },
+      {
+        "q": "All the equipment ______ the school needs has been ordered.",
+        "options": [
+          "what",
+          "that",
+          "who",
+          "whose"
+        ],
+        "answer": 1,
+        "why": "After <i>all</i> + noun we use <b>that</b>. <i>what</i> already contains its noun; <i>who</i> is for people; <i>whose</i> needs a noun after it."
+      },
+      {
+        "q": "The manager, ______ everyone respected, retired last month.",
+        "options": [
+          "which",
+          "whom",
+          "whose",
+          "that"
+        ],
+        "answer": 1,
+        "why": "The clause refers to a person who is the object of <i>respected</i>, and it has a comma: <b>whom</b>. <i>which</i> is for things, <i>whose</i> shows possession, and <i>that</i> is not allowed after a comma."
+      },
+      {
+        "q": "The proposal, the details of ______ were not made public, was rejected.",
+        "options": [
+          "which",
+          "whom",
+          "them",
+          "that"
+        ],
+        "answer": 0,
+        "why": "<i>the details of + thing</i> → <b>of which</b>. <i>whom</i> is for people, <i>them</i> cannot link two clauses, and <i>that</i> cannot follow a preposition."
+      },
+      {
+        "q": "He has three offices, two of ______ are in the provinces.",
+        "options": [
+          "who",
+          "that",
+          "them",
+          "which"
+        ],
+        "answer": 3,
+        "why": "Offices are things, and a clause that begins with a quantity needs <b>of which</b>. <i>who</i> is for people, <i>that</i> cannot follow a preposition, and <i>them</i> would make two sentences run together."
+      },
+      {
+        "q": "Last year the department hired 40 interns, ______ surprised everyone.",
+        "options": [
+          "that",
+          "what",
+          "which",
+          "who"
+        ],
+        "answer": 2,
+        "why": "<b>which</b> refers to the whole idea in the main clause and follows a comma. <i>that</i> is not used after a comma, <i>what</i> is wrong, and <i>who</i> would refer to people only."
+      },
+      {
+        "q": "The law ______ in 2019 has reduced the time needed to register a business.",
+        "options": [
+          "passing",
+          "to pass",
+          "passed",
+          "which pass"
+        ],
+        "answer": 2,
+        "why": "The law was passed, so the reduced passive is <b>passed</b>. <i>passing</i> is active, <i>to pass</i> expresses purpose, and <i>which pass</i> does not agree with <i>law</i>."
+      },
+      {
+        "q": "The funds ______ for rural schools were used for roads instead.",
+        "options": [
+          "allocating",
+          "allocate",
+          "which allocating",
+          "allocated"
+        ],
+        "answer": 3,
+        "why": "The funds <i>were allocated</i>, so the reduced passive is <b>allocated</b>. <i>allocating</i> would mean the funds did the allocating; <i>which allocating</i> has no auxiliary verb."
+      },
+      {
+        "q": "The village ______ the festival is held every year is in Siem Reap Province.",
+        "options": [
+          "where",
+          "which",
+          "what",
+          "who"
+        ],
+        "answer": 0,
+        "why": "<b>where</b> replaces <i>in which</i> for a place. <i>which</i> would need a preposition, <i>what</i> is wrong, and <i>who</i> is for people."
+      },
+      {
+        "q": "She is the colleague ______ advice I always follow.",
+        "options": [
+          "who",
+          "whose",
+          "whom",
+          "which"
+        ],
+        "answer": 1,
+        "why": "<i>whose</i> + noun shows possession: <b>whose</b> advice = her advice. <i>who</i> and <i>whom</i> cannot come before a noun here, and <i>which</i> is for things."
+      },
+      {
+        "q": "The conference, ______ several ministers spoke, lasted three days.",
+        "options": [
+          "at which",
+          "which",
+          "that",
+          "whose"
+        ],
+        "answer": 0,
+        "why": "We speak <i>at</i> a conference, so the preposition is kept: <b>at which</b>. <i>which</i> alone leaves the preposition out, <i>that</i> is not used after a comma, and <i>whose</i> does not fit."
+      },
+      {
+        "q": "The man ______ the speech is the new Secretary of State.",
+        "options": [
+          "given",
+          "giving",
+          "gave",
+          "who giving"
+        ],
+        "answer": 1,
+        "why": "The man is the one who is giving the speech: reduced active <b>giving</b>. <i>given</i> would be passive, <i>gave</i> adds a second main verb, and <i>who giving</i> has no auxiliary."
+      },
+      {
+        "q": "The year ______ Cambodia joined ASEAN was 1999.",
+        "options": [
+          "which",
+          "where",
+          "when",
+          "whom"
+        ],
+        "answer": 2,
+        "why": "For a time we use <b>when</b>. <i>where</i> is for places, <i>which</i> would need a preposition, and <i>whom</i> is for people."
+      },
+      {
+        "q": "The employees ______ names were on the list received a letter.",
+        "options": [
+          "who",
+          "whom",
+          "which",
+          "whose"
+        ],
+        "answer": 3,
+        "why": "<i>whose</i> + noun shows possession: <b>whose</b> names. <i>who</i>, <i>whom</i> and <i>which</i> cannot stand directly in front of a noun like this."
+      }
+    ]
+  },
+  {
+    "id": "verbs-change-meaning",
+    "title": "Verbs that change meaning: -ing or to + verb",
+    "goal": "Choose between -ing and to + verb after stop, remember, forget, regret, try, mean and go on, because the meaning changes.",
+    "goalKm": "ដឹងថា stop, remember, forget, regret, try, mean, go on ប្តូរអត្ថន័យ តាម -ing ឬ to + verb។",
+    "learn": "<p>With these verbs both forms are possible, but the <b>meaning is different</b>. Read the whole sentence to see which meaning is needed.</p>\n<table><thead><tr><th>Verb</th><th>+ -ing</th><th>+ to + verb</th></tr></thead><tbody>\n<tr><td>stop</td><td>stop doing = finish, quit</td><td>stop to do = stop in order to do</td></tr>\n<tr><td>remember / forget</td><td>an action in the past (I remember <i>locking</i> it)</td><td>a duty or plan (remember <i>to lock</i> it)</td></tr>\n<tr><td>regret</td><td>regret doing = sorry about the past</td><td>regret to say / inform = sorry to give bad news</td></tr>\n<tr><td>try</td><td>try doing = test something to see the result</td><td>try to do = make an effort</td></tr>\n<tr><td>mean</td><td>mean doing = involve</td><td>mean to do = intend</td></tr>\n<tr><td>go on</td><td>go on doing = continue</td><td>go on to do = do the next thing</td></tr>\n</tbody></table>",
+    "learnKm": "remember to do = ចាំថាត្រូវធ្វើ (នៅមុខ) ចំណែក remember doing = ចាំថាបានធ្វើ (រួចហើយ)។\nstop doing = ឈប់ធ្វើ ចំណែក stop to do = ឈប់ដើម្បីធ្វើអ្វីមួយ។",
+    "examples": [
+      [
+        "He stopped <b>to buy</b> water on the way.",
+        "stopped in order to buy"
+      ],
+      [
+        "She stopped <b>talking</b> when the director came in.",
+        "finished the action of talking"
+      ],
+      [
+        "I remember <b>meeting</b> the Governor in 2015.",
+        "memory of a past action"
+      ],
+      [
+        "Remember <b>to lock</b> the office.",
+        "a duty for the future"
+      ],
+      [
+        "We regret <b>to inform</b> you that the course is full.",
+        "regret to + verb = bad news now"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the time order.</b> <i>remember / forget / regret + to</i> looks forward or is happening now; <i>+ -ing</i> looks back at something already done.</p>\n<p><b class=\"t\">Trap 2 – the context clue.</b> A word like <i>when the alarm rang</i> or <i>on the way</i> tells you if the action was interrupted (-ing) or done for a purpose (to).</p>\n<p><b class=\"t\">Trap 3 – try.</b> <i>try to</i> = make an effort (success unknown); <i>try -ing</i> = do it as a test.</p>\n<p><b class=\"t\">Trap 4 – go on.</b> <i>went on speaking</i> = did not stop; <i>went on to speak</i> = then spoke next.</p>",
+    "words": [
+      [
+        "interrupt",
+        "to stop someone or something for a short time",
+        "ផ្អាក / រំខាន"
+      ],
+      [
+        "experiment",
+        "a test to see what happens",
+        "ការសាកល្បង"
+      ],
+      [
+        "regret",
+        "to feel sorry about something",
+        "សោកស្តាយ"
+      ],
+      [
+        "lock",
+        "to close with a key",
+        "ចាក់សោ"
+      ],
+      [
+        "agenda",
+        "the list of items to discuss at a meeting",
+        "របៀបវារៈ"
+      ],
+      [
+        "intend",
+        "to plan or want to do something",
+        "មានបំណង"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "On the way to the border post, the driver stopped ______ some water because he was thirsty.",
+        "options": [
+          "buy",
+          "buying",
+          "to buy",
+          "to buying"
+        ],
+        "answer": 2,
+        "why": "He stopped in order to buy water, so we use <b>to buy</b> (purpose). <i>buying</i> would mean he stopped the habit of buying water."
+      },
+      {
+        "q": "The clerk stopped ______ the complaint letters when the fire alarm rang.",
+        "options": [
+          "reading",
+          "to read",
+          "read",
+          "to reading"
+        ],
+        "answer": 0,
+        "why": "The alarm interrupted the reading, so <b>stopped reading</b>. <i>stopped to read</i> would mean he stopped something else in order to read, which does not fit the alarm."
+      },
+      {
+        "q": "I remember ______ the director in 2015, when he visited our province.",
+        "options": [
+          "to meet",
+          "meet",
+          "to have meet",
+          "meeting"
+        ],
+        "answer": 3,
+        "why": "It is a memory of a past event, so <b>meeting</b>. <i>to meet</i> would mean I remembered a duty to meet him."
+      },
+      {
+        "q": "Please remember ______ the office before you leave; the security guard goes home at six.",
+        "options": [
+          "locking",
+          "to lock",
+          "lock",
+          "having to lock"
+        ],
+        "answer": 1,
+        "why": "It is a duty for the future: <b>to lock</b>. <i>locking</i> refers to a memory of a past action."
+      },
+      {
+        "q": "She will never forget ______ the sunrise over Angkor Wat for the first time.",
+        "options": [
+          "to see",
+          "see",
+          "to be seeing",
+          "seeing"
+        ],
+        "answer": 3,
+        "why": "She remembers a past experience: <b>seeing</b>. <i>to see</i> would mean she will never forget a duty to see it."
+      },
+      {
+        "q": "Don’t forget ______ the attendance sheet to the head of department by noon.",
+        "options": [
+          "sending",
+          "to send",
+          "send",
+          "sent"
+        ],
+        "answer": 1,
+        "why": "It is something she must do: <b>to send</b>. <i>sending</i> would refer to a past action, and the bare verb and <i>sent</i> are not the right forms."
+      },
+      {
+        "q": "We regret ______ you that your application was unsuccessful.",
+        "options": [
+          "to inform",
+          "informing",
+          "inform",
+          "to informing"
+        ],
+        "answer": 0,
+        "why": "<i>regret to inform</i> is the fixed phrase for giving bad news now: <b>to inform</b>. <i>informing</i> would mean we are sorry about something we did earlier."
+      },
+      {
+        "q": "He regrets ______ the offer from the ASEAN Secretariat; he now thinks it was his best chance.",
+        "options": [
+          "to refuse",
+          "refuse",
+          "refusing",
+          "to be refused"
+        ],
+        "answer": 2,
+        "why": "He is sorry about a past action: <b>refusing</b>. <i>to refuse</i> would mean he is sorry to say that he is refusing now."
+      },
+      {
+        "q": "Taking this job will mean ______ to Siem Reap, so think carefully.",
+        "options": [
+          "to move",
+          "moving",
+          "move",
+          "moved"
+        ],
+        "answer": 1,
+        "why": "Here <i>mean</i> = involve, and it takes <b>moving</b>. <i>to move</i> would mean the job intends to move, which is illogical."
+      },
+      {
+        "q": "The officers stopped ______ a break after four hours of interviewing.",
+        "options": [
+          "taking",
+          "take",
+          "to take",
+          "to taking"
+        ],
+        "answer": 2,
+        "why": "They stopped interviewing in order to have a break: <b>to take</b> (purpose). <i>stopped taking</i> would mean they stopped having breaks."
+      },
+      {
+        "q": "After finishing the budget summary, the director went on ______ the next item on the agenda.",
+        "options": [
+          "to discuss",
+          "discussed",
+          "to discussing",
+          "discuss"
+        ],
+        "answer": 0,
+        "why": "After finishing one thing she did the next thing: <b>to discuss</b>. <i>discussing</i> would mean she continued with the same topic."
+      },
+      {
+        "q": "The speaker went on ______ for two hours although the audience wanted to leave.",
+        "options": [
+          "to talk",
+          "talk",
+          "to talking",
+          "talking"
+        ],
+        "answer": 3,
+        "why": "He did not stop; he continued: <b>talking</b>. <i>to talk</i> would mean he then did something new."
+      },
+      {
+        "q": "The office was too hot, so I tried ______ the windows, but it didn’t help.",
+        "options": [
+          "opening",
+          "to open",
+          "open",
+          "to opening"
+        ],
+        "answer": 0,
+        "why": "Opening the windows was a test to see the effect: <b>opening</b>. <i>tried to open</i> would mean the attempt itself failed, which does not match “it didn’t help”."
+      },
+      {
+        "q": "I clearly remember ______ the form, so I don’t understand why it is missing.",
+        "options": [
+          "to sign",
+          "sign",
+          "to have sign",
+          "signing"
+        ],
+        "answer": 3,
+        "why": "The speaker remembers a past action: <b>signing</b>. <i>to sign</i> would mean remembering a duty."
+      },
+      {
+        "q": "I forgot ______ the door, so someone entered the building during the night.",
+        "options": [
+          "lock",
+          "locking",
+          "to lock",
+          "to locking"
+        ],
+        "answer": 2,
+        "why": "The speaker did not do what they should have done: <b>to lock</b>. <i>locking</i> would mean he forgot an action he had already done."
+      },
+      {
+        "q": "Try ______ the new software for a week; if you don’t like it, you can go back to the old one.",
+        "options": [
+          "to use",
+          "using",
+          "use",
+          "to using"
+        ],
+        "answer": 1,
+        "why": "A short test with a possible result: <b>using</b>. <i>try to use</i> would mean make an effort, not an experiment."
+      },
+      {
+        "q": "I regret ______ the project leader about the mistake; it caused a big argument.",
+        "options": [
+          "to tell",
+          "tell",
+          "telling",
+          "to telling"
+        ],
+        "answer": 2,
+        "why": "He is sorry about a past action: <b>telling</b>. <i>to tell</i> would announce bad news now."
+      },
+      {
+        "q": "Ms Srey joined the ministry as a clerk and went on ______ Secretary of State.",
+        "options": [
+          "being",
+          "to become",
+          "becoming",
+          "to becoming"
+        ],
+        "answer": 1,
+        "why": "After being a clerk, she did the next thing in her career: <b>to become</b>. <i>being</i> or <i>becoming</i> would mean continuing the same state."
+      },
+      {
+        "q": "We didn’t mean ______ the meeting, but we had to leave because of the emergency.",
+        "options": [
+          "interrupting",
+          "interrupt",
+          "to interrupting",
+          "to interrupt"
+        ],
+        "answer": 3,
+        "why": "<i>mean to</i> = intend: <b>to interrupt</b>. <i>interrupting</i> would mean involve, which does not fit the sentence."
+      },
+      {
+        "q": "She regrets ______ to the ceremony; she should have gone.",
+        "options": [
+          "not going",
+          "not to go",
+          "to not go",
+          "no going"
+        ],
+        "answer": 0,
+        "why": "She is sorry about a past action she did not do: <b>not going</b>. <i>not to go</i> and <i>to not go</i> point to a present or future intention."
+      }
+    ]
+  },
+  {
+    "id": "modals-deduction-past",
+    "title": "Modals of deduction and past modals",
+    "goal": "Use must have, can’t have, might have, should have and needn’t have to draw conclusions about the past and to criticise or comment on past actions.",
+    "goalKm": "ប្រើ must have, can’t have, might have, should have, needn’t have ដើម្បីសន្និដ្ឋាន និងនិយាយពីអតីតកាល។",
+    "learn": "<p>Modal + <b>have + past participle</b> talks about the past. Use the situation to decide which one fits.</p>\n<table><thead><tr><th>Form</th><th>Meaning</th></tr></thead><tbody>\n<tr><td><b>must have</b> + V3</td><td>I am sure it happened (strong evidence)</td></tr>\n<tr><td><b>can’t / couldn’t have</b> + V3</td><td>I am sure it did NOT happen</td></tr>\n<tr><td><b>might / may / could have</b> + V3</td><td>it is possible that it happened</td></tr>\n<tr><td><b>should have</b> + V3</td><td>it was the right thing to do, but it did not happen (criticism)</td></tr>\n<tr><td><b>shouldn’t have</b> + V3</td><td>it happened, but it was wrong</td></tr>\n<tr><td><b>needn’t have</b> + V3</td><td>it happened, but it was not necessary</td></tr>\n</tbody></table>\n<p>For the present, use <b>must / can’t / might + base verb</b> (He <i>must be</i> in his office).</p>",
+    "learnKm": "must have + V3 = ប្រាកដថាបានកើតឡើង។ can’t have + V3 = ប្រាកដថាមិនបានកើតឡើង។ might have = ប្រហែលជា។ should have = គួរតែបានធ្វើ (តែមិនបានធ្វើ)។ needn’t have = មិនចាំបាច់ធ្វើ (តែបានធ្វើរួច)។",
+    "examples": [
+      [
+        "The lights are off, so they <b>must have left</b>.",
+        "strong evidence → must have"
+      ],
+      [
+        "He was abroad that week, so he <b>can’t have signed</b> it.",
+        "sure it did not happen → can’t have"
+      ],
+      [
+        "The fire <b>could have destroyed</b> the archive, but it did not.",
+        "a past possibility that did not happen"
+      ],
+      [
+        "We <b>should have consulted</b> the villagers first.",
+        "a past duty that was not done"
+      ],
+      [
+        "You <b>needn’t have brought</b> the file; we already have it.",
+        "you brought it, but it was not necessary"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – must or can’t.</b> The negative of <i>must have</i> is <u>can’t have</u> (not <i>mustn’t have</i>). “He can’t have seen it” = I am sure he did not.</p>\n<p><b class=\"t\">Trap 2 – evidence or opinion.</b> <i>must have</i> needs clear evidence. If the speaker says “I am not sure”, use <i>might have</i>.</p>\n<p><b class=\"t\">Trap 3 – should have or needn’t have.</b> <i>should have</i> = it did not happen but was needed; <i>needn’t have</i> = it did happen but was not needed.</p>\n<p><b class=\"t\">Trap 4 – the form.</b> After the modal use <u>have + past participle</u>, never <i>had</i> or the past simple.</p>",
+    "words": [
+      [
+        "evidence",
+        "facts that show something is true",
+        "ភស្តុតាង"
+      ],
+      [
+        "conclude",
+        "to decide something is true after thinking",
+        "សន្និដ្ឋាន"
+      ],
+      [
+        "mistake",
+        "something done wrongly",
+        "កំហុស"
+      ],
+      [
+        "unnecessary",
+        "not needed",
+        "មិនចាំបាច់"
+      ],
+      [
+        "certain",
+        "completely sure",
+        "ប្រាកដ"
+      ],
+      [
+        "leak",
+        "to let secret information become public",
+        "បែកធ្លាយ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Sokha’s lights are on and his car is outside, so he ______ in the office now.",
+        "options": [
+          "can’t be",
+          "must be",
+          "would be",
+          "needn’t be"
+        ],
+        "answer": 1,
+        "why": "The evidence (lights, car) allows a strong conclusion about the present: <b>must be</b>. <i>can’t be</i> says the opposite; <i>would be</i> and <i>needn’t be</i> do not express deduction."
+      },
+      {
+        "q": "Nobody has seen Mr Chea since Monday, and his desk is empty. He ______ for the provincial inspection already.",
+        "options": [
+          "should leave",
+          "can’t leave",
+          "must leave",
+          "must have left"
+        ],
+        "answer": 3,
+        "why": "Strong evidence about the past: <b>must have left</b>. The other options use the present form and so cannot talk about something already finished."
+      },
+      {
+        "q": "The invoice is dated 2025, so it ______ been written in 2023.",
+        "options": [
+          "can’t have",
+          "mustn’t have",
+          "couldn’t be",
+          "wouldn’t be"
+        ],
+        "answer": 0,
+        "why": "A 2025 date makes 2023 impossible: <b>can’t have been</b>. <i>mustn’t have</i> is not a form for deduction, and <i>couldn’t be</i> and <i>wouldn’t be</i> do not refer to the past."
+      },
+      {
+        "q": "I’m not sure why the delegation hasn’t arrived. They ______ stuck in traffic.",
+        "options": [
+          "should have been",
+          "must have been",
+          "might have been",
+          "needn’t have been"
+        ],
+        "answer": 2,
+        "why": "The speaker is not sure, so a possibility is needed: <b>might have been</b>. <i>must have been</i> expresses certainty; <i>should have been</i> is criticism; <i>needn’t have been</i> is about necessity."
+      },
+      {
+        "q": "The project failed because we didn’t consult the villagers. We ______ them first.",
+        "options": [
+          "must have consulted",
+          "needn’t have consulted",
+          "can’t have consulted",
+          "should have consulted"
+        ],
+        "answer": 3,
+        "why": "The action was needed but not done: <b>should have consulted</b>. The other forms say it happened, was unnecessary, or was impossible."
+      },
+      {
+        "q": "The meeting was cancelled, so you ______ prepared the slides; it was a waste of time.",
+        "options": [
+          "needn’t have",
+          "mustn’t have",
+          "can’t have",
+          "wouldn’t have"
+        ],
+        "answer": 0,
+        "why": "You prepared them, but it was not necessary: <b>needn’t have prepared</b>. <i>can’t have</i> says you did not prepare them, which contradicts the sentence."
+      },
+      {
+        "q": "The accountant says he checked the totals twice, but there are three errors. He ______ checked them carefully.",
+        "options": [
+          "must have",
+          "should have",
+          "can’t have",
+          "needn’t have"
+        ],
+        "answer": 2,
+        "why": "The errors make careful checking very unlikely: <b>can’t have checked</b>. <i>must have</i> says the opposite; <i>should have</i> would say he did not check; <i>needn’t have</i> is about necessity."
+      },
+      {
+        "q": "The streets are wet this morning, so it ______ during the night.",
+        "options": [
+          "must rain",
+          "must have rained",
+          "can’t have rained",
+          "should rain"
+        ],
+        "answer": 1,
+        "why": "Wet streets are evidence that it rained: <b>must have rained</b>. <i>must rain</i> is present, <i>can’t have rained</i> says the opposite, and <i>should rain</i> predicts the future."
+      },
+      {
+        "q": "We were lucky. The fire ______ destroyed the entire archive, but the guards acted quickly.",
+        "options": [
+          "could have",
+          "must have",
+          "needn’t have",
+          "can’t have"
+        ],
+        "answer": 0,
+        "why": "A past possibility that did not happen: <b>could have destroyed</b>. <i>must have</i> says it did; <i>can’t have</i> denies even the possibility; <i>needn’t have</i> is about necessity."
+      },
+      {
+        "q": "The report was due on Friday. It is Monday and it still has not arrived. They ______ sent it already.",
+        "options": [
+          "must have",
+          "mustn’t have",
+          "should have",
+          "needn’t have"
+        ],
+        "answer": 2,
+        "why": "The sending was expected but has not happened: <b>should have sent</b>. <i>must have</i> says it was sent; <i>can’t have</i> is a deduction; <i>needn’t have</i> is about necessity."
+      },
+      {
+        "q": "The minister looked pleased after the meeting, so the talks ______ gone well, she guessed.",
+        "options": [
+          "should have",
+          "might have",
+          "needn’t have",
+          "mustn’t have"
+        ],
+        "answer": 1,
+        "why": "She is only guessing: <b>might have gone</b>. <i>should have</i> is criticism, <i>needn’t have</i> is about necessity, and <i>mustn’t have</i> is not used for deduction."
+      },
+      {
+        "q": "Mr Sophal drove 200 km without a break and nearly had an accident. He ______ so far without resting.",
+        "options": [
+          "must have driven",
+          "needn’t have driven",
+          "can’t have driven",
+          "shouldn’t have driven"
+        ],
+        "answer": 3,
+        "why": "It was a mistake that happened: <b>shouldn’t have driven</b>. <i>must have</i> and <i>can’t have</i> would be deductions, but the driving is already a fact."
+      },
+      {
+        "q": "The exam results were posted at 8 am. Ratana is smiling, so she ______ passed.",
+        "options": [
+          "needn’t have",
+          "shouldn’t have",
+          "must have",
+          "can’t have"
+        ],
+        "answer": 2,
+        "why": "Her smile is evidence: <b>must have passed</b>. <i>can’t have</i> says the opposite; <i>needn’t have</i> and <i>shouldn’t have</i> do not make sense with a smile as evidence."
+      },
+      {
+        "q": "Everyone knew about the strike, so the manager ______ been surprised.",
+        "options": [
+          "must have",
+          "can’t have",
+          "needn’t have",
+          "mustn’t have"
+        ],
+        "answer": 1,
+        "why": "Because everybody knew, surprise is unlikely: <b>can’t have been</b>. <i>must have been</i> says the opposite; <i>needn’t have</i> and <i>mustn’t have</i> do not express deduction."
+      },
+      {
+        "q": "The roof was damaged by the storm. The contractor ______ used better materials, but he chose the cheapest.",
+        "options": [
+          "must have",
+          "can’t have",
+          "needn’t have",
+          "should have"
+        ],
+        "answer": 3,
+        "why": "The better choice was available but not taken: <b>should have used</b>. The other forms do not express a past duty that was ignored."
+      },
+      {
+        "q": "He has been working in the ministry for 30 years, so he ______ the procedures well.",
+        "options": [
+          "must know",
+          "can’t know",
+          "needn’t know",
+          "should have known"
+        ],
+        "answer": 0,
+        "why": "A strong deduction about the present: <b>must know</b>. <i>can’t know</i> says the opposite, <i>needn’t know</i> is about necessity, and <i>should have known</i> refers to the past."
+      },
+      {
+        "q": "The security guard fell asleep and the thief entered. He ______ asleep on duty.",
+        "options": [
+          "shouldn’t have been",
+          "can’t have been",
+          "needn’t have been",
+          "mightn’t been"
+        ],
+        "answer": 0,
+        "why": "He did sleep and it was wrong: <b>shouldn’t have been</b>. <i>can’t have been</i> denies that it happened; <i>needn’t have been</i> says it was unnecessary; <i>mightn’t been</i> is ungrammatical."
+      },
+      {
+        "q": "She is not at her desk, but her coat is here, so she ______ left the building.",
+        "options": [
+          "must have",
+          "can’t have",
+          "needn’t have",
+          "should have"
+        ],
+        "answer": 1,
+        "why": "The coat suggests she is still in the building: <b>can’t have left</b>. <i>must have</i> says the opposite; <i>needn’t have</i> and <i>should have</i> are not deductions."
+      },
+      {
+        "q": "Nobody knows who leaked the report. It ______ been any of the 20 staff who had the password.",
+        "options": [
+          "must have",
+          "needn’t have",
+          "might have",
+          "should have"
+        ],
+        "answer": 2,
+        "why": "Nobody knows, so only a possibility fits: <b>might have been</b>. <i>must have</i> is too certain; <i>needn’t have</i> and <i>should have</i> do not express possibility."
+      },
+      {
+        "q": "You ______ have worked all night; you look exhausted.",
+        "options": [
+          "can’t",
+          "needn’t",
+          "mustn’t",
+          "must"
+        ],
+        "answer": 3,
+        "why": "Your look is evidence for a strong conclusion: <b>must have worked</b>. <i>can’t have</i> says the opposite; <i>mustn’t have</i> is not a deduction form; <i>needn’t have</i> does not suit the evidence."
+      }
+    ]
+  },
+  {
     "id": "used-to-would",
     "title": "Used to, would, be used to, get used to",
     "goal": "Choose correctly between ‘used to’, ‘would’, ‘be used to’ and ‘get used to’ in exam sentences.",

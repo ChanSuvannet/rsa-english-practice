@@ -1,1 +1,1288 @@
-[]
+[
+  {
+    "id": "finding-details",
+    "title": "Closing the Door on Corruption",
+    "skill": "Finding details",
+    "goal": "Locate specific facts in a dense passage by scanning for key words, and avoid options that mix up details from different paragraphs.",
+    "goalKm": "រកព័ត៌មានលម្អិតជាក់លាក់ក្នុងអត្ថបទដែលមានខ្លឹមសារក្រាស់ ដោយស្កេនរកពាក្យគន្លឹះ ហើយជៀសវាងចម្លើយដែលលាយព័ត៌មានពីកថាខណ្ឌផ្សេងគ្នា។",
+    "learn": "<p>At B2 level, a <b>finding details</b> question is rarely answered by one matching word. The passage usually <b>paraphrases</b> the question, and the wrong options copy exact words from the text but attach them to the wrong idea.</p>\n<p><b>How to answer:</b></p>\n<ul>\n<li>Turn the question into <b>key words</b> (a name, a reason, a purpose) and scan for them, <b>including synonyms</b>: <i>forbid</i> = <i>not allow</i>, <i>decent wage</i> = <i>good salary</i>.</li>\n<li>Read the <b>whole sentence</b> around the key words, and often the next one. Details such as reasons usually follow <i>because</i>, <i>so that</i> or <i>since</i>.</li>\n<li>Check the <b>exact relationship</b>: a cause is not a result, and a purpose is not a condition.</li>\n<li>Choose the option that says the same thing as the passage in <b>different words</b>. An option that repeats the passage word for word is often a trap.</li>\n</ul>\n<p>Look at this text: <i>“Officials who handle contracts are moved between posts every few years, because long contact with the same suppliers can create unhealthy friendships.”</i></p>",
+    "learnKm": "សំណួរព័ត៌មានលម្អិតភាគច្រើនប្រើពាក្យដូចគ្នា (synonym) មិនមែនពាក្យដដែលទេ។ ត្រូវអានប្រយោគទាំងមូលជុំវិញពាក្យគន្លឹះ ហើយពិនិត្យថាចម្លើយត្រូវនឹងមូលហេតុ ឬគោលបំណងពិតប្រាកដ។",
+    "examples": [
+      [
+        "<b>Question:</b> <i>Why are contract officials moved between posts?</i>",
+        "key words: <i>moved</i>, <i>why</i> → look for <i>because</i>"
+      ],
+      [
+        "<b>Correct:</b> <i>to prevent unhealthy friendships with suppliers</i>",
+        "paraphrase of “long contact … can create unhealthy friendships”"
+      ],
+      [
+        "<b>Trap – wrong link:</b> <i>to reward them with better jobs</i>",
+        "uses the idea of “posts” but the passage never says this"
+      ],
+      [
+        "<b>Trap – result, not reason:</b> <i>so that they meet more suppliers</i>",
+        "the opposite: the aim is to reduce contact"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – mixed-up details.</b> The option uses words from the passage, but from another paragraph or about another subject. Always check that the paragraph matches the question.</p>\n<p><b class=\"t\">Trap 2 – cause and result reversed.</b> The option says the opposite direction, for example “bribes cause low salaries” when the text says low salaries may tempt staff to accept bribes.</p>\n<p><b class=\"t\">Trap 3 – too strong.</b> Words such as <i>always</i>, <i>only</i>, <i>guarantees</i> and <i>all</i> turn a careful statement into a false one. The passage often says <i>usually</i>, <i>may</i> or <i>does not guarantee</i>.</p>",
+    "passage": "<h3>Closing the Door on Corruption</h3>\n<p><span class=\"pn\">[1]</span> Governments that wish to reduce corruption rarely rely on a single measure. Experts generally agree that lasting progress comes from combining three things: clear rules, open information and credible consequences. A reform that improves only one of these is likely to be weakened by the other two.</p>\n<p><span class=\"pn\">[2]</span> The first group of measures concerns rules. Many ministries have published written codes of conduct that forbid officials from accepting gifts above a small value and require them to declare any personal interest in a decision. Public servants who handle contracts are also moved between posts every few years, because long contact with the same suppliers can create unhealthy friendships. Critics note, however, that a rule is only as strong as the person who checks it.</p>\n<p><span class=\"pn\">[3]</span> The second group involves openness. Tender notices, which invite companies to bid for government work, are now published on official websites so that any firm can read them. When the winning bid and its price are also made public, journalists and citizens can compare them with the cost of similar projects. Some districts have gone further by displaying the budget of a new road or school on a signboard at the site. Officials say this simple step has reduced rumours and made contractors more careful.</p>\n<p><span class=\"pn\">[4]</span> The third group is about consequences. An inspection unit may investigate a complaint, but investigations mean little unless the outcome is announced and, where the evidence is strong, the case is sent to a court. Protection for people who report wrongdoing is equally important. Employees who fear losing their jobs will stay silent, so several countries in the region have introduced telephone lines that allow anonymous complaints. Experts add that salaries matter too: staff who earn a decent wage are less tempted by small bribes, although a good salary alone does not make anyone honest.</p>\n<p><span class=\"pn\">[5]</span> Despite these efforts, reformers admit that no tool works without public trust. Citizens who believe that powerful people are always excused will not report anything, and then even the best system produces no evidence. For that reason, the most successful programmes spend as much effort on explaining their results as on carrying out their inspections.</p>",
+    "words": [
+      [
+        "corruption",
+        "dishonest use of public power for private gain",
+        "អំពើពុករលួយ"
+      ],
+      [
+        "code of conduct",
+        "a written set of rules about how staff must behave",
+        "ក្រមសីលធម៌វិជ្ជាជីវៈ"
+      ],
+      [
+        "declare",
+        "to state officially, e.g. a personal interest",
+        "ប្រកាស"
+      ],
+      [
+        "tender",
+        "an invitation to companies to offer a price for a job",
+        "ការដេញថ្លៃ"
+      ],
+      [
+        "bid",
+        "an offer of a price to win a contract",
+        "ការដាក់ពាក្យដេញថ្លៃ"
+      ],
+      [
+        "contractor",
+        "a company or person hired to do a piece of work",
+        "អ្នកម៉ៅការ"
+      ],
+      [
+        "inspection",
+        "an official check of how work is done",
+        "ការត្រួតពិនិត្យ"
+      ],
+      [
+        "anonymous",
+        "without giving your name",
+        "អនាមិក"
+      ],
+      [
+        "bribe",
+        "money given illegally to get a favour",
+        "សំណូក"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "According to the passage, lasting progress against corruption usually comes from combining",
+        "options": [
+          "strict punishment, foreign aid and higher taxes",
+          "clear rules, open information and credible consequences",
+          "new technology, more inspectors and public holidays",
+          "written codes, regular transfers and bigger budgets"
+        ],
+        "answer": 1,
+        "why": "Paragraph 1: “lasting progress comes from combining three things: <b>clear rules, open information and credible consequences</b>.” The other options mix in items that are not named as the three things."
+      },
+      {
+        "q": "Which of the following do codes of conduct ask officials to do?",
+        "options": [
+          "refuse every invitation from companies",
+          "give all gifts to the ministry",
+          "report their colleagues every month",
+          "declare any personal interest in a decision"
+        ],
+        "answer": 3,
+        "why": "Paragraph 2: codes “require them to <b>declare any personal interest in a decision</b>.” They “forbid” gifts above a small value; they do not forbid all gifts. A, B and C are not stated."
+      },
+      {
+        "q": "Why are officials who handle contracts moved between posts every few years?",
+        "options": [
+          "Long contact with the same suppliers can create unhealthy friendships.",
+          "They become too skilled for one post.",
+          "Suppliers prefer to meet new officials.",
+          "Their salaries must be reviewed."
+        ],
+        "answer": 0,
+        "why": "Paragraph 2: “because <b>long contact with the same suppliers can create unhealthy friendships</b>.” The other reasons are never given."
+      },
+      {
+        "q": "What can journalists and citizens do when the winning bid and its price are published?",
+        "options": [
+          "choose the winning company themselves",
+          "stop the project",
+          "compare the price with the cost of similar projects",
+          "write the tender notice"
+        ],
+        "answer": 2,
+        "why": "Paragraph 3: “journalists and citizens can <b>compare them with the cost of similar projects</b>.” They do not choose the company or stop the project."
+      },
+      {
+        "q": "What have some districts done at the site of a new road or school?",
+        "options": [
+          "employed an inspector full time",
+          "displayed its budget on a signboard",
+          "invited journalists to a ceremony",
+          "closed the site to contractors"
+        ],
+        "answer": 1,
+        "why": "Paragraph 3: some districts “displaying <b>the budget … on a signboard at the site</b>.” The other actions are not mentioned."
+      },
+      {
+        "q": "According to paragraph 4, what must happen for an investigation to mean something?",
+        "options": [
+          "The inspection unit must receive a larger budget.",
+          "The employee who complained must be named.",
+          "Companies must pay a fine immediately.",
+          "The result must be announced and, if the evidence is strong, sent to a court."
+        ],
+        "answer": 3,
+        "why": "Paragraph 4: investigations “mean little unless <b>the outcome is announced and, where the evidence is strong, the case is sent to a court</b>.” Names and fines are not mentioned; the complainant is protected, not named."
+      },
+      {
+        "q": "Why have several countries in the region introduced telephone lines for anonymous complaints?",
+        "options": [
+          "Employees who fear losing their jobs will otherwise stay silent.",
+          "Inspectors cannot travel to remote areas.",
+          "Written complaints are too expensive.",
+          "Journalists asked for them."
+        ],
+        "answer": 0,
+        "why": "Paragraph 4: “Employees who <b>fear losing their jobs will stay silent</b>, so several countries … have introduced telephone lines that allow anonymous complaints.” The other reasons are not in the text."
+      },
+      {
+        "q": "What do experts say about salaries?",
+        "options": [
+          "Higher salaries remove corruption completely.",
+          "Salaries are less important than codes of conduct.",
+          "A decent wage makes small bribes less tempting, but does not make anyone honest by itself.",
+          "Only senior officials need a decent wage."
+        ],
+        "answer": 2,
+        "why": "Paragraph 4: staff on a decent wage “are less tempted by small bribes, <b>although a good salary alone does not make anyone honest</b>.” A is too strong; B and D are not stated."
+      },
+      {
+        "q": "According to the last paragraph, why can the best system produce no evidence?",
+        "options": [
+          "Citizens who think powerful people are excused will not report anything.",
+          "Inspectors refuse to publish results.",
+          "Courts are too slow.",
+          "Tender notices are not read."
+        ],
+        "answer": 0,
+        "why": "Paragraph 5: “Citizens who believe that powerful people are always excused <b>will not report anything</b>, and then even the best system produces no evidence.” The other reasons are not given."
+      },
+      {
+        "q": "What is the main idea of the passage?",
+        "options": [
+          "Corruption can be ended by paying officials higher salaries.",
+          "Reducing corruption needs rules, openness and consequences, supported by public trust.",
+          "Signboards are the most effective anti-corruption tool.",
+          "Only independent courts can stop corruption."
+        ],
+        "answer": 1,
+        "why": "The passage presents three groups of measures and ends by saying that “no tool works without public trust” → <b>B</b>. A and C are single details (too narrow); D is not stated."
+      }
+    ]
+  },
+  {
+    "id": "best-ending",
+    "title": "Leaving Home to Provide for Home",
+    "skill": "Best ending",
+    "goal": "Complete sentence beginnings accurately by matching the logic (reason, contrast, purpose, condition) and the exact meaning of the passage.",
+    "goalKm": "បំពេញចុងប្រយោគឲ្យត្រឹមត្រូវ ដោយផ្គូផ្គងតក្កវិជ្ជា (មូលហេតុ ភាពផ្ទុយ គោលបំណង លក្ខខណ្ឌ) និងអត្ថន័យពិតនៃអត្ថបទ។",
+    "learn": "<p>At B2 level the sentence beginnings are longer and the endings are <b>paraphrased</b>, not copied. Several endings look sensible, so you must test each one against the passage <b>and</b> against the grammar and logic of the beginning.</p>\n<p><b>How to choose:</b></p>\n<ul>\n<li>Find the <b>sentence in the passage</b> that matches the beginning, even if the words are different.</li>\n<li>Identify the <b>logic word</b>: <i>because</i> (reason), <i>so that</i> (purpose), <i>although / however</i> (contrast), <i>only when</i> (condition), <i>unlike</i> (comparison).</li>\n<li>Check the ending is <b>complete and exact</b>. A wrong ending may be true but be about a different cause, or be only half of the idea.</li>\n<li>For a <b>final conclusion</b>, choose the ending that matches the writer’s last point, not a detail from the middle.</li>\n</ul>\n<p>Look at this text: <i>“Although remittances raise living standards in the short run, critics argue that they do not create lasting local industries.”</i></p>",
+    "learnKm": "ត្រូវរកប្រយោគក្នុងអត្ថបទដែលត្រូវនឹងដើមប្រយោគ ហើយមើលពាក្យតក្កវិជ្ជា (because, so that, although, only when)។ ចុងប្រយោគត្រូវពិតតាមអត្ថបទ និងត្រូវនឹងតក្កវិជ្ជានោះ។",
+    "examples": [
+      [
+        "<i>Although remittances raise living standards, critics argue that</i> <b>they do not create lasting local industries</b>.",
+        "<i>although</i> → the ending gives the criticism that contrasts with the benefit"
+      ],
+      [
+        "<i>Families begin to save only when</i> <b>their basic needs have been met</b>.",
+        "<i>only when</i> → a condition stated in the text"
+      ],
+      [
+        "<b>Wrong:</b> <i>Critics argue that remittances do not raise living standards.</i>",
+        "the passage says they <b>do</b> raise them in the short run"
+      ],
+      [
+        "<b>Wrong:</b> <i>Critics argue that migration should stop.</i>",
+        "too strong; the writer says analysts reject both encouraging and discouraging it blindly"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – true but wrong logic.</b> The ending is a fact from the passage, but it gives a result where the beginning asks for a reason or a purpose.</p>\n<p><b class=\"t\">Trap 2 – half the idea.</b> The ending is only part of the sentence in the passage, or it changes the condition (for example, <i>only when</i> becomes <i>whenever</i>).</p>\n<p><b class=\"t\">Trap 3 – too strong or reversed.</b> The ending uses <i>all</i>, <i>never</i> or <i>blindly</i> where the passage is careful, or it reverses who says what (critics and supporters).</p>",
+    "passage": "<h3>Leaving Home to Provide for Home</h3>\n<p><span class=\"pn\">[1]</span> Migration has become one of the most important economic facts of life in Southeast Asia. Every year, large numbers of workers leave their home villages to work in factories, farms and construction sites, either in their own capital cities or in neighbouring countries. Most of them leave not because they dislike their communities but because the jobs available at home do not pay enough to support a family.</p>\n<p><span class=\"pn\">[2]</span> The money that migrants send home, known as remittances, reaches households directly. Researchers who study these flows note that the money is usually spent on basic needs first: food, medicine and school fees. Only when those needs are met do families begin to save, repair their houses or invest in a small shop. Because remittances arrive in small amounts throughout the year, they also help households to survive bad harvests, unlike a single loan, which must be repaid.</p>\n<p><span class=\"pn\">[3]</span> Nevertheless, migration is not free of costs. Children who grow up with one or both parents far away may lack daily guidance, and grandparents, who often become the carers, sometimes struggle with the responsibility. Workers who use unlicensed recruiters can be charged high fees, and some end up in jobs very different from those they were promised. For this reason, several governments have signed agreements that require recruitment agencies to be licensed and contracts to be written in the worker’s language.</p>\n<p><span class=\"pn\">[4]</span> Another concern is that villages may lose their most energetic citizens. Although remittances raise living standards in the short run, critics argue that they do not create lasting local industries. A household that depends on money from abroad may spend it on imported goods rather than on activities that would give young people reasons to stay. Supporters respond that migration is a personal choice and that returning workers often bring new skills and savings that they use to start businesses.</p>\n<p><span class=\"pn\">[5]</span> Most analysts therefore conclude that migration should be neither encouraged nor discouraged blindly. Governments can make it safer by regulating recruiters, offering pre-departure training and finding cheaper ways to send money. At the same time, they can create better opportunities at home, so that going abroad becomes a real choice rather than the only option.</p>",
+    "words": [
+      [
+        "migration",
+        "the movement of people from one place to another to live or work",
+        "ចំណាកស្រុក"
+      ],
+      [
+        "remittance",
+        "money that a worker sends home",
+        "ប្រាក់ផ្ញើមកផ្ទះ"
+      ],
+      [
+        "household",
+        "all the people who live together as a family",
+        "គ្រួសារ"
+      ],
+      [
+        "invest",
+        "to spend money to earn more later",
+        "វិនិយោគ"
+      ],
+      [
+        "recruiter",
+        "a person or agency that finds workers for jobs",
+        "អ្នកជ្រើសរើសកម្មករ"
+      ],
+      [
+        "licensed",
+        "having official permission to operate",
+        "មានអាជ្ញាប័ណ្ណ"
+      ],
+      [
+        "regulate",
+        "to control by rules",
+        "គ្រប់គ្រងដោយបទប្បញ្ញត្តិ"
+      ],
+      [
+        "analyst",
+        "an expert who studies a subject closely",
+        "អ្នកវិភាគ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "According to the passage, most migrants leave their villages because",
+        "options": [
+          "they dislike their communities",
+          "they want to live in a capital city",
+          "the jobs at home do not pay enough to support a family",
+          "their relatives have asked them to"
+        ],
+        "answer": 2,
+        "why": "Paragraph 1: “Most of them leave <b>not because they dislike their communities but because the jobs available at home do not pay enough to support a family</b>.” A is the opposite."
+      },
+      {
+        "q": "Families begin to save or invest only when",
+        "options": [
+          "their basic needs have been met",
+          "their children finish school",
+          "a bad harvest has ended",
+          "they receive a loan"
+        ],
+        "answer": 0,
+        "why": "Paragraph 2: “<b>Only when those needs are met</b> do families begin to save, repair their houses or invest in a small shop.” The other conditions are not mentioned."
+      },
+      {
+        "q": "Remittances help households to survive bad harvests because",
+        "options": [
+          "they are larger than a loan",
+          "the government adds to them",
+          "migrants return for the harvest",
+          "they arrive in small amounts throughout the year"
+        ],
+        "answer": 3,
+        "why": "Paragraph 2: “Because remittances <b>arrive in small amounts throughout the year</b>, they also help households to survive bad harvests, unlike a single loan, which must be repaid.” A is wrong: no size comparison is made."
+      },
+      {
+        "q": "Grandparents who become carers of migrants’ children sometimes",
+        "options": [
+          "refuse the responsibility",
+          "struggle with the responsibility",
+          "send the children to their parents",
+          "teach the children to migrate"
+        ],
+        "answer": 1,
+        "why": "Paragraph 3: grandparents “sometimes <b>struggle with the responsibility</b>.” They are not said to refuse it."
+      },
+      {
+        "q": "Several governments have signed agreements that require",
+        "options": [
+          "workers to stay in their villages",
+          "migrants to pay all fees in advance",
+          "countries to share remittances",
+          "recruitment agencies to be licensed and contracts to be written in the worker’s language"
+        ],
+        "answer": 3,
+        "why": "Paragraph 3: agreements “require <b>recruitment agencies to be licensed and contracts to be written in the worker’s language</b>.” The others are not in the text."
+      },
+      {
+        "q": "Although remittances raise living standards in the short run, critics argue that they",
+        "options": [
+          "are always spent on imported goods",
+          "make families poorer",
+          "do not create lasting local industries",
+          "should be taxed"
+        ],
+        "answer": 2,
+        "why": "Paragraph 4: critics argue that “they <b>do not create lasting local industries</b>.” A is too strong (“may spend it on imported goods”); the others are not stated."
+      },
+      {
+        "q": "Supporters of migration respond that",
+        "options": [
+          "households should not depend on remittances",
+          "returning workers often bring new skills and savings that they use to start businesses",
+          "local industries are already strong",
+          "young people should be forced to return"
+        ],
+        "answer": 1,
+        "why": "Paragraph 4: supporters say “returning workers often bring <b>new skills and savings that they use to start businesses</b>.” A is part of the critics’ concern, not the supporters’ answer."
+      },
+      {
+        "q": "According to the passage, governments can make migration safer by",
+        "options": [
+          "banning recruitment agencies",
+          "closing the borders",
+          "raising the price of sending money",
+          "regulating recruiters, offering pre-departure training and finding cheaper ways to send money"
+        ],
+        "answer": 3,
+        "why": "Paragraph 5: “regulating recruiters, offering pre-departure training and finding cheaper ways to send money.” A and B are not suggested; C is the opposite of “cheaper”."
+      },
+      {
+        "q": "In the last paragraph, the writer concludes that migration should be",
+        "options": [
+          "neither encouraged nor discouraged blindly",
+          "encouraged by all governments",
+          "discouraged because of its social costs",
+          "left entirely to private agencies"
+        ],
+        "answer": 0,
+        "why": "Paragraph 5: “migration should be <b>neither encouraged nor discouraged blindly</b>.” B and C each take one side; D is not suggested."
+      },
+      {
+        "q": "The passage is mainly about",
+        "options": [
+          "how migrants’ money helps families, what it costs, and how governments can respond",
+          "how to find a job in a neighbouring country",
+          "why villages in Southeast Asia are becoming empty",
+          "the history of recruitment agencies"
+        ],
+        "answer": 0,
+        "why": "The passage covers the reasons for migration, the benefits of remittances, the costs and concerns, and the policy response → <b>A</b>. B, C and D are too narrow or not discussed."
+      }
+    ]
+  },
+  {
+    "id": "true-or-not-stated-2",
+    "title": "The Weakest Link in the Network",
+    "skill": "True or not stated",
+    "goal": "Decide whether a statement is true, false or not stated, even when the passage uses careful, qualified language.",
+    "goalKm": "សម្រេចថាប្រយោគមួយពិត មិនពិត ឬមិនបានបញ្ជាក់ក្នុងអត្ថបទ ទោះអត្ថបទប្រើភាសាប្រយ័ត្នប្រយែងក៏ដោយ។",
+    "learn": "<p>At B2 level the passage uses <b>qualified language</b> – <i>may, often, rarely, most, some, does not guarantee</i> – and the statements change one small word. You must compare the statement with the text <b>exactly</b>.</p>\n<p><b>How to decide:</b></p>\n<ul>\n<li><b>True:</b> the passage says the same, possibly in other words. A true statement is allowed to be a paraphrase, but <b>not</b> stronger than the text.</li>\n<li><b>False:</b> the passage says something <b>different or opposite</b> (<i>some</i> ≠ <i>all</i>, <i>may</i> ≠ <i>will</i>, <i>cannot stop</i> ≠ <i>can stop</i>).</li>\n<li><b>Not stated:</b> the topic appears, or the idea sounds likely, but the passage gives no information. Do not use your own knowledge.</li>\n</ul>\n<p>Before choosing, ask this question: <i>Is there a sentence about exactly this?</i> If yes, compare the words. If no, it is <b>not stated</b>.</p>",
+    "learnKm": "ពិនិត្យពាក្យតូចៗដូចជា some, all, may, rarely, does not guarantee។ ប្រសិនបើអត្ថបទមិនមានប្រយោគអំពីប្រធានបទនោះទេ ចម្លើយគឺ «មិនបានបញ្ជាក់» (not stated) ទោះបីវាស្តាប់ទៅសមហេតុផលក៏ដោយ។",
+    "examples": [
+      [
+        "<b>Text:</b> <i>A firewall can block most automated attacks, yet it cannot stop an employee who types a password into a false website.</i>",
+        "the sentence we compare with"
+      ],
+      [
+        "<b>TRUE:</b> <i>Software alone cannot protect against a mistake by a user.</i>",
+        "the same idea in different words"
+      ],
+      [
+        "<b>FALSE:</b> <i>A firewall stops every attack.</i>",
+        "the text says <i>most automated attacks</i> only"
+      ],
+      [
+        "<b>NOT STATED:</b> <i>Firewalls are cheaper than training.</i>",
+        "the text says nothing about cost"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – a word that is too strong.</b> <i>Always</i>, <i>every</i>, <i>guarantees</i> or <i>completely</i> changes a careful statement (<i>may</i>, <i>most</i>, <i>does not guarantee</i>) into a false one.</p>\n<p><b class=\"t\">Trap 2 – sensible but not stated.</b> The statement is probably true in real life, but the passage never says it. If you cannot point to the sentence, it is <b>not stated</b>.</p>\n<p><b class=\"t\">Trap 3 – false or not stated.</b> If the passage says the <b>opposite</b>, the statement is false. If the passage only does not mention it, the statement is not stated.</p>",
+    "passage": "<h3>The Weakest Link in the Network</h3>\n<p><span class=\"pn\">[1]</span> As more government services move online, public institutions have become attractive targets for cyber criminals. Attacks on ministries rarely look like the dramatic scenes shown in films. More often, they begin with an ordinary email that appears to come from a colleague and asks the reader to open an attachment or click a link. This technique, known as phishing, succeeds because it exploits human trust rather than technical weakness.</p>\n<p><span class=\"pn\">[2]</span> Security specialists point out that many organisations spend heavily on software but very little on training. A firewall can block most automated attacks, yet it cannot stop an employee who willingly types a password into a false website. Specialists who investigate incidents report that staff mistakes are involved far more often than equipment failure, which is why they describe people as both the weakest and the most valuable part of any defence.</p>\n<p><span class=\"pn\">[3]</span> Good habits are therefore the first line of defence. Staff are advised to use long passwords that are different for every account, to switch on a second step of verification where it is offered, and to report suspicious messages immediately instead of deleting them. A report allows the technical team to warn other users before the same message reaches them. Some offices now send harmless test emails to their own staff; those who click are given a short lesson, not a punishment.</p>\n<p><span class=\"pn\">[4]</span> Cybersecurity also requires planning for the day when protection fails. Copies of important files should be stored in a separate place, preferably not connected to the main network, so that an office can continue working even if its computers are locked by criminals demanding payment. Officials stress that paying such a demand does not guarantee that the files will be returned, and it may encourage further attacks.</p>\n<p><span class=\"pn\">[5]</span> Finally, regional cooperation is growing. Neighbouring countries share warnings about new threats, and some have set up emergency response teams that help each other during major incidents. Nevertheless, specialists caution that no country can be fully protected, because the weakest office in a network can give criminals a way into the strongest. Security, they conclude, is a continuing habit, not a product that can be bought once.</p>",
+    "words": [
+      [
+        "cybersecurity",
+        "protection of computers and networks from attack",
+        "សន្តិសុខអ៊ីនធឺណិត"
+      ],
+      [
+        "phishing",
+        "sending false messages to trick people into giving information",
+        "ការបន្លំលួចព័ត៌មានតាមអ៊ីនធឺណិត"
+      ],
+      [
+        "attachment",
+        "a file sent together with an email",
+        "ឯកសារភ្ជាប់"
+      ],
+      [
+        "firewall",
+        "a program that blocks unwanted access to a network",
+        "ជញ្ជាំងភ្លើង (firewall)"
+      ],
+      [
+        "verification",
+        "a check that someone is who they say they are",
+        "ការផ្ទៀងផ្ទាត់"
+      ],
+      [
+        "suspicious",
+        "making you think something is wrong or dishonest",
+        "គួរឱ្យសង្ស័យ"
+      ],
+      [
+        "incident",
+        "an event, often a problem or attack",
+        "ឧប្បត្តិហេតុ"
+      ],
+      [
+        "demand",
+        "a strong request that must be met",
+        "ការទាមទារ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which statement is TRUE according to paragraph 1?",
+        "options": [
+          "Attacks on ministries usually look like scenes in films.",
+          "Phishing succeeds because it exploits technical weakness.",
+          "Phishing emails always ask the reader to open an attachment.",
+          "Many attacks begin with an ordinary email that appears to come from a colleague."
+        ],
+        "answer": 3,
+        "why": "Paragraph 1: “More often, they begin with an ordinary email that appears to come from a colleague” → <b>D</b>. A is the opposite (“rarely look like”). B reverses “human trust rather than technical weakness”. C is too strong: the email may ask the reader to open an attachment <i>or</i> click a link."
+      },
+      {
+        "q": "The passage does NOT state that",
+        "options": [
+          "many organisations spend little on training",
+          "criminals may lock computers and demand payment",
+          "most phishing emails come from other countries",
+          "neighbouring countries share warnings about new threats"
+        ],
+        "answer": 2,
+        "why": "The passage never says where phishing emails come from, so <b>C is not stated</b>. A is in paragraph 2, B in paragraph 4 and D in paragraph 5."
+      },
+      {
+        "q": "Which statement is TRUE according to paragraph 2?",
+        "options": [
+          "A firewall cannot stop an employee who types a password into a false website.",
+          "A firewall blocks every automated attack.",
+          "Equipment failure causes more incidents than staff mistakes.",
+          "Organisations spend very little on software."
+        ],
+        "answer": 0,
+        "why": "Paragraph 2: a firewall “<b>cannot stop an employee who willingly types a password into a false website</b>.” B is too strong (“most”). C is the opposite. D is the opposite: organisations “spend heavily on software”."
+      },
+      {
+        "q": "“Most public agencies in the region have no firewall.” According to the passage, this statement is",
+        "options": [
+          "true – paragraph 2 says so",
+          "not stated – the passage only says many organisations spend heavily on software",
+          "false – every agency has a firewall",
+          "true – because staff mistakes are common"
+        ],
+        "answer": 1,
+        "why": "The passage mentions firewalls and software spending, but it says nothing about how many agencies <i>have</i> a firewall, so the statement is <b>not stated</b>. C is also not stated; D confuses two unrelated ideas."
+      },
+      {
+        "q": "Which statement is TRUE according to paragraph 3?",
+        "options": [
+          "Staff who click on a test email are punished.",
+          "Staff should delete suspicious messages at once.",
+          "Staff who click on a test email are given a short lesson.",
+          "Staff should use the same long password for every account."
+        ],
+        "answer": 2,
+        "why": "Paragraph 3: “those who click are given <b>a short lesson, not a punishment</b>.” A is the opposite; B is the opposite (“report … instead of deleting”); D is the opposite (“different for every account”)."
+      },
+      {
+        "q": "“Staff should delete suspicious messages immediately.” According to the passage, this statement is",
+        "options": [
+          "false – staff are advised to report them instead of deleting them",
+          "true – paragraph 3 says so",
+          "not stated – paragraph 3 does not mention suspicious messages",
+          "true – because the technical team will warn other users"
+        ],
+        "answer": 0,
+        "why": "Paragraph 3: staff should “report suspicious messages immediately <b>instead of deleting them</b>.” The statement is the opposite of the text, so it is <b>false</b>, not “not stated”."
+      },
+      {
+        "q": "Which statement is TRUE according to paragraph 4?",
+        "options": [
+          "Important files should be kept only on the main network.",
+          "Important files should be stored in a separate place, preferably not connected to the main network.",
+          "Offices can never continue working if their computers are locked.",
+          "Paying criminals always returns the files."
+        ],
+        "answer": 1,
+        "why": "Paragraph 4: “Copies of important files should be stored <b>in a separate place, preferably not connected to the main network</b>.” A is the opposite. C is false: the copies allow an office to “continue working”. D is false: payment “does not guarantee” return."
+      },
+      {
+        "q": "“Paying a demand for money always makes criminals return the files.” According to the passage, this statement is",
+        "options": [
+          "true – paragraph 4 says so",
+          "not stated – paragraph 4 does not discuss payment",
+          "true – but only for large offices",
+          "false – officials say that paying does not guarantee that the files will be returned"
+        ],
+        "answer": 3,
+        "why": "Paragraph 4: paying “<b>does not guarantee</b> that the files will be returned.” <i>Always</i> contradicts this, so the statement is false. Payment <i>is</i> discussed, so it is not “not stated”."
+      },
+      {
+        "q": "Which statement is TRUE according to paragraph 5?",
+        "options": [
+          "Every country in the region has an emergency response team.",
+          "A country with advanced technology can be fully protected.",
+          "Neighbouring countries share warnings about new threats.",
+          "Security is a product that can be bought once."
+        ],
+        "answer": 2,
+        "why": "Paragraph 5: “Neighbouring countries <b>share warnings about new threats</b>.” A is false (“some have set up”). B is false (“no country can be fully protected”). D is the opposite of “a continuing habit, not a product that can be bought once”."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "why people are a key part of cybersecurity and what habits, planning and cooperation can do",
+          "how to choose the best firewall",
+          "the history of cyber attacks on ministries",
+          "how criminals build false websites"
+        ],
+        "answer": 0,
+        "why": "The passage shows that attacks exploit human trust and then describes training, good habits, backup plans and regional cooperation → <b>A</b>. B, C and D are not the focus."
+      }
+    ]
+  },
+  {
+    "id": "words-from-context-3",
+    "title": "A Net Beneath the Family",
+    "skill": "Words from context",
+    "goal": "Work out the meaning of formal and abstract words from definitions, examples, contrasts and the logic of the sentence.",
+    "goalKm": "យល់អត្ថន័យនៃពាក្យផ្លូវការ និងអរូបីពីនិយមន័យ ឧទាហរណ៍ ភាពផ្ទុយ និងតក្កវិជ្ជានៃប្រយោគ។",
+    "learn": "<p>At B2 level the unknown words are <b>abstract and formal</b> (<i>vulnerable, sustainable, stigma</i>), and the clue may be a whole sentence away. Learn to read <b>signals</b>:</p>\n<ul>\n<li><b>Definition signals:</b> <i>that is, meaning, or, – a …, known as, refers to</i>. The meaning is given directly.</li>\n<li><b>Example signals:</b> <i>such as, for example, including</i>. The examples show the <b>kind</b> of thing the word names.</li>\n<li><b>Contrast signals:</b> <i>rather than, although, while, instead of</i>. The word is the <b>opposite</b> of what is mentioned next to it.</li>\n<li><b>Logic:</b> what causes the word, what the word causes, and who does it.</li>\n</ul>\n<p>Then <b>test it</b>: replace the word with your answer. The sentence must keep exactly the same meaning and the same tone. Also check the <b>part of speech</b>: a noun needs a noun meaning, a verb needs a verb meaning.</p>",
+    "learnKm": "ពាក្យពិបាកនៅកម្រិត B2 ជាញឹកញាប់មាននិយមន័យ ឧទាហរណ៍ ឬភាពផ្ទុយក្នុងប្រយោគជិតៗ។ សាកសរសេរចម្លើយជំនួសពាក្យនោះ ហើយពិនិត្យថាប្រយោគនៅតែមានន័យដដែល។",
+    "examples": [
+      [
+        "<i>Families that are <u>vulnerable</u>, that is, easily harmed by a sudden shock, have the least savings.</i>",
+        "definition signal <i>that is</i>: vulnerable = easily harmed"
+      ],
+      [
+        "<i>Indicators such as housing, land and the number of children show a family’s situation.</i>",
+        "examples signal: indicators = signs that show something"
+      ],
+      [
+        "<i>Help should become a bridge toward independence <u>rather than</u> a permanent substitute.</i>",
+        "contrast signal: a substitute takes the <b>place</b> of independence"
+      ],
+      [
+        "<b>Trap:</b> <i>vulnerable = dangerous</i>",
+        "looks like a related word, but a family harmed by shocks is not dangerous"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – a familiar meaning that does not fit.</b> The option gives a common meaning of the word, but not the meaning the sentence needs. Test it in the sentence.</p>\n<p><b class=\"t\">Trap 2 – a word from the same sentence.</b> The option repeats a word that appears near the unknown word, so it looks right, but it is a different idea.</p>\n<p><b class=\"t\">Trap 3 – the opposite meaning.</b> Contrast signals (<i>rather than, although, while</i>) make it easy to choose the opposite of what the writer means.</p>",
+    "passage": "<h3>A Net Beneath the Family</h3>\n<p><span class=\"pn\">[1]</span> Social protection refers to the policies that help people cope with risks they cannot manage alone, such as illness, old age, disability or the loss of a job. Families that are vulnerable, that is, easily harmed by a sudden shock, are often those with the least savings. For them, a single hospital bill can push the household into debt that lasts for years.</p>\n<p><span class=\"pn\">[2]</span> Governments therefore build a safety net, a set of programmes that catches people before they fall into extreme poverty. Some of these programmes give cash directly to families, while others offer health insurance, school meals or pensions. Because public money is limited, most schemes are targeted: officials decide which households are eligible, or qualify to receive help, by looking at indicators such as housing, land and the number of dependent children.</p>\n<p><span class=\"pn\">[3]</span> Targeting is not simple. Surveys are expensive, and information goes out of date quickly, so a family that has recently become poor may be missed, while one that has recovered may continue to receive help. In some communities, people also feel a stigma – a sense of shame – about being listed as poor, and so they avoid registering. Programme managers have learned that respectful treatment and clear explanation matter as much as the size of the payment.</p>\n<p><span class=\"pn\">[4]</span> Critics sometimes claim that benefits make people lazy. The evidence from many countries does not support this view. Most recipients use the money to buy food, keep children in school and pay for treatment; they do not stop looking for work. A more serious concern is whether a programme is sustainable, meaning that the government can continue to pay for it over many years without running into financial trouble. A generous scheme that collapses after three years may leave families worse off than before.</p>\n<p><span class=\"pn\">[5]</span> For this reason, experts recommend building social protection gradually, linking it to national budgets and, where possible, to contributions from workers and employers. They also argue that benefits should be delivered together with services such as training and health care, so that help becomes a bridge toward independence rather than a permanent substitute for it.</p>",
+    "words": [
+      [
+        "vulnerable",
+        "easily harmed or hurt",
+        "ងាយរងគ្រោះ"
+      ],
+      [
+        "safety net",
+        "a system that protects people from falling into extreme poverty",
+        "សំណាញ់សុវត្ថិភាពសង្គម"
+      ],
+      [
+        "eligible",
+        "having the right to receive something",
+        "មានសិទ្ធិទទួលបាន"
+      ],
+      [
+        "indicator",
+        "a sign or measure that shows a situation",
+        "សូចនាករ"
+      ],
+      [
+        "stigma",
+        "a feeling of shame connected with a situation",
+        "ការអាម៉ាស់ក្នុងសង្គម"
+      ],
+      [
+        "pension",
+        "regular money paid to people after they stop working",
+        "ប្រាក់សោធននិវត្តន៍"
+      ],
+      [
+        "sustainable",
+        "able to continue for a long time",
+        "ប្រកបដោយចីរភាព"
+      ],
+      [
+        "contribution",
+        "money or effort given to help pay for something",
+        "វិភាគទាន"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "In paragraph 1, the word <u>vulnerable</u> is closest in meaning to",
+        "options": [
+          "wealthy and well protected",
+          "easily harmed by sudden problems",
+          "unwilling to work",
+          "far from a hospital"
+        ],
+        "answer": 1,
+        "why": "Definition signal <i>that is</i>: “vulnerable, that is, <b>easily harmed by a sudden shock</b>.” A is the opposite."
+      },
+      {
+        "q": "In paragraph 2, a <u>safety net</u> is",
+        "options": [
+          "a type of health insurance",
+          "a rule that limits public spending",
+          "a list of poor households",
+          "a set of programmes that catches people before they fall into extreme poverty"
+        ],
+        "answer": 3,
+        "why": "The definition follows the comma: “a safety net, <b>a set of programmes that catches people before they fall into extreme poverty</b>.” Health insurance is only one possible programme."
+      },
+      {
+        "q": "In paragraph 2, schemes that are <u>targeted</u> are",
+        "options": [
+          "aimed at selected households that meet certain conditions",
+          "given to every household equally",
+          "paid only to pensioners",
+          "designed for rural areas only"
+        ],
+        "answer": 0,
+        "why": "The text says money is limited, so “officials decide <b>which households are eligible</b>” → help is aimed at selected households. B is the opposite."
+      },
+      {
+        "q": "In paragraph 2, <u>eligible</u> means",
+        "options": [
+          "rich enough to pay",
+          "registered at the town hall",
+          "qualified to receive help",
+          "aged over sixty"
+        ],
+        "answer": 2,
+        "why": "Definition signal <i>or</i>: “eligible, <b>or qualify to receive help</b>.” The other options are not mentioned."
+      },
+      {
+        "q": "In paragraph 2, <u>indicators</u> such as housing, land and number of children are",
+        "options": [
+          "rules that families must follow",
+          "signs that help officials judge a household’s situation",
+          "taxes on property",
+          "types of payment"
+        ],
+        "answer": 1,
+        "why": "Housing, land and dependent children are examples of what officials look at to decide who is eligible, so indicators are <b>signs that show a household’s situation</b>."
+      },
+      {
+        "q": "In paragraph 3, a <u>stigma</u> is",
+        "options": [
+          "a type of survey",
+          "a payment made late",
+          "a legal document",
+          "a sense of shame"
+        ],
+        "answer": 3,
+        "why": "Definition between dashes: “a stigma – <b>a sense of shame</b> – about being listed as poor.” The result, avoiding registration, confirms this."
+      },
+      {
+        "q": "According to paragraph 4, what do most recipients do with the money?",
+        "options": [
+          "They buy food, keep children in school and pay for treatment.",
+          "They save it for several years.",
+          "They stop looking for work.",
+          "They lend it to neighbours."
+        ],
+        "answer": 0,
+        "why": "Paragraph 4: “Most recipients use the money to <b>buy food, keep children in school and pay for treatment</b>; they do not stop looking for work.” C is the opposite."
+      },
+      {
+        "q": "In paragraph 4, a programme that is <u>sustainable</u> is one that",
+        "options": [
+          "helps the largest number of people",
+          "is paid for by foreign countries",
+          "can be continued for many years without financial trouble",
+          "is suitable for older people"
+        ],
+        "answer": 2,
+        "why": "Definition signal <i>meaning</i>: “sustainable, meaning that the government can <b>continue to pay for it over many years</b> without running into financial trouble.”"
+      },
+      {
+        "q": "In paragraph 5, the phrase a permanent <u>substitute</u> for independence means",
+        "options": [
+          "something that takes the place of independence for ever",
+          "a step towards independence",
+          "a reward for independence",
+          "a cost of independence"
+        ],
+        "answer": 0,
+        "why": "Contrast: help should be “a bridge toward independence <b>rather than a permanent substitute</b> for it.” A substitute replaces independence instead of leading to it, so B (the bridge) is the opposite."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "why benefits make people lazy",
+          "how health insurance works",
+          "how governments protect vulnerable families, and the difficulties of doing it well",
+          "how to register for a pension"
+        ],
+        "answer": 2,
+        "why": "The passage explains what social protection is, how it is targeted, its difficulties and the need for sustainability → <b>C</b>. A is a claim the writer rejects; B and D are narrow details."
+      }
+    ]
+  },
+  {
+    "id": "simple-inference-3",
+    "title": "The Price of Borrowing, and the Value",
+    "skill": "Simple inference",
+    "goal": "Draw safe conclusions from clues, attitudes and consequences in a longer text, and reject options that go beyond the evidence.",
+    "goalKm": "សន្និដ្ឋានដោយសុវត្ថិភាពពីតម្រុយ អាកប្បកិរិយា និងលទ្ធផលក្នុងអត្ថបទវែង ហើយបដិសេធចម្លើយដែលហួសពីភស្តុតាង។",
+    "learn": "<p>An <b>inference</b> is a conclusion that the text <b>supports but does not state</b>. At B2 level, the clues are often feelings, small actions, a quotation, or a contrast between \"before\" and \"after\".</p>\n<p><b>How to infer safely:</b></p>\n<ul>\n<li>Find <b>two clues</b>, if you can, that point in the same direction: an action <b>and</b> a result.</li>\n<li>Ask: <i>What must the writer or speaker believe, or what must be true, for this to happen?</i></li>\n<li>Prefer the answer that explains <b>all</b> the clues. If an option needs a new fact the passage does not give, it goes too far.</li>\n<li>Be careful with <b>opinion words</b> (<i>admits, insists, hesitated</i>) and with <b>figurative language</b> (a loan “like a boat”). Ask what the image means in the context.</li>\n<li>Reject options that are <b>too strong</b> (<i>always, never, nobody</i>) or that turn a limited problem into a general rule.</li>\n</ul>",
+    "learnKm": "ការសន្និដ្ឋាន (inference) គឺជាអ្វីដែលអត្ថបទគាំទ្រ តែមិនបានចែងដោយផ្ទាល់។ ត្រូវរកតម្រុយពីរឬច្រើន ហើយជៀសវាងចម្លើយដែលត្រូវការព័ត៌មានថ្មីដែលអត្ថបទមិនបានផ្តល់។",
+    "examples": [
+      [
+        "<i>She hesitated for several weeks, because she had seen a family lose its land after failing to repay a lender.</i>",
+        "clues: hesitation + a frightening example"
+      ],
+      [
+        "<b>Safe inference:</b> <i>She feared that a loan could cost her something she valued.</i>",
+        "explains both clues"
+      ],
+      [
+        "<b>Too far:</b> <i>She did not need money.</i>",
+        "she did borrow; nothing says she did not need it"
+      ],
+      [
+        "<b>Too strong:</b> <i>All lenders take people’s land.</i>",
+        "one example becomes a rule"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – too strong.</b> The option turns “some” or “one” into “all” or “always”. A safe inference stays close to the evidence.</p>\n<p><b class=\"t\">Trap 2 – the opposite.</b> The option uses words from the text but reverses the attitude or result.</p>\n<p><b class=\"t\">Trap 3 – true in life, unsupported in the text.</b> The option may be sensible, but nothing in the passage points to it. Find the clue before choosing.</p>",
+    "passage": "<h3>The Price of Borrowing, and the Value</h3>\n<p><span class=\"pn\">[1]</span> In a market town in Kampong Cham, Sokha, a woman in her late thirties, has run a small stall selling fish for eleven years. For most of that time she bought her stock using money borrowed from a neighbour who charged a high weekly interest. “I worked mainly to pay him,” she says with a shrug, “and what was left was what I could take home.”</p>\n<p><span class=\"pn\">[2]</span> Two years ago, a microfinance institution opened an office near the market. Its officers did not ask her for property documents; instead, they asked her to join a group of five other traders, each of whom would guarantee the others’ repayments. Sokha hesitated for several weeks before applying, partly because she had once seen a family lose its land after failing to repay a different lender. Eventually she borrowed an amount equal to about two months of her earnings.</p>\n<p><span class=\"pn\">[3]</span> The loan allowed her to buy fish in larger quantities at the wholesale price and to rent a small refrigerator, so that unsold fish no longer has to be thrown away on hot days. Her monthly profit rose, but she says the most noticeable change was that she no longer feels anxious on Sunday evenings, when the neighbour used to appear for his payment. Her two sons, who once helped at the stall after school, now spend those hours on homework.</p>\n<p><span class=\"pn\">[4]</span> The picture is not entirely positive. A bank official who works with the programme admits that some borrowers take loans from several lenders at once and then struggle to repay them all. Sokha herself knows a trader who left the market after her group colleagues decided not to cover her late payment. Researchers who study small loans have noted that credit helps most when borrowers already have a skill and a steady customer base; it helps much less when it is used to meet daily household expenses.</p>\n<p><span class=\"pn\">[5]</span> Sokha plans to borrow again next year, this time to buy a second stall for her sister. She says she will take the same amount of care as before. “A loan is like a boat,” she says. “It carries you across the river if you steer it, but it does not steer itself.”</p>",
+    "words": [
+      [
+        "microfinance",
+        "small loans and financial services for people with low incomes",
+        "មីក្រូហិរញ្ញវត្ថុ"
+      ],
+      [
+        "interest",
+        "extra money paid for borrowing money",
+        "ការប្រាក់"
+      ],
+      [
+        "stock",
+        "goods that a shop keeps to sell",
+        "ទំនិញក្នុងស្តុក"
+      ],
+      [
+        "wholesale",
+        "selling goods in large quantities at a lower price",
+        "លក់ដុំ"
+      ],
+      [
+        "guarantee",
+        "to promise to pay if someone else does not",
+        "ធានា"
+      ],
+      [
+        "repayment",
+        "paying back money that was borrowed",
+        "ការសងប្រាក់"
+      ],
+      [
+        "anxious",
+        "worried and nervous",
+        "ព្រួយបារម្ភ"
+      ],
+      [
+        "borrower",
+        "a person who takes a loan",
+        "អ្នកខ្ចី"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Sokha says, “I worked mainly to pay him.” This suggests that",
+        "options": [
+          "she did not enjoy selling fish",
+          "she wanted to leave the market",
+          "her neighbour was a relative",
+          "the interest took most of what she earned"
+        ],
+        "answer": 3,
+        "why": "She “bought her stock using money borrowed from a neighbour who charged a high weekly interest”, and “what was left was what I could take home” → the interest took <b>most of her income</b>. The other options have no clue."
+      },
+      {
+        "q": "Why did Sokha probably hesitate before applying for the loan?",
+        "options": [
+          "She was afraid that failing to repay could cost her something important.",
+          "She had not heard of microfinance.",
+          "The loan was too small.",
+          "Her neighbour told her not to borrow."
+        ],
+        "answer": 0,
+        "why": "The clue is that she “had once seen a family <b>lose its land</b> after failing to repay a different lender.” The other reasons have no support."
+      },
+      {
+        "q": "The officers asked Sokha to join a group of traders who would guarantee each other’s repayments. This suggests that the institution",
+        "options": [
+          "does not need to be repaid",
+          "did not want to lend to women",
+          "was owned by the traders",
+          "used group responsibility instead of property as its security"
+        ],
+        "answer": 3,
+        "why": "The officers “did not ask her for property documents; <b>instead</b>” they used a group guarantee, so group responsibility takes the place of property as security. A, B and C have no support."
+      },
+      {
+        "q": "Sokha now rents a refrigerator, so that unsold fish “no longer has to be thrown away on hot days”. This suggests that, before the loan, she",
+        "options": [
+          "paid less for her stock",
+          "sometimes lost unsold fish to the heat",
+          "bought fish only from her neighbour",
+          "stored her fish at home"
+        ],
+        "answer": 1,
+        "why": "“<b>No longer</b> has to be thrown away” implies that unsold fish <i>was</i> thrown away on hot days before, because it spoiled. The other options have no clues."
+      },
+      {
+        "q": "Sokha says the most noticeable change was that she no longer feels anxious on Sunday evenings. This suggests that",
+        "options": [
+          "her profit had not increased",
+          "she works fewer days",
+          "the neighbour’s visits for payment had been a source of stress",
+          "she has paid all her debts"
+        ],
+        "answer": 2,
+        "why": "The anxiety is linked to “when the neighbour used to appear for his payment”, so those visits <b>caused stress</b>. A is contradicted (“Her monthly profit rose”); B and D have no clues."
+      },
+      {
+        "q": "The bank official admits that some borrowers take loans from several lenders at once. This suggests that",
+        "options": [
+          "microfinance is illegal",
+          "most borrowers cannot read",
+          "borrowing too much from many sources can lead to repayment problems",
+          "lenders never check borrowers"
+        ],
+        "answer": 2,
+        "why": "The official says these borrowers “then <b>struggle to repay them all</b>” → too much borrowing causes trouble. B and D are not supported; A is wrong."
+      },
+      {
+        "q": "The trader who left the market after her group colleagues refused to cover her late payment suggests that",
+        "options": [
+          "group guarantees always work well",
+          "group guarantees can put pressure on a member who pays late",
+          "the trader had stolen goods",
+          "microfinance offices close after two years"
+        ],
+        "answer": 1,
+        "why": "The colleagues did not cover the payment and she left, so the group system can be <b>hard on a member who cannot pay on time</b>. A is the opposite; C and D have no clues."
+      },
+      {
+        "q": "According to the researchers, a small loan is likely to be most useful for",
+        "options": [
+          "a family with no income",
+          "a person who wants to move to the city",
+          "paying daily household expenses",
+          "a trader who already has a skill and steady customers"
+        ],
+        "answer": 3,
+        "why": "“Credit helps most when borrowers already have <b>a skill and a steady customer base</b>”; it “helps much less” for daily expenses. C is therefore the opposite."
+      },
+      {
+        "q": "Sokha says, “A loan is like a boat.” This suggests that a loan",
+        "options": [
+          "is useful only if the borrower manages it carefully",
+          "is always dangerous",
+          "can be passed to another person",
+          "should be avoided by people near rivers"
+        ],
+        "answer": 0,
+        "why": "“It carries you across the river <b>if you steer it</b>, but it does not steer itself” – the benefit depends on careful management. B is too strong; C and D misunderstand the image."
+      },
+      {
+        "q": "Which sentence best describes the writer’s overall view?",
+        "options": [
+          "Small loans are useless for traders.",
+          "Microfinance institutions should replace banks.",
+          "Small loans can improve lives, but the benefit depends on how they are used and on the borrower’s situation.",
+          "Neighbours should never lend money."
+        ],
+        "answer": 2,
+        "why": "The passage shows real benefits (profit, less stress) and real risks (several lenders, group pressure, daily expenses) → <b>C</b>. A and D are too strong; B is not discussed."
+      }
+    ]
+  },
+  {
+    "id": "order-of-events-4",
+    "title": "Seven Desks, Three Signatures",
+    "skill": "Order of events",
+    "goal": "Put the stages of a reform or process in the right order, using time expressions, tenses and words such as only after, by the time and earlier.",
+    "goalKm": "តម្រៀបដំណាក់កាលនៃកំណែទម្រង់ ឬដំណើរការតាមលំដាប់ត្រឹមត្រូវ ដោយប្រើកន្សោមពេលវេលា កាលនៃកិរិយាស័ព្ទ និងពាក្យដូចជា only after, by the time, earlier។",
+    "learn": "<p>At B2 level the <b>order in the text</b> is often <b>not</b> the order in time. The writer may mention a result first, give a date out of order, or use a clause that shows what happened earlier.</p>\n<p><b>Signals to watch:</b></p>\n<ul>\n<li><b>Sequence words:</b> <i>first, then, afterwards, eventually, only after, not until, once, following</i>.</li>\n<li><b>Past perfect</b> (<i>had + past participle</i>) and <b>earlier</b> / <b>previously</b>: the action happened <b>before</b> the main past action. <i>By the time the findings were shared, a team had already drawn the process</i> → the drawing came first.</li>\n<li><b>Dates and durations:</b> <i>in April, two months later, by September, at the end of the year</i>. Do the arithmetic.</li>\n<li><b>Future words</b> (<i>plans to, next step, will</i>) describe things that have <b>not happened yet</b>.</li>\n</ul>\n<p>Make a quick <b>timeline</b> on your paper: write each event with its date or signal, then answer from your timeline.</p>",
+    "learnKm": "លំដាប់ក្នុងអត្ថបទមិនមែនតែងតែជាលំដាប់ពេលវេលាទេ។ ត្រូវមើល only after, by the time, had already និងកាលបរិច្ឆេទ ហើយគូសបន្ទាត់ពេលវេលាខ្លីៗមុនឆ្លើយ។",
+    "examples": [
+      [
+        "<i>By the time the findings were shared, a team had already drawn the process.</i>",
+        "<b>1st</b> the team drew the process (past perfect)  → <b>2nd</b> the findings were shared"
+      ],
+      [
+        "<i>Only after the changes had worked for two months did managers introduce a ticket system.</i>",
+        "<b>1st</b> changes (April) → <b>2nd</b> ticket system (June)"
+      ],
+      [
+        "<b>Wrong order:</b> <i>The ticket system was introduced before the signatures were reduced.</i>",
+        "<i>only after</i> shows the opposite"
+      ],
+      [
+        "<b>Not yet happened:</b> <i>The department plans to publish its results every quarter.</i>",
+        "<i>plans to</i> = future"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – text order is not time order.</b> The event mentioned first in the text may have happened later. Check the verb tense and words like <i>earlier</i> and <i>by the time</i>.</p>\n<p><b class=\"t\">Trap 2 – only after / not until.</b> These mean that the second event could not start until the first was finished. Do not reverse them.</p>\n<p><b class=\"t\">Trap 3 – plans are not events.</b> An option may describe something the passage only <b>plans</b>. Look for <i>plans to</i>, <i>next</i> and <i>will</i>.</p>",
+    "passage": "<h3>Seven Desks, Three Signatures</h3>\n<p><span class=\"pn\">[1]</span> The reform of one provincial records department began, as many reforms do, with a complaint. In January, a citizen who had waited nearly two months for a copy of a land document wrote to the director. The letter was polite, but it asked a direct question: why does it take so long? Before reading the letter, the director had assumed that delays were normal in government offices; afterwards, she asked her staff to record how long every request took.</p>\n<p><span class=\"pn\">[2]</span> The results, presented to the staff in March, were worse than anyone had expected. Requests passed through seven desks, and at every one of them the file simply waited for a signature. By the time the findings were shared, a small team of volunteers had already drawn the whole process on a long sheet of paper pinned to the wall, which made the repeated steps obvious. The sheet was soon covered with coloured notes written by the clerks themselves.</p>\n<p><span class=\"pn\">[3]</span> In April the department reduced the signatures from seven to three and trained clerks to approve routine requests without sending them upward. Only after these changes had worked for two months, in June, did managers introduce a numbered ticket system, so that citizens could track their request by telephone. Earlier suggestions to start with a computer system had been rejected, because the director wanted to simplify the process before putting it on a machine.</p>\n<p><span class=\"pn\">[4]</span> Not everyone welcomed the changes. In July, several senior officers complained that they had lost authority, and the director met them in small groups to listen. She did not reverse any decision, but she agreed that complicated cases would still reach their desks, and she asked them to help train the clerks. By September, the complaints had almost stopped.</p>\n<p><span class=\"pn\">[5]</span> A review held at the end of the year found that routine requests were completed in a few days instead of weeks. Encouraged, the department now plans to publish its results every quarter and, after that, to ask a neighbouring province to copy the method. The director insists that the first step in any new province will be a small pilot, not a full programme.</p>",
+    "words": [
+      [
+        "reform",
+        "a change that improves a system",
+        "កំណែទម្រង់"
+      ],
+      [
+        "complaint",
+        "a statement that something is wrong",
+        "ពាក្យបណ្ដឹង"
+      ],
+      [
+        "request",
+        "a formal ask for a document or service",
+        "សំណើ"
+      ],
+      [
+        "signature",
+        "a person’s name written by hand to approve something",
+        "ហត្ថលេខា"
+      ],
+      [
+        "clerk",
+        "an office worker who handles papers and records",
+        "ស្មៀន"
+      ],
+      [
+        "routine",
+        "normal and regular, not special",
+        "ជាប្រចាំ"
+      ],
+      [
+        "authority",
+        "the power to make decisions",
+        "សិទ្ធិអំណាច"
+      ],
+      [
+        "pilot",
+        "a small test before a full programme",
+        "ការសាកល្បង"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What did the director do immediately after reading the citizen’s letter?",
+        "options": [
+          "She met senior officers in small groups.",
+          "She asked her staff to record how long every request took.",
+          "She reduced the number of signatures.",
+          "She introduced a ticket system."
+        ],
+        "answer": 1,
+        "why": "Paragraph 1: “afterwards, she <b>asked her staff to record how long every request took</b>.” The other actions happened later (April, June, July)."
+      },
+      {
+        "q": "Which of these happened first?",
+        "options": [
+          "The findings were presented to the staff.",
+          "Senior officers complained about lost authority.",
+          "The ticket system was introduced.",
+          "Volunteers drew the whole process on a sheet of paper."
+        ],
+        "answer": 3,
+        "why": "Paragraph 2: “<b>By the time</b> the findings were shared, a small team of volunteers <b>had already drawn</b> the whole process” → the drawing came before the presentation in March. The other events came later."
+      },
+      {
+        "q": "When did the department reduce the number of signatures?",
+        "options": [
+          "in April, before the ticket system",
+          "in June, together with the ticket system",
+          "in July, after the officers complained",
+          "in March, when the findings were presented"
+        ],
+        "answer": 0,
+        "why": "Paragraph 3: “In April the department reduced the signatures from seven to three.” The ticket system came in June, so the signatures were reduced first."
+      },
+      {
+        "q": "The ticket system was introduced",
+        "options": [
+          "before the signatures were reduced",
+          "in the same month as the review",
+          "after the changes had worked for two months",
+          "as soon as the volunteers drew the process"
+        ],
+        "answer": 2,
+        "why": "Paragraph 3: “<b>Only after</b> these changes had worked for two months, in June, did managers introduce a numbered ticket system.” A is the opposite."
+      },
+      {
+        "q": "Suggestions to start with a computer system were",
+        "options": [
+          "made after the ticket system",
+          "accepted in June",
+          "ignored by the volunteers",
+          "rejected earlier, because the director wanted to simplify the process first"
+        ],
+        "answer": 3,
+        "why": "Paragraph 3: “<b>Earlier</b> suggestions to start with a computer system had been rejected, because the director wanted to simplify the process before putting it on a machine.” They were not accepted."
+      },
+      {
+        "q": "Which sequence is correct?",
+        "options": [
+          "The volunteers drew the process – signatures were reduced – the ticket system started – officers complained",
+          "The ticket system started – the volunteers drew the process – officers complained – signatures were reduced",
+          "Officers complained – signatures were reduced – the volunteers drew the process – the ticket system started",
+          "Signatures were reduced – officers complained – the ticket system started – the volunteers drew the process"
+        ],
+        "answer": 0,
+        "why": "Drawing (before March) → signatures reduced (April) → ticket system (June) → officers complained (July). The other sequences break this order."
+      },
+      {
+        "q": "What happened after the director met the senior officers in small groups?",
+        "options": [
+          "The department introduced the ticket system.",
+          "The volunteers drew the process.",
+          "The director reversed several decisions.",
+          "The complaints almost stopped."
+        ],
+        "answer": 3,
+        "why": "Paragraph 4: she met them in July, and “By September, <b>the complaints had almost stopped</b>.” The ticket system came earlier (June), the drawing even earlier (before March), and she “did not reverse any decision”."
+      },
+      {
+        "q": "What did the review at the end of the year find?",
+        "options": [
+          "The ticket system had been rejected.",
+          "Senior officers had left the department.",
+          "Routine requests were completed in a few days instead of weeks.",
+          "The process still needed seven signatures."
+        ],
+        "answer": 2,
+        "why": "Paragraph 5: “routine requests were completed <b>in a few days instead of weeks</b>.” The other options are not stated or are contradicted."
+      },
+      {
+        "q": "Which of these has NOT happened yet, according to the passage?",
+        "options": [
+          "The department has asked a neighbouring province to copy the method.",
+          "The director met senior officers in small groups.",
+          "A review was held at the end of the year.",
+          "The clerks were trained to approve routine requests."
+        ],
+        "answer": 0,
+        "why": "Paragraph 5: the department “<b>plans</b> … to ask a neighbouring province to copy the method”, and this comes after publishing results. B, C and D are described as events that already happened."
+      },
+      {
+        "q": "According to the director, what should come first in a new province?",
+        "options": [
+          "A full programme in every office",
+          "A national law",
+          "A small pilot",
+          "Publishing results every month"
+        ],
+        "answer": 2,
+        "why": "Paragraph 5: “the <b>first step</b> in any new province will be <b>a small pilot</b>, not a full programme.” The department plans to publish results “every quarter”, not every month; a national law is not mentioned."
+      }
+    ]
+  },
+  {
+    "id": "reference-words-5",
+    "title": "Zones of Opportunity, Zones of Risk",
+    "skill": "Reference words",
+    "goal": "Identify what pronouns, demonstratives, and phrases such as the former, the latter and such refer to, including whole ideas across sentences.",
+    "goalKm": "កំណត់ថាសព្វនាម ពាក្យចង្អុល និងឃ្លាដូចជា the former, the latter, such សំដៅលើអ្វី រួមទាំងគំនិតទាំងមូលឆ្លងប្រយោគ។",
+    "learn": "<p>At B2 level, reference words point <b>across sentences</b> and to <b>whole ideas</b>, not only to a nearby noun. Learn the common patterns:</p>\n<ul>\n<li><b>this / that / which</b> at the start of a clause often refer to the <b>whole action or situation</b> just described, not to one noun.</li>\n<li><b>the former / the latter</b> refer to the <b>first / second</b> of two things named just before.</li>\n<li><b>such + noun</b> (<i>such reasons, such zones</i>) refers to the kind of thing(s) described earlier.</li>\n<li><b>those who</b> = people who; <b>they / them</b> must agree in number with the thing they replace.</li>\n<li>Noun phrases like <b>this cost, this approach, a result</b> summarise an earlier idea.</li>\n</ul>\n<p><b>Method:</b> put your answer in place of the reference word and read the sentence again. It must make complete sense, <b>and</b> the number and kind (person, thing, idea) must agree. If two nouns fit, check the meaning of the verb.</p>",
+    "learnKm": "ពាក្យយោង (reference words) ក្នុងកម្រិត B2 ជារឿយៗសំដៅលើគំនិតទាំងមូល ឬលើអ្វីដែលនៅឆ្ងាយ។ ត្រូវដាក់ចម្លើយជំនួសពាក្យនោះ ហើយអានប្រយោគឡើងវិញដើម្បីពិនិត្យថាមានន័យពេញលេញ។",
+    "examples": [
+      [
+        "<i>A foreign company and a local supplier may begin as strangers; <u>the former</u> brings machines, while <u>the latter</u> learns.</i>",
+        "the former = the foreign company; the latter = the local supplier"
+      ],
+      [
+        "<i>A factory may move when the tax holiday ends, leaving workers with nothing. <u>This</u> is a serious risk.</i>",
+        "this = the whole situation: a factory moving and leaving workers with nothing"
+      ],
+      [
+        "<i>The roads, which the government must pay for, are expensive.</i>",
+        "which = the roads (a thing, plural – they are paid for)"
+      ],
+      [
+        "<b>Trap:</b> <i>it</i> = the factory in “when it ends”",
+        "a factory does not “end” – a <b>tax holiday</b> does"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the nearest noun.</b> The noun just before the reference word is not always the answer. Check the verb: which noun can do or receive that action?</p>\n<p><b class=\"t\">Trap 2 – number and kind.</b> <i>it</i> and <i>this</i> point to one thing or idea; <i>they</i> and <i>those</i> to plural things or people. An option that does not agree is wrong.</p>\n<p><b class=\"t\">Trap 3 – whole idea.</b> <i>This</i>, <i>that</i>, <i>which</i> and <i>such reasons</i> may refer to a whole clause or several sentences. If no noun fits, look for the idea.</p>",
+    "passage": "<h3>Zones of Opportunity, Zones of Risk</h3>\n<p><span class=\"pn\">[1]</span> Special economic zones (SEZs) are defined areas in which companies enjoy simpler rules and, often, lower taxes than elsewhere in the country. Governments create them to attract investors who might otherwise build factories in neighbouring countries. The idea is not new, but it has spread quickly in Southeast Asia, where many countries now host several such zones. Some are built beside ports, while others are placed in rural areas where land is cheap.</p>\n<p><span class=\"pn\">[2]</span> Supporters argue that SEZs bring jobs, and that these jobs often pay more than work in agriculture. They also point out that factories in a zone buy services from local firms, which in turn hire more workers. Furthermore, a foreign company and a local supplier may begin as strangers; the former brings machines and methods, while the latter gradually learns them by doing the work.</p>\n<p><span class=\"pn\">[3]</span> Critics, however, ask whether the benefits stay in the zone. A factory that is offered a tax holiday may move elsewhere when it ends, leaving workers with nothing. Moreover, zones built far from towns require new roads, electricity and water, which the government must pay for. This cost may exceed the revenue it receives, especially in the first years. For such reasons, economists recommend that governments calculate carefully before offering generous incentives.</p>\n<p><span class=\"pn\">[4]</span> Experience suggests that the zones which succeed share certain features. They are located near ports or borders, so that goods can move quickly. They offer reliable electricity, which is essential for factories that cannot afford power cuts. Most importantly, they train local workers rather than rely on imported labour, and this gives the host community a reason to support them. Zones that lack these features often remain half-empty, a result that disappoints both investors and officials.</p>\n<p><span class=\"pn\">[5]</span> The lesson, then, is that a zone alone does not produce development. It is a tool, and its value depends on how it is connected to the rest of the economy. Where roads, schools and local businesses grow alongside it, the benefits spread; where they do not, a zone becomes an island, and those who work inside it see little change in the world outside.</p>",
+    "words": [
+      [
+        "special economic zone",
+        "an area with special rules and incentives to attract business",
+        "តំបន់សេដ្ឋកិច្ចពិសេស"
+      ],
+      [
+        "investor",
+        "a person or company that puts money into a business",
+        "អ្នកវិនិយោគ"
+      ],
+      [
+        "supplier",
+        "a company that provides goods or services",
+        "អ្នកផ្គត់ផ្គង់"
+      ],
+      [
+        "tax holiday",
+        "a period in which a company pays no tax",
+        "រយៈពេលលើកលែងពន្ធ"
+      ],
+      [
+        "incentive",
+        "something that encourages people to act",
+        "ការលើកទឹកចិត្ត"
+      ],
+      [
+        "revenue",
+        "money that a government or business receives",
+        "ចំណូល"
+      ],
+      [
+        "infrastructure",
+        "basic facilities such as roads, power and water",
+        "ហេដ្ឋារចនាសម្ព័ន្ធ"
+      ],
+      [
+        "labour",
+        "workers; the work done by people",
+        "កម្លាំងពលកម្ម"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "In paragraph 1, the word <u>them</u> in “Governments create them” refers to",
+        "options": [
+          "investors",
+          "neighbouring countries",
+          "special economic zones",
+          "factories"
+        ],
+        "answer": 2,
+        "why": "“Governments create <b>special economic zones</b> to attract investors.” Governments do not create investors or countries, and the zones are the subject of the sentence before."
+      },
+      {
+        "q": "In paragraph 2, the word <u>which</u> in “which in turn hire more workers” refers to",
+        "options": [
+          "local firms",
+          "services",
+          "jobs",
+          "factories in a zone"
+        ],
+        "answer": 0,
+        "why": "Firms hire workers; services do not. “Factories … buy services from <b>local firms</b>, which in turn hire more workers.” The firms are the ones that hire."
+      },
+      {
+        "q": "In paragraph 2, <u>the former</u> refers to",
+        "options": [
+          "a local supplier",
+          "machines and methods",
+          "a special economic zone",
+          "a foreign company"
+        ],
+        "answer": 3,
+        "why": "“A foreign company and a local supplier … <b>the former</b> brings machines and methods.” <i>The former</i> is the first of the two (the foreign company)."
+      },
+      {
+        "q": "In paragraph 2, <u>the latter</u> refers to",
+        "options": [
+          "a foreign company",
+          "a local supplier",
+          "machines",
+          "jobs"
+        ],
+        "answer": 1,
+        "why": "<i>The latter</i> is the second of the two named: <b>a local supplier</b>, who “gradually learns them”. A is “the former”."
+      },
+      {
+        "q": "In paragraph 3, the word <u>it</u> in “when it ends” refers to",
+        "options": [
+          "a tax holiday",
+          "a factory",
+          "a zone",
+          "the government"
+        ],
+        "answer": 0,
+        "why": "A <b>tax holiday</b> ends; a factory does not “end” in this sense. The nearest noun is <i>factory</i>, but it does not fit the verb (Trap 1)."
+      },
+      {
+        "q": "In paragraph 3, “For <u>such reasons</u>” refers to",
+        "options": [
+          "the high pay of factory jobs",
+          "the benefits of zones for investors",
+          "the risk that factories leave and that the cost of infrastructure may exceed revenue",
+          "the training of local workers"
+        ],
+        "answer": 2,
+        "why": "The sentences before describe two risks: a factory may move when the tax holiday ends, and <b>infrastructure costs may exceed revenue</b>. Economists recommend careful calculation <b>for these reasons</b>. A, B and D describe benefits or are in a later paragraph."
+      },
+      {
+        "q": "In paragraph 4, the word <u>this</u> in “and this gives the host community a reason to support them” refers to",
+        "options": [
+          "offering reliable electricity",
+          "training local workers rather than relying on imported labour",
+          "being near ports or borders",
+          "the success of the zones"
+        ],
+        "answer": 1,
+        "why": "“They train local workers rather than rely on imported labour, <b>and this</b> gives the host community a reason to support them.” <i>This</i> points back to the whole idea of training local workers."
+      },
+      {
+        "q": "In paragraph 4, <u>a result</u> in “a result that disappoints both investors and officials” refers to",
+        "options": [
+          "zones located near ports",
+          "power cuts",
+          "training of workers",
+          "zones remaining half-empty"
+        ],
+        "answer": 3,
+        "why": "“Zones that lack these features often remain half-empty, <b>a result</b> that disappoints both investors and officials.” The result is that the zones stay half-empty. Ports and training are features of successful zones; power cuts are something factories cannot afford."
+      },
+      {
+        "q": "In paragraph 5, the word <u>those</u> in “those who work inside it” refers to",
+        "options": [
+          "people who work in the zone",
+          "investors",
+          "officials",
+          "people in the world outside"
+        ],
+        "answer": 0,
+        "why": "“<b>those who work inside it</b>” = the workers inside the zone. <i>It</i> = the zone, so the people inside it are its workers."
+      },
+      {
+        "q": "What is the passage mainly about?",
+        "options": [
+          "how to build roads for factories",
+          "why governments should not offer tax holidays",
+          "how special economic zones can help or fail depending on how well they are connected to the economy",
+          "the history of factories in Southeast Asia"
+        ],
+        "answer": 2,
+        "why": "The passage presents supporters’ and critics’ views and concludes that “a zone alone does not produce development”; its value “depends on how it is connected to the rest of the economy” → <b>C</b>. A and D are narrow; B is too strong."
+      }
+    ]
+  }
+]
