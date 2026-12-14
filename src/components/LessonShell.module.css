@@ -1,6 +1,6 @@
-.bar { position: sticky; top: 60px; z-index: 8; color: #fff; background: var(--lattice), linear-gradient(135deg, #16124A, #2B1F7A); border-bottom: 3px solid var(--lv, var(--accent)); }
+.bar { position: sticky; top: 60px; z-index: 8; color: #fff; background: var(--hero); border-bottom: 3px solid var(--lv, var(--accent)); }
 .barIn { display: flex; align-items: center; gap: 14px; height: 48px; }
-.back { color: #fff; text-decoration: none; font-weight: 700; white-space: nowrap; }
+.back { color: #fff; text-decoration: none; font-weight: 600; white-space: nowrap; }
 .meta { color: rgba(255,255,255,.75); font-size: .88rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
 .sylBtn { background: rgba(255,255,255,.12); color: #fff; border: 1px solid rgba(255,255,255,.25); border-radius: 8px; padding: 6px 12px; font-weight: 700; cursor: pointer; white-space: nowrap; }
 .sylBtn:hover { background: rgba(255,255,255,.2); }
@@ -8,11 +8,11 @@
 .panel { max-width: 100%; }
 .title { font-size: clamp(1.7rem, 5vw, 2.5rem); margin: 24px 0 14px; letter-spacing: -.02em; }
 .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
-.tab { display: flex; align-items: center; gap: 8px; border: 1.5px solid var(--line); background: var(--sheet); border-radius: 999px; padding: 6px 14px 6px 6px; font-weight: 700; font-size: .9rem; color: var(--pencil); cursor: pointer; }
+.tab { display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: var(--sheet); border-radius: 8px; padding: 6px 14px 6px 6px; font-weight: 600; font-size: .9rem; color: var(--pencil); cursor: pointer; }
 .tab:hover { border-color: var(--accent); }
-.num { width: 1.6rem; height: 1.6rem; border-radius: 50%; display: grid; place-items: center; background: var(--paper); font-size: .8rem; }
+.num { width: 1.6rem; height: 1.6rem; border-radius: 6px; display: grid; place-items: center; background: var(--paper); font-size: .8rem; }
 .on { border-color: var(--accent); color: var(--ink); background: var(--accent-soft); }
-.on .num { background: var(--lv, var(--accent)); color: #fff; }
+.on .num { background: var(--accent); color: var(--accent-ink); }
 .past .num { background: var(--mark); color: var(--sheet); }
 .panel { margin-top: 22px; }
 .nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); }
@@ -21,9 +21,9 @@
 .drawerHead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
 .close { background: none; border: 0; font-size: 1.1rem; cursor: pointer; color: var(--pencil); }
 .mod { margin-top: 14px; }
-.modTitle { margin: 0 0 4px; font-size: .78rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--pencil); }
+.modTitle { margin: 0 0 4px; font-size: .78rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--pencil); }
 .unit { display: flex; gap: 10px; align-items: center; padding: 7px 8px; border-radius: 8px; color: var(--ink); text-decoration: none; font-size: .95rem; }
 .unit:hover { background: var(--accent-soft); }
 .here { background: var(--accent-soft); font-weight: 700; }
-.ico { flex: none; width: 1.7rem; height: 1.7rem; border-radius: 6px; display: grid; place-items: center; font-size: .72rem; font-weight: 800; background: var(--paper); color: var(--pencil); border: 1px solid var(--line); }
+.ico { flex: none; width: 1.7rem; height: 1.7rem; border-radius: 6px; display: grid; place-items: center; font-size: .72rem; font-weight: 700; background: var(--paper); color: var(--pencil); border: 1px solid var(--line); }
 .icoDone { background: var(--mark); color: var(--sheet); border-color: var(--mark); }

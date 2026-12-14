@@ -101,7 +101,7 @@ export function ExamRunner({ level, bank, links, store: injected }: Props) {
           <div className={styles.big}>{result.total}<span> / {result.max}</span></div>
           <p className={styles.pct}>{pct}%</p>
           {!level.examReady ? preview : passedNow || rec.passed ? (
-            <p className={styles.pass}>🎉 You passed the {level.id} exam! {NEXT[level.id] ? `${NEXT[level.id]} is now open.` : ""}</p>
+            <p className={styles.pass}>You passed the {level.id} exam. {NEXT[level.id] ? `${NEXT[level.id]} is now open.` : ""}</p>
           ) : (
             <p className={styles.fail}>Not yet – you need {need} / {result.max} to pass. Review the areas below, then try again.</p>
           )}

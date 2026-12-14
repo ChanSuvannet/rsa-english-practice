@@ -1,11 +1,11 @@
-.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--sheet) 86%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.top { position: sticky; top: 0; z-index: 10; background: var(--sheet); border-bottom: 1px solid var(--line); }
 .topIn { display: flex; align-items: center; gap: 14px; height: 60px; }
-.brand { display: flex; align-items: center; gap: 10px; font-family: var(--display); font-weight: 700; font-size: 1.15rem; color: var(--ink); text-decoration: none; margin-right: auto; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.15rem; color: var(--ink); text-decoration: none; margin-right: auto; }
 .brand b { color: var(--accent); }
-.mark { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; font-family: var(--display); font-weight: 800; font-size: .95rem; color: #fff;
-  background: linear-gradient(135deg, var(--accent), var(--lotus)); box-shadow: 0 4px 12px color-mix(in srgb, var(--accent) 35%, transparent); }
+.mark { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; font-weight: 700; font-size: .9rem; color: #fff;
+  background: var(--hero); }
 .nav { display: flex; gap: 18px; }
-.nav a { font-weight: 700; font-size: .92rem; text-decoration: none; color: var(--pencil); }
+.nav a { font-weight: 600; font-size: .92rem; text-decoration: none; color: var(--pencil); }
 .nav a:hover { color: var(--accent); }
 .foot { margin-top: 64px; border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--pencil); font-size: .9rem; background: var(--sheet); }
 .footIn { display: flex; gap: 12px 22px; flex-wrap: wrap; align-items: center; }

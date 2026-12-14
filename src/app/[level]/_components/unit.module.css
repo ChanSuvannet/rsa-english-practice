@@ -1,5 +1,4 @@
-.goal { display: flex; gap: 12px; background: var(--sheet); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 12px; padding: 14px 16px; margin-bottom: 16px; box-shadow: var(--shadow); }
-.goalIco { font-size: 1.3rem; line-height: 1.2; }
+.goal { display: flex; gap: 12px; background: var(--sheet); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 10px; padding: 14px 16px; margin-bottom: 16px; box-shadow: var(--shadow); }
 .goal p { margin: 0; }
 .goal p + p { margin-top: 4px; color: var(--pencil); }
 .learn { font-size: 1.02rem; }

@@ -1,4 +1,4 @@
 .ring { --p: 0; --s: 4.2rem; flex: none; width: var(--s); height: var(--s); border-radius: 50%; display: grid; place-items: center;
   background: conic-gradient(var(--ring, var(--mark)) calc(var(--p) * 1%), var(--line) 0); }
 .in { width: calc(var(--s) - .7rem); height: calc(var(--s) - .7rem); border-radius: 50%; background: var(--sheet); color: var(--ink);
-  display: grid; place-items: center; font-weight: 800; font-size: calc(var(--s) / 4.2); }
+  display: grid; place-items: center; font-weight: 700; font-size: calc(var(--s) / 4.2); }

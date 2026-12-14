@@ -23,9 +23,9 @@ function greeting(d: Date) {
 }
 
 function nudge(answered: number, goal: number) {
-  if (answered === 0) return "Answer one question to keep your streak alive.";
-  if (answered < goal) return `${goal - answered} more to reach today’s goal – you can do it!`;
-  return "Goal reached! Everything now is bonus XP. 🎉";
+  if (answered === 0) return "Answer one question to keep your streak going.";
+  if (answered < goal) return `${goal - answered} more to reach today’s goal.`;
+  return "Goal reached. Any extra practice is a bonus.";
 }
 
 export function StudyDesk({ levels, words, store: injected, now: injectedNow }: { levels: LevelSummary[]; words: DailyWord[]; store?: ProgressStore; now?: Date }) {
@@ -37,6 +37,7 @@ export function StudyDesk({ levels, words, store: injected, now: injectedNow }: 
   const [nameDraft, setNameDraft] = useState("");
   const [editDate, setEditDate] = useState(false);
   const [showKm, setShowKm] = useState(false);
+  const [allMiles, setAllMiles] = useState(false);
   const refresh = () => setVersion((v) => v + 1);
 
   useEffect(() => {
@@ -93,7 +94,7 @@ export function StudyDesk({ levels, words, store: injected, now: injectedNow }: 
   return (
     <section id="desk" className={styles.desk} aria-label="Your study desk">
       <div className={styles.hello}>
-        <h2 className={styles.h}>{greeting(now)}{profile.name ? `, ${profile.name}` : ""} 👋</h2>
+        <h2 className={styles.h}>{greeting(now)}{profile.name ? `, ${profile.name}` : ""}</h2>
         {editName ? (
           <form className={styles.nameForm} onSubmit={saveName}>
             <label className={styles.sr} htmlFor="desk-name">Your name</label>
@@ -102,28 +103,26 @@ export function StudyDesk({ levels, words, store: injected, now: injectedNow }: 
           </form>
         ) : (
           <button type="button" className={styles.link} onClick={() => { setNameDraft(profile.name ?? ""); setEditName(true); }}>
-            {profile.name ? "✎ Change name" : "✎ Add your name"}
+            {profile.name ? "Change name" : "Add your name"}
           </button>
         )}
       </div>
 
       <div className={styles.grid}>
-        <div className={`${styles.card} ${styles.today}`}>
-          <div className={styles.cardHead}><span className={styles.lab}>Today</span><span className={styles.flame} title="Days in a row">🔥 {streak} day{streak === 1 ? "" : "s"}</span></div>
-          <div className={styles.goalRow}>
-            <div className={styles.ring} style={{ ["--p" as string]: goalPct }} role="img" aria-label={`${today} of ${goal} questions today`}>
-              <span><b>{today} / {goal}</b><small>questions</small></span>
-            </div>
-            <p className={styles.nudge}>{nudge(today, goal)}</p>
-          </div>
+        <div className={styles.card}>
+          <div className={styles.cardHead}><span className={styles.lab}>Today</span><span className={styles.meta}>Streak: <b>{streak} day{streak === 1 ? "" : "s"}</b></span></div>
+          <p className={styles.big}><b>{today} / {goal}</b> <span>questions</span></p>
+          <div className={styles.bar} role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={goalPct} aria-label={`${today} of ${goal} questions today`}><i style={{ width: `${goalPct}%` }} /></div>
+          <p className={styles.small}>{nudge(today, goal)}</p>
           <ol className={styles.week} aria-label="This week">
             {week.map((d) => (
               <li key={d.day} data-testid="week-day" className={`${d.met ? styles.met : d.answered ? styles.some : ""} ${d.today ? styles.isToday : ""}`} title={`${d.day}: ${d.answered} answered`}>
-                <i aria-hidden="true">{d.met ? "★" : d.answered ? "•" : ""}</i><small>{d.label}</small>
+                <i aria-hidden="true" /><small>{d.label}</small>
               </li>
             ))}
           </ol>
-          <div className={styles.goals} role="group" aria-label="Daily goal"><span className={styles.tiny}>Goal:</span>
+          <div className={styles.goals} role="group" aria-label="Daily goal">
+            <span className={styles.tiny}>Goal</span>
             {GOALS.map((g) => (
               <button key={g} type="button" aria-pressed={g === goal} title={`${GOAL_NAMES[g]} goal`} className={g === goal ? styles.goalOn : ""} onClick={() => { setDailyGoal(store, g); refresh(); }}>
                 {g} a day
@@ -132,36 +131,30 @@ export function StudyDesk({ levels, words, store: injected, now: injectedNow }: 
           </div>
         </div>
 
-        <div className={`${styles.card} ${styles.rank}`}>
-          <div className={styles.cardHead}><span className={styles.lab}>Your rank</span><span className={styles.xpTotal}>⚡ {ctx.xp} XP</span></div>
-          <div className={styles.rankMain}>
-            <span className={styles.rankIco} aria-hidden="true">{rank.icon}</span>
-            <span><b className={styles.rankTitle}>{rank.title}</b><span lang="km" className={styles.rankKm}>{rank.km}</span></span>
-          </div>
+        <div className={styles.card}>
+          <div className={styles.cardHead}><span className={styles.lab}>Your rank</span><span className={styles.meta}><b>{ctx.xp}</b> XP</span></div>
+          <p className={styles.big}><b>{rank.title}</b> <span lang="km">{rank.km}</span></p>
           <div className={styles.bar} role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={pct} aria-label="Progress to the next rank"><i style={{ width: `${pct}%` }} /></div>
-          <p className={styles.small}>{next ? <>{next.xp - ctx.xp} XP to {next.title} {next.icon}</> : "Top rank – you are ready to lead! 👑"}</p>
-          <ol className={styles.ladder} aria-label="All ranks">
-            {RANKS.map((r) => <li key={r.title} className={ctx.xp >= r.xp ? styles.reached : ""} title={`${r.title} – ${r.xp} XP`}>{r.icon}</li>)}
-          </ol>
-          <p className={styles.tiny}>+10 XP for each right answer, +2 for each try.</p>
+          <p className={styles.small}>{next ? `${next.xp - ctx.xp} XP to ${next.title}` : "Top rank reached."}</p>
+          <p className={styles.tiny}>Rank {RANKS.indexOf(rank) + 1} of {RANKS.length} · 10 XP for a right answer, 2 for a try.</p>
         </div>
 
-        <div className={`${styles.card} ${styles.exam}`}>
-          <div className={styles.cardHead}><span className={styles.lab}>RSA exam countdown</span></div>
+        <div className={styles.card}>
+          <div className={styles.cardHead}><span className={styles.lab}>RSA exam</span></div>
           {left !== null && !editDate ? (
             <>
               {left > 0 ? (
                 <>
-                  <div className={styles.count}><b data-testid="days-left">{left}</b><span>day{left === 1 ? "" : "s"} to go</span></div>
-                  <p className={styles.small}>{remaining ? <>About <b>{Math.max(1, Math.ceil(remaining / left))}</b> lessons a day finishes every course in time.</> : "Every lesson is done – now take the practice papers!"}</p>
+                  <p className={styles.big}><b data-testid="days-left">{left}</b> <span>day{left === 1 ? "" : "s"} to go</span></p>
+                  <p className={styles.small}>{remaining ? <>About <b>{Math.max(1, Math.ceil(remaining / left))}</b> lessons a day finishes every course in time.</> : "Every lesson is done. Practise with the full papers."}</p>
                 </>
-              ) : left === 0 ? <div className={styles.count}><b data-testid="days-left">0</b><span>It is today – good luck! 🍀</span></div>
+              ) : left === 0 ? <p className={styles.big}><b data-testid="days-left">0</b> <span>The exam is today. Good luck.</span></p>
                 : <p className={styles.small}>Your exam date has passed. Set the next one to keep a plan.</p>}
               <button type="button" className={styles.link} onClick={() => setEditDate(true)}>Change date</button>
             </>
           ) : (
             <>
-              <p className={styles.small}>When is your exam? Set the date and we will show your daily plan.</p>
+              <p className={styles.small}>Set your exam date to get a daily plan.</p>
               <label className={styles.dateLab}>
                 <span>RSA exam date</span>
                 <input type="date" className={styles.input} defaultValue={profile.examDate ?? ""}
@@ -174,30 +167,32 @@ export function StudyDesk({ levels, words, store: injected, now: injectedNow }: 
 
       <div className={styles.grid2}>
         {word && (
-          <section className={`${styles.card} ${styles.word}`} aria-label="Word of the day">
-            <div className={styles.cardHead}><span className={styles.lab}>Word of the day</span><Link className={styles.link} href={word.href}>Study its set →</Link></div>
+          <section className={styles.card} aria-label="Word of the day">
+            <div className={styles.cardHead}><span className={styles.lab}>Word of the day</span><Link className={styles.link} href={word.href}>Study its set</Link></div>
             <p className={styles.wordMain}><b>{word.word}</b> <i>{word.pos}</i></p>
             <p className={styles.small}>{word.meaning}</p>
             <p className={styles.example}>“{word.example}”</p>
             {showKm ? <p lang="km" className={styles.km}>{word.km}</p>
-              : <button type="button" className="btn" onClick={() => setShowKm(true)}>Show Khmer · បង្ហាញខ្មែរ</button>}
+              : <button type="button" className={`btn ${styles.kmBtn}`} onClick={() => setShowKm(true)}>Show Khmer</button>}
           </section>
         )}
-        <section className={`${styles.card} ${styles.badges}`} aria-label="Badges">
-          <div className={styles.cardHead}><span className={styles.lab}>Badges</span><span className={styles.small}>{earned.length} / {BADGES.length}</span></div>
-          <ul className={styles.badgeGrid}>
-            {BADGES.map((b) => {
+        <section className={styles.card} aria-label="Milestones">
+          <div className={styles.cardHead}><span className={styles.lab}>Milestones</span><span className={styles.meta}>{earned.length} of {BADGES.length}</span></div>
+          <ul className={styles.miles}>
+            {BADGES.filter((b) => allMiles || earned.includes(b.id) || BADGES.filter((x) => !earned.includes(x.id)).slice(0, 3).includes(b)).map((b) => {
               const has = earned.includes(b.id);
               return (
-                <li key={b.id} data-earned={has ? "true" : "false"} className={has ? styles.has : ""} title={b.hint}>
-                  <span className={styles.bIco} aria-hidden="true">{has ? b.icon : "🔒"}</span>
-                  <b>{b.title}</b>
-                  <small>{b.hint}</small>
+                <li key={b.id} data-earned={has ? "true" : "false"} className={has ? styles.has : ""}>
+                  <span className={styles.check} aria-hidden="true">{has ? "✓" : ""}</span>
+                  <span className={styles.mileText}><b>{b.title}</b><small>{b.hint}</small></span>
                   {fresh.includes(b.id) && <em className={styles.new}>New</em>}
                 </li>
               );
             })}
           </ul>
+          {!allMiles && earned.length + 3 < BADGES.length && (
+            <button type="button" className={styles.link} onClick={() => setAllMiles(true)}>Show all {BADGES.length}</button>
+          )}
         </section>
       </div>
     </section>

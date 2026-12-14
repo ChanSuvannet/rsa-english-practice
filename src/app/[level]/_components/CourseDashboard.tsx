@@ -56,7 +56,7 @@ export function CourseDashboard({ summary, levels, store: injected }: { summary:
             <div className={styles.titleRow}><span className={styles.badge}>{info.id}</span><h1>{info.name}</h1></div>
             <p>Follow the path: learn the words, grammar and reading skills of level {info.id}, one short lesson at a time – then pass the {info.id} exam to open the next level.</p>
             <div className={styles.cta}>
-              {next ? <Link className={styles.go} href={next.href}>{p.done ? "Continue learning →" : "Start learning →"}</Link> : units.length ? <span className={styles.allDone}>All lessons done 🎉</span> : null}
+              {next ? <Link className={styles.go} href={next.href}>{p.done ? "Continue learning →" : "Start learning →"}</Link> : units.length ? <span className={styles.allDone}>All lessons done</span> : null}
               <Link className={styles.ghost} href={`/${slug}/exam`}>{info.id} exam</Link>
             </div>
             {next && <p className={styles.nextUp}>Next up: <b>{next.title}</b> · {KIND[next.kind].label}</p>}
@@ -126,7 +126,7 @@ export function CourseDashboard({ summary, levels, store: injected }: { summary:
           })}
           {modules.length > 0 && (
             <li className={`${styles.stop} ${styles.finish}`}>
-              <span className={styles.node} aria-hidden="true">🏁</span>
+              <span className={styles.node} aria-hidden="true">Exam</span>
               <div className={`${styles.card} ${styles.examCard}`}>
                 <span className={styles.modLabel}>Finish line</span>
                 <h3 className={styles.modTitle}>{info.id} level exam</h3>

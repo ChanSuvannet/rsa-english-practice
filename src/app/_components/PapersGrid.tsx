@@ -42,7 +42,7 @@ export function PaperFolders({ groups, store: injected }: { groups: PaperGroup[]
         const taken = store ? g.papers.filter((p) => status(store, p.key).done).length : 0;
         return (
           <Link key={g.slug} href={`/practice/${g.slug}`} className={`${styles.folder} ${g.slug === "past-papers" ? styles.folderReal : ""}`}>
-            <span className={styles.folderIco} aria-hidden="true">{g.slug === "past-papers" ? "★" : "📁"}</span>
+            <span className={styles.folderKind}>{g.slug === "past-papers" ? "Real exam" : "Practice set"}</span>
             <span className={styles.folderTitle}>{g.title}</span>
             <span className={styles.folderNote}>{g.note}</span>
             <span className={styles.folderFoot}>
@@ -66,11 +66,11 @@ export function PaperRoad({ papers, store: injected }: { papers: Paper[]; store?
         const st = status(store, p.key);
         const isNext = next?.key === p.key;
         return (
-          <li key={p.file} className={`${styles.roadStop} ${i % 2 ? styles.roadRight : styles.roadLeft} ${st.done ? styles.roadDone : ""} ${isNext ? styles.roadNext : ""}`}>
-            <span className={styles.roadNode} aria-hidden="true">{st.done ? "✓" : p.real ? "★" : i + 1}</span>
+          <li key={p.file} className={`${styles.roadStop} ${st.done ? styles.roadDone : ""} ${isNext ? styles.roadNext : ""}`}>
+            <span className={styles.roadNode} aria-hidden="true">{st.done ? "✓" : i + 1}</span>
             <a className={styles.roadCard} href={p.href} data-key={p.key}>
               <span className={styles.roadTop}><b>{p.label}</b>{isNext && !st.done && <em>Next</em>}</span>
-              <span className={styles.roadTitle}>{p.title}</span>
+              {!/^Practice paper \d+$/i.test(p.title) && <span className={styles.roadTitle}>{p.title}</span>}
               <span className={styles.roadMeta}>{p.level} · 100 questions · 90 min</span>
               <span className={styles.roadStatus}>{st.text}</span>
             </a>

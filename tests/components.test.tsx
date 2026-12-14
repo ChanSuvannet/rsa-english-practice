@@ -123,7 +123,7 @@ describe("WordCard and ProgressBar", () => {
   });
 });
 
-describe("streak and celebration", () => {
+describe("streak and lesson result", () => {
   it("answering a question records today's activity", async () => {
     const { ACTIVITY_KEY, dayKey } = await import("@/lib/progress/streak");
     const store = memoryStore();
@@ -132,9 +132,11 @@ describe("streak and celebration", () => {
     expect(store.get<{ days: string[] }>(ACTIVITY_KEY)?.days).toEqual([dayKey(new Date())]);
   });
 
-  it("shows a celebration when the lesson is completed", () => {
+  it("shows the result and XP earned when the lesson is completed", () => {
     render(<QuizStepper questions={QS} storageKey={KEY} store={memoryStore()} />);
-    answer("B"); next(); answer("C"); next(); answer("A");
-    expect(screen.getByTestId("confetti")).toBeInTheDocument();
+    answer("B"); next(); answer("C"); next(); answer("A"); next();
+    expect(screen.getByText("Lesson complete ✓")).toBeInTheDocument();
+    expect(screen.getByText(/You earned/)).toHaveTextContent("You earned 30 XP in this lesson.");
+    expect(screen.queryByTestId("confetti")).toBeNull();
   });
 });

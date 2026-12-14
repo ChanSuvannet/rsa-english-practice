@@ -69,20 +69,22 @@ describe("study desk on the home page", () => {
     expect(within(card).getByText(/ថវិកា|គោលនយោបាយ/)).toBeInTheDocument();
   });
 
-  it("shows earned badges and marks new ones only once", () => {
+  it("shows earned milestones and marks new ones only once", () => {
     const store = memoryStore({
       [XP_KEY]: { total: 50, perfect: 1, days: {} },
       [vocabKey("b1", 1)]: { best: 9, done: true },
     });
     const { unmount } = render(<StudyDesk levels={LEVELS} words={WORDS} store={store} now={NOW} />);
-    const badges = screen.getByRole("region", { name: "Badges" });
+    const badges = screen.getByRole("region", { name: "Milestones" });
+    expect(within(badges).queryByText("Unstoppable")).toBeNull(); // only earned + the next 3 at first
+    fireEvent.click(within(badges).getByRole("button", { name: "Show all 12" }));
     expect(within(badges).getByText("First step").closest("li")).toHaveAttribute("data-earned", "true");
     expect(within(badges).getByText("Perfectionist").closest("li")).toHaveAttribute("data-earned", "true");
     expect(within(badges).getByText("Unstoppable").closest("li")).toHaveAttribute("data-earned", "false");
     expect(within(badges).getAllByText("New")).toHaveLength(2);
     unmount();
     render(<StudyDesk levels={LEVELS} words={WORDS} store={store} now={NOW} />);
-    expect(within(screen.getByRole("region", { name: "Badges" })).queryAllByText("New")).toHaveLength(0);
+    expect(within(screen.getByRole("region", { name: "Milestones" })).queryAllByText("New")).toHaveLength(0);
   });
 });
 

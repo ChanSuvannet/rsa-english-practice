@@ -54,7 +54,7 @@ export function HomeCourse({ levels, store: injected, children }: { levels: Leve
             <Link key={l.info.slug} href={`/${l.info.slug}`} className={`lv-${l.info.slug} ${styles.level} ${isOpen ? "" : styles.locked}`}>
               <div className={styles.lvTop}>
                 <span className={styles.badge}>{l.info.id}</span>
-                {empty ? <span className={styles.tag}>Coming soon</span> : ex.passed ? <span className={`${styles.tag} ${styles.tagOk}`}>Passed ✓</span> : !isOpen ? <span className={styles.tag}>🔒 Locked</span> : null}
+                {empty ? <span className={styles.tag}>Coming soon</span> : ex.passed ? <span className={`${styles.tag} ${styles.tagOk}`}>Passed ✓</span> : !isOpen ? <span className={styles.tag}>Locked</span> : null}
               </div>
               <h3 className={styles.lvName}>{l.info.name}</h3>
               <p className={styles.blurb}>{BLURB[l.info.id]}</p>

@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
-import { Literata, Public_Sans, Noto_Sans_Khmer, Bricolage_Grotesque } from "next/font/google";
+import { Literata, Public_Sans, Noto_Sans_Khmer } from "next/font/google";
 import { GITHUB_URL } from "@/lib/site";
 import { ThemeToggle, themeBootScript } from "@/components/ThemeToggle";
 import { StreakPill } from "@/components/StreakPill";
@@ -8,8 +8,7 @@ import "./globals.css";
 import styles from "./layout.module.css";
 
 const literata = Literata({ subsets: ["latin"], weight: ["600", "700"], variable: "--font-literata" });
-const publicSans = Public_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], variable: "--font-public-sans" });
-const display = Bricolage_Grotesque({ subsets: ["latin"], weight: ["600", "700", "800"], variable: "--font-display" });
+const publicSans = Public_Sans({ subsets: ["latin"], weight: ["400", "600", "700"], variable: "--font-public-sans" });
 const khmer = Noto_Sans_Khmer({ subsets: ["khmer"], weight: ["400", "600"], variable: "--font-khmer" });
 
 export const metadata: Metadata = {
@@ -22,7 +21,7 @@ export const viewport: Viewport = { width: "device-width", initialScale: 1, view
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${literata.variable} ${publicSans.variable} ${display.variable} ${khmer.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${literata.variable} ${publicSans.variable} ${khmer.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
       </head>

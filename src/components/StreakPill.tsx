@@ -1,5 +1,5 @@
 "use client";
-// Header pill: 🔥 daily streak and ⚡ XP. Links to the study desk on the home page.
+// Header summary: study streak and XP. Links to the study desk on the home page.
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { localStore, type ProgressStore } from "@/lib/progress/store";
@@ -19,12 +19,10 @@ export function StreakPill({ store: injected }: { store?: ProgressStore }) {
   if (v === null) return null;
   const { n, xp } = v;
   return (
-    <Link href="/#desk" aria-label={`${n}-day study streak, ${xp} XP`}
-      title={n ? `${n}-day study streak · ${xp} XP` : "Answer one question today to start a streak"}
-      style={{ display: "inline-flex", alignItems: "center", gap: 8, fontWeight: 800, fontSize: ".85rem", padding: "5px 11px", borderRadius: 999, textDecoration: "none",
-        background: n ? "var(--gold-soft)" : "var(--paper)", color: n ? "var(--gold)" : "var(--pencil)", border: "1px solid var(--line)" }}>
-      <span>🔥 {n}</span>
-      <span style={{ color: "var(--accent)" }}>⚡ {xp}</span>
+    <Link href="/#desk" aria-label={`${n}-day study streak, ${xp} XP`} title="Your progress"
+      style={{ display: "inline-flex", alignItems: "center", gap: 6, fontWeight: 600, fontSize: ".8rem", padding: "5px 10px", borderRadius: 6, textDecoration: "none",
+        color: "var(--pencil)", border: "1px solid var(--line)", whiteSpace: "nowrap", fontVariantNumeric: "tabular-nums" }}>
+      {n || xp ? <><b style={{ color: "var(--ink)" }}>{n}</b> day{n === 1 ? "" : "s"} · <b style={{ color: "var(--accent)" }}>{xp}</b> XP</> : "My progress"}
     </Link>
   );
 }

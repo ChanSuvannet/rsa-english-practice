@@ -12,7 +12,7 @@ export function LockNotice({ level, levels, store: injected }: { level: LevelInf
   const prev = levels.find((l) => l.order === level.order - 1);
   return (
     <div className="card" style={{ borderLeft: "4px solid var(--gold)", margin: "16px 0" }} role="note">
-      🔒 <b>Pass the {prev?.id} exam to open {level.id}.</b>{" "}
+      <b>Locked.</b> <b>Pass the {prev?.id} exam to open {level.id}.</b>{" "}
       {prev && <Link href={`/${prev.slug}/exam`}>Go to the {prev.id} exam</Link>} – or take the{" "}
       <Link href={`/${level.slug}/exam`}>{level.id} exam</Link> now to skip ahead.
     </div>

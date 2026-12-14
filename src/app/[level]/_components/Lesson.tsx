@@ -6,7 +6,6 @@ import styles from "./unit.module.css";
 export function Goal({ goal, goalKm }: { goal: string; goalKm?: string }) {
   return (
     <div className={styles.goal}>
-      <span className={styles.goalIco} aria-hidden="true">🎯</span>
       <div><p><b>Goal:</b> {goal}</p>{goalKm && <p lang="km">{goalKm}</p>}</div>
     </div>
   );
