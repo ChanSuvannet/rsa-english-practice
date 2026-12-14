@@ -1,23 +1,30 @@
 import Link from "next/link";
-import { getLevels } from "@/lib/content";
+import { getLevels, getWords, SET_SIZE } from "@/lib/content";
 import { levelSummary } from "@/lib/summary";
 import { getPaperGroups } from "@/lib/papers";
 import { HomeCourse } from "./_components/HomeCourse";
 import { PaperFolders } from "./_components/PapersGrid";
+import { StudyDesk, type DailyWord } from "./_components/StudyDesk";
 import styles from "./page.module.css";
 
 export default async function Home() {
   const levels = await Promise.all((await getLevels()).map(levelSummary));
   const paperGroups = getPaperGroups();
-  const b1 = levels[0];
-  const words = b1 ? b1.sets.reduce((s, x) => s + (x.count ?? 0), 0) : 0;
+  const sum = (f: (l: (typeof levels)[number]) => number) => levels.reduce((s, l) => s + f(l), 0);
+  const words = sum((l) => l.sets.reduce((s, x) => s + (x.count ?? 0), 0));
   const papers = paperGroups.reduce((s, g) => s + g.papers.length, 0);
   const stats: [string, string][] = [
-    [String(words), "words with Khmer"],
-    [String(b1?.topics.length ?? 0), "grammar topics"],
-    [String(b1?.passages.length ?? 0), "reading passages"],
+    [words.toLocaleString("en-US"), "words with Khmer"],
+    [String(sum((l) => l.topics.length)), "grammar topics"],
+    [String(sum((l) => l.passages.length)), "reading passages"],
     [String(papers), "full practice papers"],
   ];
+  // Word of the day: an even sample of the course words (the browser picks today's one).
+  const all: DailyWord[] = (await Promise.all(levels.map(async (l) => (await getWords(l.info.slug)).map((w, i) => ({
+    word: w.word, pos: w.pos, meaning: w.meaning, km: w.km, example: w.example, href: `/${l.info.slug}/vocabulary/${Math.floor(i / SET_SIZE) + 1}`,
+  }))))).flat();
+  const step = Math.max(1, Math.floor(all.length / 120));
+  const daily = all.filter((_, i) => i % step === 0).slice(0, 120);
   return (
     <>
       <section className={styles.hero}>
@@ -49,7 +56,9 @@ export default async function Home() {
         </div>
       </section>
       <main className="wrap">
-        <HomeCourse levels={levels} />
+        <HomeCourse levels={levels}>
+          <StudyDesk levels={levels} words={daily} />
+        </HomeCourse>
         <h2 id="papers" className={styles.h2}>Practice papers</h2>
         <p className={styles.sub}>The full exam: 100 questions in 90 minutes, with explanations after you submit. Open a folder: the real past papers, or the papers written each year.</p>
         <PaperFolders groups={paperGroups} />

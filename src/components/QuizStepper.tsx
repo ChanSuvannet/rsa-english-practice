@@ -9,7 +9,7 @@ import { useStore } from "@/lib/progress/useStore";
 import type { UnitRecord } from "@/lib/progress/keys";
 import { QuestionCard } from "./QuestionCard";
 import { Confetti } from "./Confetti";
-import { recordActivity } from "@/lib/progress/streak";
+import { recordAnswer, recordPerfect } from "@/lib/progress/xp";
 import styles from "./QuizStepper.module.css";
 
 type Props = {
@@ -24,6 +24,10 @@ type Props = {
 };
 
 const timestamp = () => Date.now(); // only called from click handlers
+const PRAISE = ["Great job!", "Excellent!", "Well done!", "Spot on!", "You've got it!", "Brilliant!"];
+const COMFORT = ["Good try – read why below.", "Nearly! The explanation will help.", "Mistakes help you learn.", "Keep going – read the explanation."];
+const pick = (xs: string[]) => xs[Math.floor(Math.random() * xs.length)]; // only called from click handlers
+type Feedback = { gained: number; text: string; combo: number; goal: number | null };
 
 export function QuizStepper({ questions, storageKey, passScore = 0, nextHref, nextLabel, backHref, store: injected }: Props) {
   const store = useStore(injected);
@@ -33,6 +37,9 @@ export function QuizStepper({ questions, storageKey, passScore = 0, nextHref, ne
   const [showResult, setShowResult] = useState(false);
   const [armed, setArmed] = useState(false);
   const [celebrate, setCelebrate] = useState(false);
+  const [feedback, setFeedback] = useState<Feedback | null>(null);
+  const [combo, setCombo] = useState(0);
+  const [sessionXp, setSessionXp] = useState(0);
   const n = questions.length;
 
   useEffect(() => {
@@ -64,12 +71,18 @@ export function QuizStepper({ questions, storageKey, passScore = 0, nextHref, ne
     setPending(undefined);
     // celebrate when this answer completes the lesson for the first time
     const after: Record<string, number> = { ...answers, [cur + 1]: k };
-    if (!rec.done && questions.every((_, j) => after[j + 1] !== undefined)) {
-      const sc = questions.reduce((s, q, j) => s + (after[j + 1] === q.answer ? 1 : 0), 0);
-      if (sc >= passScore) setCelebrate(true);
-    }
-    if (store) {
-      recordActivity(store);
+    const completes = questions.every((_, j) => after[j + 1] !== undefined);
+    const finalScore = completes ? questions.reduce((s, q, j) => s + (after[j + 1] === q.answer ? 1 : 0), 0) : 0;
+    if (!rec.done && completes && finalScore >= passScore) setCelebrate(true);
+    const right = k === questions[cur].answer;
+    const nextCombo = right ? combo + 1 : 0;
+    setCombo(nextCombo);
+    if (store && answers[cur + 1] === undefined) {
+      const res = recordAnswer(store, right);
+      if (completes && finalScore === n && (rec.best ?? 0) < n) recordPerfect(store);
+      if (res.goalJustMet) setCelebrate(true);
+      setSessionXp((x) => x + res.gained);
+      setFeedback({ gained: res.gained, text: pick(right ? PRAISE : COMFORT), combo: nextCombo, goal: res.goalJustMet ? res.goal : null });
       window.dispatchEvent(new Event("rsa-activity"));
     }
     setRec((prev) => {
@@ -96,6 +109,7 @@ export function QuizStepper({ questions, storageKey, passScore = 0, nextHref, ne
     else if (any !== -1) setCur(any);
     else setShowResult(true);
     setPending(undefined);
+    setFeedback(null);
   };
 
   const retry = () => {
@@ -122,6 +136,7 @@ export function QuizStepper({ questions, storageKey, passScore = 0, nextHref, ne
         </div>
         <p className={styles.state}>{rec.done ? "Lesson complete ✓" : `Not complete yet – you need ${passScore} / ${n}.`}</p>
         <p className="muted">Best score: {rec.best ?? score} / {n}. {msg}</p>
+        {sessionXp > 0 && <p className={styles.earned}>⚡ You earned <b>{sessionXp} XP</b> in this lesson.</p>}
         <div className={styles.dots} aria-label="Your answers">
           {questions.map((q, i) => (
             <button key={i} type="button" className={`${styles.dot} ${answers[i + 1] === q.answer ? styles.ok : styles.no}`} aria-label={`Review question ${i + 1}`} onClick={() => { setShowResult(false); setCur(i); }}>{i + 1}</button>
@@ -155,6 +170,14 @@ export function QuizStepper({ questions, storageKey, passScore = 0, nextHref, ne
         })}
       </div>
       <QuestionCard n={cur + 1} question={q} chosen={isAnswered ? saved : pending} reveal={isAnswered} locked={isAnswered} onChoose={(k) => setPending(k)} />
+      {feedback && isAnswered && (
+        <div className={`${styles.toast} ${feedback.gained > 2 ? styles.toastOk : styles.toastNo}`} role="status">
+          <span className={styles.xp}>+{feedback.gained} XP</span>
+          <span>{feedback.text}</span>
+          {feedback.combo >= 3 && <span className={styles.combo}>🔥 {feedback.combo} in a row!</span>}
+          {feedback.goal !== null && <span className={styles.goal}>🎯 Daily goal reached – {feedback.goal} questions today!</span>}
+        </div>
+      )}
       <div className={styles.actions}>
         {isAnswered ? (
           <button type="button" className="btn primary" onClick={goNext}>{allDone ? "See your result →" : "Next question →"}</button>

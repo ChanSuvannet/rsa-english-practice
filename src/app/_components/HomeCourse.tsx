@@ -16,7 +16,7 @@ const BLURB: Record<string, string> = {
   C2: "Exam-level precision: nuance, register and fast reading of dense texts.",
 };
 
-export function HomeCourse({ levels, store: injected }: { levels: LevelSummary[]; store?: ProgressStore }) {
+export function HomeCourse({ levels, store: injected, children }: { levels: LevelSummary[]; store?: ProgressStore; children?: React.ReactNode }) {
   const store = useStore(injected);
   const infos = levels.map((l) => l.info);
   const open = (slug: string) => (store ? isLevelOpen(store, infos, slug) : slug === infos[0]?.slug);
@@ -38,6 +38,8 @@ export function HomeCourse({ levels, store: injected }: { levels: LevelSummary[]
         </div>
         {cont ? <Link className={styles.goBtn} href={cont.unit.href}>{started ? "Continue →" : "Start →"}</Link> : <a className={styles.goBtn} href="#papers">Practice papers →</a>}
       </div>
+
+      {children}
 
       <h2 id="course" className={styles.h2}>Courses</h2>
       <p className={styles.sub}>Four levels, B1 to C2. Each course has short lessons in words, grammar and reading, and ends with a level exam: pass it with 70% to open the next course – or take any exam early to skip ahead.</p>

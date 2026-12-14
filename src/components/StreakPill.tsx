@@ -1,24 +1,30 @@
 "use client";
-// 🔥 daily streak in the header (consecutive days with at least one answered question).
+// Header pill: 🔥 daily streak and ⚡ XP. Links to the study desk on the home page.
 import { useEffect, useState } from "react";
-import { localStore } from "@/lib/progress/store";
+import Link from "next/link";
+import { localStore, type ProgressStore } from "@/lib/progress/store";
 import { streakDays } from "@/lib/progress/streak";
+import { readXp } from "@/lib/progress/xp";
 
-export function StreakPill() {
-  const [n, setN] = useState<number | null>(null);
+export function StreakPill({ store: injected }: { store?: ProgressStore }) {
+  const [v, setV] = useState<{ n: number; xp: number } | null>(null);
   useEffect(() => {
-    const update = () => setN(streakDays(localStore()));
+    const store = injected ?? localStore();
+    const update = () => setV({ n: streakDays(store), xp: readXp(store).total });
     update();
     window.addEventListener("rsa-activity", update);
     window.addEventListener("focus", update);
     return () => { window.removeEventListener("rsa-activity", update); window.removeEventListener("focus", update); };
-  }, []);
-  if (n === null) return null;
+  }, [injected]);
+  if (v === null) return null;
+  const { n, xp } = v;
   return (
-    <span title={n ? `${n}-day study streak` : "Answer one question today to start a streak"} aria-label={`${n}-day study streak`}
-      style={{ display: "inline-flex", alignItems: "center", gap: 4, fontWeight: 800, fontSize: ".85rem", padding: "5px 10px", borderRadius: 999,
+    <Link href="/#desk" aria-label={`${n}-day study streak, ${xp} XP`}
+      title={n ? `${n}-day study streak · ${xp} XP` : "Answer one question today to start a streak"}
+      style={{ display: "inline-flex", alignItems: "center", gap: 8, fontWeight: 800, fontSize: ".85rem", padding: "5px 11px", borderRadius: 999, textDecoration: "none",
         background: n ? "var(--gold-soft)" : "var(--paper)", color: n ? "var(--gold)" : "var(--pencil)", border: "1px solid var(--line)" }}>
-      🔥 {n}
-    </span>
+      <span>🔥 {n}</span>
+      <span style={{ color: "var(--accent)" }}>⚡ {xp}</span>
+    </Link>
   );
 }
