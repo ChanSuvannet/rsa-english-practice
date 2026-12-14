@@ -1,6 +1,526 @@
 {
   "grammar": [
     {
+      "id": "g-001",
+      "tag": "present-perfect-continuous",
+      "q": "Prices ______ steadily since the government lifted the subsidy, and economists expect further rises.",
+      "options": [
+        "rose",
+        "have been rising",
+        "are rising",
+        "had risen"
+      ],
+      "answer": 1,
+      "why": "<i>since</i> + the process is still going on → <b>have been rising</b>. <i>rose</i> and <i>had risen</i> are finished pasts; <i>are rising</i> cannot take <i>since</i>."
+    },
+    {
+      "id": "g-002",
+      "tag": "present-perfect-continuous",
+      "q": "My colleague ______ English with a private tutor for six months; she plans to sit the exam in June.",
+      "options": [
+        "studied",
+        "studies",
+        "was studied",
+        "has been studying"
+      ],
+      "answer": 3,
+      "why": "<i>for six months</i> up to now, still going on → <b>has been studying</b>. <i>studied</i> is finished; <i>studies</i> is present simple; <i>was studied</i> is passive."
+    },
+    {
+      "id": "g-003",
+      "tag": "present-perfect-continuous",
+      "q": "I ______ the director’s secretary since I joined the ministry.",
+      "options": [
+        "have known",
+        "have been knowing",
+        "knew",
+        "know"
+      ],
+      "answer": 0,
+      "why": "<i>know</i> is a state verb: <b>have known</b>. The continuous is wrong; <i>knew</i> and <i>know</i> do not fit <i>since</i>."
+    },
+    {
+      "id": "g-004",
+      "tag": "present-perfect-continuous",
+      "q": "The staff look tired because they ______ job applicants since seven this morning.",
+      "options": [
+        "interviewed",
+        "interview",
+        "have been interviewing",
+        "had interviewed"
+      ],
+      "answer": 2,
+      "why": "<i>since seven this morning</i> and the tired result now → <b>have been interviewing</b>. The other options are finished past or present simple."
+    },
+    {
+      "id": "g-005",
+      "tag": "present-perfect-continuous",
+      "q": "Which sentence is correct?",
+      "options": [
+        "The land has been belonging to the commune since 1990.",
+        "The land is belonging to the commune since 1990.",
+        "The land belonged to the commune since 1990.",
+        "The land has belonged to the commune since 1990."
+      ],
+      "answer": 3,
+      "why": "<i>belong</i> is a state verb, so <b>has belonged</b> (simple). The continuous is wrong; <i>belonged</i> and <i>is belonging</i> do not fit <i>since 1990</i>."
+    },
+    {
+      "id": "g-006",
+      "tag": "present-perfect-continuous",
+      "q": "The clerk ______ all the forms, so you can collect your certificate now.",
+      "options": [
+        "has been stamping",
+        "has stamped",
+        "is stamping",
+        "stamps"
+      ],
+      "answer": 1,
+      "why": "The job is finished (<i>all the forms</i>, <i>so you can collect</i>) → <b>has stamped</b>. <i>has been stamping</i> stresses the unfinished activity; the others do not show completion."
+    },
+    {
+      "id": "g-007",
+      "tag": "present-perfect-continuous",
+      "q": "There is mud on his boots because he ______ in the fields.",
+      "options": [
+        "walks",
+        "will walk",
+        "has been walking",
+        "is walked"
+      ],
+      "answer": 2,
+      "why": "A recent activity with a visible result now → <b>has been walking</b>. <i>walks</i> and <i>will walk</i> have the wrong time; <i>is walked</i> is passive."
+    },
+    {
+      "id": "g-008",
+      "tag": "present-perfect-continuous",
+      "q": "Engineers ______ the new bridge for three years, and it is still unfinished.",
+      "options": [
+        "have been building",
+        "built",
+        "build",
+        "had built"
+      ],
+      "answer": 0,
+      "why": "<i>for three years</i> and not finished → <b>have been building</b>. <i>built</i> and <i>had built</i> suggest a finished job; <i>build</i> is present simple."
+    },
+    {
+      "id": "g-009",
+      "tag": "past-perfect",
+      "q": "The meeting ______ before I arrived, so I missed the main decision.",
+      "options": [
+        "ends",
+        "has ended",
+        "had ended",
+        "would end"
+      ],
+      "answer": 2,
+      "why": "The ending came before my arrival (past) → <b>had ended</b>. <i>ends</i> and <i>has ended</i> are present; <i>would end</i> is not a past-before-past form."
+    },
+    {
+      "id": "g-010",
+      "tag": "past-perfect",
+      "q": "She was tired because she ______ the whole night.",
+      "options": [
+        "had been working",
+        "has been working",
+        "works",
+        "would work"
+      ],
+      "answer": 0,
+      "why": "An activity lasting up to a past moment → <b>had been working</b>. <i>has been working</i> and <i>works</i> are present; <i>would work</i> does not fit."
+    },
+    {
+      "id": "g-011",
+      "tag": "past-perfect",
+      "q": "Hardly ______ the room when the alarm sounded.",
+      "options": [
+        "the staff had left",
+        "had the staff leave",
+        "have the staff left",
+        "had the staff left"
+      ],
+      "answer": 3,
+      "why": "After <i>Hardly</i> the helping verb comes first, with the past perfect: <b>had the staff left</b>. <i>the staff had left</i> has no inversion; <i>had the staff leave</i> uses the base form; <i>have the staff left</i> is the wrong tense."
+    },
+    {
+      "id": "g-012",
+      "tag": "past-perfect",
+      "q": "By the time the new law was passed, the Assembly ______ it for eighteen months.",
+      "options": [
+        "has been debating",
+        "had been debating",
+        "debates",
+        "was debated"
+      ],
+      "answer": 1,
+      "why": "<i>for eighteen months</i> up to a past moment → <b>had been debating</b>. <i>has been debating</i> is present perfect; <i>debates</i> is present; <i>was debated</i> is passive."
+    },
+    {
+      "id": "g-013",
+      "tag": "past-perfect",
+      "q": "It was the first time the minister ______ a speech in English.",
+      "options": [
+        "had given",
+        "has given",
+        "gives",
+        "would give"
+      ],
+      "answer": 0,
+      "why": "<i>It was the first time</i> (past) + past perfect → <b>had given</b>. <i>has given</i> follows <i>It is the first time</i>; <i>gives</i> and <i>would give</i> are wrong."
+    },
+    {
+      "id": "g-014",
+      "tag": "past-perfect",
+      "q": "Which sentence is correct?",
+      "options": [
+        "Before he joined the RSA, he has worked as a teacher for five years.",
+        "Before he joined the RSA, he had work as a teacher for five years.",
+        "Before he joined the RSA, he had worked as a teacher for five years.",
+        "Before he had joined the RSA, he works as a teacher for five years."
+      ],
+      "answer": 2,
+      "why": "The earlier period of teaching needs <b>had worked</b>. The others use <i>has worked</i> in a past story, a wrong participle, or mix past and present."
+    },
+    {
+      "id": "g-015",
+      "tag": "past-perfect",
+      "q": "When I checked the file, someone ______ two pages.",
+      "options": [
+        "removes",
+        "had removed",
+        "has removed",
+        "would remove"
+      ],
+      "answer": 1,
+      "why": "The removal happened before the checking (past) → <b>had removed</b>. <i>removes</i> and <i>has removed</i> are present forms; <i>would remove</i> is wrong."
+    },
+    {
+      "id": "g-016",
+      "tag": "past-perfect",
+      "q": "The ground was wet because the sprinklers ______ since dawn.",
+      "options": [
+        "have been running",
+        "run",
+        "would run",
+        "had been running"
+      ],
+      "answer": 3,
+      "why": "<i>since dawn</i> up to a past moment → <b>had been running</b>. <i>have been running</i> and <i>run</i> are present; <i>would run</i> does not fit."
+    },
+    {
+      "id": "g-017",
+      "tag": "future-perfect-continuous",
+      "q": "At this time tomorrow, the Governor ______ the new health centre.",
+      "options": [
+        "will be opened",
+        "opened",
+        "has opened",
+        "will be opening"
+      ],
+      "answer": 3,
+      "why": "<i>At this time tomorrow</i> = in progress at a future moment → <b>will be opening</b>. <i>will be opened</i> is passive and cannot take an object; <i>has opened</i> and <i>opened</i> are past/present."
+    },
+    {
+      "id": "g-018",
+      "tag": "future-perfect-continuous",
+      "q": "By the end of the week, we ______ all the interviews.",
+      "options": [
+        "finish",
+        "will have finished",
+        "finished",
+        "are finishing"
+      ],
+      "answer": 1,
+      "why": "<i>By the end of the week</i> = finished before that point → <b>will have finished</b>. <i>finish</i>, <i>finished</i> and <i>are finishing</i> do not give the future-completed meaning."
+    },
+    {
+      "id": "g-019",
+      "tag": "future-perfect-continuous",
+      "q": "By next March, Mr Sokun ______ English for exactly five years.",
+      "options": [
+        "will have been studying",
+        "studies",
+        "will study",
+        "has studied"
+      ],
+      "answer": 0,
+      "why": "<i>By next March … for exactly five years</i> → <b>will have been studying</b>. The other options do not count the time up to a future point."
+    },
+    {
+      "id": "g-020",
+      "tag": "future-perfect-continuous",
+      "q": "Don’t call me between two and four tomorrow. I ______ the budget with the auditors.",
+      "options": [
+        "will have reviewed",
+        "reviewed",
+        "will be reviewing",
+        "have reviewed"
+      ],
+      "answer": 2,
+      "why": "During a future period the review is in progress → <b>will be reviewing</b>. <i>will have reviewed</i> means it is finished; <i>reviewed</i> and <i>have reviewed</i> are past/present."
+    },
+    {
+      "id": "g-021",
+      "tag": "future-perfect-continuous",
+      "q": "Which sentence is correct?",
+      "options": [
+        "By December, the team will have train 500 officials.",
+        "By December, the team will have trained 500 officials.",
+        "By December, the team will has trained 500 officials.",
+        "By December, the team will be trained 500 officials."
+      ],
+      "answer": 1,
+      "why": "The future perfect is <b>will have + past participle</b>: <i>will have trained</i>. The others use the base form, <i>has</i>, or a passive with an object."
+    },
+    {
+      "id": "g-022",
+      "tag": "future-perfect-continuous",
+      "q": "By the time the sun rises, the farmers ______ in the fields for two hours.",
+      "options": [
+        "will be working",
+        "work",
+        "worked",
+        "will have been working"
+      ],
+      "answer": 3,
+      "why": "<i>By the time … for two hours</i> → length up to a future moment: <b>will have been working</b>. The others do not give a length of time up to then."
+    },
+    {
+      "id": "g-023",
+      "tag": "future-perfect-continuous",
+      "q": "Next week at this time, the trainees ______ the final exam.",
+      "options": [
+        "will be sitting",
+        "will sitting",
+        "sat",
+        "have sat"
+      ],
+      "answer": 0,
+      "why": "<i>Next week at this time</i> = in progress → <b>will be sitting</b>. <i>will sitting</i> has no <i>be</i>; <i>sat</i> and <i>have sat</i> are past/present."
+    },
+    {
+      "id": "g-024",
+      "tag": "future-perfect-continuous",
+      "q": "The new road ______ by the time the rainy season begins.",
+      "options": [
+        "will finish",
+        "will be finishing",
+        "will have been finished",
+        "finishes"
+      ],
+      "answer": 2,
+      "why": "The road receives the action and it will be complete first → <b>will have been finished</b>. The other options are active or present."
+    },
+    {
+      "id": "g-025",
+      "tag": "passive-advanced",
+      "q": "The airport ______ by a private company next year.",
+      "options": [
+        "will be expanded",
+        "will expand",
+        "expands",
+        "is expanding"
+      ],
+      "answer": 0,
+      "why": "The airport receives the action in the future → <b>will be expanded</b>. The other options are active."
+    },
+    {
+      "id": "g-026",
+      "tag": "passive-advanced",
+      "q": "The letters ______ before the director returned.",
+      "options": [
+        "had typed",
+        "have been typed",
+        "had been typed",
+        "were typing"
+      ],
+      "answer": 2,
+      "why": "Passive + earlier past → <b>had been typed</b>. <i>had typed</i> is active; <i>have been typed</i> is present perfect; <i>were typing</i> is active continuous."
+    },
+    {
+      "id": "g-027",
+      "tag": "passive-advanced",
+      "q": "Complaints ______ within seven days.",
+      "options": [
+        "must answer",
+        "must be answered",
+        "must be answering",
+        "must been answered"
+      ],
+      "answer": 1,
+      "why": "Modal passive: <b>must be answered</b>. <i>must answer</i> is active; <i>must be answering</i> is continuous active; <i>must been answered</i> misses <i>be</i>."
+    },
+    {
+      "id": "g-028",
+      "tag": "passive-advanced",
+      "q": "Our office ______ at the moment, so we are working in the library.",
+      "options": [
+        "is repainted",
+        "is repainting",
+        "has repainted",
+        "is being repainted"
+      ],
+      "answer": 3,
+      "why": "<i>at the moment</i> + the office receives the action → <b>is being repainted</b>. <i>is repainted</i> is not continuous; the others are active."
+    },
+    {
+      "id": "g-029",
+      "tag": "passive-advanced",
+      "q": "The ministry ______ the old computers replaced by a local firm last year.",
+      "options": [
+        "got",
+        "was",
+        "did",
+        "has been"
+      ],
+      "answer": 0,
+      "why": "<i>get/have + object + past participle</i> = arrange for someone else to do it: the ministry <b>got</b> the computers replaced. <i>was</i>, <i>did</i> and <i>has been</i> cannot make this structure (and <i>has been</i> does not fit <i>last year</i>)."
+    },
+    {
+      "id": "g-030",
+      "tag": "passive-advanced",
+      "q": "The minister is reported ______ the talks yesterday.",
+      "options": [
+        "to have cancelled",
+        "cancelling",
+        "to cancel",
+        "to be cancelled"
+      ],
+      "answer": 0,
+      "why": "<i>yesterday</i> is earlier than <i>is reported</i> → <b>to have cancelled</b>. <i>to cancel</i> refers to the same time or later; <i>to be cancelled</i> changes the meaning; <i>cancelling</i> is wrong."
+    },
+    {
+      "id": "g-031",
+      "tag": "passive-advanced",
+      "q": "She was upset about ______ to the meeting.",
+      "options": [
+        "not inviting",
+        "not to invite",
+        "not to be invited",
+        "not being invited"
+      ],
+      "answer": 3,
+      "why": "After the preposition <i>about</i> we need a gerund, and she did not receive the invitation → <b>not being invited</b>. <i>not inviting</i> is active; the to-forms cannot follow a preposition."
+    },
+    {
+      "id": "g-032",
+      "tag": "passive-advanced",
+      "q": "Which sentence is correct?",
+      "options": [
+        "The report ought to have sent last week.",
+        "The report ought to have been sent last week.",
+        "The report ought to be sent last week.",
+        "The report ought have been sent last week."
+      ],
+      "answer": 1,
+      "why": "Modal perfect passive: <b>ought to have been sent</b>. The others miss <i>been</i>, use a present form with <i>last week</i>, or omit <i>to</i>."
+    },
+    {
+      "id": "g-033",
+      "tag": "third-conditional-wish",
+      "q": "If the clerk ______ the signature, the permit would have been issued.",
+      "options": [
+        "obtained",
+        "had obtained",
+        "would obtain",
+        "has obtained"
+      ],
+      "answer": 1,
+      "why": "Third conditional: if + past perfect → <b>had obtained</b>. <i>obtained</i> is a second-conditional form; <i>would obtain</i> never goes in the if-clause; <i>has obtained</i> is wrong."
+    },
+    {
+      "id": "g-034",
+      "tag": "third-conditional-wish",
+      "q": "We would have reached Battambang before dark if we ______ earlier.",
+      "options": [
+        "left",
+        "would leave",
+        "leave",
+        "had left"
+      ],
+      "answer": 3,
+      "why": "Third conditional: <b>had left</b>. <i>left</i> would be a second conditional; <i>would leave</i> and <i>leave</i> are wrong in the if-clause."
+    },
+    {
+      "id": "g-035",
+      "tag": "third-conditional-wish",
+      "q": "I wish I ______ the training course last year.",
+      "options": [
+        "joined",
+        "would join",
+        "had joined",
+        "join"
+      ],
+      "answer": 2,
+      "why": "<i>last year</i> → a regret about the past: <b>had joined</b>. <i>joined</i>, <i>join</i> and <i>would join</i> do not express a past regret."
+    },
+    {
+      "id": "g-036",
+      "tag": "third-conditional-wish",
+      "q": "If only the staff ______ more careful, we would not have so many errors.",
+      "options": [
+        "were",
+        "have been",
+        "would be",
+        "are"
+      ],
+      "answer": 0,
+      "why": "The errors exist now, so we use a present wish: <b>were</b>. <i>have been</i> (present perfect) is not used after <i>if only</i>; <i>would be</i> and <i>are</i> are not wish forms here."
+    },
+    {
+      "id": "g-037",
+      "tag": "third-conditional-wish",
+      "q": "Which sentence is correct?",
+      "options": [
+        "If the officer would have warned us, we would have left earlier.",
+        "If the officer warned us, we would have left earlier.",
+        "If the officer had warned us, we would leave earlier.",
+        "If the officer had warned us, we would have left earlier."
+      ],
+      "answer": 3,
+      "why": "Third conditional: <b>If + had warned, would have left</b>. <i>would have</i> in the if-clause is wrong; the other two mix second and third conditional forms."
+    },
+    {
+      "id": "g-038",
+      "tag": "third-conditional-wish",
+      "q": "She ______ the scholarship if she had submitted her documents on time.",
+      "options": [
+        "would win",
+        "would have won",
+        "had won",
+        "will have won"
+      ],
+      "answer": 1,
+      "why": "Third conditional result: <b>would have won</b>. <i>would win</i> is present/future; <i>had won</i> and <i>will have won</i> are wrong result forms."
+    },
+    {
+      "id": "g-039",
+      "tag": "third-conditional-wish",
+      "q": "I wish my neighbours ______ shouting at night; it is very annoying.",
+      "options": [
+        "would stop",
+        "stop",
+        "had stopped",
+        "will stop"
+      ],
+      "answer": 0,
+      "why": "<i>wish + would</i> expresses annoyance about a present habit: <b>would stop</b>. <i>stop</i> and <i>will stop</i> cannot follow <i>wish</i>; <i>had stopped</i> is a past regret."
+    },
+    {
+      "id": "g-040",
+      "tag": "third-conditional-wish",
+      "q": "If the budget ______ cut last year, the programme would still be running today.",
+      "options": [
+        "was not",
+        "would not be",
+        "had not been",
+        "has not been"
+      ],
+      "answer": 2,
+      "why": "Mixed conditional: past cause → <b>had not been cut</b>; present result <i>would still be running today</i>. <i>was not</i> is not a past-perfect form; the others are wrong."
+    },
+    {
       "id": "g-041",
       "tag": "reported-speech",
       "q": "“I haven’t received the invoice,” the supplier said. The supplier said that he ______ the invoice.",

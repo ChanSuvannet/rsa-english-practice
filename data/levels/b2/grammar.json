@@ -1,5 +1,1430 @@
 [
   {
+    "id": "present-perfect-continuous",
+    "title": "Present perfect simple or continuous?",
+    "goal": "Choose between ‘has done’ and ‘has been doing’ by looking at the meaning: activity in progress or finished result.",
+    "goalKm": "ជ្រើសរើសរវាង ‘has done’ និង ‘has been doing’ តាមអត្ថន័យ៖ សកម្មភាពកំពុងបន្ត ឬលទ្ធផលដែលបានបញ្ចប់។",
+    "learn": "<p>The <b>present perfect continuous</b> (<b>has/have been + verb-ing</b>) shows an activity that <b>started in the past and is still going on</b>, or that <b>has only just stopped</b> and has a visible result now. It stresses the <b>activity and its length</b>.</p>\n<p>The <b>present perfect simple</b> (<b>has/have + past participle</b>) stresses the <b>result</b>, a <b>number</b> of things done, or a <b>state</b>.</p>\n<table><thead><tr><th>Continuous – the activity</th><th>Simple – result, number, state</th></tr></thead><tbody>\n<tr><td>for / since / all day / all week</td><td>a finished job: “I have finished the report.”</td></tr>\n<tr><td>How long …? (an activity)</td><td>How many / how much …? (a count)</td></tr>\n<tr><td>evidence now: “Your eyes are red – you have been crying.”</td><td>state verbs: know, have, belong, be, want</td></tr>\n<tr><td>temporary or repeated activity: “I have been staying with my cousin.”</td><td>yet / just / ever / never with a single result</td></tr>\n</tbody></table>",
+    "learnKm": "ប្រើ has/have been + V-ing ពេលសកម្មភាពចាប់ផ្ដើមក្នុងអតីតកាល ហើយនៅបន្តមកដល់ពេលនេះ (for, since, all day)។ ប្រើ has/have + V3 ពេលសំខាន់ជាលទ្ធផល ចំនួន ឬកិរិយាសព្ទស្ថានភាព (know, have, belong)។",
+    "examples": [
+      [
+        "The auditors <b>have been checking</b> the accounts since Monday.",
+        "activity still in progress, since + point in time → continuous"
+      ],
+      [
+        "The auditors <b>have checked</b> all twelve accounts.",
+        "finished result, a number → simple"
+      ],
+      [
+        "Dara <b>has known</b> the director for ten years.",
+        "state verb (know) → never continuous"
+      ],
+      [
+        "Why are your hands dirty? – I <b>have been repairing</b> the fence.",
+        "recent activity with a visible result now → continuous"
+      ],
+      [
+        "How long <b>have</b> you <b>been waiting</b> for the licence?",
+        "How long + an activity → continuous"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – state verbs.</b> <i>know, have (own), belong, be, want, like, understand</i> are not used in the continuous: “I have <u>known</u> him for years” (not <i>have been knowing</i>).</p>\n<p><b class=\"t\">Trap 2 – a finished, counted result.</b> When the sentence says <i>how many</i> or says the job is complete, use the simple form: “She has written six reports, so the file is ready.”</p>\n<p><b class=\"t\">Trap 3 – the clue is in the time phrase.</b> <i>all morning, for hours, since dawn, lately, how long</i> point to the continuous when the activity is still going on or has just stopped.</p>\n<p><b class=\"t\">Trap 4 – tense frame.</b> The present perfect continuous needs a link with now. With a finished time (<i>yesterday, in 2020</i>) use the past simple.</p>",
+    "words": [
+      [
+        "audit",
+        "an official check of accounts",
+        "សវនកម្ម"
+      ],
+      [
+        "draft",
+        "an early version of a document",
+        "សេចក្ដីព្រាង"
+      ],
+      [
+        "deadline",
+        "the last time by which a job must be done",
+        "ថ្ងៃកំណត់"
+      ],
+      [
+        "ongoing",
+        "still continuing",
+        "កំពុងបន្ត"
+      ],
+      [
+        "appointment",
+        "a fixed meeting time or a job position",
+        "ការណាត់ជួប / ការតែងតាំង"
+      ],
+      [
+        "file",
+        "a set of documents about one case",
+        "ឯកសារ / សំណុំរឿង"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "The audit team ______ the provincial accounts since early March, and the work is still not finished.",
+        "options": [
+          "have been examining",
+          "examined",
+          "are examining",
+          "had examined"
+        ],
+        "answer": 0,
+        "why": "<i>since early March</i> + work still going on → <b>have been examining</b>. <i>examined</i> is a finished past; <i>are examining</i> cannot be used with <i>since</i>; <i>had examined</i> belongs to an earlier past."
+      },
+      {
+        "q": "Mr Vireak ______ Ms Chantha for more than fifteen years; they first met at university.",
+        "options": [
+          "has been knowing",
+          "knew",
+          "has known",
+          "is knowing"
+        ],
+        "answer": 2,
+        "why": "<i>know</i> is a state verb, so it is not used in the continuous: <b>has known</b>. <i>knew</i> and <i>is knowing</i> do not fit <i>for more than fifteen years</i> up to now."
+      },
+      {
+        "q": "The staff ______ for the last two hours, so they need a break.",
+        "options": [
+          "trained",
+          "have been training",
+          "are training",
+          "had trained"
+        ],
+        "answer": 1,
+        "why": "<i>for the last two hours</i> with a tired result now → <b>have been training</b>. <i>trained</i> is a finished past; <i>are training</i> cannot be used with <i>for the last two hours</i>."
+      },
+      {
+        "q": "How long ______ the new e-filing system at your office?",
+        "options": [
+          "do you using",
+          "were you being used",
+          "you have used",
+          "have you been using"
+        ],
+        "answer": 3,
+        "why": "<i>How long</i> asks about the length of an activity up to now → <b>have you been using</b>. <i>do you using</i> is a wrong verb form; the other two have a wrong form or word order."
+      },
+      {
+        "q": "Since Monday, Ms Sophea ______ six reports for the Secretary General.",
+        "options": [
+          "has been written",
+          "is writing",
+          "has written",
+          "wrote"
+        ],
+        "answer": 2,
+        "why": "A number of finished things (<i>six reports</i>) with <i>since Monday</i> → present perfect simple <b>has written</b>. <i>has been written</i> is passive and does not fit; <i>wrote</i> and <i>is writing</i> do not link the past with now."
+      },
+      {
+        "q": "Everyone is exhausted because the team ______ the new database all week.",
+        "options": [
+          "has been testing",
+          "tests",
+          "was tested",
+          "will test"
+        ],
+        "answer": 0,
+        "why": "<i>all week</i> and a tired result now → <b>has been testing</b>. <i>tests</i> and <i>will test</i> have the wrong time; <i>was tested</i> is passive."
+      },
+      {
+        "q": "The roads are flooded. It ______ heavily in Battambang since Sunday.",
+        "options": [
+          "rains",
+          "rained",
+          "is rained",
+          "has been raining"
+        ],
+        "answer": 3,
+        "why": "<i>since Sunday</i> + the rain is still a problem now → <b>has been raining</b>. <i>rained</i> is a finished past, <i>rains</i> is present simple, <i>is rained</i> is not possible."
+      },
+      {
+        "q": "I ______ this laptop since 2021, and it still works perfectly.",
+        "options": [
+          "have been having",
+          "have had",
+          "had",
+          "am having"
+        ],
+        "answer": 1,
+        "why": "<i>have</i> meaning ‘own’ is a state verb, so we need <b>have had</b>. <i>have been having</i> and <i>am having</i> are wrong for ownership; <i>had</i> does not link with now."
+      },
+      {
+        "q": "Sokha’s eyes are red because he ______ reports on a screen since dawn.",
+        "options": [
+          "has been reading",
+          "reads",
+          "had read",
+          "was read"
+        ],
+        "answer": 0,
+        "why": "<i>since dawn</i> and the red eyes now are the result of an activity → <b>has been reading</b>. <i>reads</i> is present simple; <i>had read</i> is an earlier past; <i>was read</i> is passive."
+      },
+      {
+        "q": "The farmers ______ for rain for weeks, and the rice seedlings are starting to die.",
+        "options": [
+          "have been waiting",
+          "waited",
+          "wait",
+          "had waited"
+        ],
+        "answer": 0,
+        "why": "<i>for weeks</i> + the situation continues now → <b>have been waiting</b>. <i>waited</i> and <i>had waited</i> describe a finished past; <i>wait</i> is present simple."
+      },
+      {
+        "q": "The inspectors ______ all twelve districts, so the field phase is now complete.",
+        "options": [
+          "have been visiting",
+          "have visited",
+          "visit",
+          "are visiting"
+        ],
+        "answer": 1,
+        "why": "The job is complete and a number is given (<i>all twelve districts</i>) → simple <b>have visited</b>. <i>have been visiting</i> stresses an unfinished activity; <i>visit</i> and <i>are visiting</i> do not say it is finished."
+      },
+      {
+        "q": "I ______ at my cousin’s house this week while my flat is being repaired.",
+        "options": [
+          "stay",
+          "stayed",
+          "was staying",
+          "have been staying"
+        ],
+        "answer": 3,
+        "why": "A temporary activity in progress this week → <b>have been staying</b>. <i>stayed</i> and <i>was staying</i> are past forms; <i>stay</i> does not show the link with <i>this week</i>."
+      },
+      {
+        "q": "The trainees ______ English since September, and their speaking has improved a lot.",
+        "options": [
+          "have been studying",
+          "studied",
+          "study",
+          "had studied"
+        ],
+        "answer": 0,
+        "why": "<i>since September</i> with improvement up to now → <b>have been studying</b>. <i>studied</i> and <i>had studied</i> are finished pasts; <i>study</i> is present simple."
+      },
+      {
+        "q": "Mr Dara ______ his promotion letter yet, so he is still waiting.",
+        "options": [
+          "has not been receiving",
+          "did not receive",
+          "has not received",
+          "is not receiving"
+        ],
+        "answer": 2,
+        "why": "<i>yet</i> asks about one single result (the letter) → <b>has not received</b>. The continuous makes little sense for one event; <i>did not receive</i> and <i>is not receiving</i> do not match <i>yet</i>."
+      },
+      {
+        "q": "You look tired. – Yes, I ______ until midnight for the past three nights.",
+        "options": [
+          "worked",
+          "have been working",
+          "work",
+          "had worked"
+        ],
+        "answer": 1,
+        "why": "<i>for the past three nights</i> up to now → <b>have been working</b>. <i>worked</i> and <i>had worked</i> are finished pasts; <i>work</i> does not fit <i>for the past three nights</i>."
+      },
+      {
+        "q": "The students ______ seriously for the RSA exam since last autumn.",
+        "options": [
+          "prepare",
+          "prepared",
+          "had prepared",
+          "have been preparing"
+        ],
+        "answer": 3,
+        "why": "<i>since last autumn</i> + still preparing → <b>have been preparing</b>. <i>prepared</i> and <i>had prepared</i> are finished pasts; <i>prepare</i> is present simple."
+      },
+      {
+        "q": "The director ______ the staff meeting for an hour, and it is still going on.",
+        "options": [
+          "chaired",
+          "is chairing",
+          "has been chairing",
+          "had chaired"
+        ],
+        "answer": 2,
+        "why": "<i>for an hour</i> and still going on → <b>has been chairing</b>. <i>is chairing</i> cannot be used with <i>for an hour</i>; <i>chaired</i> and <i>had chaired</i> are finished."
+      },
+      {
+        "q": "Which sentence is correct?",
+        "options": [
+          "The team has been drafting the law since June.",
+          "The team is drafting the law since June.",
+          "The team has been draft the law since June.",
+          "The team drafts the law since June."
+        ],
+        "answer": 0,
+        "why": "<i>since June</i> needs a perfect form: <b>has been drafting</b>. The other sentences use the present simple or continuous with <i>since</i>, or a wrong verb form."
+      },
+      {
+        "q": "Which sentence is correct?",
+        "options": [
+          "She has been having the car for years.",
+          "She has had the car for years.",
+          "She had the car for years now.",
+          "She has been have the car for years."
+        ],
+        "answer": 1,
+        "why": "<i>have</i> (own) is a state verb, so <b>has had</b> is correct. The continuous form is wrong for ownership; the other two are ungrammatical."
+      },
+      {
+        "q": "Sorry for the mess. We ______ the office all day, and we have not finished yet.",
+        "options": [
+          "painted",
+          "paint",
+          "had painted",
+          "have been painting"
+        ],
+        "answer": 3,
+        "why": "<i>all day</i> and not finished → <b>have been painting</b>. <i>painted</i> and <i>had painted</i> suggest a completed job; <i>paint</i> is present simple."
+      }
+    ]
+  },
+  {
+    "id": "past-perfect",
+    "title": "Past perfect simple and continuous",
+    "goal": "Use ‘had done’ and ‘had been doing’ to show which past event happened first.",
+    "goalKm": "ប្រើ ‘had done’ និង ‘had been doing’ ដើម្បីបង្ហាញថាព្រឹត្តិការណ៍ណាកើតមុនក្នុងអតីតកាល។",
+    "learn": "<p>The <b>past perfect simple</b> (<b>had + past participle</b>) shows an action that happened <b>before another past action or time</b>. The <b>past perfect continuous</b> (<b>had been + verb-ing</b>) shows an activity that was going on <b>up to that past moment</b>, often with a length of time.</p>\n<table><thead><tr><th>Clue</th><th>Example</th></tr></thead><tbody>\n<tr><td>by the time / when + past simple</td><td>By the time we arrived, the meeting <b>had ended</b>.</td></tr>\n<tr><td>before / until / already / just</td><td>She <b>had</b> already <b>left</b> when I called.</td></tr>\n<tr><td>for / since + a past moment</td><td>He <b>had been waiting</b> for two hours when the bus came.</td></tr>\n<tr><td>reported speech</td><td>He said he <b>had signed</b> the contract.</td></tr>\n<tr><td>Hardly / No sooner … (inversion)</td><td>Hardly <b>had</b> he <b>begun</b> when the power failed.</td></tr>\n</tbody></table>",
+    "learnKm": "ប្រើ had + V3 សម្រាប់សកម្មភាពដែលកើតមុនសកម្មភាពអតីតកាលមួយទៀត។ ប្រើ had been + V-ing សម្រាប់សកម្មភាពដែលកំពុងបន្តរហូតដល់ពេលអតីតកាលនោះ។ Hardly / No sooner ត្រូវដាក់ had មុនប្រធាន។",
+    "examples": [
+      [
+        "By the time the delegation arrived, the staff <b>had prepared</b> the room.",
+        "the preparation came first → past perfect"
+      ],
+      [
+        "She <b>had been studying</b> for hours when the power went off.",
+        "activity up to a past moment → past perfect continuous"
+      ],
+      [
+        "He told me that he <b>had sent</b> the form the day before.",
+        "reported speech, earlier action → past perfect"
+      ],
+      [
+        "Hardly <b>had</b> the Minister <b>begun</b> speaking when the lights went out.",
+        "Hardly + had + subject + past participle"
+      ],
+      [
+        "It was the first time the governor <b>had seen</b> such a crowd.",
+        "the first time (past story) + past perfect"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the present perfect in a past story.</b> When the main story is in the past, do not use <i>has/have done</i> for the earlier action: “When I arrived, she <u>had left</u>” (not <i>has left</i>).</p>\n<p><b class=\"t\">Trap 2 – inversion.</b> After <i>Hardly, Scarcely, No sooner</i> the helping verb comes first: “Hardly <u>had he begun</u> … when …” (not <i>Hardly he had begun</i>). Use <i>when</i> after Hardly and <i>than</i> after No sooner.</p>\n<p><b class=\"t\">Trap 3 – only one past event.</b> The past perfect needs a second, later past point. A single finished past action uses the past simple.</p>\n<p><b class=\"t\">Trap 4 – duration.</b> <i>for two years before</i> + a past moment often needs <i>had been doing</i> (or <i>had done</i> with state verbs).</p>",
+    "words": [
+      [
+        "delegation",
+        "a group of people sent to represent others",
+        "គណៈប្រតិភូ"
+      ],
+      [
+        "recognise",
+        "to know someone or something from before",
+        "ស្គាល់ / ទទួលស្គាល់"
+      ],
+      [
+        "alter",
+        "to change something a little",
+        "កែប្រែ"
+      ],
+      [
+        "vacancy",
+        "a job that is free to apply for",
+        "តំណែងទំនេរ"
+      ],
+      [
+        "postpone",
+        "to move to a later time",
+        "ពន្យារពេល"
+      ],
+      [
+        "promote",
+        "to give someone a higher job",
+        "ដំឡើងឋានន្តរស័ក្ដិ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "By the time the delegation arrived, the officials ______ the meeting room.",
+        "options": [
+          "had prepared",
+          "have prepared",
+          "will prepare",
+          "preparing"
+        ],
+        "answer": 0,
+        "why": "The preparation happened before the arrival → past perfect <b>had prepared</b>. <i>have prepared</i> is present perfect, <i>will prepare</i> is future, <i>preparing</i> has no helping verb."
+      },
+      {
+        "q": "The director was angry because the clerk ______ the contract before getting approval.",
+        "options": [
+          "signs",
+          "has signed",
+          "had signed",
+          "was signing"
+        ],
+        "answer": 2,
+        "why": "The signing came before the director’s anger → <b>had signed</b>. <i>signs</i> and <i>has signed</i> are present forms; <i>was signing</i> would mean the clerk was in the middle of signing."
+      },
+      {
+        "q": "When I called the office, the manager ______ already left for the airport.",
+        "options": [
+          "has",
+          "had",
+          "was",
+          "would have"
+        ],
+        "answer": 1,
+        "why": "<i>already</i> and an earlier action → past perfect, so <b>had</b> + left. <i>has</i> is present perfect, <i>was already left</i> is not grammatical, <i>would have</i> is conditional."
+      },
+      {
+        "q": "She ______ for the RSA exam for two years before she finally passed it.",
+        "options": [
+          "has been preparing",
+          "was prepared",
+          "prepares",
+          "had been preparing"
+        ],
+        "answer": 3,
+        "why": "<i>for two years before she passed</i> → an activity up to a past moment: <b>had been preparing</b>. <i>has been preparing</i> links to now; <i>was prepared</i> is passive; <i>prepares</i> is present."
+      },
+      {
+        "q": "The road was blocked because it ______ heavily all night.",
+        "options": [
+          "has been raining",
+          "rains",
+          "had been raining",
+          "would rain"
+        ],
+        "answer": 2,
+        "why": "The rain lasted up to the time of the blocked road in the past → <b>had been raining</b>. <i>has been raining</i> and <i>rains</i> are present tenses; <i>would rain</i> does not fit."
+      },
+      {
+        "q": "Hardly ______ the speech when the microphone failed.",
+        "options": [
+          "had he begun",
+          "he had begun",
+          "had he began",
+          "has he begun"
+        ],
+        "answer": 0,
+        "why": "After <i>Hardly</i> the helping verb comes first, with the past perfect: <b>had he begun</b>. <i>he had begun</i> has no inversion; <i>had he began</i> uses the wrong participle; <i>has he begun</i> is the wrong tense."
+      },
+      {
+        "q": "I did not recognise the village because it ______ so much since my last visit.",
+        "options": [
+          "has changed",
+          "changes",
+          "was changing",
+          "had changed"
+        ],
+        "answer": 3,
+        "why": "The change happened before the moment of not recognising → <b>had changed</b>. <i>has changed</i> belongs to a present story; <i>was changing</i> does not fit <i>since my last visit</i>."
+      },
+      {
+        "q": "No sooner ______ the budget than the Minister asked for changes.",
+        "options": [
+          "the committee had approved",
+          "had the committee approved",
+          "had the committee approve",
+          "has the committee approved"
+        ],
+        "answer": 1,
+        "why": "<i>No sooner</i> needs inversion with the past perfect: <b>had the committee approved</b>. <i>the committee had approved</i> has no inversion; <i>had the committee approve</i> uses the base form instead of the past participle; <i>has the committee approved</i> is the wrong tense."
+      },
+      {
+        "q": "By the end of 2019, the ministry ______ more than 200 schools, and the following year it began a new programme.",
+        "options": [
+          "would have built",
+          "has built",
+          "had built",
+          "builds"
+        ],
+        "answer": 2,
+        "why": "The building was complete before a past point (<i>by the end of 2019</i>) → <b>had built</b>. <i>has built</i> and <i>builds</i> are present tenses; <i>would have built</i> is a conditional."
+      },
+      {
+        "q": "Her eyes were red. She ______ for hours when the power went out.",
+        "options": [
+          "had been reading",
+          "has been reading",
+          "was read",
+          "reads"
+        ],
+        "answer": 0,
+        "why": "An activity lasting up to a past moment (<i>when the power went out</i>) → <b>had been reading</b>. <i>has been reading</i> and <i>reads</i> are present; <i>was read</i> is passive."
+      },
+      {
+        "q": "The officer said that he ______ the forms to the commune the day before.",
+        "options": [
+          "sends",
+          "will send",
+          "has sent",
+          "had sent"
+        ],
+        "answer": 3,
+        "why": "In reported speech, an earlier action after <i>said</i> becomes the past perfect: <b>had sent</b>. <i>will send</i> and <i>sends</i> have the wrong time; <i>has sent</i> does not match the past reporting verb."
+      },
+      {
+        "q": "The meeting ______ for two hours when the Minister finally arrived.",
+        "options": [
+          "has been going on",
+          "had been going on",
+          "was going on",
+          "is going on"
+        ],
+        "answer": 1,
+        "why": "A duration up to a past moment → <b>had been going on</b>. <i>has been</i> and <i>is going on</i> are present; <i>was going on</i> cannot show the length of time up to the arrival."
+      },
+      {
+        "q": "Which sentence is correct?",
+        "options": [
+          "She had lived in Kampot for ten years before she moved to Phnom Penh.",
+          "She has lived in Kampot for ten years before she moved to Phnom Penh.",
+          "She lives in Kampot for ten years before she moved to Phnom Penh.",
+          "She had live in Kampot for ten years before she moved to Phnom Penh."
+        ],
+        "answer": 0,
+        "why": "Two past events: the stay in Kampot came first → <b>had lived</b>. The others mix present tenses with <i>moved</i> or use a wrong verb form."
+      },
+      {
+        "q": "It was the first time the governor ______ such a large crowd.",
+        "options": [
+          "has seen",
+          "sees",
+          "had seen",
+          "would see"
+        ],
+        "answer": 2,
+        "why": "After <i>It was the first time</i> (past) we use the past perfect: <b>had seen</b>. <i>has seen</i> is used after <i>It is the first time</i>."
+      },
+      {
+        "q": "The office was freezing because the heating ______ since the storm two days earlier.",
+        "options": [
+          "has not been working",
+          "had not been working",
+          "does not work",
+          "would not be working"
+        ],
+        "answer": 1,
+        "why": "<i>since the storm two days earlier</i> in a past story → <b>had not been working</b>. <i>has not been working</i> and <i>does not work</i> are present; <i>would not be working</i> is conditional."
+      },
+      {
+        "q": "The clerk looked as if he ______ all night.",
+        "options": [
+          "does not sleep",
+          "has not slept",
+          "would not sleep",
+          "had not slept"
+        ],
+        "answer": 3,
+        "why": "The lack of sleep came before the moment of looking → <b>had not slept</b>. <i>does not sleep</i> and <i>has not slept</i> are present; <i>would not sleep</i> is a conditional."
+      },
+      {
+        "q": "By the time Sophea reached the station, the last train to Siem Reap ______.",
+        "options": [
+          "leaves",
+          "has left",
+          "had left",
+          "will leave"
+        ],
+        "answer": 2,
+        "why": "The train left before she arrived (both past) → <b>had left</b>. <i>has left</i> would belong to a present story; <i>leaves</i> and <i>will leave</i> are wrong times."
+      },
+      {
+        "q": "Mr Chea was promoted in 2020. He ______ in the same office for twelve years by then.",
+        "options": [
+          "had worked",
+          "has worked",
+          "works",
+          "was worked"
+        ],
+        "answer": 0,
+        "why": "<i>by then</i> refers to a past moment (2020) → <b>had worked</b>. <i>has worked</i> and <i>works</i> are present; <i>was worked</i> is passive."
+      },
+      {
+        "q": "Which sentence is correct?",
+        "options": [
+          "He had been drove all night, so he was exhausted.",
+          "He had been driving all night, so he was exhausted.",
+          "He has been driving all night, so he was exhausted.",
+          "He had driving all night, so he was exhausted."
+        ],
+        "answer": 1,
+        "why": "The correct form is <b>had been driving</b> (had been + -ing). The others use a wrong participle, <i>has been</i> with past <i>was</i>, or miss <i>been</i>."
+      },
+      {
+        "q": "The inspector discovered that someone ______ the records.",
+        "options": [
+          "alters",
+          "has altered",
+          "would alter",
+          "had altered"
+        ],
+        "answer": 3,
+        "why": "The altering happened before the discovery → <b>had altered</b>. <i>alters</i> and <i>has altered</i> do not match the past <i>discovered</i>; <i>would alter</i> is future-in-the-past."
+      }
+    ]
+  },
+  {
+    "id": "future-perfect-continuous",
+    "title": "Future continuous and future perfect",
+    "goal": "Choose will be doing, will have done or will have been doing from the time clue.",
+    "goalKm": "ជ្រើសរើស will be doing, will have done ឬ will have been doing តាមសញ្ញាពេលវេលា។",
+    "learn": "<p>Three forms look ahead from a future point:</p>\n<table><thead><tr><th>Form</th><th>Meaning</th><th>Time clues</th></tr></thead><tbody>\n<tr><td><b>will be + verb-ing</b><br>(future continuous)</td><td>in progress at a future moment</td><td>this time tomorrow, at 9 a.m. on Monday, tomorrow morning</td></tr>\n<tr><td><b>will have + past participle</b><br>(future perfect)</td><td>finished before a future moment</td><td>by Friday, by the end of the year, by the time …</td></tr>\n<tr><td><b>will have been + verb-ing</b><br>(future perfect continuous)</td><td>length of an activity up to a future moment</td><td>by next June … for ten years; by then … for two hours</td></tr>\n</tbody></table>\n<p>After <i>by the time</i>, <i>when</i>, <i>before</i> use a <b>present</b> tense for the future: “By the time he <i>arrives</i>, we will have finished.”</p>",
+    "learnKm": "will be + V-ing = កំពុងធ្វើ នៅពេលអនាគតជាក់លាក់។ will have + V3 = បានបញ្ចប់ មុនពេលអនាគតនោះ (by …)។ will have been + V-ing = រយៈពេលនៃសកម្មភាពរហូតដល់ពេលអនាគតនោះ (for …)។",
+    "examples": [
+      [
+        "This time next week, the delegation <b>will be visiting</b> Angkor.",
+        "in progress at a future moment → will be + -ing"
+      ],
+      [
+        "By the end of the year, the ministry <b>will have connected</b> all offices.",
+        "finished before a future point → will have + past participle"
+      ],
+      [
+        "By June, she <b>will have been working</b> here for ten years.",
+        "length of time up to a future point → will have been + -ing"
+      ],
+      [
+        "By the time the law <b>comes</b> into force, it <b>will have been explained</b> to all staff.",
+        "present tense after by the time; passive future perfect"
+      ],
+      [
+        "Don’t call tomorrow morning; I <b>will be chairing</b> a meeting.",
+        "in progress over a future period"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – by vs at.</b> <i>by + time</i> (by Friday) means “before or on that time” → <b>will have done</b>. <i>at + time</i> or <i>this time tomorrow</i> usually means “in the middle of it” → <b>will be doing</b>; use <b>will have done</b> only if the action will already be finished.</p>\n<p><b class=\"t\">Trap 2 – for + length of time.</b> <i>by next June … for ten years</i> asks for <b>will have been doing</b>.</p>\n<p><b class=\"t\">Trap 3 – no will after time words.</b> After <i>by the time, when, before, until</i> use the present: “when you <u>arrive</u>”, not “when you will arrive”.</p>\n<p><b class=\"t\">Trap 4 – passive.</b> If the subject cannot do the action, use <i>will have been + past participle</i>: “The road will have been repaired by May.”</p>",
+    "words": [
+      [
+        "delegation",
+        "a group of people sent to represent others",
+        "គណៈប្រតិភូ"
+      ],
+      [
+        "retire",
+        "to stop working because of age",
+        "ចូលនិវត្តន៍"
+      ],
+      [
+        "install",
+        "to put equipment or software in place",
+        "តម្លើង"
+      ],
+      [
+        "candidate",
+        "a person who takes an exam or applies for a job",
+        "បេក្ខជន"
+      ],
+      [
+        "complete",
+        "to finish",
+        "បញ្ចប់"
+      ],
+      [
+        "posting",
+        "an assignment to work in a place",
+        "ការចាត់តាំងទៅបម្រើការងារ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "This time next week, the delegation ______ the temples of Angkor.",
+        "options": [
+          "will be visiting",
+          "will be visited",
+          "visited",
+          "has visited"
+        ],
+        "answer": 0,
+        "why": "<i>This time next week</i> = in progress at a future moment → <b>will be visiting</b>. <i>will be visited</i> is passive and cannot take an object (<i>the temples</i>); <i>visited</i> and <i>has visited</i> are past/present."
+      },
+      {
+        "q": "By the end of this year, the ministry ______ all provincial offices to the new network.",
+        "options": [
+          "connected",
+          "will have connected",
+          "is connecting",
+          "would connect"
+        ],
+        "answer": 1,
+        "why": "<i>By the end of this year</i> = finished before a future point → <b>will have connected</b>. <i>connected</i>, <i>is connecting</i> and <i>would connect</i> do not give the “completed by then” meaning."
+      },
+      {
+        "q": "Don’t phone me at 9 a.m. tomorrow; I ______ the budget with the Secretary General.",
+        "options": [
+          "discussed",
+          "have discussed",
+          "will be discussing",
+          "will have discussed"
+        ],
+        "answer": 2,
+        "why": "At a specific future time, the discussion will be in progress → <b>will be discussing</b>. <i>will have discussed</i> means it will be over; <i>discussed</i> and <i>have discussed</i> are past/present."
+      },
+      {
+        "q": "By next June, Ms Reaksmey ______ at the RSA for ten years.",
+        "options": [
+          "teaches",
+          "taught",
+          "has taught",
+          "will have been teaching"
+        ],
+        "answer": 3,
+        "why": "<i>By next June … for ten years</i> = length of an activity up to a future point → <b>will have been teaching</b>. The other options do not look ahead to June."
+      },
+      {
+        "q": "The project ______ by the time the new government takes office.",
+        "options": [
+          "will have completing",
+          "will be completing",
+          "will have been completed",
+          "completes"
+        ],
+        "answer": 2,
+        "why": "The project receives the action (passive) and the end comes before a future point → <b>will have been completed</b>. <i>will have completing</i> is not a correct form; the other two are active and do not show a finished state."
+      },
+      {
+        "q": "When the Minister arrives at 10, the technicians ______ the equipment for three hours.",
+        "options": [
+          "will have been testing",
+          "will test",
+          "are testing",
+          "tested"
+        ],
+        "answer": 0,
+        "why": "<i>for three hours</i> up to a future moment (10 o’clock) → <b>will have been testing</b>. <i>will test</i>, <i>are testing</i> and <i>tested</i> do not give a length of time up to that moment."
+      },
+      {
+        "q": "By the time you read this email, I ______ on the plane to Jakarta.",
+        "options": [
+          "will have sat",
+          "sat",
+          "have sat",
+          "will be sitting"
+        ],
+        "answer": 3,
+        "why": "At the future moment of reading, the sitting is in progress → <b>will be sitting</b>. <i>will have sat</i> would mean it is already finished; <i>sat</i> and <i>have sat</i> are past/present."
+      },
+      {
+        "q": "By the time the audit finishes, the team ______ every account in the province.",
+        "options": [
+          "will be checking",
+          "will have checked",
+          "checks",
+          "has been checking"
+        ],
+        "answer": 1,
+        "why": "<i>By the time the audit finishes</i> → all the work will be complete before then: <b>will have checked</b>. <i>will be checking</i> would mean still in progress; <i>checks</i> and <i>has been checking</i> are present."
+      },
+      {
+        "q": "Next month we ______ the new software for exactly one year.",
+        "options": [
+          "use",
+          "are using",
+          "will have been using",
+          "will use"
+        ],
+        "answer": 2,
+        "why": "<i>Next month … for exactly one year</i> = length up to a future point → <b>will have been using</b>. <i>use</i>, <i>are using</i> and <i>will use</i> do not count the year up to then."
+      },
+      {
+        "q": "Tomorrow morning the director ______ a meeting until noon, so he cannot see visitors.",
+        "options": [
+          "will be chairing",
+          "has chaired",
+          "will have chaired",
+          "chaired"
+        ],
+        "answer": 0,
+        "why": "A future activity in progress over a period (<i>tomorrow morning until noon</i>) → <b>will be chairing</b>. <i>will have chaired</i> means it will be over; <i>has chaired</i> and <i>chaired</i> are past."
+      },
+      {
+        "q": "By the time we reach Kampot, the sun ______.",
+        "options": [
+          "sets",
+          "will be set",
+          "has set",
+          "will have set"
+        ],
+        "answer": 3,
+        "why": "<i>By the time we reach</i> (a future point) → the sun will already be down: <b>will have set</b>. <i>sets</i> and <i>has set</i> are present; <i>will be set</i> is passive with a different meaning."
+      },
+      {
+        "q": "Don’t worry about the visitors. By the time they arrive, we ______ everything.",
+        "options": [
+          "will arrange",
+          "will have arranged",
+          "arrange",
+          "arranged"
+        ],
+        "answer": 1,
+        "why": "The preparation must be finished before the visitors arrive → <b>will have arranged</b>. <i>will arrange</i> does not say it is finished before then; <i>arrange</i> and <i>arranged</i> are wrong forms."
+      },
+      {
+        "q": "Which sentence is correct?",
+        "options": [
+          "By 2028, the government will have built 3,000 kilometres of new roads.",
+          "By 2028, the government will have build 3,000 kilometres of new roads.",
+          "By 2028, the government will has built 3,000 kilometres of new roads.",
+          "By 2028, the government will have been built 3,000 kilometres of new roads."
+        ],
+        "answer": 0,
+        "why": "The future perfect is <b>will have + past participle</b>. The others use the wrong participle, <i>has</i> after <i>will</i>, or a passive with an object."
+      },
+      {
+        "q": "At 7 p.m. tonight, the candidates ______ the written exam; it ends at 8.",
+        "options": [
+          "have taken",
+          "took",
+          "will be taking",
+          "will have taken"
+        ],
+        "answer": 2,
+        "why": "At 7 p.m. the exam is still going on → <b>will be taking</b>. <i>will have taken</i> means finished; <i>took</i> and <i>have taken</i> are past/present."
+      },
+      {
+        "q": "By the time she retires, Madam Bopha ______ for the government for thirty-five years.",
+        "options": [
+          "will be working",
+          "will have been working",
+          "works",
+          "worked"
+        ],
+        "answer": 1,
+        "why": "<i>for thirty-five years</i> up to a future point → <b>will have been working</b>. <i>will be working</i> says nothing about the total length; <i>works</i> and <i>worked</i> have the wrong time."
+      },
+      {
+        "q": "I can’t join the call at noon. I ______ a training session then.",
+        "options": [
+          "attended",
+          "have attended",
+          "will have attended",
+          "will be attending"
+        ],
+        "answer": 3,
+        "why": "At the future time (noon) the session is in progress → <b>will be attending</b>. <i>will have attended</i> means finished; <i>attended</i> and <i>have attended</i> are past/present."
+      },
+      {
+        "q": "By next Friday, the committee ______ all the applications.",
+        "options": [
+          "will be receiving",
+          "receives",
+          "will have received",
+          "received"
+        ],
+        "answer": 2,
+        "why": "<i>By next Friday</i> = completed before that point → <b>will have received</b>. <i>will be receiving</i> would mean it is still going on; <i>receives</i> and <i>received</i> do not look ahead."
+      },
+      {
+        "q": "Which sentence is correct?",
+        "options": [
+          "This time tomorrow, I will be sitting the RSA exam.",
+          "This time tomorrow, I will sat the RSA exam.",
+          "This time tomorrow, I will be sit the RSA exam.",
+          "This time tomorrow, I will have sitting the RSA exam."
+        ],
+        "answer": 0,
+        "why": "<i>This time tomorrow</i> → in progress: <b>will be sitting</b>. The others have wrong verb forms."
+      },
+      {
+        "q": "The report will be ready soon. When you come back at four, I ______ it.",
+        "options": [
+          "will have finished",
+          "finish",
+          "finished",
+          "have finished"
+        ],
+        "answer": 0,
+        "why": "The report will be done before four → <b>will have finished</b>. <i>finish</i>, <i>finished</i> and <i>have finished</i> do not express a completed action in the future."
+      },
+      {
+        "q": "Next year at this time, I ______ in Siem Reap on my new posting.",
+        "options": [
+          "will have working",
+          "worked",
+          "will be working",
+          "have worked"
+        ],
+        "answer": 2,
+        "why": "<i>Next year at this time</i> → in progress at a future moment: <b>will be working</b>. <i>will have working</i> is not a correct form; <i>worked</i> and <i>have worked</i> are past/present."
+      }
+    ]
+  },
+  {
+    "id": "passive-advanced",
+    "title": "The passive in all tenses, with modals, and “have something done”",
+    "goal": "Build the passive correctly in any tense, after modals and reporting verbs, and recognise “have something done”.",
+    "goalKm": "បង្កើតប្រយោគអកម្ម (passive) ឲ្យត្រឹមត្រូវក្នុងគ្រប់កាល បន្ទាប់ពី modal និងក្នុងរចនាសម្ព័ន្ធ “have something done”។",
+    "learn": "<p>The passive is <b>be + past participle</b>. Change <i>be</i> to show the tense:</p>\n<table><thead><tr><th>Tense / form</th><th>Passive</th></tr></thead><tbody>\n<tr><td>present continuous</td><td>The forms <b>are being checked</b> now.</td></tr>\n<tr><td>present perfect</td><td>The law <b>has been approved</b>.</td></tr>\n<tr><td>past perfect</td><td>The report <b>had been sent</b> before noon.</td></tr>\n<tr><td>future</td><td>The results <b>will be announced</b> on Friday.</td></tr>\n<tr><td>modal</td><td>It <b>must be signed</b>. / It <b>should have been signed</b>.</td></tr>\n<tr><td>infinitive / gerund</td><td>She wants <b>to be promoted</b>. / He dislikes <b>being criticised</b>.</td></tr>\n<tr><td>reporting verbs</td><td>He <b>is said to be</b> ill. / The plan <b>is believed to have failed</b>.</td></tr>\n<tr><td>have something done</td><td>We <b>had</b> the office <b>painted</b>. (someone else did it)</td></tr>\n</tbody></table>",
+    "learnKm": "អកម្ម = be + V3 ហើយប្ដូរ be តាមកាល (is being checked, has been approved, will be announced)។ បន្ទាប់ពី modal ប្រើ be / have been + V3។ have something done = អ្នកផ្សេងធ្វើឲ្យយើង។",
+    "examples": [
+      [
+        "The proposal <b>is being discussed</b> by the committee today.",
+        "present continuous passive"
+      ],
+      [
+        "The error <b>should have been noticed</b> earlier.",
+        "modal perfect passive"
+      ],
+      [
+        "The governor <b>is said to have left</b> the country.",
+        "reporting passive, earlier action"
+      ],
+      [
+        "Nobody enjoys <b>being criticised</b> in public.",
+        "gerund passive after enjoy"
+      ],
+      [
+        "Mr Vuthy <b>had his passport renewed</b> last week.",
+        "have + object + past participle: someone else renewed it"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – missing be / been.</b> “It must <u>be</u> signed”, “It should have <u>been</u> signed”. <i>must signed</i> and <i>should have signed</i> (for the document) are wrong.</p>\n<p><b class=\"t\">Trap 2 – active or passive?</b> Ask: does the subject <b>do</b> the action or <b>receive</b> it? “The documents <i>are being checked</i>”, not “are checking”.</p>\n<p><b class=\"t\">Trap 3 – have something done.</b> The structure is <i>have + object + past participle</i>. It means someone else does the job for you.</p>\n<p><b class=\"t\">Trap 4 – reporting passive.</b> Use <i>to + present</i> for the same time and <i>to have + past participle</i> for an earlier time: “He is said to have resigned <u>last week</u>.” Intransitive verbs (arrive, leave, happen) have no passive.</p>",
+    "words": [
+      [
+        "approve",
+        "to officially accept",
+        "អនុម័ត"
+      ],
+      [
+        "renew",
+        "to make valid again",
+        "បន្តសុពលភាព"
+      ],
+      [
+        "criticise",
+        "to say what is wrong",
+        "រិះគន់"
+      ],
+      [
+        "publish",
+        "to make public",
+        "បោះពុម្ពផ្សាយ"
+      ],
+      [
+        "translate",
+        "to change into another language",
+        "បកប្រែ"
+      ],
+      [
+        "suspect",
+        "a person thought to have done wrong",
+        "ជនសង្ស័យ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "The new tax law ______ by the National Assembly next month.",
+        "options": [
+          "will be passed",
+          "will pass",
+          "is passing",
+          "passes"
+        ],
+        "answer": 0,
+        "why": "The law receives the action and the time is future → <b>will be passed</b>. <i>will pass</i>, <i>is passing</i> and <i>passes</i> are active."
+      },
+      {
+        "q": "The report ______ by the time the Minister arrived.",
+        "options": [
+          "has been completed",
+          "was completing",
+          "had been completed",
+          "had completed"
+        ],
+        "answer": 2,
+        "why": "Passive + earlier past → <b>had been completed</b>. <i>has been completed</i> is present perfect; <i>had completed</i> is active; <i>was completing</i> is active and continuous."
+      },
+      {
+        "q": "All applications ______ before the thirtieth of June.",
+        "options": [
+          "must submit",
+          "must be submitted",
+          "must be submitting",
+          "must been submitted"
+        ],
+        "answer": 1,
+        "why": "Modal passive = modal + be + past participle → <b>must be submitted</b>. <i>must submit</i> is active; the others have wrong forms."
+      },
+      {
+        "q": "The documents ______ at the moment, so please come back after lunch.",
+        "options": [
+          "are checked",
+          "are checking",
+          "have been checking",
+          "are being checked"
+        ],
+        "answer": 3,
+        "why": "<i>at the moment</i> + the documents receive the action → present continuous passive <b>are being checked</b>. <i>are checked</i> has no continuous meaning; the others are active."
+      },
+      {
+        "q": "Mr Vuthy ______ his passport renewed at the Ministry yesterday.",
+        "options": [
+          "has",
+          "was",
+          "had",
+          "did"
+        ],
+        "answer": 2,
+        "why": "<i>have + object + past participle</i> in the past: <b>had</b> his passport renewed. <i>has</i> does not fit <i>yesterday</i>; <i>was</i> and <i>did</i> do not make this structure."
+      },
+      {
+        "q": "The ministry is having its website ______ by a Singapore company.",
+        "options": [
+          "redesigned",
+          "redesign",
+          "redesigning",
+          "to redesign"
+        ],
+        "answer": 0,
+        "why": "<i>have + object + past participle</i>: <b>redesigned</b>. The other forms do not give the meaning that someone else does the work."
+      },
+      {
+        "q": "It is believed that the bridge ______ in 1953.",
+        "options": [
+          "is built",
+          "built",
+          "builds",
+          "was built"
+        ],
+        "answer": 3,
+        "why": "<i>in 1953</i> is a past time and the bridge receives the action → <b>was built</b>. <i>is built</i> is present; <i>built</i> and <i>builds</i> are active."
+      },
+      {
+        "q": "The delegation is expected ______ in Phnom Penh on Monday.",
+        "options": [
+          "arriving",
+          "to arrive",
+          "arrive",
+          "to be arrived"
+        ],
+        "answer": 1,
+        "why": "<i>be expected + to-infinitive</i>; <i>arrive</i> has no passive: <b>to arrive</b>. <i>arriving</i> and <i>arrive</i> are wrong forms; <i>to be arrived</i> is not possible."
+      },
+      {
+        "q": "She was the first woman ______ as Governor of the province.",
+        "options": [
+          "appointing",
+          "to appoint",
+          "to be appointed",
+          "having appoint"
+        ],
+        "answer": 2,
+        "why": "She received the appointment, so we need a passive infinitive: <b>to be appointed</b>. <i>to appoint</i> would mean she appointed someone; the others are wrong forms."
+      },
+      {
+        "q": "Safety rules ______ by all staff at all times.",
+        "options": [
+          "should be followed",
+          "should follow",
+          "should be following",
+          "should been followed"
+        ],
+        "answer": 0,
+        "why": "Modal passive: <b>should be followed</b>. <i>should follow</i> is active; <i>should be following</i> is continuous active; <i>should been followed</i> misses <i>be</i>."
+      },
+      {
+        "q": "______ of the change, the staff prepared new materials.",
+        "options": [
+          "Having informed",
+          "Being inform",
+          "To inform",
+          "Having been informed"
+        ],
+        "answer": 3,
+        "why": "The staff received the information → passive participle <b>Having been informed</b>. <i>Having informed</i> would mean the staff informed someone; the others are wrong forms."
+      },
+      {
+        "q": "The budget could not ______ without the Minister’s approval.",
+        "options": [
+          "release",
+          "be released",
+          "been released",
+          "be releasing"
+        ],
+        "answer": 1,
+        "why": "Modal + passive: could not <b>be released</b>. <i>release</i> is active; <i>been released</i> needs <i>have</i>; <i>be releasing</i> is continuous active."
+      },
+      {
+        "q": "The new director ______ a warm welcome by the staff.",
+        "options": [
+          "was given",
+          "gave",
+          "was gave",
+          "has give"
+        ],
+        "answer": 0,
+        "why": "Passive past simple: <b>was given</b>. <i>gave</i> is active; <i>was gave</i> and <i>has give</i> are wrong forms."
+      },
+      {
+        "q": "The suspect is said ______ the country last week.",
+        "options": [
+          "leaving",
+          "to leave",
+          "to have left",
+          "to be left"
+        ],
+        "answer": 2,
+        "why": "<i>last week</i> is earlier than <i>is said</i> → <b>to have left</b>. <i>to leave</i> refers to the same time or the future; <i>to be left</i> is passive; <i>leaving</i> is wrong."
+      },
+      {
+        "q": "Nobody enjoys ______ in public.",
+        "options": [
+          "criticising",
+          "being criticised",
+          "to be criticised",
+          "to criticise"
+        ],
+        "answer": 1,
+        "why": "<i>enjoy</i> takes a gerund, and people receive criticism → <b>being criticised</b>. <i>criticising</i> is active; the to-forms cannot follow <i>enjoy</i>."
+      },
+      {
+        "q": "The old school ______ since 2020; it will reopen next year.",
+        "options": [
+          "is closed",
+          "was closing",
+          "closes",
+          "has been closed"
+        ],
+        "answer": 3,
+        "why": "<i>since 2020</i> + the school receives the action → <b>has been closed</b>. <i>is closed</i> cannot take <i>since</i>; <i>was closing</i> and <i>closes</i> are active."
+      },
+      {
+        "q": "It ______ by the ministry that the project will be delayed.",
+        "options": [
+          "announced",
+          "has announced",
+          "has been announced",
+          "is announcing"
+        ],
+        "answer": 2,
+        "why": "<i>by the ministry</i> shows the passive: <i>It has been announced by … that …</i> → <b>has been announced</b>. The other options are active and cannot be followed by <i>by the ministry</i> here."
+      },
+      {
+        "q": "Which sentence is correct?",
+        "options": [
+          "The data should have been checked before it was published.",
+          "The data should have checked before it was published.",
+          "The data should be checked before it published.",
+          "The data should been checked before it was published."
+        ],
+        "answer": 0,
+        "why": "Modal perfect passive: <b>should have been checked</b>, and <i>was published</i> is passive. The others miss <i>been</i> or <i>was</i>."
+      },
+      {
+        "q": "Which sentence is correct?",
+        "options": [
+          "I had translating my documents by a professional.",
+          "I had my documents translated by a professional.",
+          "I had my documents translate by a professional.",
+          "I had my documents to translate by a professional."
+        ],
+        "answer": 1,
+        "why": "The structure is <b>had + object + past participle</b>: <i>had my documents translated</i>. The others use <i>-ing</i>, the base form, or a to-infinitive."
+      },
+      {
+        "q": "The new system is said ______ costs by 20 per cent.",
+        "options": [
+          "to be reduced",
+          "being reduced",
+          "to have reduce",
+          "to reduce"
+        ],
+        "answer": 3,
+        "why": "The system is the doer: it reduces costs, so we need the active infinitive <b>to reduce</b>. <i>to be reduced</i> would mean the system is reduced; <i>being reduced</i> and <i>to have reduce</i> are wrong forms."
+      }
+    ]
+  },
+  {
+    "id": "third-conditional-wish",
+    "title": "Third conditional, wish and if only",
+    "goal": "Talk about unreal past situations and regrets: ‘if + had done … would have done’, ‘I wish I had …’.",
+    "goalKm": "និយាយអំពីស្ថានភាពមិនពិតក្នុងអតីតកាល និងការស្ដាយក្រោយ៖ ‘if + had done … would have done’, ‘I wish I had …’។",
+    "learn": "<p>The <b>third conditional</b> talks about an <b>unreal past</b>: something that did not happen, and its imagined result.</p>\n<p><b>If + past perfect, would have + past participle.</b> “If the Ministry <b>had approved</b> the plan, the school <b>would have opened</b> in May.” (It did not approve; the school did not open.)</p>\n<table><thead><tr><th>Use</th><th>Pattern</th><th>Example</th></tr></thead><tbody>\n<tr><td>unreal past</td><td>if + had done, would have done</td><td>If I <b>had known</b>, I <b>would have applied</b>.</td></tr>\n<tr><td>inversion (formal)</td><td>Had + subject + done, …</td><td><b>Had</b> we <b>known</b>, we would have acted.</td></tr>\n<tr><td>mixed (past cause, present result)</td><td>if + had done, would + base verb</td><td>If she <b>had accepted</b> the job, she <b>would be living</b> in Hanoi now.</td></tr>\n<tr><td>regret about the past</td><td>wish / if only + had done</td><td>I <b>wish I had studied</b> more. / If only I <b>had listened</b>!</td></tr>\n<tr><td>regret about the present</td><td>wish / if only + past simple (were)</td><td>I <b>wish</b> we <b>had</b> more staff.</td></tr>\n<tr><td>annoyance, change wanted</td><td>wish + would + base verb</td><td>I <b>wish</b> you <b>would stop</b> talking.</td></tr>\n</tbody></table>",
+    "learnKm": "third conditional = if + had + V3, would have + V3 សម្រាប់អតីតកាលដែលមិនបានកើតឡើង។ wish / if only + had + V3 = ស្ដាយអតីតកាល។ wish + past simple = ចង់ឲ្យបច្ចុប្បន្នខុសពីនេះ។ wish + would = មិនពេញចិត្តនឹងអ្វីមួយ។",
+    "examples": [
+      [
+        "If the committee <b>had met</b> earlier, the problem <b>would have been solved</b>.",
+        "third conditional: past cause, past result"
+      ],
+      [
+        "<b>Had</b> the staff <b>received</b> the notice, they <b>would have attended</b>.",
+        "inversion = If the staff had received …"
+      ],
+      [
+        "If he <b>had saved</b> more, he <b>would be</b> richer now.",
+        "mixed conditional: past cause, present result"
+      ],
+      [
+        "I wish I <b>had taken</b> the earlier flight.",
+        "wish + past perfect = regret about the past"
+      ],
+      [
+        "I wish the neighbours <b>would stop</b> shouting.",
+        "wish + would = annoyance about a habit or future action"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – no would in the if-clause.</b> “If I <u>had known</u>, I would have applied” (not <i>if I would have known</i>). <i>would</i> belongs only in the result clause.</p>\n<p><b class=\"t\">Trap 2 – past or present?</b> <i>wish + past perfect</i> is about the <b>past</b>; <i>wish + past simple</i> is about the <b>present</b>. Look for <i>last year, yesterday</i> or <i>now, at the moment</i>.</p>\n<p><b class=\"t\">Trap 3 – the result clause.</b> Past result → <i>would have + past participle</i>. Present result with a past cause → <i>would + base verb</i> (mixed conditional).</p>\n<p><b class=\"t\">Trap 4 – inversion.</b> <i>Had she known …</i> replaces <i>If she had known …</i>. Do not add <i>if</i>, and do not use <i>would have</i> after <i>Had</i>.</p>",
+    "words": [
+      [
+        "regret",
+        "to feel sorry about something in the past",
+        "ស្ដាយក្រោយ"
+      ],
+      [
+        "scholarship",
+        "money given to a student to study",
+        "អាហារូបករណ៍"
+      ],
+      [
+        "permit",
+        "an official paper that allows something",
+        "លិខិតអនុញ្ញាត"
+      ],
+      [
+        "impassable",
+        "too bad to travel on",
+        "មិនអាចធ្វើដំណើរបាន"
+      ],
+      [
+        "donor",
+        "a person or group that gives money",
+        "ម្ចាស់ជំនួយ"
+      ],
+      [
+        "overloaded",
+        "having too much work",
+        "មានការងារច្រើនពេក"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "If the Ministry ______ the budget earlier, the project would have finished on time.",
+        "options": [
+          "had approved",
+          "approved",
+          "would approve",
+          "has approved"
+        ],
+        "answer": 0,
+        "why": "Third conditional: if + past perfect → <b>had approved</b>. <i>approved</i> is for a second conditional; <i>would approve</i> never goes in the if-clause; <i>has approved</i> is present perfect."
+      },
+      {
+        "q": "If she had studied harder, she ______ the exam.",
+        "options": [
+          "would pass",
+          "will pass",
+          "would have passed",
+          "had passed"
+        ],
+        "answer": 2,
+        "why": "Third conditional result: <b>would have passed</b>. <i>would pass</i> and <i>will pass</i> are present/future; <i>had passed</i> cannot be the result clause."
+      },
+      {
+        "q": "We ______ the deadline if the server had not crashed.",
+        "options": [
+          "would meet",
+          "would have met",
+          "had met",
+          "will have met"
+        ],
+        "answer": 1,
+        "why": "If + past perfect needs <b>would have met</b> in the result. <i>would meet</i> is present/future; <i>had met</i> and <i>will have met</i> are the wrong forms."
+      },
+      {
+        "q": "I wish I ______ more English vocabulary when I was at school.",
+        "options": [
+          "learn",
+          "learned",
+          "would learn",
+          "had learned"
+        ],
+        "answer": 3,
+        "why": "<i>when I was at school</i> is a past time, so we regret the past: <b>had learned</b>. <i>learn</i> and <i>learned</i> would be about the present; <i>would learn</i> does not fit a past regret."
+      },
+      {
+        "q": "I wish you ______ talking while I am presenting.",
+        "options": [
+          "stop",
+          "had stopped",
+          "would stop",
+          "will stop"
+        ],
+        "answer": 2,
+        "why": "<i>wish + would</i> expresses annoyance about something happening now: <b>would stop</b>. <i>stop</i> and <i>will stop</i> cannot follow <i>wish</i>; <i>had stopped</i> is for a past regret."
+      },
+      {
+        "q": "If only the roads ______ better, we could reach the villages faster.",
+        "options": [
+          "were",
+          "have been",
+          "would be",
+          "are"
+        ],
+        "answer": 0,
+        "why": "A present wish (the roads are bad now) → past simple <b>were</b>. <i>have been</i> (present perfect) is not used after <i>if only</i>; <i>would be</i> does not follow <i>if only</i> here; <i>are</i> is not a wish form."
+      },
+      {
+        "q": "If only I ______ the email before the meeting! Now I look foolish.",
+        "options": [
+          "read",
+          "would read",
+          "have read",
+          "had read"
+        ],
+        "answer": 3,
+        "why": "<i>before the meeting</i> is a past regret → <b>had read</b>. <i>read</i> would be a present wish; <i>would read</i> and <i>have read</i> are wrong forms."
+      },
+      {
+        "q": "Had the committee informed us, we ______ the schedule.",
+        "options": [
+          "would change",
+          "would have changed",
+          "had changed",
+          "changed"
+        ],
+        "answer": 1,
+        "why": "<i>Had + subject + past participle</i> equals the third conditional, so the result is <b>would have changed</b>. The other options are not result forms."
+      },
+      {
+        "q": "If the flood ______ so quickly, the villagers could have saved more rice.",
+        "options": [
+          "did not rise",
+          "would not rise",
+          "had not risen",
+          "has not risen"
+        ],
+        "answer": 2,
+        "why": "<i>could have saved</i> shows a third conditional, so the if-clause needs <b>had not risen</b>. <i>did not rise</i> is a second-conditional form; the others are wrong."
+      },
+      {
+        "q": "I wish we ______ more staff in our department; we are overloaded.",
+        "options": [
+          "had",
+          "have",
+          "would have",
+          "had had"
+        ],
+        "answer": 0,
+        "why": "A present wish (<i>are overloaded</i>) → past simple <b>had</b>. <i>have</i> is not used after <i>wish</i>; <i>would have</i> and <i>had had</i> are wrong here (<i>had had</i> is about the past)."
+      },
+      {
+        "q": "If the minister ______ about the problem, he would have acted sooner.",
+        "options": [
+          "knew",
+          "would know",
+          "has known",
+          "had known"
+        ],
+        "answer": 3,
+        "why": "Third conditional: <b>had known</b>. <i>knew</i> is second conditional; <i>would know</i> in the if-clause and <i>has known</i> are wrong."
+      },
+      {
+        "q": "If she had accepted the job in Hanoi, she ______ there now.",
+        "options": [
+          "would have lived",
+          "would be living",
+          "had lived",
+          "lived"
+        ],
+        "answer": 1,
+        "why": "Mixed conditional: past cause, present result (<i>now</i>) → <b>would be living</b>. <i>would have lived</i> is a past result; <i>had lived</i> and <i>lived</i> are not result forms."
+      },
+      {
+        "q": "If he ______ the visa application in time, he would be in Jakarta right now.",
+        "options": [
+          "had submitted",
+          "submitted",
+          "would submit",
+          "submits"
+        ],
+        "answer": 0,
+        "why": "Mixed conditional: the past cause (late application) needs <b>had submitted</b>; the present result is <i>would be … right now</i>. The other forms do not fit."
+      },
+      {
+        "q": "Which sentence is correct?",
+        "options": [
+          "If I would have known about the vacancy, I would have applied.",
+          "If I had known about the vacancy, I would applied.",
+          "If I had known about the vacancy, I would have applied.",
+          "If I knew about the vacancy, I would have applied."
+        ],
+        "answer": 2,
+        "why": "The correct third conditional is <b>If I had known …, I would have applied</b>. <i>would have known</i> in the if-clause is wrong; <i>would applied</i> misses <i>have</i>; <i>knew</i> with <i>would have applied</i> mixes forms."
+      },
+      {
+        "q": "She regrets not attending the training. She wishes she ______ it.",
+        "options": [
+          "attended",
+          "had attended",
+          "would attend",
+          "attends"
+        ],
+        "answer": 1,
+        "why": "A past regret → <b>had attended</b>. <i>attended</i> and <i>attends</i> are present wishes or wrong; <i>would attend</i> expresses annoyance, not a past regret."
+      },
+      {
+        "q": "Without the donors’ help, the school ______ last year.",
+        "options": [
+          "would close",
+          "will close",
+          "had closed",
+          "would have closed"
+        ],
+        "answer": 3,
+        "why": "<i>Without … last year</i> is an unreal past → <b>would have closed</b>. <i>would close</i> and <i>will close</i> are present/future; <i>had closed</i> is not a result form."
+      },
+      {
+        "q": "I wish my supervisor ______ me more feedback last month.",
+        "options": [
+          "gave",
+          "would give",
+          "has given",
+          "had given"
+        ],
+        "answer": 3,
+        "why": "<i>last month</i> is a past regret → <b>had given</b>. <i>gave</i> and <i>would give</i> would refer to now or the future; <i>has given</i> is not used after <i>wish</i>."
+      },
+      {
+        "q": "If only they ______ the road before the rainy season! Now it is impassable.",
+        "options": [
+          "had repaired",
+          "repaired",
+          "would repair",
+          "repair"
+        ],
+        "answer": 0,
+        "why": "A past regret (<i>before the rainy season</i>) → <b>had repaired</b>. <i>repaired</i> and <i>repair</i> are present wishes; <i>would repair</i> is about the future."
+      },
+      {
+        "q": "Which sentence is correct?",
+        "options": [
+          "I wish I would take the earlier flight.",
+          "I wish I had taken the earlier flight.",
+          "I wish I have taken the earlier flight.",
+          "I wish I would have taken the earlier flight."
+        ],
+        "answer": 1,
+        "why": "A regret about the past is <b>I wish I had taken …</b>. <i>would take</i> is used for others’ annoying behaviour, <i>have taken</i> is not used after <i>wish</i>, and <i>would have taken</i> is non-standard."
+      },
+      {
+        "q": "The ceremony ______ outdoors if the heavy rain had not started.",
+        "options": [
+          "would be held",
+          "had been held",
+          "was held",
+          "would have been held"
+        ],
+        "answer": 3,
+        "why": "Third conditional result in the passive: <b>would have been held</b>. <i>would be held</i> is present/future; <i>had been held</i> and <i>was held</i> are not result forms."
+      }
+    ]
+  },
+  {
     "id": "reported-speech",
     "title": "Reported speech: statements, questions and commands",
     "goal": "Report what someone said: back-shift the tense, change the time words and keep statement word order in reported questions.",
