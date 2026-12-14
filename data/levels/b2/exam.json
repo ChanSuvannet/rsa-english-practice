@@ -1044,6 +1044,113 @@
   "vocabulary": [],
   "reading": [
     {
+      "id": "r-01",
+      "title": "River Ports and Trade",
+      "skill": "Main idea",
+      "passage": "<h3>River Ports and Trade</h3>\n<p><span class=\"pn\">[1]</span> Long before roads and railways, rivers were the main highways of trade. Boats could carry heavy cargo such as rice, timber and salt far more cheaply than carts, and towns grew wherever boats could safely stop. Many of the busiest cities in Southeast Asia began as river landings where traders met to exchange goods. Even today, much bulky cargo still travels by water because it is an economical way to move large quantities.</p>\n<p><span class=\"pn\">[2]</span> A river port is more than a place to tie up a boat. It needs deep water beside the quay, warehouses to store cargo, cranes or labourers to load and unload, and good links to roads or railways so that goods can travel onward. Customs officers also work there, checking papers and collecting taxes on goods that cross the border. When any of these parts is weak, delays occur and costs rise.</p>\n<p><span class=\"pn\">[3]</span> River ports have particular advantages for countries with long inland waterways. Moving a container by water generally uses less fuel than moving it by road, which lowers both costs and pollution. A port that is connected to the sea by a navigable river also allows inland producers to reach international markets without relying only on distant coastal ports.</p>\n<p><span class=\"pn\">[4]</span> Yet rivers are not always cooperative. Water levels fall in the dry season and rise in the flood season; sand and silt gather on the riverbed and must be removed by dredging; and bridges built too low can block larger vessels. Ports therefore need regular maintenance, and planners must study the river carefully before they invest.</p>\n<p><span class=\"pn\">[5]</span> Because rivers often cross national borders, their ports also raise questions of cooperation. Countries that share a river must agree on rules for navigation, safety and the protection of the water itself. Where such agreements exist, trade tends to flow more smoothly; where they are absent, disputes can interrupt shipping.</p>",
+      "questions": [
+        {
+          "q": "What is the main idea of the whole passage?",
+          "options": [
+            "Rivers are older and more important than roads and railways.",
+            "River ports are valuable for trade, but they need proper facilities, upkeep and international cooperation.",
+            "Customs officers are the most important people in a river port.",
+            "Dry-season water levels make river transport impossible."
+          ],
+          "answer": 1,
+          "why": "The passage explains the history of river trade (1), what a port needs (2), advantages (3), difficulties (4) and cooperation (5). The other options are too narrow, exaggerated or contradicted: the text says only that water levels fall in the dry season; it never says transport becomes impossible."
+        },
+        {
+          "q": "What is the main idea of paragraph 1?",
+          "options": [
+            "Rice, timber and salt are the most valuable goods.",
+            "Carts are cheaper than boats for heavy cargo.",
+            "Traders prefer to meet in cities that have railways.",
+            "Rivers were once the main routes for trade, and many cities grew beside them."
+          ],
+          "answer": 3,
+          "why": "Paragraph 1 says rivers were “the main highways of trade” and that towns grew where boats could stop. Carts are <b>more</b> expensive than boats according to the text."
+        },
+        {
+          "q": "What is the main idea of paragraph 2?",
+          "options": [
+            "A river port needs several connected facilities to work efficiently.",
+            "A river port is only a place to tie up a boat.",
+            "Customs officers decide how much cargo a boat may carry.",
+            "Roads are more important than quays."
+          ],
+          "answer": 0,
+          "why": "The paragraph says a port “is more than a place to tie up a boat” and lists deep water, warehouses, cranes or labourers, links and customs. “When any of these parts is weak, delays occur.”"
+        },
+        {
+          "q": "According to paragraph 3, what is one advantage of moving containers by water?",
+          "options": [
+            "It is always faster than road transport.",
+            "It needs no coastal ports at all.",
+            "It generally uses less fuel than moving them by road.",
+            "It removes the need for customs checks."
+          ],
+          "answer": 2,
+          "why": "Paragraph 3: “Moving a container by water generally uses less fuel than moving it by road”. The text says nothing about speed, and inland producers do not rely “only” on coastal ports, which is different from needing none."
+        },
+        {
+          "q": "Which sentence best expresses the main idea of paragraph 4?",
+          "options": [
+            "Rivers always cause floods in the dry season.",
+            "Natural conditions and construction can make river transport difficult.",
+            "Dredging is a cheap and easy job for ports.",
+            "Bridges are the main reason why ports lose money."
+          ],
+          "answer": 1,
+          "why": "The paragraph lists falling and rising water, silt that needs dredging and low bridges, and begins “Yet rivers are not always cooperative”. Floods come in the flood season, not the dry season, and low bridges are only one problem."
+        },
+        {
+          "q": "According to paragraph 4, what must planners do before they invest in a port?",
+          "options": [
+            "wait for the dry season to end",
+            "remove all bridges from the river",
+            "ask customs officers for advice",
+            "study the river carefully"
+          ],
+          "answer": 3,
+          "why": "The paragraph ends: “planners must study the river carefully before they invest”. The other actions are not mentioned."
+        },
+        {
+          "q": "Why does paragraph 5 say that countries sharing a river must agree on rules?",
+          "options": [
+            "because rivers often cross national borders, so several countries use the same waterway",
+            "because customs officers cannot work in two countries",
+            "because boats are too large for most rivers",
+            "because each country wants to collect the same taxes"
+          ],
+          "answer": 0,
+          "why": "Paragraph 5: “Because rivers often cross national borders, their ports also raise questions of cooperation” → countries “must agree on rules for navigation, safety and the protection of the water itself” → <b>A</b>."
+        },
+        {
+          "q": "What happens where countries have no agreements about a shared river, according to the passage?",
+          "options": [
+            "Trade flows more smoothly.",
+            "Ports are closed permanently.",
+            "Disputes can interrupt shipping.",
+            "Boats stop using the river."
+          ],
+          "answer": 2,
+          "why": "The last sentence says “where they are absent, disputes can interrupt shipping”. Trade flows smoothly where agreements <b>exist</b>."
+        },
+        {
+          "q": "Which title best fits the passage?",
+          "options": [
+            "Rivers, Ports and the Business of Trade",
+            "How to Build a Bridge Over a River",
+            "The History of Railways in Southeast Asia",
+            "Customs Rules for Foreign Boats"
+          ],
+          "answer": 0,
+          "why": "The title should cover the whole passage: rivers, ports and trade. The other titles each concern one detail or something the passage does not discuss."
+        }
+      ]
+    },
+    {
       "id": "r-02",
       "title": "Sharing a Heritage Site Without Damaging It",
       "skill": "Finding details",
@@ -1151,6 +1258,220 @@
       ]
     },
     {
+      "id": "r-03",
+      "title": "Bringing Power to the Village",
+      "skill": "Words from context",
+      "passage": "<h3>Bringing Power to the Village</h3>\n<p><span class=\"pn\">[1]</span> For a family in a remote village, the arrival of electricity is more than a convenience. A single bulb extends the working day, allows children to study after dark, and replaces the smoky kerosene lamps that were once a common cause of breathing problems. In many such households, kerosene and batteries take a large share of a small income. Yet extending the national grid to every village is expensive, and in <b>sparsely</b> populated areas the cost per household can be <b>prohibitive</b>.</p>\n<p><span class=\"pn\">[2]</span> To <b>bridge the gap</b>, planners have turned to alternatives. Solar home systems, each consisting of a panel, a battery and a few lamps, can be installed in a day and need no wires from the grid. Villages near a stream may build a small hydropower plant, and others share a mini-grid that serves a few dozen houses. These options are <b>modest</b> in capacity, but they allow communities to benefit without waiting years for the main network to arrive.</p>\n<p><span class=\"pn\">[3]</span> Technology alone does not guarantee success, however. A battery that is never replaced will eventually fail, and a system that nobody knows how to repair becomes a useless ornament on the roof. Successful projects therefore train local technicians and establish clear arrangements for payment, often in small monthly sums that families can afford. Where these arrangements were <b>neglected</b>, equipment has frequently been abandoned within a few years.</p>\n<p><span class=\"pn\">[4]</span> The benefits, when the system works, extend well beyond lighting. A shopkeeper can keep drinks cold, a tailor can use an electric sewing machine, and a clinic can store vaccines safely. Such uses raise incomes, which in turn helps households to pay for the service, creating a <b>virtuous circle</b>. Planners hope that, as the cost of solar panels continues to fall, this circle will turn faster, and that the remaining unconnected villages will soon join it.</p>",
+      "questions": [
+        {
+          "q": "In paragraph 1, <u>prohibitive</u> means:",
+          "options": [
+            "very small",
+            "so high that people cannot afford it",
+            "easy to calculate",
+            "forbidden by law"
+          ],
+          "answer": 1,
+          "why": "The sentence says extending the grid is “expensive”, and “yet… the cost per household can be prohibitive” → <b>B</b>, too high to bear. A is the opposite; D is a trap based on the word’s similarity to “prohibit”, but the text is about cost, not law."
+        },
+        {
+          "q": "In “<u>sparsely</u> populated areas”, <u>sparsely</u> means:",
+          "options": [
+            "very quickly",
+            "densely, with many people",
+            "badly",
+            "thinly, with few people spread over a large area"
+          ],
+          "answer": 3,
+          "why": "A grid is costly per household when homes are far apart, so the area has few people <b>(D)</b>. B is the opposite; A and C do not fit “populated”."
+        },
+        {
+          "q": "In paragraph 2, to <u>bridge the gap</u> means to:",
+          "options": [
+            "build a real bridge to the village",
+            "close a dispute between neighbours",
+            "reduce the difference between those with power and those without",
+            "make the grid longer"
+          ],
+          "answer": 2,
+          "why": "The alternatives (solar systems, mini-grids) allow communities to have electricity without waiting for the grid → <b>C</b>. A is a literal reading; B is unrelated; D is the opposite of the “alternatives” in the text."
+        },
+        {
+          "q": "In paragraph 2, the writer calls these options <u>modest</u> in capacity. This means they:",
+          "options": [
+            "are cheap to buy",
+            "are famous",
+            "provide a fairly small amount of power",
+            "are owned by the government"
+          ],
+          "answer": 2,
+          "why": "They serve “a few dozen houses” or a few lamps, in contrast with the main network → <b>C</b>. The text does not discuss price, fame or ownership of the options."
+        },
+        {
+          "q": "In paragraph 3, <u>neglected</u> means:",
+          "options": [
+            "improved",
+            "not given proper attention",
+            "paid in advance",
+            "explained clearly"
+          ],
+          "answer": 1,
+          "why": "“Where these arrangements were neglected, equipment has frequently been abandoned” – a failure of care → <b>B</b>. A, C and D would not lead to abandonment."
+        },
+        {
+          "q": "In paragraph 4, “extend well <u>beyond</u> lighting” means that the benefits:",
+          "options": [
+            "are weaker than lighting",
+            "are the same as lighting",
+            "include much more than lighting",
+            "do not include lighting"
+          ],
+          "answer": 2,
+          "why": "The next sentences give other uses: cold drinks, sewing machines, vaccines → <b>C</b>. B and D contradict this; A reverses the idea."
+        },
+        {
+          "q": "In paragraph 4, a <u>virtuous circle</u> is a situation in which:",
+          "options": [
+            "one good result leads to another good result",
+            "people travel in circles",
+            "prices keep rising",
+            "a tailor sells more clothes than a shopkeeper"
+          ],
+          "answer": 0,
+          "why": "Electricity raises incomes, which helps pay for the service, which keeps electricity available → <b>A</b>. “Virtuous” here means beneficial, and the other options are not described."
+        },
+        {
+          "q": "What is the main idea of the passage?",
+          "options": [
+            "Solar panels are cheaper than national grids in all countries.",
+            "Electricity can reach remote villages through alternatives to the grid, but success needs maintenance, payment systems and local skills.",
+            "Kerosene lamps should be banned.",
+            "Shopkeepers benefit more than tailors."
+          ],
+          "answer": 1,
+          "why": "Paragraph 1 gives the problem, 2 the alternatives, 3 the conditions for success and 4 the wider benefits → <b>B</b>. A is not stated; C and D are details or not stated."
+        },
+        {
+          "q": "According to paragraph 3, why do successful projects train local technicians?",
+          "options": [
+            "So that families pay less each month",
+            "So that the grid can be extended sooner",
+            "So that kerosene lamps are no longer used",
+            "So that systems can be repaired when they fail"
+          ],
+          "answer": 3,
+          "why": "“A system that nobody knows how to repair becomes a useless ornament”, so projects “train local technicians” → <b>D</b>. Payment size, grid extension and lamps are different points."
+        }
+      ]
+    },
+    {
+      "id": "r-06",
+      "title": "Protecting the Shopper",
+      "skill": "True or not stated",
+      "passage": "<h3>Protecting the Shopper</h3>\n<p><span class=\"pn\">[1]</span> Consumer protection refers to the laws and institutions that safeguard buyers from unfair or dangerous practices. In a market where sellers usually know more about a product than buyers do, such protection helps to balance the relationship. Without it, a customer who is sold a faulty appliance or a misleading service may have little means of obtaining redress.</p>\n<p><span class=\"pn\">[2]</span> Most consumer laws cover several areas. Products must meet basic safety standards, and labels must give accurate information about contents and expiry dates. Advertisements may not make claims that cannot be proved, and sellers are not allowed to hide additional charges until the final stage of a purchase. Prices must be displayed so that customers can compare them.</p>\n<p><span class=\"pn\">[3]</span> Enforcement is often the hardest part. A law has little value if inspectors are few and penalties are weak. Many countries therefore establish a specialised agency that tests products, investigates complaints and, when necessary, orders a business to withdraw goods from sale. Some agencies also publish lists of unsafe products so that shoppers can avoid them.</p>\n<p><span class=\"pn\">[4]</span> Consumers themselves have responsibilities. They are encouraged to keep receipts, to read labels and to report problems promptly, since a complaint made months later is hard to verify. Education campaigns in schools and on the radio explain these habits, but experts note that awareness alone cannot replace strong rules. A shopper cannot easily check, for example, whether a food product has been stored safely.</p>\n<p><span class=\"pn\">[5]</span> Online shopping has created fresh difficulties. Buyers cannot touch the goods, sellers may be located abroad, and disputes can involve more than one legal system. Regional organisations have discussed ways of cooperating so that a complaint against a seller in one country can be handled in another. Progress, however, is gradual, and consumers are advised to use well-known platforms and keep records of every transaction.</p>",
+      "questions": [
+        {
+          "q": "Which statement is TRUE according to paragraph 1?",
+          "options": [
+            "Consumer protection laws are written only by sellers.",
+            "Buyers always know more about products than sellers.",
+            "Sellers usually know more about a product than buyers do.",
+            "Faulty appliances are the most common consumer problem."
+          ],
+          "answer": 2,
+          "why": "Paragraph 1: “sellers usually know more about a product than buyers do”. The other statements are not stated or are the opposite."
+        },
+        {
+          "q": "According to paragraph 2, which of the following is NOT stated about consumer laws?",
+          "options": [
+            "Sellers must offer a refund within seven days.",
+            "Labels must give accurate information about contents.",
+            "Sellers may not hide additional charges until the last stage.",
+            "Prices must be displayed so that customers can compare them."
+          ],
+          "answer": 0,
+          "why": "The three other statements appear in paragraph 2. No period for refunds is mentioned anywhere in the passage."
+        },
+        {
+          "q": "“Advertisements may make any claim as long as they are attractive.” According to paragraph 2, this statement is",
+          "options": [
+            "true – the paragraph allows any claim",
+            "not stated – advertisements are not mentioned",
+            "true – but only for food products",
+            "false – advertisements may not make claims that cannot be proved"
+          ],
+          "answer": 3,
+          "why": "The paragraph says “Advertisements may not make claims that cannot be proved”, which contradicts the statement."
+        },
+        {
+          "q": "Which statement is TRUE according to paragraph 3?",
+          "options": [
+            "Every agency closes unsafe businesses permanently.",
+            "Some agencies publish lists of unsafe products.",
+            "Inspectors in all countries have strong powers.",
+            "Agencies test products only when shoppers complain."
+          ],
+          "answer": 1,
+          "why": "Paragraph 3: “Some agencies also publish lists of unsafe products”. The agency can order goods withdrawn, not close every business, and it also tests products, so the last option is wrong."
+        },
+        {
+          "q": "“Weak penalties and too few inspectors can make a law almost useless.” According to paragraph 3, this statement is",
+          "options": [
+            "true – the paragraph says so in other words",
+            "false – the paragraph says penalties are always strong",
+            "not stated – the paragraph does not discuss inspectors",
+            "true – but only for online sales"
+          ],
+          "answer": 0,
+          "why": "Paragraph 3 says the same in other words: “A law has little value if inspectors are few and penalties are weak” → <b>A</b>."
+        },
+        {
+          "q": "The passage does NOT state that consumers are encouraged to",
+          "options": [
+            "keep their receipts",
+            "read labels",
+            "compare prices at several shops before buying",
+            "report problems promptly"
+          ],
+          "answer": 2,
+          "why": "Paragraph 4 says consumers are encouraged to “keep receipts, to read labels and to report problems promptly”. Comparing prices at several shops is not mentioned (the passage says only that prices must be displayed so customers can compare them)."
+        },
+        {
+          "q": "According to paragraph 4, why should consumers report problems promptly?",
+          "options": [
+            "Receipts are valid for only one month.",
+            "Agencies refuse to accept any later complaints.",
+            "Radio campaigns require shoppers to report at once.",
+            "A complaint made months later is hard to verify."
+          ],
+          "answer": 3,
+          "why": "Paragraph 4 gives the reason: “a complaint made months later is hard to verify”. Nothing is said about receipts expiring, agencies refusing complaints or radio rules."
+        },
+        {
+          "q": "Which statement is TRUE according to paragraph 5?",
+          "options": [
+            "Regional organisations have already solved the problem of foreign sellers.",
+            "A dispute about an online purchase can involve more than one legal system.",
+            "Buyers can inspect goods before they pay online.",
+            "Online platforms are never safe."
+          ],
+          "answer": 1,
+          "why": "Paragraph 5: “disputes can involve more than one legal system”. Progress is “gradual” (not solved), buyers “cannot touch the goods”, and consumers are advised to use “well-known platforms”, not to avoid all of them."
+        },
+        {
+          "q": "Which conclusion is supported by the passage?",
+          "options": [
+            "Education campaigns are useful, but they cannot replace strong rules.",
+            "Consumers should not worry about product safety.",
+            "Laws are unnecessary where consumers are well informed.",
+            "Online shopping is safer than shopping in a market."
+          ],
+          "answer": 0,
+          "why": "Paragraph 4: “awareness alone cannot replace strong rules”. The other statements are contradicted by the passage or never made."
+        }
+      ]
+    },
+    {
       "id": "r-07",
       "title": "How a National Statistics Survey Is Prepared and Carried Out",
       "skill": "Order of events",
@@ -1254,6 +1575,113 @@
           ],
           "answer": 0,
           "why": "Paragraph 5: a first report goes to the government, “and <b>a few months later a full version is published for the public</b>” – the last step. The others come earlier."
+        }
+      ]
+    },
+    {
+      "id": "r-08",
+      "title": "The Trade That Empties the Forest",
+      "skill": "Summary matching",
+      "passage": "<h3>The Trade That Empties the Forest</h3>\n<p><span class=\"pn\">[1]</span> The illegal trade in wild animals and plants is often described as one of the most profitable forms of crime in the world. Animals are taken for meat, for traditional medicine, for the pet market and for ornaments, and the trade crosses many borders. Seizures at airports and border posts show how varied the goods are, from live birds to dried plants and animal parts. Because the goods are alive or easily concealed, they are difficult to detect, and the penalties in many countries have historically been light.</p>\n<p><span class=\"pn\">[2]</span> The consequences go beyond the loss of individual animals. When too many members of a species are removed, the balance of the forest changes: fewer seed-spreading birds mean fewer trees, and fewer predators mean more pests. Several species in the region have been reduced so far that they are now protected by international agreements. Rural communities that depend on the forest for food and income may also find their own livelihoods threatened as the resources dwindle.</p>\n<p><span class=\"pn\">[3]</span> Enforcement is difficult. Wildlife rangers patrol vast areas with few staff, while traders use mobile phones and social media to arrange sales quickly and quietly. Poor villagers who hunt for a small payment are usually the ones caught, while the organisers who profit most remain far from the forest. For this reason, many officials argue that investigating financial networks should receive as much attention as patrols.</p>\n<p><span class=\"pn\">[4]</span> Reducing demand is equally important. Awareness campaigns, if well designed, can persuade consumers that many wildlife products have no proven medical benefit and that buying them harms a shared natural heritage. At the same time, providing villagers with other sources of income, such as guiding visitors or growing crops, makes hunting less attractive. No single measure will end the trade, but a combination of firm enforcement, public education and local opportunity offers the best hope.</p>",
+      "questions": [
+        {
+          "q": "Which sentence best summarises paragraph 1?",
+          "options": [
+            "Wildlife crime is highly profitable and hard to detect, and punishments have often been light.",
+            "Animals are mainly taken for the pet market.",
+            "All countries now punish wildlife crime severely.",
+            "Wild animals are easy to find at borders."
+          ],
+          "answer": 0,
+          "why": "The paragraph says the trade is very profitable, goods are hard to detect and penalties “have historically been light” → <b>A</b>. B is one detail; C is the opposite; D contradicts “difficult to detect”."
+        },
+        {
+          "q": "Which sentence best summarises paragraph 2?",
+          "options": [
+            "Birds are the most endangered animals.",
+            "International agreements have ended the trade.",
+            "Losing species harms the balance of the forest and the people who depend on it.",
+            "Pests are a bigger problem than predators."
+          ],
+          "answer": 2,
+          "why": "The paragraph links removal of species to changes in the forest and threats to livelihoods → <b>C</b>. A and D are narrow or not stated; B is not stated (agreements protect species but do not end the trade)."
+        },
+        {
+          "q": "Which sentence best summarises paragraph 3?",
+          "options": [
+            "Rangers are too well paid.",
+            "Social media should be banned.",
+            "Poor villagers should never be punished.",
+            "Enforcement is hard because resources are stretched, small hunters are caught while organisers escape, so money trails need investigating."
+          ],
+          "answer": 3,
+          "why": "The paragraph covers few staff, quiet online sales, villagers caught instead of organisers, and calls for financial investigation → <b>D</b>. A and B are not stated; C is stronger than the text, which only says organisers profit most."
+        },
+        {
+          "q": "Which sentence best summarises paragraph 4?",
+          "options": [
+            "Awareness campaigns alone will end the trade.",
+            "Cutting demand through education, giving villagers other income and firm enforcement together offer the best hope.",
+            "Guiding visitors is the best job for villagers.",
+            "Consumers are the only people who need to change."
+          ],
+          "answer": 1,
+          "why": "“No single measure will end the trade, but a combination… offers the best hope” → <b>B</b>. A is the opposite; C and D are too narrow or too strong."
+        },
+        {
+          "q": "Which sentence best summarises the whole passage?",
+          "options": [
+            "Wildlife trade is a minor problem that rangers can solve alone.",
+            "The wildlife trade is profitable, damages forests and communities, is hard to police, and needs a mix of enforcement, education and local income.",
+            "Traditional medicine should be banned.",
+            "Villagers are the main criminals in the wildlife trade."
+          ],
+          "answer": 1,
+          "why": "This answer covers the profit [1], the harm [2], the difficulty of enforcement [3] and the combined solution [4] → <b>B</b>. A is the opposite; C is not stated; D is contradicted by paragraph 3, where organisers profit most."
+        },
+        {
+          "q": "According to paragraph 3, who is usually caught?",
+          "options": [
+            "Poor villagers who hunt for a small payment",
+            "The organisers who profit most",
+            "The rangers",
+            "Consumers"
+          ],
+          "answer": 0,
+          "why": "“Poor villagers who hunt for a small payment are usually the ones caught” → <b>A</b>. The organisers “remain far from the forest”."
+        },
+        {
+          "q": "According to paragraph 2, what follows if there are fewer seed-spreading birds?",
+          "options": [
+            "More pests",
+            "More predators",
+            "Fewer trees",
+            "More rural income"
+          ],
+          "answer": 2,
+          "why": "“Fewer seed-spreading birds mean fewer trees” → <b>C</b>. More pests result from fewer predators, not birds."
+        },
+        {
+          "q": "Which measure mentioned in the passage is aimed at reducing demand?",
+          "options": [
+            "Patrols by rangers",
+            "Awareness campaigns for consumers",
+            "Investigating financial networks",
+            "Heavier penalties for traders"
+          ],
+          "answer": 1,
+          "why": "“Reducing demand… Awareness campaigns… persuade consumers” → <b>B</b>. Patrols, financial investigations and penalties are enforcement, not ways of reducing demand."
+        },
+        {
+          "q": "Which title best suits the passage?",
+          "options": [
+            "Wildlife Trade: Causes, Damage and Possible Solutions",
+            "Why Tourism Is Harmful",
+            "Birds of the Mekong",
+            "The History of Traditional Medicine"
+          ],
+          "answer": 0,
+          "why": "The passage explains why the trade is profitable, what harm it does and what could reduce it → <b>A</b>. The others are far too narrow or unrelated."
         }
       ]
     }

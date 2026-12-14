@@ -29,7 +29,7 @@ describe("content repository", () => {
     expect(await getTopic("b1", "nope")).toBeNull();
     expect((await getTopics("b1")).map((t) => t.id)).toContain("present-perfect");
     expect((await getPassage("b1", "main-idea"))?.questions.length).toBe(10);
-    expect(await getPassage("b2", "main-idea")).toBeNull();
+    expect(await getPassage("c2", "main-idea")).toBeNull();
   });
 
   it("returns the exam bank, and empty banks for levels not written yet", async () => {

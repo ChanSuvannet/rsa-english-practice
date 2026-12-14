@@ -1,5 +1,188 @@
 [
   {
+    "id": "main-idea",
+    "title": "Spending Public Money Wisely",
+    "skill": "Main idea",
+    "goal": "Find the main idea of a long passage by following its structure, and reject options that are too narrow, too broad, or that ignore a limitation the writer mentions.",
+    "goalKm": "ស្វែងរកគំនិតចម្បងនៃអត្ថបទវែង ដោយតាមដានរចនាសម្ព័ន្ធរបស់វា ហើយបដិសេធចម្លើយដែលតូចពេក ធំពេក ឬមិនរាប់បញ្ចូលការកំណត់ដែលអ្នកនិពន្ធបានលើកឡើង។",
+    "learn": "<p>In a longer B2 passage the main idea is often <b>not</b> written in one sentence. You must combine the paragraphs.</p>\n<ul>\n<li>Follow the <b>structure</b>: background → proposal → benefits → difficulties → conclusion. The last paragraph often gives the writer’s overall point.</li>\n<li>Watch <b>signal words</b> such as <i>however</i>, <i>nevertheless</i>, <i>moreover</i> and <i>in short</i>. The writer’s own point usually comes <b>after</b> them, not in the background before them.</li>\n<li>The correct option is a <b>paraphrase</b> of the whole text. If the text gives both benefits and difficulties, an option that mentions only the benefits is incomplete.</li>\n</ul>\n<p>Look at this text: <i>“Online tax payment is faster. Nevertheless, many older taxpayers still need help to use it. In short, the system works best when staff continue to support those who struggle.”</i></p>",
+    "learnKm": "នៅក្នុងអត្ថបទវែង គំនិតចម្បងច្រើនតែមិនស្ថិតក្នុងប្រយោគតែមួយទេ។ សូមតាមដានរចនាសម្ព័ន្ធ និងពាក្យដូចជា however, in short ព្រោះគំនិតពិតរបស់អ្នកនិពន្ធច្រើនតែមកក្រោយពាក្យទាំងនេះ។",
+    "examples": [
+      [
+        "<b>Main idea:</b> <i>Online tax payment works best when staff still help people who find it difficult.</i>",
+        "covers the benefit <b>and</b> the limitation, in new words"
+      ],
+      [
+        "<b>Too narrow:</b> <i>Online tax payment is faster.</i>",
+        "true, but it ignores the writer’s point after “nevertheless”"
+      ],
+      [
+        "<b>Too broad:</b> <i>Technology is changing modern life.</i>",
+        "much bigger than the text"
+      ],
+      [
+        "<b>Too strong:</b> <i>Older taxpayers cannot use online systems.</i>",
+        "the text says only that <b>many</b> still <b>need help</b>"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – too narrow.</b> The option is true, but it covers only one paragraph or one example.</p>\n<p><b class=\"t\">Trap 2 – ignoring “however”.</b> The option repeats the background or the benefits and forgets the difficulty or conclusion that the writer stresses.</p>\n<p><b class=\"t\">Trap 3 – too strong.</b> The option changes <i>some</i> or <i>often</i> into <i>all</i> or <i>always</i>, or turns a suggestion into a fact.</p>",
+    "passage": "<h3>Spending Public Money Wisely</h3>\n<p><span class=\"pn\">[1]</span> For many years, public budgets in developing countries were drawn up on the basis of what each ministry had received the year before. Officials added a small percentage, argued for extra funds, and rarely asked what the money had actually achieved. This habit, known as incremental budgeting, was easy to administer, but it rewarded ministries that spent their allocations rather than those that delivered results.</p>\n<p><span class=\"pn\">[2]</span> Public finance reform is an attempt to break that habit. Its central idea is that a budget should be a plan for achieving objectives, not merely a list of expenses. Under programme-based budgeting, a ministry states what it intends to accomplish, for example vaccinating more children or repairing a set of rural roads, and its funding is linked to those targets. Reports are then published so that the results can be compared with the promises.</p>\n<p><span class=\"pn\">[3]</span> Reformers also stress transparency. When citizens and members of parliament can read clear, timely information about revenue and spending, it becomes harder for money to disappear into unproductive or improper uses. Such information also allows journalists and civil society groups to ask informed questions. Some governments now publish simplified “citizens’ budgets” that explain in ordinary language where taxes come from and how they are used. Supporters argue that such openness builds public trust and, over time, encourages people to pay their taxes willingly.</p>\n<p><span class=\"pn\">[4]</span> Nevertheless, reform is slow and rarely painless. New systems require officials who can analyse data, and many ministries lack enough of them. Others worry that targets can be misleading: a school may be judged by the number of classrooms built, even though pupils in those classrooms learn little. Moreover, officials who have benefited from the old, opaque arrangements may quietly resist change.</p>\n<p><span class=\"pn\">[5]</span> The experience of several countries suggests that success depends less on a perfect system than on steady commitment. Governments that introduced changes gradually, trained their staff and kept publishing results have generally made more progress than those that announced ambitious laws and then lost interest. Reform, in other words, is less a technical exercise than a question of administrative culture. In short, better public finance is a long-term habit of accountability rather than a single event.</p>",
+    "words": [
+      [
+        "incremental",
+        "increasing by small amounts each time",
+        "កើនឡើងបន្តិចម្ដងៗ"
+      ],
+      [
+        "allocation",
+        "an amount of money officially given for a purpose",
+        "ថវិកាដែលបានបែងចែក"
+      ],
+      [
+        "objective",
+        "something you plan to achieve",
+        "គោលបំណង"
+      ],
+      [
+        "transparency",
+        "being open so that others can see and check",
+        "តម្លាភាព"
+      ],
+      [
+        "revenue",
+        "money that a government receives, e.g. from taxes",
+        "ចំណូល"
+      ],
+      [
+        "opaque",
+        "not clear or open; hard to see through",
+        "មិនច្បាស់លាស់ មិនតម្លាភាព"
+      ],
+      [
+        "commitment",
+        "a firm promise or determination to do something",
+        "ការប្ដេជ្ញាចិត្ត"
+      ],
+      [
+        "accountability",
+        "being responsible for your actions and ready to explain them",
+        "គណនេយ្យភាព"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What is the main idea of the whole passage?",
+        "options": [
+          "Incremental budgeting is the most reliable way to plan a national budget.",
+          "Public finance reform tries to link spending to results and openness, but it is slow and depends on steady commitment.",
+          "Citizens’ budgets are the most effective tool for building trust in government.",
+          "Ministries in developing countries spend more money than they receive."
+        ],
+        "answer": 1,
+        "why": "The passage describes the old habit, the reform idea, its benefits, its difficulties and the conclusion that success needs “steady commitment”. The other options are too narrow (one tool), unsupported, or the opposite of the writer’s view of incremental budgeting."
+      },
+      {
+        "q": "Which sentence best expresses the main idea of paragraph 1?",
+        "options": [
+          "The old way of budgeting copied last year’s figures and did not focus on results.",
+          "Officials in ministries argue too much about funds.",
+          "Public budgets were always too small for what ministries needed.",
+          "Incremental budgeting was difficult to administer."
+        ],
+        "answer": 0,
+        "why": "Paragraph 1 says budgets were based on “what each ministry had received the year before” and rewarded those who “spent their allocations rather than … delivered results”. The text says the habit was <b>easy</b> to administer, so the last option is false."
+      },
+      {
+        "q": "Which sentence best expresses the main idea of paragraph 2?",
+        "options": [
+          "Ministries should vaccinate more children and repair more roads.",
+          "Reports should be published only when a ministry fails.",
+          "A budget is a list of expenses that should be kept short.",
+          "Reform means linking a ministry’s funding to the objectives it promises to achieve."
+        ],
+        "answer": 3,
+        "why": "Paragraph 2: “a budget should be a plan for achieving objectives, not merely a list of expenses” and “funding is linked to those targets”. Vaccination and roads are only examples; the option calling a budget “a list of expenses” is the opposite of the paragraph."
+      },
+      {
+        "q": "According to paragraph 1, what was a weakness of the old habit?",
+        "options": [
+          "It prevented ministries from receiving extra funds.",
+          "It made the budget too complicated for officials to understand.",
+          "It rewarded ministries that spent their allocations rather than those that delivered results.",
+          "It reduced the percentage that ministries received each year."
+        ],
+        "answer": 2,
+        "why": "The weakness is stated directly: it “rewarded ministries that spent their allocations rather than those that delivered results”. Officials actually “argued for extra funds” and added a percentage, and the system was “easy to administer”."
+      },
+      {
+        "q": "The main purpose of paragraph 3 is to",
+        "options": [
+          "describe how taxes are collected in ordinary language",
+          "criticise members of parliament for reading budgets",
+          "explain why openness about revenue and spending is valued by reformers",
+          "show that people already pay their taxes willingly"
+        ],
+        "answer": 2,
+        "why": "Paragraph 3 begins “Reformers also stress transparency” and explains its benefits. Citizens’ budgets are only an example, and willing tax payment is a possible <i>future</i> result (“encourages people to pay”), not a present fact."
+      },
+      {
+        "q": "In paragraph 4, why does the writer mention a school judged by the number of classrooms built?",
+        "options": [
+          "to prove that schools need more classrooms",
+          "to show that a target can be misleading if it does not measure learning",
+          "to argue that pupils in new classrooms learn well",
+          "to explain why ministries lack data analysts"
+        ],
+        "answer": 1,
+        "why": "The writer says targets “can be misleading: a school may be judged by the number of classrooms built, even though pupils … learn little”. The example illustrates the risk of poor targets; it says nothing about the need for more classrooms."
+      },
+      {
+        "q": "Which sentence best expresses the main idea of paragraph 4?",
+        "options": [
+          "Reform is rarely painless, so governments should avoid it.",
+          "Officials who benefited from the old system have been punished.",
+          "Ministries should stop using data to judge their work.",
+          "Reform is difficult because of weak skills, imperfect targets and resistance from some officials."
+        ],
+        "answer": 3,
+        "why": "Paragraph 4 lists three difficulties: too few analysts, misleading targets, and quiet resistance. It does not advise avoiding reform, and nothing is said about punishment or stopping data use."
+      },
+      {
+        "q": "According to the last paragraph, which governments have generally made more progress?",
+        "options": [
+          "Those that announced ambitious laws as quickly as possible",
+          "Those that created a perfect system before starting",
+          "Those that changed gradually, trained staff and kept publishing results",
+          "Those that avoided publishing results until the reform ended"
+        ],
+        "answer": 2,
+        "why": "The writer says progress was greater for “Governments that introduced changes gradually, trained their staff and kept publishing results”. Governments that “announced ambitious laws and then lost interest” did worse, and success depends “less on a perfect system”."
+      },
+      {
+        "q": "Which title best fits the whole passage?",
+        "options": [
+          "From Spending to Results: The Slow Work of Budget Reform",
+          "Why Parliaments Should Control Every Ministry",
+          "The End of Public Budgets in Developing Countries",
+          "How Citizens’ Budgets Replaced Taxes"
+        ],
+        "answer": 0,
+        "why": "The title must cover the move from old budgeting to results-based, open budgeting, and the slow pace. The other titles are too narrow, too dramatic or false (citizens’ budgets explain taxes; they do not replace them)."
+      },
+      {
+        "q": "What does the writer mean by “a long-term habit of accountability rather than a single event”?",
+        "options": [
+          "Accountability is a habit that only older officials can learn.",
+          "Governments should hold one large event each year to report on spending.",
+          "Public finance reform has already been completed in most countries.",
+          "Better public finance comes from continuing practice, not from one new law or announcement."
+        ],
+        "answer": 3,
+        "why": "The final paragraph contrasts steady commitment with governments that “announced ambitious laws and then lost interest”. “Habit” means repeated practice; “single event” means a one-time act."
+      }
+    ]
+  },
+  {
     "id": "finding-details",
     "title": "Closing the Door on Corruption",
     "skill": "Finding details",
@@ -188,6 +371,372 @@
     ]
   },
   {
+    "id": "words-from-context",
+    "title": "Farming with Uncertain Rain",
+    "skill": "Words from context",
+    "goal": "Work out the meaning of difficult words from definitions, contrasts, examples and word parts, and check your guess by putting it back into the sentence.",
+    "goalKm": "ទាញយកអត្ថន័យនៃពាក្យពិបាកពីបរិបទ ដូចជានិយមន័យ ពាក្យផ្ទុយ ឧទាហរណ៍ និងផ្នែកនៃពាក្យ ហើយពិនិត្យចម្លើយដោយដាក់វាត្រឡប់ទៅក្នុងប្រយោគវិញ។",
+    "learn": "<p>At B2 level, many difficult words are <b>not</b> explained in a dictionary-like way. The writer gives <b>clues</b> in the sentence, and you must use them.</p>\n<p><b>Four kinds of clue:</b></p>\n<ul>\n<li><b>Definition:</b> <i>“resilient, that is, better able to recover from shocks”</i> – the writer explains the word after a comma, <i>that is</i>, <i>which means</i> or a dash.</li>\n<li><b>Contrast:</b> <i>but</i>, <i>however</i>, <i>whereas</i>, <i>unlike</i> show an opposite idea, so the unknown word is the opposite of a known one.</li>\n<li><b>Example:</b> <i>such as</i>, <i>for instance</i> give examples that show what kind of thing the word names.</li>\n<li><b>Word parts and logic:</b> prefixes (<i>un-</i>, <i>under-</i>), the effect described in the next sentence, and the part of speech.</li>\n</ul>\n<p><b>Check your guess:</b> put your meaning into the sentence in place of the word. If the sentence still makes sense and the writer’s argument stays the same, your guess is probably right. Beware of words you already know that have a <b>second meaning</b> in this text (for example <i>mature</i> for crops).</p>",
+    "learnKm": "ប្រសិនបើមិនស្គាល់ពាក្យ សូមរកតម្រុយក្នុងប្រយោគ៖ និយមន័យ ពាក្យផ្ទុយ ឧទាហរណ៍។ បន្ទាប់មកដាក់អត្ថន័យដែលអ្នកទាយចូលក្នុងប្រយោគ ដើម្បីពិនិត្យថាវាសមហេតុផលឬអត់។",
+    "examples": [
+      [
+        "<i>Prices were <b>volatile</b>: they rose sharply one week and fell just as sharply the next.</i>",
+        "definition after a colon → changing quickly and unpredictably"
+      ],
+      [
+        "<i>Unlike the <b>frugal</b> manager, his predecessor spent money freely.</i>",
+        "contrast with “spent freely” → careful with money"
+      ],
+      [
+        "<i>The office buys <b>stationery</b>, such as pens, paper and files.</i>",
+        "examples show the kind of thing → writing materials"
+      ],
+      [
+        "<i>The plan was <b>unfeasible</b>: the team could not do it with so few staff.</i>",
+        "prefix <i>un-</i> + the reason given → not possible"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – a familiar meaning.</b> You know the word, so you choose its usual meaning, but in this sentence it has another meaning. Always test the meaning in the sentence.</p>\n<p><b class=\"t\">Trap 2 – the wrong part of speech.</b> The option is a noun but the word is an adjective (or the reverse). Decide first what job the word does.</p>\n<p><b class=\"t\">Trap 3 – a true-sounding idea.</b> The option is true in the passage generally but does not replace the word in <b>its</b> sentence. Check the clue in the same sentence.</p>",
+    "passage": "<h3>Farming with Uncertain Rain</h3>\n<p><span class=\"pn\">[1]</span> Farmers in many parts of Southeast Asia have always lived with uncertain weather, but in recent years the pattern of the rains has become harder to predict. Seasons that once began on a familiar date now start late or end early, and a heavy storm may be followed by several dry weeks. For a household that depends on a single rice harvest, such <b>erratic</b> conditions can mean the difference between a modest surplus and a season of debt.</p>\n<p><span class=\"pn\">[2]</span> To cope, many communities are trying to make their farming more <b>resilient</b>, that is, better able to recover from shocks. Some farmers have switched to rice varieties that <b>mature</b> faster or tolerate flooding, while others plant a second crop, such as beans or vegetables, on the same land after the main harvest. Extension officers, who advise farmers on behalf of the government, say that these changes are most successful when they are introduced gradually and tested on a small plot first.</p>\n<p><span class=\"pn\">[3]</span> Water management is another priority. Small ponds dug beside the fields can store rain that would otherwise run away, and farmers draw on them during dry spells. Where several families share a canal, they often form a committee to <b>allocate</b> water fairly, since a dispute between neighbours can quickly <b>undermine</b> the benefits of the new equipment. Critics note, however, that such schemes demand constant maintenance, and they warn that an abandoned pond is worse than none, because <b>stagnant</b> water breeds mosquitoes.</p>\n<p><span class=\"pn\">[4]</span> Information also matters. Text messages that warn of coming storms allow farmers to harvest early or to protect seedlings, and some provincial offices now broadcast seasonal forecasts on local radio. Yet a forecast is useful only if people trust it. Older farmers, who rely on a lifetime of observation, are sometimes <b>sceptical</b> of predictions from distant offices, so officials have learned to present the advice alongside traditional knowledge rather than in opposition to it.</p>\n<p><span class=\"pn\">[5]</span> Adaptation is not free. Seeds, ponds and training all cost money, and the poorest households, which are the most <b>exposed</b> to bad weather, often have the least to invest. Many experts therefore argue that public support, such as small grants or low-interest loans, should be directed first at these families. Without it, they warn, adaptation will widen the gap between farmers who can afford to change and those who cannot.</p>",
+    "words": [
+      [
+        "surplus",
+        "more than is needed; the extra part",
+        "ផលលើស"
+      ],
+      [
+        "extension officer",
+        "a government adviser who helps farmers",
+        "មន្ត្រីផ្សព្វផ្សាយកសិកម្ម"
+      ],
+      [
+        "canal",
+        "a man-made channel that carries water",
+        "ប្រឡាយ"
+      ],
+      [
+        "dispute",
+        "a serious disagreement",
+        "ជម្លោះ"
+      ],
+      [
+        "seedling",
+        "a very young plant grown from a seed",
+        "កូនដំណាំ"
+      ],
+      [
+        "forecast",
+        "a statement about what the weather will be",
+        "ការព្យាករណ៍"
+      ],
+      [
+        "adaptation",
+        "changing to suit new conditions",
+        "ការសម្របខ្លួន"
+      ],
+      [
+        "grant",
+        "money given for a purpose that need not be repaid",
+        "ជំនួយឥតសំណង"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "In paragraph 1, the word <u>erratic</u> is closest in meaning to:",
+        "options": [
+          "severe and damaging",
+          "irregular and hard to predict",
+          "gradually improving",
+          "common and expected"
+        ],
+        "answer": 1,
+        "why": "The sentences before it describe seasons that “start late or end early” and storms followed by dry weeks, so <b>B</b> fits. A is not the point (the problem is the pattern, not only the damage); C and D contradict the idea that rain is “harder to predict”."
+      },
+      {
+        "q": "In paragraph 2, <u>resilient</u> means:",
+        "options": [
+          "cheaper to operate",
+          "faster to grow",
+          "able to recover from difficulties",
+          "controlled by the government"
+        ],
+        "answer": 2,
+        "why": "The writer defines it at once: “that is, better able to recover from shocks” → <b>C</b>. Cost, speed and government control are not mentioned in the definition."
+      },
+      {
+        "q": "In “varieties that <u>mature</u> faster”, the word <u>mature</u> means:",
+        "options": [
+          "reach the stage when they can be harvested",
+          "become more experienced",
+          "grow taller than other plants",
+          "use less water"
+        ],
+        "answer": 0,
+        "why": "The sentence is about crops and the farming season, so “mature” means to become fully grown and ready to harvest → <b>A</b>. B is the meaning for people, not rice; C and D are not stated."
+      },
+      {
+        "q": "In paragraph 3, <u>allocate</u> water fairly means to:",
+        "options": [
+          "buy",
+          "store",
+          "clean",
+          "share out"
+        ],
+        "answer": 3,
+        "why": "A committee formed by families who share a canal has to decide who receives how much water → <b>D</b>, share out. Buying, storing and cleaning are not what a committee does about a dispute over a shared canal."
+      },
+      {
+        "q": "The word <u>undermine</u> in paragraph 3 is closest in meaning to:",
+        "options": [
+          "repair quickly",
+          "weaken or damage",
+          "explain clearly",
+          "make more expensive"
+        ],
+        "answer": 1,
+        "why": "A dispute between neighbours can “quickly” spoil the “benefits” of the equipment, so it <b>weakens or damages</b> them (<b>B</b>). Repair and explain have the opposite or an unrelated effect; nothing is said about price."
+      },
+      {
+        "q": "<u>Stagnant</u> water (paragraph 3) is water that is:",
+        "options": [
+          "very deep",
+          "poisonous to crops",
+          "not flowing",
+          "falling as rain"
+        ],
+        "answer": 2,
+        "why": "The writer is talking about an abandoned pond where water stays in one place and breeds mosquitoes → <b>C</b>, not flowing. Depth, poison and rain are not mentioned."
+      },
+      {
+        "q": "In paragraph 4, older farmers are <u>sceptical</u> of distant forecasts. This means they:",
+        "options": [
+          "doubt that the forecasts are reliable",
+          "refuse to listen to anyone",
+          "have no radio at home",
+          "prefer forecasts that give no dates"
+        ],
+        "answer": 0,
+        "why": "Older farmers “rely on a lifetime of observation”, so they are not easily convinced by outside predictions; officials respond by adding traditional knowledge → <b>A</b>. B is too strong; C and D are not stated."
+      },
+      {
+        "q": "In “the poorest households, which are the most <u>exposed</u> to bad weather”, <u>exposed</u> means:",
+        "options": [
+          "advertised",
+          "educated",
+          "protected",
+          "unprotected and likely to be affected"
+        ],
+        "answer": 3,
+        "why": "The sentence says the poorest households “have the least to invest”, so they have little protection → <b>D</b>. C is the opposite; A (made public) is another meaning of <i>exposed</i> that does not fit here; B is unrelated."
+      },
+      {
+        "q": "Which sentence best expresses the main idea of the whole passage?",
+        "options": [
+          "Rice varieties that mature faster are the best solution to climate change.",
+          "Farmers distrust forecasts and prefer traditional knowledge.",
+          "Farmers are adapting to unpredictable weather in several ways, but the poorest need support to do so.",
+          "Public ponds are better than private ones."
+        ],
+        "answer": 2,
+        "why": "The passage covers crops [2], water [3], information [4] and cost [5], ending with the need to help the poorest → <b>C</b>. A and B are single details, and A calls one idea “the best”; D is not stated."
+      },
+      {
+        "q": "According to paragraph 3, why is an abandoned pond a problem?",
+        "options": [
+          "Its stagnant water lets mosquitoes breed.",
+          "It takes land from neighbouring families.",
+          "Its water runs away during storms.",
+          "It makes the canal committee unnecessary."
+        ],
+        "answer": 0,
+        "why": "The text says “an abandoned pond is worse than none, because stagnant water breeds mosquitoes” → <b>A</b>. The other reasons are not given."
+      }
+    ]
+  },
+  {
+    "id": "summary-matching",
+    "title": "A Society Growing Older",
+    "skill": "Summary matching",
+    "goal": "Match each paragraph with the summary that covers it fully, and reject summaries that exaggerate, reverse cause and result, or belong to another paragraph.",
+    "goalKm": "ផ្គូផ្គងកថាខណ្ឌនីមួយៗជាមួយសេចក្ដីសង្ខេបដែលគ្របដណ្ដប់វាពេញលេញ ហើយបដិសេធសេចក្ដីសង្ខេបដែលនិយាយហួសហេតុ ប្ដូរមូលហេតុនិងលទ្ធផល ឬជារបស់កថាខណ្ឌផ្សេង។",
+    "learn": "<p>At B2 level the summaries are <b>abstract</b> and use very different words from the paragraph. You must understand the idea, not just find matching words.</p>\n<ul>\n<li>First give the paragraph a label in your own words (for example <i>“money problems”</i> or <i>“changes in the family”</i>), then look for the option with the same meaning.</li>\n<li>Expect <b>general words</b> for specific details: <i>“pensions and healthcare”</i> → <i>“financial pressure”</i>; <i>“children move to cities”</i> → <i>“traditional care is weakened”</i>.</li>\n<li>Reject a summary that <b>exaggerates</b> (<i>all, never, completely</i>), reverses <b>cause and result</b>, or fits a <b>different paragraph</b> better.</li>\n<li>In a good summary, <b>every part</b> can be found in the paragraph.</li>\n</ul>\n<p>Look at this paragraph: <i>“Fewer workers now support each retired person. Governments therefore struggle to pay pensions, and some have raised the retirement age.”</i></p>",
+    "learnKm": "ក្នុងកម្រិត B2 សេចក្ដីសង្ខេបប្រើពាក្យទូទៅ និងខុសពីកថាខណ្ឌ។ សូមដាក់ឈ្មោះកថាខណ្ឌដោយពាក្យខ្លួនឯងជាមុន រួចរកចម្លើយដែលមានន័យដូចគ្នា ហើយចៀសវាងចម្លើយដែលនិយាយហួសហេតុ។",
+    "examples": [
+      [
+        "<b>Good summary:</b> <i>An ageing population creates financial pressure on governments.</i>",
+        "general words for specific details; covers the whole paragraph"
+      ],
+      [
+        "<b>Too narrow:</b> <i>Some governments have raised the retirement age.</i>",
+        "true, but only one detail"
+      ],
+      [
+        "<b>Exaggeration:</b> <i>Governments can no longer pay any pensions.</i>",
+        "the text says they <b>struggle</b>, not that they cannot pay at all"
+      ],
+      [
+        "<b>Reversed:</b> <i>Raising the retirement age has caused the number of retired people to grow.</i>",
+        "cause and result are the wrong way round"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – exaggeration.</b> The summary adds <i>all</i>, <i>no longer</i> or <i>completely</i>, or changes <i>may</i> into <i>will</i>.</p>\n<p><b class=\"t\">Trap 2 – reversed cause and result.</b> Both ideas appear in the paragraph, but the summary says that the result is the cause.</p>\n<p><b class=\"t\">Trap 3 – another paragraph.</b> The summary is accurate, but it describes a different paragraph. Always check the paragraph number in the question.</p>",
+    "passage": "<h3>A Society Growing Older</h3>\n<p><span class=\"pn\">[1]</span> Populations are ageing almost everywhere. Thanks to better nutrition, cleaner water and improved medical care, people now live considerably longer than their grandparents did, while families have become smaller. As a result, the proportion of older citizens is rising steadily, even in countries that are still thought of as young. Many demographers expect Cambodia, where young workers are still numerous, to experience the same shift in the coming decades.</p>\n<p><span class=\"pn\">[2]</span> The most obvious consequence is economic. As the number of retired people grows, fewer workers support each pensioner, and governments must find the money for pensions and healthcare from a relatively smaller tax base. Economists describe this as a rising dependency ratio, because each worker supports more people than before. In countries where the change came early, this pressure has forced difficult decisions, such as raising the retirement age or increasing contributions to pension funds.</p>\n<p><span class=\"pn\">[3]</span> Ageing also changes family life. In many Asian societies, children traditionally care for their parents at home, and this custom is valued as an expression of respect. However, when young adults move to cities or abroad for work, elderly parents may be left with limited daily support. Rural villages in particular can become communities of grandparents looking after grandchildren while the parents earn wages elsewhere.</p>\n<p><span class=\"pn\">[4]</span> Planners therefore need to prepare early, because the number of older citizens grows every year. Possible steps include building a basic pension system, training more nurses and carers, and designing public buildings and transport that are easy for people with limited mobility to use. Such investments are cheaper when they are made gradually than when they are rushed during a crisis, and they serve the whole community, not only the elderly.</p>\n<p><span class=\"pn\">[5]</span> It would be wrong, though, to view older people merely as a burden. Many remain healthy and active, and they bring experience that younger colleagues lack. Some countries encourage flexible work, volunteering and mentoring schemes, which allow seniors to contribute while giving them an income and a sense of purpose. A society that uses this resource well may find that ageing is a challenge rather than a catastrophe.</p>",
+    "words": [
+      [
+        "proportion",
+        "the number of a part compared with the whole",
+        "សមាមាត្រ"
+      ],
+      [
+        "demographer",
+        "an expert who studies populations",
+        "អ្នកជំនាញប្រជាសាស្ត្រ"
+      ],
+      [
+        "pensioner",
+        "a person who receives regular money after retirement",
+        "អ្នកទទួលប្រាក់សោធន"
+      ],
+      [
+        "tax base",
+        "the people and businesses that pay a country’s taxes",
+        "មូលដ្ឋានពន្ធ"
+      ],
+      [
+        "mobility",
+        "the ability to move around easily",
+        "សមត្ថភាពធ្វើចលនា ឬធ្វើដំណើរ"
+      ],
+      [
+        "mentoring",
+        "giving advice and support to a less experienced person",
+        "ការជួយណែនាំ និងប្រឹក្សា"
+      ],
+      [
+        "burden",
+        "something heavy or difficult that you must carry or pay for",
+        "បន្ទុក"
+      ],
+      [
+        "catastrophe",
+        "a sudden, very serious disaster",
+        "មហន្តរាយ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which sentence best summarises paragraph 1?",
+        "options": [
+          "Longer lives and smaller families are making societies older, and this trend is expected to spread.",
+          "Young workers are disappearing from every country in the world.",
+          "Medical care has become so expensive that people live shorter lives.",
+          "Cambodia already has a larger number of older citizens than young workers."
+        ],
+        "answer": 0,
+        "why": "Paragraph 1 gives the causes (better nutrition, water, medical care; smaller families) and the result (a rising proportion of older people), including in countries still seen as young. Cambodia’s young workers are “still numerous”, so the last option is false."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 2?",
+        "options": [
+          "Governments have always refused to raise the retirement age.",
+          "A growing number of retired people puts financial pressure on governments.",
+          "Pensioners should pay higher taxes to support the young.",
+          "Healthcare is cheaper for older citizens than for younger ones."
+        ],
+        "answer": 1,
+        "why": "Paragraph 2 explains that fewer workers support each pensioner and governments must pay for pensions and healthcare from “a relatively smaller tax base”. In some countries the retirement age <b>was</b> raised, so “always refused” is false; the other options are not stated."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 3?",
+        "options": [
+          "Elderly parents prefer to live in cities with their children.",
+          "Rural villages no longer have any young people.",
+          "Children no longer respect the custom of caring for parents.",
+          "Migration for work is weakening the traditional pattern of children caring for their parents."
+        ],
+        "answer": 3,
+        "why": "Paragraph 3: the custom is valued, “However”, when young adults move away, parents may have “limited daily support”. The custom is still valued, so the option “Children no longer respect the custom…” is wrong; “no longer have any young people” exaggerates “can become communities of grandparents”."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 4?",
+        "options": [
+          "Pension systems should be built only after a crisis has begun.",
+          "Public transport is the most urgent need of older citizens.",
+          "Early, gradual planning for an older population is more sensible than waiting for a crisis.",
+          "Nurses and carers should replace pension payments."
+        ],
+        "answer": 2,
+        "why": "Paragraph 4 begins “Planners therefore need to prepare early” and says investments are cheaper “when they are made gradually than when they are rushed during a crisis”. Transport is only one example, and the other options contradict or twist the paragraph."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 5?",
+        "options": [
+          "Older people can be a valuable resource if a society finds ways for them to contribute.",
+          "Older people are healthier than younger colleagues.",
+          "Seniors should be forced to continue working full time.",
+          "Ageing is a catastrophe that mentoring schemes can prevent."
+        ],
+        "answer": 0,
+        "why": "Paragraph 5 rejects the idea that older people are “merely a burden” and describes flexible work, volunteering and mentoring that let seniors “contribute”. It says “many” stay healthy, not that they are healthier than others, and it says ageing may be “a challenge rather than a catastrophe”."
+      },
+      {
+        "q": "Which statement is the best summary of the whole passage?",
+        "options": [
+          "Population ageing is a problem that only rich countries will face.",
+          "Population ageing brings economic and social pressures, but careful planning can turn it into a manageable challenge.",
+          "Ageing is mainly a financial issue, and families no longer matter.",
+          "Governments should avoid planning because older people can look after themselves."
+        ],
+        "answer": 1,
+        "why": "The passage covers causes (1), economic effects (2), family effects (3), preparation (4) and positive roles for seniors (5). The other options are too narrow (money only) or contradict paragraphs 1, 3 and 4."
+      },
+      {
+        "q": "According to paragraph 2, what have some countries done because of the pressure on pensions?",
+        "options": [
+          "They have raised the retirement age or increased contributions to pension funds.",
+          "They have reduced the number of retired people.",
+          "They have closed hospitals for older citizens.",
+          "They have stopped paying pensions to those who live abroad."
+        ],
+        "answer": 0,
+        "why": "The paragraph says that “this pressure has forced difficult decisions, such as raising the retirement age or increasing contributions to pension funds”. The other options are not mentioned."
+      },
+      {
+        "q": "Which sentence best summarises paragraphs 2 and 3 together?",
+        "options": [
+          "Ageing is mostly a problem for governments, not for families.",
+          "Young people are responsible for the problems of older people.",
+          "Ageing has more benefits than disadvantages.",
+          "Ageing creates both economic and social problems."
+        ],
+        "answer": 3,
+        "why": "Paragraph 2 deals with money and public budgets; paragraph 3 with family life and care. Together they show economic <b>and</b> social pressures. Paragraph 3 is about families, so the first option is wrong, and benefits only appear in paragraph 5."
+      },
+      {
+        "q": "Which title would best summarise the whole passage?",
+        "options": [
+          "The Retirement Age Must Rise",
+          "Ageing: A Challenge That Needs Early Planning",
+          "Why Young People Leave Their Villages",
+          "The Success of Mentoring Schemes"
+        ],
+        "answer": 1,
+        "why": "The title should cover the causes, the pressures, the planning and the positive side. The other titles each match only one detail or one paragraph."
+      },
+      {
+        "q": "What is the main purpose of paragraph 5 compared with paragraphs 2 and 3?",
+        "options": [
+          "It repeats the financial problems of paragraph 2 in new words.",
+          "It explains why young adults leave their villages.",
+          "It gives a more positive view of older people after two paragraphs about problems.",
+          "It proves that the problems in paragraph 3 cannot be solved."
+        ],
+        "answer": 2,
+        "why": "Paragraph 5 starts “It would be wrong, though, to view older people merely as a burden” and describes their contribution, in contrast to the problems in 2 and 3. It neither repeats nor proves anything about those problems."
+      }
+    ]
+  },
+  {
     "id": "best-ending",
     "title": "Leaving Home to Provide for Home",
     "skill": "Best ending",
@@ -367,6 +916,372 @@
         ],
         "answer": 0,
         "why": "The passage covers the reasons for migration, the benefits of remittances, the costs and concerns, and the policy response → <b>A</b>. B, C and D are too narrow or not discussed."
+      }
+    ]
+  },
+  {
+    "id": "simple-inference",
+    "title": "What Do Pupils Really Learn?",
+    "skill": "Simple inference",
+    "goal": "Draw conclusions that the passage does not state directly but clearly supports, and reject conclusions that go too far.",
+    "goalKm": "ទាញសេចក្ដីសន្និដ្ឋានដែលអត្ថបទមិនបានចែងដោយផ្ទាល់ ប៉ុន្តែគាំទ្រយ៉ាងច្បាស់ ហើយបដិសេធសេចក្ដីសន្និដ្ឋានដែលហួសពីអត្ថបទ។",
+    "learn": "<p>An <b>inference</b> is a conclusion that follows from what the writer says, even though the writer does not say it in those words. It is <b>not</b> a guess about the real world.</p>\n<p><b>How to infer safely:</b></p>\n<ul>\n<li>Find the <b>evidence</b>: which sentence or phrase supports the answer? If you cannot point to one, reject the option.</li>\n<li>Look at <b>word choice</b>: <i>merely</i>, <i>little</i>, <i>say little about</i> and <i>obliged</i> carry attitudes and implications.</li>\n<li>Ask: <i>Must this be true if the passage is true?</i> A good inference is the <b>smallest step</b> beyond the text.</li>\n<li>Watch strong words in options (<i>always</i>, <i>never</i>, <i>all</i>, <i>certain</i>). The passage rarely supports them.</li>\n</ul>\n<p>Test: <i>“The office was full, yet most clients left without help.”</i> What can you infer?</p>",
+    "learnKm": "ការសន្និដ្ឋាន គឺជាសេចក្ដីសន្និដ្ឋានដែលកើតចេញពីអ្វីដែលអ្នកនិពន្ធនិយាយ ទោះបីមិនបានចែងដោយផ្ទាល់ក៏ដោយ។ ត្រូវតែរកភស្តុតាងក្នុងអត្ថបទ ហើយប្រយ័ត្នពាក្យខ្លាំងៗ ដូចជា always, never, all។",
+    "examples": [
+      [
+        "<i>“The office was full, yet most clients left without help.”</i> → <b>Being busy does not mean the service was effective.</b>",
+        "a safe inference: the smallest step beyond the text"
+      ],
+      [
+        "<i>→ The office had too few staff.</i>",
+        "possible, but the sentence gives no evidence about staff numbers"
+      ],
+      [
+        "<i>→ The office never helps anyone.</i>",
+        "too strong: “most”, not “all”"
+      ],
+      [
+        "<i>→ The office was open all night.</i>",
+        "not supported by anything in the sentence"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – too strong.</b> The option uses <i>always</i>, <i>never</i>, <i>all</i> or <i>only</i>, but the passage says <i>often</i>, <i>some</i> or <i>many</i>.</p>\n<p><b class=\"t\">Trap 2 – a reasonable idea, but no evidence.</b> It may be true in real life, but the passage gives nothing that supports it.</p>\n<p><b class=\"t\">Trap 3 – the opposite.</b> It reverses the writer’s point. Check the attitude words (<i>little</i>, <i>merely</i>, <i>however</i>).</p>",
+    "passage": "<h3>What Do Pupils Really Learn?</h3>\n<p><span class=\"pn\">[1]</span> When officials discuss the quality of education, they often begin with figures that are easy to count: how many children are enrolled, how many classrooms have been built, how many teachers have been hired. These numbers matter, but they say little about what pupils actually learn. A school may be full, and its attendance register immaculate, while a large share of its pupils leave without being able to read a simple paragraph with understanding.</p>\n<p><span class=\"pn\">[2]</span> Researchers who have tested pupils in several developing countries often describe this gap as a “learning crisis”. In one typical study, children who had spent several years in school were asked to read a short story aloud; many read slowly, word by word, and could not explain what had happened. The teachers in those schools were not careless. Many were teaching large classes with few books, and they felt obliged to finish a long syllabus whether or not the pupils had understood the previous lesson.</p>\n<p><span class=\"pn\">[3]</span> Improving quality therefore requires more than building. Training that lets teachers practise new methods in the classroom, rather than merely listen to lectures, has produced better results than short courses delivered in a hotel. Regular, simple assessments help too: a teacher who knows in September which pupils are falling behind can adjust her lessons, whereas one who discovers the problem at the final examination can do nothing.</p>\n<p><span class=\"pn\">[4]</span> Some educators worry that a stronger focus on measurement will narrow teaching to the examination. They point out that skills such as cooperation, curiosity and honest argument are hard to test, yet employers and public institutions value them highly. A school that drills pupils on past papers may raise its scores while neglecting these qualities. For this reason, many argue that tests should be used to guide teachers, not to rank schools or to punish them.</p>\n<p><span class=\"pn\">[5]</span> Parents have a part to play as well, though not always an obvious one. A family that has little formal schooling can still ask a child what she learned today, listen to her read, and visit the school to talk with the teacher. Such small gestures signal that learning is valued. No policy can replace them, but a good policy can make them easier, for instance by giving parents clear, honest information about how their children are progressing.</p>",
+    "words": [
+      [
+        "enrolled",
+        "officially registered as a pupil",
+        "បានចុះឈ្មោះចូលរៀន"
+      ],
+      [
+        "attendance register",
+        "the list in which a teacher records who is present",
+        "បញ្ជីវត្តមាន"
+      ],
+      [
+        "immaculate",
+        "perfectly neat and correct",
+        "គ្មានកំហុស"
+      ],
+      [
+        "syllabus",
+        "the list of topics a course must cover",
+        "កម្មវិធីសិក្សា"
+      ],
+      [
+        "assessment",
+        "a test or check of how well someone is learning",
+        "ការវាយតម្លៃ"
+      ],
+      [
+        "curiosity",
+        "a strong wish to learn or know",
+        "ចិត្តចង់ដឹងចង់ឃើញ"
+      ],
+      [
+        "neglect",
+        "to give too little attention to",
+        "ធ្វេសប្រហែស"
+      ],
+      [
+        "progress",
+        "to move forward; to improve",
+        "រីកចម្រើន"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What can be inferred from paragraph 1 about a school with full classrooms and a perfect attendance register?",
+        "options": [
+          "It is certainly teaching well.",
+          "It may still be failing to teach pupils to read with understanding.",
+          "It has too few teachers.",
+          "Its pupils cannot attend regularly."
+        ],
+        "answer": 1,
+        "why": "The writer says such a school may still send out pupils who cannot read a simple paragraph with understanding → <b>B</b>. A is the opposite; C and D are not stated."
+      },
+      {
+        "q": "Which conclusion about the teachers in the study (paragraph 2) is best supported?",
+        "options": [
+          "They were mostly untrained.",
+          "They taught too short a syllabus.",
+          "They refused to use books.",
+          "Their pupils’ poor reading was not mainly caused by carelessness."
+        ],
+        "answer": 3,
+        "why": "“The teachers in those schools were not careless”; they had large classes, few books and a long syllabus → <b>D</b>. A and C are not stated; B is contradicted (the syllabus was long)."
+      },
+      {
+        "q": "In paragraph 3, a teacher who finds out only at the final examination that a pupil is behind “can do nothing”. This implies that:",
+        "options": [
+          "early checking allows a teacher to help in time",
+          "final examinations should be abolished",
+          "teachers should avoid giving assessments",
+          "pupils learn best in September"
+        ],
+        "answer": 0,
+        "why": "The contrast is with the teacher who knows “in September” and can adjust her lessons, so early assessment gives time to act → <b>A</b>. The writer does not suggest abolishing exams or avoiding assessment; D is not stated."
+      },
+      {
+        "q": "The mention of “short courses delivered in a hotel” suggests that the writer thinks such courses are:",
+        "options": [
+          "cheap but popular",
+          "the best way to train teachers",
+          "less useful than practice in real classrooms",
+          "too short for teachers to enjoy"
+        ],
+        "answer": 2,
+        "why": "They are compared unfavourably with training in the classroom, which has “produced better results” → <b>C</b>. The text says nothing about cost, popularity or enjoyment."
+      },
+      {
+        "q": "Which of the following would the educators in paragraph 4 most likely agree with?",
+        "options": [
+          "Employers do not value cooperation.",
+          "Ranking schools by scores may lead teachers to concentrate on exam drills.",
+          "Tests can measure every important skill.",
+          "Past papers should never be used."
+        ],
+        "answer": 1,
+        "why": "They worry that measurement will “narrow teaching to the examination”, and that drilling raises scores while neglecting other qualities → <b>B</b>. A and C contradict the text; D is too strong, since the text objects to the way tests are used, not to past papers themselves."
+      },
+      {
+        "q": "What does paragraph 4 imply about skills such as cooperation and curiosity?",
+        "options": [
+          "Schools teach them better than employers do.",
+          "They are not important in public institutions.",
+          "They are tested every year.",
+          "They are valued, but difficult to measure with examinations."
+        ],
+        "answer": 3,
+        "why": "The writer says they are “hard to test, yet employers and public institutions value them highly” → <b>D</b>. A, B and C are not supported."
+      },
+      {
+        "q": "What can be inferred from paragraph 5 about parents who have had little schooling?",
+        "options": [
+          "They can still support their children’s learning.",
+          "They should not visit the school.",
+          "They cause their children to fall behind.",
+          "They are not interested in education."
+        ],
+        "answer": 0,
+        "why": "Such a family “can still” ask questions, listen to a child read and talk to the teacher → <b>A</b>. B, C and D are contradicted or not stated."
+      },
+      {
+        "q": "The final sentence of the passage suggests that, in the writer’s view, policy should:",
+        "options": [
+          "replace the role of parents",
+          "avoid giving parents information",
+          "make it easier for families to support learning",
+          "focus only on test scores"
+        ],
+        "answer": 2,
+        "why": "A good policy “can make them easier, for instance by giving parents clear, honest information” → <b>C</b>. The writer says no policy can replace parents (so A is wrong); B and D are the opposite of the point."
+      },
+      {
+        "q": "Which sentence best expresses the main idea of the passage?",
+        "options": [
+          "Teachers in developing countries are poorly trained.",
+          "Real quality in education depends on what pupils learn, so schools need better training, regular assessment and family support, not only more buildings and enrolment.",
+          "Examinations are the only reliable way to measure education.",
+          "Parents are more important than teachers."
+        ],
+        "answer": 1,
+        "why": "Paragraph 1 says counts of buildings and enrolment “say little”, and the rest proposes training, assessment, careful testing and parents’ support → <b>B</b>. A is not stated; C and D go beyond or contradict the text."
+      },
+      {
+        "q": "According to paragraph 2, what could many children in the study NOT do after reading a short story?",
+        "options": [
+          "Read it aloud.",
+          "Find a book in the classroom.",
+          "Explain what had happened in it.",
+          "Finish it in one lesson."
+        ],
+        "answer": 2,
+        "why": "They “could not explain what had happened” → <b>C</b>. They did read aloud (slowly), so A is wrong; B and D are not stated."
+      }
+    ]
+  },
+  {
+    "id": "writers-purpose-2",
+    "title": "Tourism That Does Not Cost the Earth",
+    "skill": "Writer's purpose",
+    "goal": "Identify why the writer includes an example, a contrast or a final sentence, and recognise the writer’s attitude and intended readers.",
+    "goalKm": "ស្គាល់មូលហេតុដែលអ្នកនិពន្ធដាក់ឧទាហរណ៍ ការប្រៀបធៀប ឬប្រយោគចុងក្រោយ ហើយស្គាល់ទស្សនៈរបស់អ្នកនិពន្ធ និងអ្នកអានគោលដៅ។",
+    "learn": "<p>B2 questions ask not only <i>what</i> the writer says, but <b>why</b> a part of the text is there.</p>\n<ul>\n<li>Ask: <i>What job does this sentence do?</i> Typical jobs: <b>to define</b> a term, <b>to give an example</b>, <b>to contrast</b> two ideas, <b>to warn</b>, <b>to criticise</b>, <b>to recommend</b>, <b>to persuade</b>.</li>\n<li>Look at <b>signal words</b>: <i>for example</i> (illustration), <i>however, yet</i> (contrast or objection), <i>therefore</i> (conclusion), <i>should, must</i> (recommendation).</li>\n<li>The writer’s <b>attitude</b> appears in word choice: <i>“easily misused”, “greenwashing”</i> are critical words; <i>“considerable benefits”</i> is positive. A balanced writer gives both sides.</li>\n<li>The purpose of the <b>whole text</b> is bigger than any example inside it.</li>\n</ul>\n<p>Look at this text: <i>“Many shops advertise ‘eco-friendly’ bags. Yet some of these bags are thrown away after one use.”</i></p>",
+    "learnKm": "សំណួរកម្រិត B2 សួរថា ហេតុអ្វីអ្នកនិពន្ធសរសេរផ្នែកនីមួយៗ។ សូមសួរថា ប្រយោគនេះមានតួនាទីអ្វី៖ ផ្ដល់និយមន័យ ឧទាហរណ៍ ការបង្ហាញភាពផ្ទុយ ការរិះគន់ ឬអនុសាសន៍ ហើយសង្កេតពាក្យ however, for example។",
+    "examples": [
+      [
+        "<i>Many shops advertise “eco-friendly” bags.</i>",
+        "purpose: to introduce the topic with a common situation"
+      ],
+      [
+        "<i><u>Yet</u> some of these bags are thrown away after one use.</i>",
+        "purpose: to <b>criticise</b> – “yet” introduces an objection"
+      ],
+      [
+        "<b>Whole-text purpose:</b> <i>to warn readers that some environmental claims are not reliable.</i>",
+        "covers the writer’s point of view"
+      ],
+      [
+        "<b>Wrong purpose:</b> <i>to advertise eco-friendly bags.</i>",
+        "the writer questions the claim, not promotes it"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – example mistaken for the main purpose.</b> An option describes the example (what is said) instead of its job (why it is said).</p>\n<p><b class=\"t\">Trap 2 – wrong attitude.</b> The option says the writer is <i>praising</i>, <i>angry</i> or <i>neutral</i>, but the word choice shows a balanced or critical view.</p>\n<p><b class=\"t\">Trap 3 – too much for the text.</b> The option gives a purpose that is larger than the passage, such as “to prove that tourism should be stopped”.</p>",
+    "passage": "<h3>Tourism That Does Not Cost the Earth</h3>\n<p><span class=\"pn\">[1]</span> Tourism is often praised as a clean industry: visitors arrive, spend money and leave, taking nothing but photographs. The reality is more complicated. Crowds can wear down ancient stones, hotels can consume more water than nearby villages, and a sudden rise in visitors can push local rents beyond the reach of ordinary families. These problems have led many experts to ask not whether tourism should grow, but how it should grow.</p>\n<p><span class=\"pn\">[2]</span> Sustainable tourism is one answer. The term describes travel that respects the environment and culture of a destination and leaves lasting benefits for the people who live there. In practice it may mean limiting daily visitor numbers at a fragile historic site, encouraging tourists to stay in family-run guesthouses rather than large resorts, or training local guides to explain their own heritage with pride and accuracy.</p>\n<p><span class=\"pn\">[3]</span> Critics, however, point out that the label is easily misused. A hotel may place a notice asking guests to reuse their towels, yet still discharge untreated waste into a nearby river. Such “greenwashing” gives travellers a comfortable feeling without producing real change. For this reason, some observers recommend independent certification, in which outside inspectors check whether a business meets clear and published standards.</p>\n<p><span class=\"pn\">[4]</span> Money is another test. When tourists buy meals from local cooks, souvenirs from village craftspeople and rides from local drivers, a large share of their spending stays in the community. When they book an all-inclusive package run by a foreign company, much of the payment leaves the country at once. Choosing where to spend, therefore, is a decision with consequences that visitors rarely consider. Small choices, repeated by thousands of travellers, add up to a large effect.</p>\n<p><span class=\"pn\">[5]</span> Governments cannot leave the matter to goodwill alone. Clear rules on building near the coast, fair prices for entry tickets and support for small operators are more reliable than polite requests. Travellers, for their part, can help by asking questions before they book. If enough of them do so, businesses will have a strong commercial reason to improve. Tourism, after all, depends on the very places it risks damaging.</p>",
+    "words": [
+      [
+        "destination",
+        "a place that people travel to",
+        "គោលដៅទេសចរណ៍"
+      ],
+      [
+        "sustainable",
+        "able to continue without harming the environment or using up resources",
+        "ប្រកបដោយចីរភាព"
+      ],
+      [
+        "heritage",
+        "the history, buildings and traditions passed down from the past",
+        "បេតិកភណ្ឌ"
+      ],
+      [
+        "discharge",
+        "to let a liquid or waste flow out",
+        "បញ្ចេញ (ទឹកកខ្វក់)"
+      ],
+      [
+        "greenwashing",
+        "pretending to be more environmentally friendly than you are",
+        "ការបោកបញ្ឆោតថាស្អាតបរិស្ថាន"
+      ],
+      [
+        "certification",
+        "official proof that a business meets certain standards",
+        "ការបញ្ជាក់ស្តង់ដារ"
+      ],
+      [
+        "operator",
+        "a person or company that runs a business",
+        "ប្រតិបត្តិករ"
+      ],
+      [
+        "goodwill",
+        "a friendly and helpful attitude",
+        "ឆន្ទៈល្អ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What is the writer’s main purpose in the passage?",
+        "options": [
+          "to explain why tourism needs careful management so that places and local people benefit",
+          "to persuade readers to stop travelling abroad",
+          "to advertise family-run guesthouses and local guides",
+          "to describe how a hotel was punished for polluting a river"
+        ],
+        "answer": 0,
+        "why": "The writer lists the harm tourism can cause, explains sustainable tourism, warns about false claims and ends with advice to governments and travellers. The last paragraph even says tourism “depends on the very places it risks damaging”, so stopping it is not the aim."
+      },
+      {
+        "q": "Why does the writer mention crowds wearing down ancient stones in paragraph 1?",
+        "options": [
+          "to argue that ancient sites should be closed to visitors",
+          "to show that tourism can cause damage that is easy to overlook",
+          "to explain how hotels use water",
+          "to praise tourism as a clean industry"
+        ],
+        "answer": 1,
+        "why": "The writer first says tourism is “often praised as a clean industry” and then says “The reality is more complicated”. The stones are an example of hidden harm. The writer does not suggest closing sites, and the water example is a separate point."
+      },
+      {
+        "q": "The main purpose of paragraph 2 is to",
+        "options": [
+          "define sustainable tourism and give examples of how it works",
+          "compare family guesthouses with large resorts in price",
+          "criticise local guides for explaining their heritage",
+          "prove that visitor numbers should never be limited"
+        ],
+        "answer": 0,
+        "why": "The paragraph begins with a definition (“The term describes travel that respects the environment …”) and continues “In practice it may mean …” with examples. It does not compare prices or criticise guides."
+      },
+      {
+        "q": "Why does the writer use “however” in the first sentence of paragraph 3?",
+        "options": [
+          "to give a further example of sustainable tourism",
+          "to show that critics agree with the experts",
+          "to begin a description of tourism in cities",
+          "to introduce an objection to the idea described in paragraph 2"
+        ],
+        "answer": 3,
+        "why": "“Critics, however, point out that the label is easily misused” contrasts with the positive picture of paragraph 2. “However” signals a contrast, not an added example or agreement."
+      },
+      {
+        "q": "What is the purpose of the hotel example in paragraph 3?",
+        "options": [
+          "to prove that all hotels harm rivers",
+          "to recommend that guests reuse their towels",
+          "to illustrate what “greenwashing” means",
+          "to show that independent inspectors are unnecessary"
+        ],
+        "answer": 2,
+        "why": "The hotel asks guests to reuse towels yet discharges untreated waste, which gives “a comfortable feeling without producing real change” – that is the idea of greenwashing. The writer says <i>a</i> hotel “may”, not all hotels; inspectors are recommended, not rejected."
+      },
+      {
+        "q": "In paragraph 4, the writer contrasts local spending with an all-inclusive package in order to",
+        "options": [
+          "advise tourists to avoid buying souvenirs",
+          "show that the way tourists spend money affects whether a community benefits",
+          "prove that foreign companies break the law",
+          "explain why meals are cheaper in villages"
+        ],
+        "answer": 1,
+        "why": "Local purchases mean “a large share of their spending stays in the community”, while an all-inclusive package sends “much of the payment” out of the country. The writer’s point is that “choosing where to spend” has consequences. Nothing is said about law-breaking or meal prices."
+      },
+      {
+        "q": "Why does the writer end with the sentence “Tourism, after all, depends on the very places it risks damaging”?",
+        "options": [
+          "to suggest that tourism will soon end",
+          "to criticise travellers for visiting fragile places",
+          "to announce a new government rule",
+          "to remind readers that protecting places is in the interest of the industry itself"
+        ],
+        "answer": 3,
+        "why": "The sentence follows the argument that businesses have “a strong commercial reason to improve”. It says the industry needs the places it may damage, so protecting them is in its own interest. It makes no prediction about tourism ending."
+      },
+      {
+        "q": "Which word best describes the writer’s attitude to sustainable tourism?",
+        "options": [
+          "completely enthusiastic",
+          "openly hostile",
+          "supportive but cautious",
+          "uninterested"
+        ],
+        "answer": 2,
+        "why": "The writer calls it “one answer” and describes its benefits, but also warns that the label is “easily misused” and calls for certification and rules. This mixture is supportive but cautious."
+      },
+      {
+        "q": "For whom is the advice in paragraph 5 mainly written?",
+        "options": [
+          "hotel guests who reuse towels",
+          "governments and travellers",
+          "foreign companies that run packages",
+          "village craftspeople and drivers"
+        ],
+        "answer": 1,
+        "why": "Paragraph 5 gives advice to “Governments” (rules, fair prices, support for small operators) and to “Travellers” (ask questions before booking). Other groups are mentioned earlier, but they are not advised."
+      },
+      {
+        "q": "Why does the writer include the sentence “Such ‘greenwashing’ gives travellers a comfortable feeling without producing real change”?",
+        "options": [
+          "to criticise misleading environmental claims",
+          "to praise hotels for their honesty",
+          "to describe how certification works",
+          "to explain why tourism is growing"
+        ],
+        "answer": 0,
+        "why": "The words “greenwashing” and “comfortable feeling without … real change” are critical: the writer disapproves of claims that sound green but are not. Certification is the <i>next</i> sentence, and growth is not discussed here."
       }
     ]
   },
@@ -554,6 +1469,372 @@
     ]
   },
   {
+    "id": "order-of-events-2",
+    "title": "One Email Too Many: A Data Protection Case",
+    "skill": "Order of events",
+    "goal": "Put the events of a longer, more complex text in the correct order, using time words, tense and cause-and-effect clues.",
+    "goalKm": "តម្រៀបព្រឹត្តិការណ៍ក្នុងអត្ថបទដែលវែង និងស្មុគស្មាញជាងមុន តាមលំដាប់ត្រឹមត្រូវ ដោយប្រើពាក្យបង្ហាញពេលវេលា កាល និងទំនាក់ទំនងមូលហេតុ-លទ្ធផល។",
+    "learn": "<p>In longer texts, events are <b>not always told in the order in which they happened</b>. The writer may start with the result, add background, or jump back in time.</p>\n<p><b>How to find the order:</b></p>\n<ul>\n<li>Underline <b>time words</b>: <i>at first</i>, <i>later</i>, <i>before</i>, <i>by the time</i>, <i>once</i>, <i>only after</i>, <i>the following morning</i>, <i>finally</i>.</li>\n<li>Check the <b>tense</b>: the past perfect (<i>had sent</i>) shows an event that happened <b>earlier</b> than the main story.</li>\n<li><b>Only then</b> and <b>only after</b> mean the second event could not happen until the first was complete.</li>\n<li>Write the events as a short numbered list before choosing, and watch “before” and “after” in the <b>question</b>: <i>Which happened immediately before X?</i></li>\n</ul>\n<p>Test: <i>“By the time the director heard about it, the officer had already checked the log.”</i></p>",
+    "learnKm": "ក្នុងអត្ថបទវែងៗ ព្រឹត្តិការណ៍មិនតែងតែរៀបតាមលំដាប់ពេលវេលាទេ។ សូមគូសពាក្យបង្ហាញពេលវេលា (before, later, only after, finally) និងកាលអតីតកាលបញ្ចប់ (had + past participle)។",
+    "examples": [
+      [
+        "<i>The officer <b>had checked</b> the log <b>before</b> she told her supervisor.</i>",
+        "checking came first (past perfect + before)"
+      ],
+      [
+        "<i><b>Only after</b> the recipient confirmed deletion did the office write to citizens.</i>",
+        "confirmation first, letters second"
+      ],
+      [
+        "<i><b>By the time</b> the director heard, the file had been deleted.</i>",
+        "deleting happened before the director heard"
+      ],
+      [
+        "<i>The team tested the system <b>once</b> it was ready, <b>then</b> trained staff.</i>",
+        "ready → test → train"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the order in the text is not the order in time.</b> A fact appears early in the passage but happened later (or the reverse). Use the time words, not the paragraph order.</p>\n<p><b class=\"t\">Trap 2 – before and after reversed.</b> The option is correct, but for the wrong question – it says what came <b>after</b> when you were asked what came <b>before</b>.</p>\n<p><b class=\"t\">Trap 3 – skipping a step.</b> Two events are in the right order, but the option leaves out a step that comes between them.</p>",
+    "passage": "<h3>One Email Too Many: A Data Protection Case</h3>\n<p><span class=\"pn\">[1]</span> Imagine a provincial office that holds the details of several thousand citizens who have applied for a public service. At first, everything was kept in paper files locked in a cabinet. Later, staff began to copy the forms into a spreadsheet so that they could find records faster. To save time, the spreadsheet was sent by email to several colleagues, and each of them kept a copy on a personal device.</p>\n<p><span class=\"pn\">[2]</span> One Monday, a junior officer noticed that the latest version of the spreadsheet had been sent, by mistake, to a private address outside the office. Before reporting it, she checked the email log to see who had received it. Only when she was sure of the facts did she tell her supervisor, who informed the director that same afternoon.</p>\n<p><span class=\"pn\">[3]</span> The director did not announce anything at once. The next morning she formed a small team, and within two days the team had contacted the unintended recipient, who confirmed in writing that the file had been deleted. Only after this confirmation did the office write to the affected citizens, explaining what had happened. The director explained that a letter sent earlier, before the facts were clear, would have caused alarm without helping anyone.</p>\n<p><span class=\"pn\">[4]</span> The team then looked for the root cause: the spreadsheet had no access list, so anyone who received it could pass it on. The team replaced the emailed copies with a single password-protected file that only named staff could open. Once the new file was ready, they tested it for a month with two volunteer officers. Only after the test did they train all staff, and the last step was a one-page rule, signed by every employee, on how personal data must be handled.</p>\n<p><span class=\"pn\">[5]</span> Data protection experts say the office reacted quickly and honestly, but they add that the best protection comes before an incident, not after it. Whatever the law in a particular country requires, the basic principles are similar: collect only what is needed, keep it only as long as necessary, limit who can see it, and tell people when something goes wrong. An office that applies these principles from the start is far less likely to need a rescue plan.</p>",
+    "words": [
+      [
+        "personal data",
+        "information about an identifiable person",
+        "ទិន្នន័យផ្ទាល់ខ្លួន"
+      ],
+      [
+        "spreadsheet",
+        "a computer file that stores information in rows and columns",
+        "តារាងកំណត់ត្រា (spreadsheet)"
+      ],
+      [
+        "recipient",
+        "a person who receives something",
+        "អ្នកទទួល"
+      ],
+      [
+        "supervisor",
+        "a person who manages the daily work of others",
+        "ប្រធានផ្ទាល់"
+      ],
+      [
+        "affected",
+        "influenced by something, usually badly",
+        "ដែលរងផលប៉ះពាល់"
+      ],
+      [
+        "root cause",
+        "the basic reason why a problem happened",
+        "មូលហេតុដើម"
+      ],
+      [
+        "access list",
+        "a list of the people allowed to open a file",
+        "បញ្ជីអ្នកមានសិទ្ធិចូលប្រើ"
+      ],
+      [
+        "incident",
+        "an event, especially an unpleasant one",
+        "ឧប្បត្តិហេតុ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "According to paragraph 1, what happened first in the office’s handling of records?",
+        "options": [
+          "Staff sent a spreadsheet by email.",
+          "Records were copied into a spreadsheet.",
+          "Records were kept in paper files in a cabinet.",
+          "Colleagues saved copies on personal devices."
+        ],
+        "answer": 2,
+        "why": "“At first, everything was kept in paper files locked in a cabinet” → <b>C</b>. The spreadsheet came “later”, and the emailing and personal copies came after that."
+      },
+      {
+        "q": "What did the junior officer do immediately before telling her supervisor?",
+        "options": [
+          "She checked the email log.",
+          "She informed the director.",
+          "She deleted the spreadsheet.",
+          "She wrote to the citizens."
+        ],
+        "answer": 0,
+        "why": "“Before reporting it, she checked the email log” → <b>A</b>. The director was informed afterwards; deletion and the letters are not part of her actions."
+      },
+      {
+        "q": "Which sequence is correct?",
+        "options": [
+          "The director formed a team; the officer noticed the error; the recipient confirmed deletion; citizens were written to.",
+          "The citizens were written to; the recipient confirmed deletion; the director formed a team; the officer noticed the error.",
+          "The officer noticed the error; the director formed a team; citizens were written to; the recipient confirmed deletion.",
+          "The officer noticed the error; the director formed a team; the recipient confirmed deletion; citizens were written to."
+        ],
+        "answer": 3,
+        "why": "The officer noticed the error on Monday; the director formed the team the next morning; the recipient confirmed deletion within two days; “only after this confirmation” citizens were written to → <b>D</b>. A, B and C put one or more steps in the wrong order."
+      },
+      {
+        "q": "When did the office write to the affected citizens?",
+        "options": [
+          "Before the officer reported the error",
+          "After the recipient had confirmed in writing that the file was deleted",
+          "On the same Monday afternoon",
+          "After the new system was tested"
+        ],
+        "answer": 1,
+        "why": "“Only after this confirmation did the office write to the affected citizens” → <b>B</b>. The director deliberately did not write earlier (so A and C are wrong), and the testing of the new system came later (so D is wrong)."
+      },
+      {
+        "q": "What did the team do immediately after it found the root cause?",
+        "options": [
+          "It replaced the emailed copies with one password-protected file.",
+          "It trained all staff.",
+          "It tested the new system for a month.",
+          "It asked employees to sign a one-page rule."
+        ],
+        "answer": 0,
+        "why": "“The team replaced the emailed copies with a single password-protected file” follows the finding of the cause → <b>A</b>. Testing, training and the signed rule all came later."
+      },
+      {
+        "q": "Which step came last in the office’s response?",
+        "options": [
+          "Testing the new file",
+          "Training all staff",
+          "Replacing the emailed copies",
+          "Signing a one-page rule on handling personal data"
+        ],
+        "answer": 3,
+        "why": "“The last step was a one-page rule, signed by every employee” → <b>D</b>. Replacing came first, then testing, then training."
+      },
+      {
+        "q": "According to paragraph 2, when did the director first hear about the mistake?",
+        "options": [
+          "Before the officer checked the email log",
+          "The next morning",
+          "On the same afternoon that the supervisor was told",
+          "After the recipient deleted the file"
+        ],
+        "answer": 2,
+        "why": "The supervisor “informed the director that same afternoon” – the Monday when the officer noticed the problem and told the supervisor → <b>C</b>. The log check came first, and the team and the deletion came later."
+      },
+      {
+        "q": "Which event happened BEFORE the mistaken email was sent?",
+        "options": [
+          "The director formed a team.",
+          "Several colleagues began to keep copies of the spreadsheet.",
+          "The new password-protected file was created.",
+          "The officer checked the email log."
+        ],
+        "answer": 1,
+        "why": "Paragraph 1 describes the regular practice of emailing the spreadsheet to colleagues, who kept copies; the mistaken email of “the latest version” came later and was noticed on a Monday → <b>B</b>. The other events were all part of the response."
+      },
+      {
+        "q": "Which sentence best expresses the main idea of the passage?",
+        "options": [
+          "Using a spreadsheet is more dangerous than using paper.",
+          "The case shows how an office handled a data breach step by step and why prevention is better than reaction.",
+          "Citizens should never apply for public services online.",
+          "Directors should always inform citizens at once."
+        ],
+        "answer": 1,
+        "why": "The passage tells the sequence of the response, and the last paragraph says protection is best “before an incident” → <b>B</b>. A and C are not stated; D contradicts paragraph 3."
+      },
+      {
+        "q": "According to paragraph 5, what would be better than a good response after an incident?",
+        "options": [
+          "Applying data protection principles from the start",
+          "Writing to citizens sooner",
+          "Training staff after the incident",
+          "Deleting all personal data"
+        ],
+        "answer": 0,
+        "why": "“The best protection comes before an incident, not after it”, and an office that applies the principles from the start rarely needs a rescue plan → <b>A</b>. Deleting all data is not suggested, and B contradicts paragraph 3, where waiting for the facts was the director’s choice. C is a step taken after the incident – the opposite of the writer’s point."
+      }
+    ]
+  },
+  {
+    "id": "finding-details-3",
+    "title": "Working Outside the Rules",
+    "skill": "Finding details",
+    "goal": "Find specific details in a dense passage by scanning for key words, recognising paraphrase, and handling NOT / EXCEPT questions and limiting words such as “often”, “rarely” and “some”.",
+    "goalKm": "ស្វែងរកព័ត៌មានលម្អិតក្នុងអត្ថបទក្រាស់ ដោយស្កេនរកពាក្យគន្លឹះ ស្គាល់ការប្ដូរពាក្យ និងដោះស្រាយសំណួរ NOT / EXCEPT និងពាក្យកំណត់ដូចជា often, rarely, some។",
+    "learn": "<p>Detail questions test careful reading of <b>one part</b> of the text. At B2 the answer is almost always a <b>paraphrase</b>.</p>\n<ul>\n<li><b>Scan</b> for the key word of the question (a name, a number, a place), read the sentence before and after, then compare the options with that sentence only.</li>\n<li>The correct option uses <b>different words</b>: <i>“lenders prefer borrowers with records”</i> → <i>“banks want proof of a registered business”</i>. A wrong option often copies exact words but changes the meaning.</li>\n<li><b>NOT / EXCEPT</b> questions: three options are in the text; the answer is the one that is <b>missing</b> or <b>contradicted</b>. Check each option in turn.</li>\n<li>Respect <b>limiting words</b>: <i>often</i>, <i>rarely</i>, <i>some</i>, <i>most</i>. They matter.</li>\n</ul>\n<p>Look at this sentence: <i>“Lenders prefer borrowers with records and registered premises.”</i></p>",
+    "learnKm": "សំណួរព័ត៌មានលម្អិតតែងតែប្រើពាក្យផ្សេងពីអត្ថបទ។ សូមស្កេនរកពាក្យគន្លឹះ អានប្រយោគជុំវិញ ហើយប្រយ័ត្នពាក្យ often, rarely, some។ សំណួរ NOT មានន័យថា ជម្រើសបីមានក្នុងអត្ថបទ ហើយមួយគត់ដែលមិនមាន។",
+    "examples": [
+      [
+        "<b>Question:</b> <i>Why do banks refuse many informal businesses?</i> <b>Answer:</b> <i>Banks want proof that the business exists.</i>",
+        "paraphrase of “records and registered premises”"
+      ],
+      [
+        "<b>Wrong (changed meaning):</b> <i>Banks do not lend to anyone who sells in the street.</i>",
+        "too strong: the text names the reason, not a rule about streets"
+      ],
+      [
+        "<b>Wrong (not stated):</b> <i>Banks charge informal workers higher interest.</i>",
+        "interest is never mentioned"
+      ],
+      [
+        "<b>NOT question:</b> <i>Which is NOT a reason? …</i>",
+        "find the option the sentence does not support"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – copied words, changed meaning.</b> The option uses exact words from the text but puts them in a different relationship (for example a result as a cause).</p>\n<p><b class=\"t\">Trap 2 – detail from the wrong paragraph.</b> The detail is true, but it answers a different question. Check the paragraph named in the question.</p>\n<p><b class=\"t\">Trap 3 – limiting words ignored.</b> <i>Often</i> becomes <i>always</i>, <i>some</i> becomes <i>all</i>, <i>rarely</i> becomes <i>never</i>.</p>",
+    "passage": "<h3>Working Outside the Rules</h3>\n<p><span class=\"pn\">[1]</span> In most developing economies, a large share of workers earn their living outside the formal system. Market traders, motorbike taxi drivers, home-based tailors and casual building labourers are typical examples. They usually have no written contract, pay no income tax and receive no employer contribution to health insurance or a pension. Economists call this the informal economy, and they often describe it as the “hidden half” of working life, because official statistics capture it poorly.</p>\n<p><span class=\"pn\">[2]</span> People enter it for practical reasons. Formal jobs are often scarce, particularly for those who left school early, and registering a small business can seem expensive and complicated. Others inherit a family trade and simply continue it. A woman who sells grilled fish beside a road may earn a steady living without ever completing a form. For many families, informal work is not a choice but a bridge between unemployment and security, even though it offers few protections.</p>\n<p><span class=\"pn\">[3]</span> Yet the arrangement has costs. Because informal workers are rarely covered by insurance, a single illness can wipe out a year’s savings. Their businesses cannot easily obtain bank loans, since lenders prefer borrowers with records and registered premises. Governments, meanwhile, lose tax revenue that could finance schools and clinics, and the same workers seldom receive official protection against unsafe conditions.</p>\n<p><span class=\"pn\">[4]</span> Policy makers have tried several responses. Punishing informal traders with fines often backfires, as it pushes them to move to a different street rather than to register. More successful approaches have simplified registration to a single short form, offered small loans to those who join, and extended low-cost health coverage to self-employed workers. Some cities have designated official market areas, allowing vendors to trade legally while keeping the streets safe and orderly.</p>\n<p><span class=\"pn\">[5]</span> Experts increasingly agree that the goal should be gradual inclusion rather than elimination. Informal enterprises provide jobs, cheap goods and a training ground for new skills. If the benefits of registering are clear, and the process is not burdensome, many owners will choose to join the formal system voluntarily. Heavy-handed rules, they warn, risk destroying livelihoods without creating a single formal job.</p>",
+    "words": [
+      [
+        "formal",
+        "official and registered with the government",
+        "ផ្លូវការ"
+      ],
+      [
+        "informal economy",
+        "work and businesses that are not officially registered or taxed",
+        "សេដ្ឋកិច្ចក្រៅប្រព័ន្ធ"
+      ],
+      [
+        "contract",
+        "a written agreement about a job or a deal",
+        "កិច្ចសន្យា"
+      ],
+      [
+        "premises",
+        "the land and buildings used by a business",
+        "អាគារ និងទីតាំងអាជីវកម្ម"
+      ],
+      [
+        "revenue",
+        "money that a government receives, for example from taxes",
+        "ចំណូល"
+      ],
+      [
+        "backfire",
+        "to have the opposite result from the one you wanted",
+        "ផ្ដល់លទ្ធផលផ្ទុយពីការរំពឹង"
+      ],
+      [
+        "vendor",
+        "a person who sells things, usually outside or in a market",
+        "អ្នកលក់"
+      ],
+      [
+        "inclusion",
+        "bringing people into a system rather than leaving them out",
+        "ការបញ្ចូលអ្នកទាំងអស់"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which of the following is NOT mentioned in paragraph 1 as a typical informal job?",
+        "options": [
+          "market trader",
+          "home-based tailor",
+          "bank clerk",
+          "casual building labourer"
+        ],
+        "answer": 2,
+        "why": "Paragraph 1 lists “Market traders, motorbike taxi drivers, home-based tailors and casual building labourers”. A bank clerk has a formal job and is not mentioned."
+      },
+      {
+        "q": "According to paragraph 2, why do many people enter the informal economy?",
+        "options": [
+          "Formal jobs are scarce and registering a business seems costly and complicated.",
+          "Informal work pays higher wages than formal work.",
+          "They want to avoid all contact with government officers.",
+          "They have finished school and are looking for training."
+        ],
+        "answer": 0,
+        "why": "Paragraph 2: “Formal jobs are often scarce … and registering a small business can seem expensive and complicated”. Higher pay and avoiding officials are not stated; it is those who “left school early” who find jobs scarce."
+      },
+      {
+        "q": "What does the example of the woman who sells grilled fish show?",
+        "options": [
+          "Informal workers can easily become rich.",
+          "Registering a business is free of charge.",
+          "Roadside sellers need a licence to sell food.",
+          "A person can earn a steady living without completing official forms."
+        ],
+        "answer": 3,
+        "why": "The text says she “may earn a steady living without ever completing a form”. “Easily become rich” exaggerates “steady living”, and nothing is said about fees or licences for food."
+      },
+      {
+        "q": "According to paragraph 3, why can informal businesses not easily obtain bank loans?",
+        "options": [
+          "Informal workers refuse to repay loans.",
+          "Lenders prefer borrowers who have records and registered premises.",
+          "Governments forbid banks to lend to them.",
+          "Informal workers do not need money for their businesses."
+        ],
+        "answer": 1,
+        "why": "The paragraph gives the reason directly: “lenders prefer borrowers with records and registered premises”. It does not say that workers refuse to repay or that the government forbids loans."
+      },
+      {
+        "q": "What can happen when an informal worker without insurance becomes ill?",
+        "options": [
+          "The employer pays all the medical costs.",
+          "A single illness can use up a year’s savings.",
+          "The worker automatically receives a government pension.",
+          "The worker is placed on an official list of the unemployed."
+        ],
+        "answer": 1,
+        "why": "Paragraph 3: “a single illness can wipe out a year’s savings”. Informal workers have no employer contribution (paragraph 1) and are “rarely covered by insurance”."
+      },
+      {
+        "q": "According to paragraph 3, which is a cost to the government of the informal economy?",
+        "options": [
+          "Higher spending on bank loans",
+          "A rise in the number of formal jobs",
+          "More money spent on market areas",
+          "Lost tax revenue that could finance schools and clinics"
+        ],
+        "answer": 3,
+        "why": "The text says governments “lose tax revenue that could finance schools and clinics”. The other options are not described as costs of informality in paragraph 3."
+      },
+      {
+        "q": "Why do fines often fail as a policy for informal traders?",
+        "options": [
+          "Traders tend to move to another street instead of registering.",
+          "Traders cannot understand the registration form.",
+          "Fines are collected by officers who are not honest.",
+          "Fines are lower than the cost of registration."
+        ],
+        "answer": 0,
+        "why": "Paragraph 4 explains that fining “often backfires, as it pushes them to move to a different street rather than to register”. Honesty of officers and the amount of the fines are not mentioned."
+      },
+      {
+        "q": "Which of the following is NOT mentioned as a successful approach in paragraph 4?",
+        "options": [
+          "a single short registration form",
+          "small loans for those who join",
+          "free business training for all vendors",
+          "low-cost health coverage for the self-employed"
+        ],
+        "answer": 2,
+        "why": "Simplified registration, small loans and low-cost health coverage are all listed as more successful approaches. Free business training is not mentioned anywhere."
+      },
+      {
+        "q": "According to paragraph 4, what have some cities done for vendors?",
+        "options": [
+          "designated official market areas where they can trade legally",
+          "banned all trading near the streets",
+          "moved the vendors to formal factory jobs",
+          "given every vendor a permanent shop"
+        ],
+        "answer": 0,
+        "why": "The text says “Some cities have designated official market areas, allowing vendors to trade legally”. Banning, factory jobs and shops are not mentioned."
+      },
+      {
+        "q": "According to the last paragraph, what do informal enterprises provide?",
+        "options": [
+          "large tax payments and modern equipment",
+          "high wages and insurance for workers",
+          "bank loans for new businesses",
+          "jobs, cheap goods and a training ground for new skills"
+        ],
+        "answer": 3,
+        "why": "The last paragraph says “Informal enterprises provide jobs, cheap goods and a training ground for new skills”. Informal workers pay no income tax and rarely have insurance."
+      }
+    ]
+  },
+  {
     "id": "words-from-context-3",
     "title": "A Net Beneath the Family",
     "skill": "Words from context",
@@ -733,6 +2014,372 @@
         ],
         "answer": 2,
         "why": "The passage explains what social protection is, how it is targeted, its difficulties and the need for sustainability → <b>C</b>. A is a claim the writer rejects; B and D are narrow details."
+      }
+    ]
+  },
+  {
+    "id": "reference-words-3",
+    "title": "Preparing Before the Flood",
+    "skill": "Reference words",
+    "goal": "Say exactly what words such as this, which, the former, the latter, such and those refer to, even in long sentences with several possible nouns.",
+    "goalKm": "ប្រាប់ឱ្យបានច្បាស់ថាពាក្យដូចជា this, which, the former, the latter, such និង those សំដៅលើអ្វី សូម្បីក្នុងប្រយោគវែងដែលមាននាមច្រើន។",
+    "learn": "<p>A <b>reference word</b> points back (or sometimes forward) to something already mentioned. At B2 level, the reference is often a whole <b>idea</b>, not one noun.</p>\n<p><b>Strategies:</b></p>\n<ul>\n<li><b>Search before the word</b>, usually in the same or the previous sentence. Several nouns may be possible; the right one agrees in <b>number</b> (singular/plural) and <b>meaning</b>.</li>\n<li><b><i>This</i>, <i>that</i>, <i>which</i></b> can refer to a whole clause or sentence: <i>“Aid attracts publicity. This is understandable.”</i></li>\n<li><b><i>The former</i></b> = the first of two things; <b><i>the latter</i></b> = the second.</li>\n<li><b><i>Such + noun</i></b> (<i>such maps</i>) refers back to a kind of thing just described.</li>\n<li><b>Substitute</b> your answer for the reference word. The sentence must still be logical and grammatical.</li>\n</ul>",
+    "learnKm": "ពាក្យយោង (reference word) ចង្អុលទៅអ្វីដែលបានលើកឡើងរួច។ This/which អាចសំដៅលើគំនិតទាំងមូល។ The former = ទីមួយ, the latter = ទីពីរ។ ចូរជំនួសចម្លើយចូលក្នុងប្រយោគ ដើម្បីពិនិត្យ។",
+    "examples": [
+      [
+        "<i>Floods and storms are <b>hazards</b>. <b>These</b> cannot be prevented.</i>",
+        "<b>These</b> = floods and storms (plural noun)"
+      ],
+      [
+        "<i>Aid attracts publicity. <b>This</b> is why governments prefer it.</i>",
+        "<b>This</b> = the fact that aid attracts publicity (a whole idea)"
+      ],
+      [
+        "<i>A road and a school were built; <b>the former</b> was finished first.</i>",
+        "<b>the former</b> = the road (first of two)"
+      ],
+      [
+        "<i>Villagers draw maps. <b>Such</b> maps cost little.</i>",
+        "<b>Such maps</b> = maps drawn by villagers"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the nearest noun.</b> The noun just before the reference word looks right but does not fit the meaning (for example it is singular when the word is plural).</p>\n<p><b class=\"t\">Trap 2 – too narrow.</b> The reference is a whole idea, but the option is only one word of it.</p>\n<p><b class=\"t\">Trap 3 – former and latter reversed.</b> <i>The former</i> is the <b>first</b> thing mentioned, <i>the latter</i> the <b>second</b>.</p>",
+    "passage": "<h3>Preparing Before the Flood</h3>\n<p><span class=\"pn\">[1]</span> Cambodia, like its neighbours along the Mekong, faces floods almost every year. <b>These</b> are not new, and many communities have learned to live with them; what is new is the speed with which they are changing. Heavy rain upstream, combined with rapid construction on flood plains, means that water now reaches some villages higher and sooner than their elders remember. Disaster risk reduction, <b>which</b> is the practice of limiting harm before a hazard strikes, is therefore becoming part of ordinary planning.</p>\n<p><span class=\"pn\">[2]</span> Specialists distinguish between a hazard and a disaster. <b>The former</b> is a natural event such as a flood or a storm; <b>the latter</b> happens only when that event meets people who are unprepared. A flood in an empty valley is a hazard; the same flood in a crowded settlement without warnings or safe ground is a disaster. This distinction matters because it shows that governments cannot prevent hazards, but they can reduce the vulnerability of <b>those</b> who live with <b>them</b>.</p>\n<p><span class=\"pn\">[3]</span> One approach is to give villages their own plans. Volunteers draw a map of the local area, marking the houses of elderly people, the paths that remain dry and the buildings that could serve as shelters. When a warning comes, <b>they</b> know whom to help first and where to take them. <b>Such maps</b> cost little, yet officials say they have saved precious time in several provinces, since no one needs to wait for instructions from the capital.</p>\n<p><span class=\"pn\">[4]</span> Another approach concerns infrastructure. Raised roads and schools built on higher ground can protect communities, but <b>these measures</b> are expensive, and they must be placed with care. A road built without enough culverts may block the water’s natural path and flood the fields that it was meant to protect. Engineers therefore consult residents, whose knowledge of how the water moves is often better than any map.</p>\n<p><span class=\"pn\">[5]</span> Critics argue that too much attention goes to responding after a disaster, when emergency aid attracts publicity, and too little goes to preparation, which attracts little. <b>This</b> is understandable, but it is also costly: preparation, studies suggest, saves considerably more in later repair bills than it costs. Supporters of risk reduction hope that such evidence will persuade decision-makers to change their priorities, and that the change will begin before the next flood rather than after it.</p>",
+    "words": [
+      [
+        "hazard",
+        "a natural event that may cause harm",
+        "គ្រោះថ្នាក់ធម្មជាតិ"
+      ],
+      [
+        "vulnerability",
+        "how easily people can be harmed",
+        "ភាពងាយរងគ្រោះ"
+      ],
+      [
+        "flood plain",
+        "low land beside a river that floods",
+        "វាលទំនាបលិចទឹក"
+      ],
+      [
+        "shelter",
+        "a safe place for people in danger",
+        "ទីជម្រក"
+      ],
+      [
+        "warning",
+        "a message that danger is coming",
+        "ការព្រមាន"
+      ],
+      [
+        "infrastructure",
+        "roads, bridges and other basic structures",
+        "ហេដ្ឋារចនាសម្ព័ន្ធ"
+      ],
+      [
+        "culvert",
+        "a tunnel that lets water pass under a road",
+        "លូ"
+      ],
+      [
+        "priority",
+        "something treated as more important than others",
+        "អាទិភាព"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "In paragraph 1, “<u>These</u> are not new” – <u>These</u> refers to:",
+        "options": [
+          "the neighbours",
+          "floods",
+          "the years",
+          "the Mekong countries"
+        ],
+        "answer": 1,
+        "why": "The previous sentence says Cambodia “faces floods almost every year”; “these” is plural and replaces <b>floods</b> (<b>B</b>). The other nouns do not fit “are not new, and many communities have learned to live with them”."
+      },
+      {
+        "q": "In paragraph 1, <u>which</u> (“…risk reduction, which is the practice…”) refers to:",
+        "options": [
+          "the speed of change",
+          "construction",
+          "planning",
+          "disaster risk reduction"
+        ],
+        "answer": 3,
+        "why": "The clause “which is the practice of limiting harm before a hazard strikes” defines the subject, <b>disaster risk reduction</b> (<b>D</b>). It is not a definition of speed, construction or planning."
+      },
+      {
+        "q": "In paragraph 2, <u>The former</u> refers to:",
+        "options": [
+          "a hazard",
+          "a disaster",
+          "a flood in a valley",
+          "the specialists"
+        ],
+        "answer": 0,
+        "why": "The sentence before names “a hazard and a disaster”; the former is the first, <b>a hazard</b> (<b>A</b>), which fits “a natural event such as a flood or a storm”."
+      },
+      {
+        "q": "In paragraph 2, <u>the latter</u> refers to:",
+        "options": [
+          "a storm",
+          "a hazard",
+          "a disaster",
+          "an unprepared person"
+        ],
+        "answer": 2,
+        "why": "The latter is the second item, <b>a disaster</b> (<b>C</b>), which “happens only when that event meets people who are unprepared”. B is the former."
+      },
+      {
+        "q": "In “those who live with <u>them</u>”, <u>them</u> refers to:",
+        "options": [
+          "governments",
+          "hazards",
+          "valleys",
+          "specialists"
+        ],
+        "answer": 1,
+        "why": "The sentence says governments “cannot prevent hazards”, and people live with <b>hazards</b> (<b>B</b>). Governments are not “lived with”; A, C and D do not fit."
+      },
+      {
+        "q": "In paragraph 3, “When a warning comes, <u>they</u> know whom to help first” – <u>they</u> refers to:",
+        "options": [
+          "the volunteers",
+          "elderly people",
+          "the buildings",
+          "officials"
+        ],
+        "answer": 0,
+        "why": "The volunteers drew the map, marking houses and shelters, so when a warning comes <b>they</b> (the volunteers) know whom to help (<b>A</b>). Elderly people are the ones helped; buildings cannot “know”. Officials are not mentioned in this part of the paragraph."
+      },
+      {
+        "q": "In paragraph 3, <u>Such maps</u> refers to:",
+        "options": [
+          "maps drawn in the capital",
+          "maps of the whole country",
+          "maps that officials keep secret",
+          "maps of the local area drawn by village volunteers"
+        ],
+        "answer": 3,
+        "why": "“Such maps” points back to the map that volunteers draw of the local area, with houses, dry paths and shelters → <b>D</b>. The text says no one needs to wait for instructions from the capital, so A is wrong."
+      },
+      {
+        "q": "In paragraph 4, <u>these measures</u> refers to:",
+        "options": [
+          "culverts only",
+          "consulting residents",
+          "raised roads and schools on higher ground",
+          "maps drawn by volunteers"
+        ],
+        "answer": 2,
+        "why": "The previous sentence lists “raised roads and schools built on higher ground” → <b>C</b>. Culverts and consultation come later; maps belong to paragraph 3."
+      },
+      {
+        "q": "In paragraph 5, “<u>This</u> is understandable” – <u>This</u> refers to:",
+        "options": [
+          "the fact that too much attention goes to responding after disaster and too little to preparation",
+          "the cost of repair",
+          "the work of critics",
+          "the next flood"
+        ],
+        "answer": 0,
+        "why": "“This” refers to the whole idea in the first sentence: attention goes mainly to response → <b>A</b>. The cost is a separate point added after “but”, and critics are the people who make the argument."
+      },
+      {
+        "q": "Which sentence best expresses the main idea of the passage?",
+        "options": [
+          "Floods cannot be prevented, so villages should move.",
+          "Governments should stop building roads.",
+          "Disaster risk reduction, through local plans, careful infrastructure and earlier spending, can limit the harm that floods cause.",
+          "Emergency aid is wasteful."
+        ],
+        "answer": 2,
+        "why": "The passage defines risk reduction and describes village plans [3], infrastructure [4] and the argument for preparation [5] → <b>C</b>. A and B are not stated; D goes beyond the text."
+      }
+    ]
+  },
+  {
+    "id": "best-ending-3",
+    "title": "Opening the Border to Trade",
+    "skill": "Best ending",
+    "goal": "Complete sentence beginnings about a passage with the one ending that is true and fits grammatically and logically, including endings that express reason, result, contrast and condition.",
+    "goalKm": "បំពេញប្រយោគដែលចាប់ផ្ដើមអំពីអត្ថបទ ដោយជ្រើសចម្លើយតែមួយដែលត្រឹមត្រូវតាមអត្ថបទ និងសមស្របតាមវេយ្យាករណ៍ និងតក្កវិជ្ជា រួមទាំងមូលហេតុ លទ្ធផល ភាពផ្ទុយ និងលក្ខខណ្ឌ។",
+    "learn": "<p>Best-ending questions at B2 use <b>complex connectors</b>. The connector tells you what kind of ending you need.</p>\n<ul>\n<li><b>because / since / as</b> → a <b>reason</b>; <b>so / therefore / consequently</b> → a <b>result</b>.</li>\n<li><b>although / even though / while</b> → a <b>contrast</b>: the ending goes against the first part.</li>\n<li><b>so that / in order to</b> → a <b>purpose</b>; <b>if / unless / only if</b> → a <b>condition</b>.</li>\n</ul>\n<p>Find the matching part of the passage, <b>join the beginning to each option</b>, and ask two questions: <i>Is it true according to the passage?</i> and <i>Does it have the right logic (reason, result, contrast)?</i> A true fact in the wrong logical slot is wrong.</p>\n<p>Look at this text: <i>“Tariffs fell, but exporters still waited weeks at customs because several certificates were needed.”</i></p>",
+    "learnKm": "ពាក្យតភ្ជាប់ដូចជា because, so, although, so that ប្រាប់ថាត្រូវការចុងប្រយោគប្រភេទអ្វី (មូលហេតុ លទ្ធផល ភាពផ្ទុយ គោលបំណង)។ សូមភ្ជាប់ដើមប្រយោគជាមួយជម្រើសនីមួយៗ ហើយពិនិត្យថាវាពិតតាមអត្ថបទនិងសមតក្កវិជ្ជា។",
+    "examples": [
+      [
+        "<i>Exporters still waited weeks <u>because</u> …</i>  → <b>several certificates were needed.</b>",
+        "a <b>reason</b> from the passage"
+      ],
+      [
+        "<i>Tariffs fell, <u>so</u> …</i>  → <b>goods became cheaper to import.</b>",
+        "a <b>result</b> – compare with “because”, which asks for a reason"
+      ],
+      [
+        "<i><u>Although</u> tariffs fell, …</i>  → <b>exporters still faced delays.</b>",
+        "a <b>contrast</b> – the ending goes against the first idea"
+      ],
+      [
+        "<b>True but wrong slot:</b> <i>“Exporters waited weeks because tariffs fell.”</i>",
+        "both facts are in the text, but tariffs falling is not the reason"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – true fact, wrong logic.</b> The ending is in the passage, but it is a result when the beginning needs a reason (or the reverse).</p>\n<p><b class=\"t\">Trap 2 – words from the wrong paragraph.</b> The ending copies words from the text, but about a different group or a different point.</p>\n<p><b class=\"t\">Trap 3 – too strong.</b> The ending says <i>all</i>, <i>always</i> or <i>will</i> where the passage says <i>some</i>, <i>often</i> or <i>may</i>.</p>",
+    "passage": "<h3>Opening the Border to Trade</h3>\n<p><span class=\"pn\">[1]</span> A free trade agreement (FTA) is a treaty in which two or more countries agree to reduce or remove tariffs, the taxes charged on imported goods. By lowering these costs, governments hope to encourage companies to sell more abroad, and to give consumers a wider choice of products at lower prices. Supporters add that wider competition pushes companies to improve their quality. Over recent decades the number of such agreements has grown rapidly, and Southeast Asian states have signed many of them, both with each other and with larger partners.</p>\n<p><span class=\"pn\">[2]</span> The potential benefits are considerable. Exporters gain easier access to large foreign markets, which can encourage them to expand production and hire more workers. Manufacturers who import machinery or raw materials pay less, so their products become more competitive. Foreign investors, meanwhile, are more willing to build factories in countries whose goods can be sold across borders on favourable terms.</p>\n<p><span class=\"pn\">[3]</span> Nevertheless, the gains are not shared equally. Farmers and small producers who have long been protected by tariffs suddenly face competition from cheaper imports, and some may lose their income before they can adapt. Governments also give up some revenue, since import taxes once formed a significant part of the budget in many developing countries. For these reasons, critics argue that agreements negotiated hastily may help large companies more than ordinary citizens.</p>\n<p><span class=\"pn\">[4]</span> Moreover, lower tariffs are only part of the story. Businesses often complain that cumbersome paperwork, inconsistent inspection standards and delays at customs remain after tariffs fall. An exporter who must obtain several certificates, each from a different office, may find that the savings from a tariff cut disappear in administrative costs. Consequently, trade officials increasingly treat customs reform and common standards as essential complements to any agreement.</p>\n<p><span class=\"pn\">[5]</span> Experts therefore suggest that countries should prepare before they sign. Workers who may lose their jobs need retraining, and affected farmers need time and support to improve their products or switch crops. Agreements work best when they come with domestic reforms and when their results are monitored honestly. Otherwise, a policy meant to open opportunities may simply open new problems.</p>",
+    "words": [
+      [
+        "tariff",
+        "a tax on goods brought into a country",
+        "ពន្ធគយ"
+      ],
+      [
+        "treaty",
+        "a formal written agreement between countries",
+        "សន្ធិសញ្ញា"
+      ],
+      [
+        "competitive",
+        "able to succeed against others, for example by price or quality",
+        "មានលទ្ធភាពប្រកួតប្រជែង"
+      ],
+      [
+        "cumbersome",
+        "slow and complicated; difficult to deal with",
+        "ស្មុគស្មាញ និងយឺតយ៉ាវ"
+      ],
+      [
+        "customs",
+        "the office that checks goods entering or leaving a country",
+        "គយ"
+      ],
+      [
+        "complement",
+        "something that goes well with another thing and makes it complete",
+        "អ្វីដែលបំពេញបន្ថែម"
+      ],
+      [
+        "domestic",
+        "inside one’s own country",
+        "ក្នុងស្រុក"
+      ],
+      [
+        "hastily",
+        "too quickly, without enough care",
+        "យ៉ាងប្រញាប់ប្រញាល់"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "A free trade agreement is a treaty in which countries",
+        "options": [
+          "agree to stop selling goods to each other.",
+          "agree to lower or remove the taxes on imported goods.",
+          "agree to share the revenue from their import taxes.",
+          "agree to build factories for each other."
+        ],
+        "answer": 1,
+        "why": "Paragraph 1 defines an FTA as a treaty in which countries “agree to reduce or remove tariffs, the taxes charged on imported goods”. The other options are not stated."
+      },
+      {
+        "q": "Manufacturers who import machinery or raw materials pay less, so",
+        "options": [
+          "exporters lose access to foreign markets.",
+          "foreign investors leave the country.",
+          "governments collect larger import taxes.",
+          "their products become more competitive."
+        ],
+        "answer": 3,
+        "why": "“so” asks for a result. Paragraph 2: they “pay less, so their products become more competitive”. The other endings are the opposite of the text (investors are <b>more</b> willing; tariffs are <b>reduced</b>)."
+      },
+      {
+        "q": "Foreign investors are more willing to build factories in a country because",
+        "options": [
+          "its goods can be sold across borders on favourable terms.",
+          "its farmers are protected by high tariffs.",
+          "its workers have lost their jobs.",
+          "its government gives up all import taxes."
+        ],
+        "answer": 0,
+        "why": "The reason is in paragraph 2: investors prefer “countries whose goods can be sold across borders on favourable terms”. Protecting farmers with tariffs is what an FTA <b>ends</b>, and “all import taxes” is too strong."
+      },
+      {
+        "q": "Farmers and small producers may suffer after an agreement because",
+        "options": [
+          "they are no longer allowed to export their products.",
+          "governments have stopped collecting taxes from them.",
+          "they suddenly face competition from cheaper imports.",
+          "they have received time and support to switch crops."
+        ],
+        "answer": 2,
+        "why": "Paragraph 3: producers “long protected by tariffs suddenly face competition from cheaper imports”. Support and time to switch crops are what experts <b>recommend</b> in paragraph 5, not what has happened."
+      },
+      {
+        "q": "Losing tariff revenue is a serious matter for many developing countries because",
+        "options": [
+          "exporters stop paying income tax.",
+          "import taxes once formed a significant part of the budget in many developing countries.",
+          "citizens refuse to pay for imported goods.",
+          "critics argue that agreements are negotiated hastily."
+        ],
+        "answer": 1,
+        "why": "The reason is given in paragraph 3: “since import taxes once formed a significant part of the budget”. Critics’ argument about hasty negotiation is a different point, and income tax is not mentioned."
+      },
+      {
+        "q": "Although a tariff is cut, an exporter may still lose the savings if",
+        "options": [
+          "it has to obtain several certificates from different offices.",
+          "it sells goods in a larger market.",
+          "it pays less for imported materials.",
+          "it moves its factory closer to the border."
+        ],
+        "answer": 0,
+        "why": "“Although” introduces a contrast. Paragraph 4: an exporter with several certificates “may find that the savings from a tariff cut disappear in administrative costs”. The other options describe benefits, not losses."
+      },
+      {
+        "q": "Trade officials increasingly treat customs reform as essential because",
+        "options": [
+          "tariffs have already been removed in every country.",
+          "common standards make agreements unnecessary.",
+          "lower tariffs alone do not remove other obstacles such as paperwork and delays.",
+          "exporters no longer need any inspections."
+        ],
+        "answer": 2,
+        "why": "Paragraph 4 says “lower tariffs are only part of the story” and calls customs reform and common standards “essential complements to any agreement”. They complement agreements; they do not replace them."
+      },
+      {
+        "q": "Critics argue that agreements negotiated hastily may",
+        "options": [
+          "help large companies more than ordinary citizens.",
+          "protect small producers from every kind of competition.",
+          "give governments much more revenue.",
+          "make retraining unnecessary."
+        ],
+        "answer": 0,
+        "why": "The critics’ view is at the end of paragraph 3: such agreements “may help large companies more than ordinary citizens”. The other options are the reverse of, or unrelated to, that view."
+      },
+      {
+        "q": "Experts suggest countries prepare before they sign so that",
+        "options": [
+          "tariffs can be raised if exports increase.",
+          "foreign investors can choose their own taxes.",
+          "domestic reforms can be postponed until later.",
+          "workers and farmers who are affected receive support to adapt."
+        ],
+        "answer": 3,
+        "why": "Paragraph 5: workers “need retraining” and farmers “need time and support”, and agreements work best “when they come with domestic reforms”. The other endings are not suggested, and postponing reforms is the opposite of preparing."
+      },
+      {
+        "q": "The passage as a whole suggests that a free trade agreement",
+        "options": [
+          "always helps every group in the economy equally.",
+          "can bring benefits, but it works well only with preparation and supporting reforms.",
+          "should be avoided by developing countries.",
+          "is useful only because it removes tariffs."
+        ],
+        "answer": 1,
+        "why": "The passage lists benefits (2), uneven effects (3), hidden obstacles (4) and the need for preparation (5). It says gains “are not shared equally” and that removing tariffs is “only part of the story”, so the other options are wrong."
       }
     ]
   },
@@ -920,6 +2567,372 @@
     ]
   },
   {
+    "id": "main-idea-4",
+    "title": "Small Loans, Big Responsibilities",
+    "skill": "Main idea",
+    "goal": "Find the main idea of a longer passage and of each paragraph when the writer presents both benefits and risks, and avoid answers that are too narrow, too broad or one-sided.",
+    "goalKm": "ស្វែងរកគំនិតចម្បងនៃអត្ថបទវែង និងនៃកថាខណ្ឌនីមួយៗ នៅពេលអ្នកនិពន្ធបង្ហាញទាំងអត្ថប្រយោជន៍ និងហានិភ័យ ហើយជៀសវាងចម្លើយតូចពេក ធំពេក ឬលំអៀងម្ខាង។",
+    "learn": "<p>In B2 texts the main idea is often a <b>balanced position</b>: the writer weighs advantages against risks. The topic sentence may come <b>second</b>, after a contrast.</p>\n<p><b>Strategies:</b></p>\n<ul>\n<li>Watch the <b>turning words</b>: <i>but</i>, <i>however</i>, <i>yet</i>, <i>although</i>. The main point is usually after them.</li>\n<li>The main idea of a whole passage <b>combines</b> the paragraph ideas. If an option covers only one or two paragraphs, it is too narrow.</li>\n<li>Check the <b>attitude</b>: does the option make the writer more positive or more negative than the text? A balanced text needs a balanced answer.</li>\n<li>Beware of an option that repeats <b>key words</b> but changes the meaning.</li>\n</ul>",
+    "learnKm": "នៅកម្រិត B2 គំនិតចម្បងច្រើនតែមានតុល្យភាព គឺថ្លឹងថ្លែងរវាងអត្ថប្រយោជន៍ និងហានិភ័យ។ ចូរប្រយ័ត្នពាក្យដូចជា but, however, yet ហើយចម្លើយត្រូវសមនឹងអាកប្បកិរិយារបស់អ្នកនិពន្ធ។",
+    "examples": [
+      [
+        "<b>Balanced main idea:</b> <i>Microfinance can help families, but only if lending and borrowing are done carefully.</i>",
+        "covers benefit and risk, as the text does"
+      ],
+      [
+        "<b>Too narrow:</b> <i>A wedding loan is hard to repay.</i>",
+        "one example only"
+      ],
+      [
+        "<b>One-sided:</b> <i>Microfinance harms the poor.</i>",
+        "the text does not say this"
+      ],
+      [
+        "<b>Too broad:</b> <i>Banks and the economy.</i>",
+        "much bigger than the text"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – one-sided.</b> The option is positive only or negative only, but the writer weighs both.</p>\n<p><b class=\"t\">Trap 2 – too narrow.</b> The option is a true detail from one paragraph, not the point of the whole text.</p>\n<p><b class=\"t\">Trap 3 – same words, different meaning.</b> It repeats words from the passage but changes the claim (for example <i>always</i> or <i>cannot</i> added).</p>",
+    "passage": "<h3>Small Loans, Big Responsibilities</h3>\n<p><span class=\"pn\">[1]</span> Microfinance, the practice of offering small loans to people who cannot borrow from ordinary banks, is often described as a tool for reducing poverty. In Cambodia, as in several neighbouring countries, it has grown rapidly, and loans now reach rural households that once had nowhere to borrow except from private lenders who charged very high interest. For a farmer who needs seed, or a market seller who needs stock, a small loan can open an opportunity that would otherwise be closed.</p>\n<p><span class=\"pn\">[2]</span> The benefits are real but uneven. Studies in different countries have found that borrowers who already run a small business often gain, because they invest the money and earn more than the loan costs. For others, results are mixed. A loan taken to buy a motorbike or to pay for a wedding does not produce income, yet it must be repaid on the same schedule, and the family’s budget can become tight.</p>\n<p><span class=\"pn\">[3]</span> This is where household debt becomes a concern. When a family has more than one loan, it may borrow from a second lender to repay the first, and each new loan adds interest. Regulators, aware of the risk, have asked lenders to check a borrower’s total debts and not only the single loan being requested, and some countries have set limits on interest rates. Critics reply that rules are only as good as their enforcement, and that pressure on staff to meet lending targets can lead to careless decisions.</p>\n<p><span class=\"pn\">[4]</span> Defenders of microfinance point out that the answer is not to reduce credit but to improve it. Savings accounts, flexible repayment dates for farmers whose income comes only at harvest, and insurance against crop failure all make borrowing safer. Lenders that offer such services, they argue, tend to see fewer late payments, which benefits both sides.</p>\n<p><span class=\"pn\">[5]</span> Borrowers also have a role. Financial literacy classes, which teach families to compare interest rates and to calculate what they can afford, are now offered by many lenders and community groups. The central lesson is simple: credit is a tool, not income. Used to build something that earns, it can help a household rise; used to cover daily shortfalls without a plan, it can trap it.</p>",
+    "words": [
+      [
+        "microfinance",
+        "small loans and financial services for low-income people",
+        "មីក្រូហិរញ្ញវត្ថុ"
+      ],
+      [
+        "interest",
+        "extra money paid for borrowing money",
+        "ការប្រាក់"
+      ],
+      [
+        "lender",
+        "a person or company that lends money",
+        "អ្នកឱ្យខ្ចី"
+      ],
+      [
+        "repay",
+        "to pay back money that you borrowed",
+        "សងវិញ"
+      ],
+      [
+        "regulator",
+        "an official body that controls an industry",
+        "និយ័តករ"
+      ],
+      [
+        "enforcement",
+        "making sure that rules are obeyed",
+        "ការអនុវត្តច្បាប់"
+      ],
+      [
+        "financial literacy",
+        "knowing how to manage money and credit",
+        "ចំណេះដឹងផ្នែកហិរញ្ញវត្ថុ"
+      ],
+      [
+        "shortfall",
+        "a lack of the money that is needed",
+        "កង្វះខាតប្រាក់"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which sentence best expresses the main idea of the passage?",
+        "options": [
+          "Microfinance is the best way to end poverty.",
+          "Microfinance has grown faster in Cambodia than anywhere else.",
+          "Microfinance can help households, but it also creates debt risks that need careful lending, regulation and borrowing skills.",
+          "Private lenders charge less than microfinance institutions."
+        ],
+        "answer": 2,
+        "why": "The passage describes benefits [1–2], debt risks [3], better products [4] and borrower education [5] → <b>C</b>. A is one-sided; B and D are not stated."
+      },
+      {
+        "q": "What is the main idea of paragraph 1?",
+        "options": [
+          "Microfinance has grown quickly and gives poor households access to loans that were once hard to get.",
+          "Seed is expensive in Cambodia.",
+          "Private lenders have disappeared.",
+          "Ordinary banks refuse all loans."
+        ],
+        "answer": 0,
+        "why": "The paragraph defines microfinance, says it reaches households that once had only high-interest private lenders, and gives examples of use → <b>A</b>. B is a small detail; C and D are not stated (and D is too strong)."
+      },
+      {
+        "q": "What is the main idea of paragraph 2?",
+        "options": [
+          "Borrowers should never buy motorbikes.",
+          "The value of a loan depends on how it is used.",
+          "Small businesses always lose money.",
+          "Weddings are too expensive in many countries."
+        ],
+        "answer": 1,
+        "why": "“The benefits are real but uneven”: borrowers who invest in a business often gain, while loans for spending bring tight budgets → <b>B</b>. A and D are narrow details; C contradicts the paragraph."
+      },
+      {
+        "q": "What is the main idea of paragraph 3?",
+        "options": [
+          "Interest rates should be abolished.",
+          "Lenders are not allowed to check debts.",
+          "Rules about lending are useless.",
+          "Borrowing from several lenders raises the risk of debt, and the measures to limit it are debated."
+        ],
+        "answer": 3,
+        "why": "The paragraph explains how repeated borrowing adds interest, mentions measures by regulators and then critics’ doubts → <b>D</b>. A is not stated; B is the opposite (lenders were asked to check debts); C is too strong since critics say rules are “only as good as their enforcement”."
+      },
+      {
+        "q": "What is the main idea of paragraph 4?",
+        "options": [
+          "Crop failure never happens.",
+          "Credit should be reduced.",
+          "Safer products, not less credit, are the answer according to defenders.",
+          "Late payments are the main cost to lenders."
+        ],
+        "answer": 2,
+        "why": "“The answer is not to reduce credit but to improve it” → <b>C</b>. A is not stated; B is the opposite; D is only a detail, and the text says fewer late payments benefit both sides."
+      },
+      {
+        "q": "Which title best suits the passage?",
+        "options": [
+          "The End of Private Lending",
+          "How to Open a Savings Account",
+          "Why Rural Families Do Not Need Loans",
+          "Microfinance: Opportunity and Risk"
+        ],
+        "answer": 3,
+        "why": "The passage weighs the opportunity of small loans against the risk of debt → <b>D</b>. The other titles are too narrow or contradict the text."
+      },
+      {
+        "q": "According to paragraph 3, what have regulators asked lenders to do?",
+        "options": [
+          "Stop lending to farmers",
+          "Check a borrower’s total debts, not only the new loan",
+          "Set the interest rate at zero",
+          "Meet higher lending targets"
+        ],
+        "answer": 1,
+        "why": "“Regulators… have asked lenders to check a borrower’s total debts and not only the single loan being requested” → <b>B</b>. Targets are a pressure that critics mention, not a regulator’s request."
+      },
+      {
+        "q": "According to paragraph 2, why can a wedding loan create difficulty?",
+        "options": [
+          "It has a higher interest rate than other loans.",
+          "It must be repaid at the end of the year.",
+          "It produces no income, but must be repaid on the same schedule.",
+          "Lenders refuse to give it."
+        ],
+        "answer": 2,
+        "why": "“A loan taken… to pay for a wedding does not produce income, yet it must be repaid on the same schedule” → <b>C</b>. Interest rate, one-year term and refusal are not stated."
+      },
+      {
+        "q": "Which best describes the writer’s overall attitude toward microfinance?",
+        "options": [
+          "Balanced: recognises benefits but warns about risks",
+          "Strongly opposed",
+          "Completely uncritical",
+          "Uninterested"
+        ],
+        "answer": 0,
+        "why": "The writer begins with benefits, then risks, defenders’ answers and borrowers’ role, without taking an extreme side → <b>A</b>. B and C are one-sided; D is not supported because the writer discusses it in detail."
+      },
+      {
+        "q": "According to the final paragraph, what is the central lesson for borrowers?",
+        "options": [
+          "Never borrow more than once.",
+          "Borrow only from community groups.",
+          "Credit can help only farmers.",
+          "Credit is a tool, not income."
+        ],
+        "answer": 3,
+        "why": "“The central lesson is simple: credit is a tool, not income” → <b>D</b>. The other options are not stated; the text says families should use credit to build something that earns."
+      }
+    ]
+  },
+  {
+    "id": "true-or-not-stated-4",
+    "title": "Government Services on a Screen",
+    "skill": "True or not stated",
+    "goal": "Decide whether a statement is true, false or not stated by comparing it closely with the passage, including statements that use limiting words, causes and comparisons.",
+    "goalKm": "សម្រេចថាប្រយោគមួយពិត មិនពិត ឬមិនបានបញ្ជាក់ ដោយប្រៀបធៀបយ៉ាងល្អិតល្អន់ជាមួយអត្ថបទ រួមទាំងពាក្យកំណត់ មូលហេតុ និងការប្រៀបធៀប។",
+    "learn": "<p>At B2 the wrong options are close to the text. Compare <b>every part</b> of the statement with the passage.</p>\n<ul>\n<li><b>True:</b> the passage says the same thing in other words (a paraphrase).</li>\n<li><b>False:</b> the passage says the opposite or a different fact.</li>\n<li><b>Not stated:</b> the topic is in the passage, but this exact information (a reason, a cost, a number, a comparison) is not.</li>\n</ul>\n<p><b>Watch for these changes:</b> <i>may → will</i>, <i>some → all</i>, <i>several → every</i>, <i>one reason → the only reason</i>, <i>and → because</i>. Also watch for <b>invented causes</b>: two facts may both be in the text, but the writer never says that one caused the other.</p>\n<p>Use only the passage, never your own knowledge. A sensible guess is still “not stated”.</p>\n<p>Look at this text: <i>“Some governments keep counters open and train staff to help visitors.”</i></p>",
+    "learnKm": "ជម្រើសខុសនៅជិតអត្ថបទ ដូច្នេះត្រូវប្រៀបធៀបគ្រប់ផ្នែក។ ប្រយ័ត្នពាក្យដូចជា some → all និងមូលហេតុដែលអ្នកនិពន្ធមិនបានលើកឡើង។ ប្រើតែអត្ថបទប៉ុណ្ណោះ មិនមែនចំណេះដឹងផ្ទាល់ខ្លួនទេ។",
+    "examples": [
+      [
+        "<b>True:</b> <i>Some governments help visitors to use the online system.</i>",
+        "paraphrase of “keep counters open and train staff”"
+      ],
+      [
+        "<b>False:</b> <i>All governments have closed their counters.</i>",
+        "the text says <b>some</b> keep counters open"
+      ],
+      [
+        "<b>Not stated:</b> <i>Training staff is very expensive.</i>",
+        "training is mentioned, but its cost is not"
+      ],
+      [
+        "<b>Not stated:</b> <i>Counters are kept open because ministers are afraid of technology.</i>",
+        "an invented reason"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – limiting words.</b> <i>Some</i>, <i>several</i> and <i>may</i> become <i>all</i>, <i>every</i> and <i>will</i>.</p>\n<p><b class=\"t\">Trap 2 – invented cause or comparison.</b> The statement says that one thing is <i>cheaper</i>, <i>better</i> or <i>caused by</i> another, but the writer does not compare or explain.</p>\n<p><b class=\"t\">Trap 3 – your own knowledge.</b> The statement may be true in real life but the passage never says it, so it is “not stated”.</p>",
+    "passage": "<h3>Government Services on a Screen</h3>\n<p><span class=\"pn\">[1]</span> E-government means using digital technology to deliver public services and to communicate with citizens. Instead of queueing at a counter, a person may renew a document, pay a tax or check the status of an application through a website or a mobile application. Governments in several ASEAN countries have introduced such services, and officials generally present them as a way to save time and reduce errors.</p>\n<p><span class=\"pn\">[2]</span> One clear advantage is convenience. A service that is open online is available outside office hours, which is valuable for people who work during the day or live far from a district office. Digital systems also keep an accurate record of each step in a procedure, so an applicant can see where a request is waiting and an official can be asked to explain a delay. Some systems also reduce the number of officials through whose hands a document must pass.</p>\n<p><span class=\"pn\">[3]</span> Convenience, however, does not reach everyone equally. A smartphone and a reliable connection are required, and these cannot be taken for granted in every village. Older citizens and people with little schooling may also find online forms intimidating. For this reason, a number of governments keep counters open and train staff to help visitors use the system, rather than replacing the human service completely.</p>\n<p><span class=\"pn\">[4]</span> A further concern is the security of personal information. When a system stores identity numbers, addresses and tax records, a single failure may expose thousands of people. Experts therefore advise that agencies collect only the data they need, limit the number of officials who may view it, and tell citizens clearly how it will be used. Public confidence, once lost, is difficult to restore.</p>\n<p><span class=\"pn\">[5]</span> Success also depends on good management inside the administration. A website that looks impressive will disappoint users if officials still process the requests slowly behind it. Reviews of such projects often conclude that the most useful reforms combined new software with simpler procedures, so that the online service was not merely the old paperwork placed on a screen. Technology, in other words, supports good administration but cannot replace it.</p>",
+    "words": [
+      [
+        "e-government",
+        "the use of the internet and computers to provide public services",
+        "រដ្ឋាភិបាលអេឡិចត្រូនិក"
+      ],
+      [
+        "application",
+        "a formal request, for example for a document or a licence",
+        "ពាក្យស្នើសុំ"
+      ],
+      [
+        "procedure",
+        "the set of steps for doing an official task",
+        "នីតិវិធី"
+      ],
+      [
+        "intimidating",
+        "making you feel nervous or afraid",
+        "ធ្វើឲ្យភ័យ ឬខ្លាច"
+      ],
+      [
+        "personal information",
+        "private facts about a person, such as an address or ID number",
+        "ព័ត៌មានផ្ទាល់ខ្លួន"
+      ],
+      [
+        "expose",
+        "to make something private visible to others",
+        "បើកចំហ"
+      ],
+      [
+        "confidence",
+        "trust in someone or something",
+        "ទំនុកចិត្ត"
+      ],
+      [
+        "administration",
+        "the people and offices that manage public affairs",
+        "រដ្ឋបាល"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which statement is TRUE according to paragraph 1?",
+        "options": [
+          "Officials generally describe online services as a way to save time and reduce errors.",
+          "Every ASEAN government has introduced online services.",
+          "Online services have replaced all counters in the region.",
+          "Online services are used mainly to collect taxes."
+        ],
+        "answer": 0,
+        "why": "Paragraph 1: “officials generally present them as a way to save time and reduce errors”. The text says “several” ASEAN governments (not every one), and taxes are only one example of a service."
+      },
+      {
+        "q": "The passage does NOT state that",
+        "options": [
+          "an online service can be used outside office hours",
+          "online services have reduced the total number of civil servants",
+          "a smartphone and a reliable connection are required",
+          "agencies are advised to limit the number of officials who can view data"
+        ],
+        "answer": 1,
+        "why": "Paragraph 2 says some systems “reduce the number of officials through whose hands a document must pass”, but nothing is said about the total number of civil servants. The other three statements appear in paragraphs 2, 3 and 4."
+      },
+      {
+        "q": "“In a digital system, an applicant cannot find out where a request is waiting.” According to paragraph 2, this statement is",
+        "options": [
+          "true – the system keeps records only for officials",
+          "not stated – paragraph 2 does not discuss applicants",
+          "true – but only outside office hours",
+          "false – an applicant can see where a request is waiting"
+        ],
+        "answer": 3,
+        "why": "Paragraph 2 says digital systems keep a record “so an applicant can see where a request is waiting”. So the statement is false, not “not stated”."
+      },
+      {
+        "q": "Which statement is TRUE according to paragraph 3?",
+        "options": [
+          "Older citizens cannot use online forms.",
+          "Every village has a reliable connection.",
+          "Some governments keep counters open and train staff to help users.",
+          "Counters have been closed because of the cost of staff."
+        ],
+        "answer": 2,
+        "why": "Paragraph 3: “a number of governments keep counters open and train staff to help visitors”. Older citizens “may” find forms intimidating (not “cannot”), and a reliable connection “cannot be taken for granted in every village”."
+      },
+      {
+        "q": "“Training staff to help visitors is expensive for governments.” According to the passage, this statement is",
+        "options": [
+          "true – paragraph 3 says so",
+          "false – paragraph 3 says training is cheap",
+          "true – but only in villages",
+          "not stated – the passage mentions training but not its cost"
+        ],
+        "answer": 3,
+        "why": "Paragraph 3 says governments train staff, but no cost is given. A sensible guess is still “not stated”."
+      },
+      {
+        "q": "Which statement is TRUE according to paragraph 4?",
+        "options": [
+          "Experts advise agencies to store as much data as possible.",
+          "Experts advise agencies to collect only the data they need.",
+          "A single failure has already exposed thousands of citizens.",
+          "Public confidence is easy to restore after a failure."
+        ],
+        "answer": 1,
+        "why": "The advice is stated: “agencies collect only the data they need”. The failure is a possibility (“may expose”), not a fact, and confidence “is difficult to restore”."
+      },
+      {
+        "q": "The passage does NOT state that experts recommend",
+        "options": [
+          "publishing the names of officials who have viewed personal data",
+          "collecting only the data that is needed",
+          "limiting the number of officials who can view data",
+          "telling citizens how their data will be used"
+        ],
+        "answer": 0,
+        "why": "Paragraph 4 lists three pieces of advice: collect only needed data, limit officials who may view it, and tell citizens how it will be used. Publishing the names of officials is not mentioned."
+      },
+      {
+        "q": "Which statement is TRUE according to paragraph 5?",
+        "options": [
+          "A website that looks impressive guarantees satisfied users.",
+          "Reviews have proved that old paperwork is better than software.",
+          "The most useful reforms combined new software with simpler procedures.",
+          "Officials process online requests faster than paper requests."
+        ],
+        "answer": 2,
+        "why": "Paragraph 5: “the most useful reforms combined new software with simpler procedures”. An impressive website “will disappoint users” if officials are slow, and the text makes no comparison of speed between online and paper requests."
+      },
+      {
+        "q": "“A website that looks impressive will satisfy users whatever happens behind it.” According to paragraph 5, this statement is",
+        "options": [
+          "false – users will be disappointed if officials process requests slowly",
+          "true – appearance is the most important feature",
+          "not stated – paragraph 5 does not mention websites",
+          "true – if the software is new"
+        ],
+        "answer": 0,
+        "why": "Paragraph 5 says the opposite: such a website “will disappoint users if officials still process the requests slowly behind it”."
+      },
+      {
+        "q": "Which conclusion is supported by the passage as a whole?",
+        "options": [
+          "Technology should replace all human service as soon as possible.",
+          "E-government is too risky for any government to use.",
+          "Technology can improve public services, but it works best together with support and sound management.",
+          "Online services are cheaper than counters in every country."
+        ],
+        "answer": 2,
+        "why": "The passage gives advantages (2) but also limits: unequal access (3), security risks (4) and the need for good management (5). It ends with “Technology … supports good administration but cannot replace it”. Costs in every country are never discussed."
+      }
+    ]
+  },
+  {
     "id": "order-of-events-4",
     "title": "Seven Desks, Three Signatures",
     "skill": "Order of events",
@@ -1103,6 +3116,372 @@
     ]
   },
   {
+    "id": "summary-matching-4",
+    "title": "Rethinking the Annual Performance Review",
+    "skill": "Summary matching",
+    "goal": "Match each paragraph, or the whole passage, with the summary that covers all of its main points in different words, and reject summaries that are too narrow, too strong, not stated or about another paragraph.",
+    "goalKm": "ផ្គូផ្គងកថាខណ្ឌនីមួយៗ ឬអត្ថបទទាំងមូល ជាមួយសេចក្ដីសង្ខេបដែលគ្របដណ្ដប់ចំណុចសំខាន់ៗទាំងអស់ដោយប្រើពាក្យផ្សេង ហើយបដិសេធសេចក្ដីសង្ខេបដែលតូចពេក ខ្លាំងពេក មិនមានក្នុងអត្ថបទ ឬនិយាយអំពីកថាខណ្ឌផ្សេង។",
+    "learn": "<p>A good summary is <b>shorter</b> than the paragraph, covers its <b>main point and the link between its details</b>, and uses <b>paraphrase</b>. At B2 level the wrong summaries are very close to the right one.</p>\n<p><b>Strategies:</b></p>\n<ul>\n<li>First, write the point of the paragraph in about six words: <i>problem → response</i>, <i>claim → evidence</i>, <i>two aims in conflict</i>.</li>\n<li>Check <b>both halves</b>. Many paragraphs have two parts (a problem and a solution). A summary that gives only one part is too narrow.</li>\n<li>Reject <b>strong words</b> that the paragraph does not use: <i>always</i>, <i>only</i>, <i>should be abolished</i>, <i>proves</i>.</li>\n<li>Match the <b>paragraph number</b>: a good summary of paragraph 3 can be a wrong answer for paragraph 4.</li>\n<li>For a <b>whole-text</b> summary, the option must cover the problems <b>and</b> the response, not just the first paragraph.</li>\n</ul>",
+    "learnKm": "សេចក្ដីសង្ខេបល្អ ត្រូវគ្របដណ្ដប់ចំណុចចម្បង និងទំនាក់ទំនងរវាងព័ត៌មានលម្អិត ដោយប្រើពាក្យផ្សេង។ សូមពិនិត្យពាក្យខ្លាំងៗ (always, only) និងលេខកថាខណ្ឌ។",
+    "examples": [
+      [
+        "<b>Paragraph:</b> <i>Long queues discourage citizens. Offices now give numbered tickets and show waiting times on a screen.</i>",
+        ""
+      ],
+      [
+        "<b>Good summary:</b> <i>Offices are reducing the frustration of waiting by organising queues better.</i>",
+        "both parts: problem and response, in new words"
+      ],
+      [
+        "<b>Too narrow:</b> <i>Offices give numbered tickets.</i>",
+        "only the second half"
+      ],
+      [
+        "<b>Too strong:</b> <i>Citizens never wait any more.</i>",
+        "not stated; the text says offices are trying to reduce waiting"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – too narrow.</b> It is true, but covers only one detail or one half of the paragraph.</p>\n<p><b class=\"t\">Trap 2 – too strong or not stated.</b> It adds <i>always</i>, <i>never</i>, <i>only</i> or an idea the paragraph does not give.</p>\n<p><b class=\"t\">Trap 3 – from another paragraph.</b> It is a perfect summary – of a different paragraph.</p>",
+    "passage": "<h3>Rethinking the Annual Performance Review</h3>\n<p><span class=\"pn\">[1]</span> Performance reviews are a familiar ritual in public offices: once a year, a supervisor completes a form, meets each staff member for a short conversation, and files the result. In theory, the review is a chance to recognise good work and to plan improvement. In practice, many employees regard it as a formality, and many supervisors complete it quickly in order to return to more urgent tasks. The form is filed, the year continues, and little changes.</p>\n<p><span class=\"pn\">[2]</span> The weakness of the annual review lies in its timing. A comment about a mistake in March, delivered in December, is of little use to anyone; the employee has forgotten the details, and may feel that the criticism comes as a surprise. Praise suffers the same fate. Organisations that wish reviews to change behaviour are therefore replacing the single yearly meeting with short, frequent conversations about current tasks.</p>\n<p><span class=\"pn\">[3]</span> Fairness is a second concern. Ratings given by a single supervisor can reflect personal preferences rather than results, and staff who are quiet or work far from the manager’s desk may be noticed less. To reduce this risk, some institutions ask supervisors to cite specific examples for every rating, and some collect comments from colleagues as well. These steps take time, but they make it harder to justify a rating that is based on impression alone.</p>\n<p><span class=\"pn\">[4]</span> There is also the question of purpose. When the same review decides pay or promotion and is expected to support honest discussion of weaknesses, the two aims pull in opposite directions: employees who fear losing a bonus will hide difficulties instead of discussing them. Some employers therefore separate the two, using one conversation for development and another, later, for decisions about rewards.</p>\n<p><span class=\"pn\">[5]</span> No system is perfect, and a well-designed form cannot replace a manager who is willing to listen. Research on workplaces repeatedly finds that the quality of the relationship between supervisor and employee matters more than the format of the review. The practical advice is modest: keep the process simple, speak often, give evidence, and make sure that people understand how the results will be used.</p>",
+    "words": [
+      [
+        "performance review",
+        "a meeting and report that assess how well someone works",
+        "ការវាយតម្លៃការអនុវត្តការងារ"
+      ],
+      [
+        "formality",
+        "something done only because it is required",
+        "ទម្រង់ការ"
+      ],
+      [
+        "justify",
+        "to give a good reason for",
+        "បង្ហាញហេតុផលត្រឹមត្រូវ"
+      ],
+      [
+        "rating",
+        "a score or grade given to someone’s work",
+        "ពិន្ទុវាយតម្លៃ"
+      ],
+      [
+        "cite",
+        "to mention as evidence",
+        "លើកយក (ជាភស្តុតាង)"
+      ],
+      [
+        "promotion",
+        "a move to a higher position",
+        "ការដំឡើងតួនាទី"
+      ],
+      [
+        "bonus",
+        "extra money given as a reward",
+        "ប្រាក់រង្វាន់"
+      ],
+      [
+        "development",
+        "help for a person to improve their skills",
+        "ការអភិវឌ្ឍសមត្ថភាព"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which sentence best summarises paragraph 1?",
+        "options": [
+          "Performance reviews are always completed very quickly.",
+          "Reviews are meant to be useful, but they are often treated as a routine formality.",
+          "Supervisors dislike meeting their staff.",
+          "Employees fill in their own review forms."
+        ],
+        "answer": 1,
+        "why": "The paragraph says reviews are “in theory” a chance to recognise work and plan improvement, but “in practice” are a formality → <b>B</b>. A is too strong (“many”, not “always”); C and D are not stated."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 2?",
+        "options": [
+          "Praise is more important than criticism.",
+          "Employees forget every detail of their work.",
+          "Reviews should be abolished.",
+          "Yearly feedback comes too late to change behaviour, so frequent short conversations are replacing it."
+        ],
+        "answer": 3,
+        "why": "The weakness is timing (March comment in December), and organisations are moving to frequent conversations → <b>D</b>. A is not stated; B is too strong and too narrow; C is stronger than the text, which only replaces the single yearly meeting."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 3?",
+        "options": [
+          "Fairness concerns are being addressed by asking for specific examples and wider comments.",
+          "Colleagues should decide each person’s pay.",
+          "Employees who fear losing a bonus hide difficulties.",
+          "Staff who work far from the manager should be moved."
+        ],
+        "answer": 0,
+        "why": "The paragraph is about the risk of unfair ratings and steps such as citing examples and collecting colleagues’ comments → <b>A</b>. B and D are not stated; C summarises paragraph 4."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 4?",
+        "options": [
+          "Annual reviews give feedback too late.",
+          "Employees prefer bonuses to promotion.",
+          "Using one review both for honest discussion and for deciding rewards creates a conflict, so some employers separate them.",
+          "Reviews should take place later in the year."
+        ],
+        "answer": 2,
+        "why": "The two aims “pull in opposite directions”, so some employers separate development from reward → <b>C</b>. A summarises paragraph 2; B is not stated; D picks up the word “later” but changes the point."
+      },
+      {
+        "q": "Which sentence best summarises paragraph 5?",
+        "options": [
+          "A well-designed form is all an organisation needs.",
+          "The relationship between manager and employee matters more than the form, so the process should be simple and open.",
+          "Managers should avoid frequent conversations.",
+          "Research proves that reviews improve pay."
+        ],
+        "answer": 1,
+        "why": "“A well-designed form cannot replace a manager who is willing to listen”; the advice is to keep it simple, speak often and give evidence → <b>B</b>. A and C are the opposite; D is not stated."
+      },
+      {
+        "q": "Which sentence best summarises the whole passage?",
+        "options": [
+          "Traditional reviews often fail because of timing, fairness and conflicting purposes, but practical changes and good manager–employee relationships can improve them.",
+          "Performance reviews are fair and effective in most public offices.",
+          "Pay by results should replace reviews.",
+          "Supervisors are the only reason reviews fail."
+        ],
+        "answer": 0,
+        "why": "The passage presents three weaknesses (timing [2], fairness [3], purpose [4]) with responses, and ends with the importance of relationships → <b>A</b>. B is opposite; C is not stated; D is too strong."
+      },
+      {
+        "q": "Which statement best summarises paragraphs 2 and 3 together?",
+        "options": [
+          "Both argue that reviews should be abolished.",
+          "Both say that colleagues should write the whole review.",
+          "Both describe how reviews decide promotion.",
+          "Both describe weaknesses of the traditional review – late feedback and possible unfairness – and ways to reduce them."
+        ],
+        "answer": 3,
+        "why": "Paragraph 2 deals with timing and paragraph 3 with fairness, each followed by a response → <b>D</b>. A is too strong; B distorts paragraph 3 (colleagues only add comments) and is not in paragraph 2; C belongs to paragraph 4."
+      },
+      {
+        "q": "According to paragraph 4, why may employees hide difficulties?",
+        "options": [
+          "They do not know what their weaknesses are.",
+          "Supervisors forbid such discussions.",
+          "The review may decide their bonus or promotion, so admitting problems could cost them.",
+          "Difficulties are discussed in a different meeting."
+        ],
+        "answer": 2,
+        "why": "“Employees who fear losing a bonus will hide difficulties” when the same review decides rewards → <b>C</b>. A and B are not stated; D describes the solution some employers use, not the reason for hiding."
+      },
+      {
+        "q": "According to paragraph 3, what do some institutions ask supervisors to do?",
+        "options": [
+          "Cite specific examples for each rating",
+          "Rate their own supervisors",
+          "Move quiet staff closer to their desks",
+          "Replace ratings with salary reviews"
+        ],
+        "answer": 0,
+        "why": "“Some institutions ask supervisors to cite specific examples for every rating” → <b>A</b>. The other options are not mentioned."
+      },
+      {
+        "q": "What would the writer most likely say about an office that introduces a better form but whose managers do not listen?",
+        "options": [
+          "It no longer needs forms.",
+          "Its managers should be replaced every year.",
+          "It is likely to see little improvement.",
+          "Its reviews will be useful only for promotion."
+        ],
+        "answer": 2,
+        "why": "“A well-designed form cannot replace a manager who is willing to listen”, and the relationship matters more than the format → <b>C</b>. The other statements are not supported."
+      }
+    ]
+  },
+  {
+    "id": "words-from-context-5",
+    "title": "The Future of the Garment Industry",
+    "skill": "Words from context",
+    "goal": "Work out the meaning of more difficult words and phrases from definitions, examples, contrast and the logic of the sentence, and test your answer by substitution.",
+    "goalKm": "ទាយន័យពាក្យ និងឃ្លាដែលពិបាកជាងមុន ពីនិយមន័យ ឧទាហរណ៍ ភាពផ្ទុយ និងតក្កវិជ្ជានៃប្រយោគ ហើយសាកល្បងចម្លើយដោយជំនួសពាក្យ។",
+    "learn": "<p>B2 texts contain more abstract and formal words, so use <b>several clues together</b>.</p>\n<ul>\n<li><b>Definition clues:</b> <i>meaning, that is, or, a comma or dash</i> – the writer explains the word.</li>\n<li><b>Example clues:</b> <i>such as, for example</i> – the examples show the meaning of the general word.</li>\n<li><b>Contrast clues:</b> <i>whereas, but, yet</i> – the word is the opposite of the other idea.</li>\n<li><b>Word-part clues:</b> prefix and suffix, for example <i>dis-place</i> (move away), <i>divers-ify</i> (make varied).</li>\n<li><b>Logic clues:</b> ask what the sentence <i>needs</i>. If the text says <i>“factories can lose work almost overnight”</i>, the missing word must mean something like <i>easily harmed</i>.</li>\n</ul>\n<p>Always <b>test by substitution</b>: put your meaning in place of the word. A word may have several meanings; choose the one that fits <b>this</b> text.</p>\n<p>Look at this text: <i>“Optimists expect new jobs, whereas pessimists fear that machines will displace workers.”</i></p>",
+    "learnKm": "ប្រើតម្រុយច្រើនរួមគ្នា៖ និយមន័យ ឧទាហរណ៍ ភាពផ្ទុយ (whereas, but) និងផ្នែកនៃពាក្យ (prefix/suffix)។ ចុងក្រោយ សូមដាក់ន័យដែលទាយជំនួសពាក្យក្នុងប្រយោគ ដើម្បីពិនិត្យថាសមឬអត់។",
+    "examples": [
+      [
+        "<i>Optimists expect new jobs, <u>whereas</u> pessimists fear that machines will <u>displace</u> workers.</i>",
+        "contrast clue: displace is the opposite of “create jobs” → <b>force out of work</b>"
+      ],
+      [
+        "<i>Automation, <u>meaning</u> machines that perform tasks done by hand, …</i>",
+        "definition clue: <b>using machines instead of people</b>"
+      ],
+      [
+        "<i>…incentives, <u>such as</u> reduced taxes for firms that upgrade.</i>",
+        "example clue: an incentive is <b>something that encourages an action</b>"
+      ],
+      [
+        "<b>Word part:</b> <i>dis-place</i>",
+        "dis- = away; place = position → <b>move away from a position or job</b>"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – a common meaning that does not fit.</b> The word has a more familiar meaning, but it does not make sense in this sentence.</p>\n<p><b class=\"t\">Trap 2 – an opposite meaning.</b> The option is the opposite of the right answer. Check contrast words such as <i>whereas</i> and <i>yet</i>.</p>\n<p><b class=\"t\">Trap 3 – a word that is only related.</b> The option belongs to the same topic (factories, trade) but does not replace the word in the sentence.</p>",
+    "passage": "<h3>The Future of the Garment Industry</h3>\n<p><span class=\"pn\">[1]</span> The garment industry has been one of the main engines of export growth in Cambodia for decades, offering jobs to many young workers, especially women from rural areas. Yet its future is far from guaranteed. The sector is highly vulnerable to changes outside the country’s control: if a major buyer reduces its orders, or if a trade preference is withdrawn, factories can lose work almost overnight and thousands of families feel the effect.</p>\n<p><span class=\"pn\">[2]</span> One source of uncertainty is that demand is volatile. Fashion trends change quickly, and international brands often place orders at short notice, then cancel them when sales disappoint. Such unpredictable swings make it hard for owners to plan production and for workers to rely on a stable income from one season to the next.</p>\n<p><span class=\"pn\">[3]</span> Technology adds another challenge. Automation, meaning machines that perform tasks previously done by hand, is spreading, particularly in cutting and packing. Experts disagree about its effects. Optimists believe that it will create new, better-paid posts in maintenance and quality control, whereas pessimists warn that it may displace thousands of sewing-line workers who lack the skills for these roles.</p>\n<p><span class=\"pn\">[4]</span> Buyers are also becoming more demanding about ethics. Many now insist on compliance with standards on wages, working hours and safety, and they send inspectors to check that the rules are followed. Factories that meet these requirements may win long-term contracts, but meeting them involves costs, which smaller firms find hard to bear.</p>\n<p><span class=\"pn\">[5]</span> To remain resilient, that is, able to recover quickly from shocks, the industry is encouraged to move up the value chain. Instead of sewing garments from fabric supplied by foreign buyers, factories could learn to design, source materials and make higher-quality items that earn more per piece. Training programmes and incentives for investment, such as reduced taxes for firms that upgrade their machinery, can support this shift. Diversifying into other products, for example bags, footwear and electronic components, would also reduce dependence on a single type of order. The transition will not be easy, but an industry able to adapt is more likely to survive than one that waits for the past to return.</p>",
+    "words": [
+      [
+        "vulnerable",
+        "easily harmed or damaged",
+        "ងាយរងគ្រោះ"
+      ],
+      [
+        "volatile",
+        "changing quickly and unpredictably",
+        "មិនស្ថិតស្ថេរ ប្រែប្រួលលឿន"
+      ],
+      [
+        "automation",
+        "using machines to do work that people did",
+        "ស្វ័យប្រវត្តិកម្ម"
+      ],
+      [
+        "displace",
+        "to force someone or something out of their position or job",
+        "ធ្វើឲ្យបាត់បង់កន្លែង ឬការងារ"
+      ],
+      [
+        "compliance",
+        "following rules, laws or standards",
+        "ការអនុលោម តាមច្បាប់ ឬស្តង់ដារ"
+      ],
+      [
+        "resilient",
+        "able to recover quickly from difficulties",
+        "អាចងើបឡើងវិញបានលឿន"
+      ],
+      [
+        "incentive",
+        "something that encourages people to act",
+        "ការលើកទឹកចិត្ត"
+      ],
+      [
+        "diversify",
+        "to add variety, especially by doing or selling different things",
+        "ធ្វើពិពិធកម្ម"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "In paragraph 1, the word <u>vulnerable</u> is closest in meaning to",
+        "options": [
+          "easily harmed",
+          "well protected",
+          "very profitable",
+          "widely respected"
+        ],
+        "answer": 0,
+        "why": "The clue after the colon: “if a major buyer reduces its orders … factories can lose work almost overnight”. This shows the sector is <b>easily harmed</b>. “Well protected” is the opposite."
+      },
+      {
+        "q": "In paragraph 2, the word <u>volatile</u> means",
+        "options": [
+          "rising slowly",
+          "changing quickly and unpredictably",
+          "very low",
+          "controlled by governments"
+        ],
+        "answer": 1,
+        "why": "The clues are “Fashion trends change quickly”, orders placed at short notice and then cancelled, and “unpredictable swings”. All describe sudden, unpredictable change."
+      },
+      {
+        "q": "In paragraph 5, the verb <u>source</u> (“source materials”) means",
+        "options": [
+          "check the quality of",
+          "be the origin of",
+          "find and obtain",
+          "sell to foreign buyers"
+        ],
+        "answer": 2,
+        "why": "Factories that now sew “fabric supplied by foreign buyers” could instead <b>source</b> materials themselves – find and obtain them → <b>C</b>. “Be the origin of” is the more familiar noun meaning of <i>source</i>, which does not fit here."
+      },
+      {
+        "q": "In paragraph 3, the word <u>displace</u> means",
+        "options": [
+          "train for a better job",
+          "pay more money to",
+          "send to another country",
+          "force out of work"
+        ],
+        "answer": 3,
+        "why": "Optimists expect “new, better-paid posts”, <i>whereas</i> pessimists warn that machines may displace workers “who lack the skills for these roles”. The contrast shows displace means to <b>force workers out</b> of their jobs. Training for a better job is what optimists expect."
+      },
+      {
+        "q": "In paragraph 4, <u>compliance</u> with standards means",
+        "options": [
+          "arguing against the rules",
+          "following the rules that buyers set",
+          "paying for the inspectors",
+          "changing the standards every year"
+        ],
+        "answer": 1,
+        "why": "Buyers “insist on compliance with standards” and “send inspectors to check that the rules are followed”. Compliance therefore means <b>following</b> the rules."
+      },
+      {
+        "q": "In paragraph 4, the phrase <u>hard to bear</u> suggests that smaller firms",
+        "options": [
+          "find the costs difficult to pay",
+          "refuse to meet the standards",
+          "enjoy the extra costs",
+          "do not know about the inspectors"
+        ],
+        "answer": 0,
+        "why": "The sentence says meeting the standards “involves costs, which smaller firms find hard to bear”. To bear a cost is to <b>manage to pay it</b>, so it is difficult for them. The text does not say that they refuse or do not know."
+      },
+      {
+        "q": "In paragraph 5, <u>resilient</u> is explained as",
+        "options": [
+          "able to produce very cheap goods",
+          "protected from all competition",
+          "owned by foreign investors",
+          "able to recover quickly from shocks"
+        ],
+        "answer": 3,
+        "why": "The writer gives a definition after the comma: “that is, able to recover quickly from shocks”."
+      },
+      {
+        "q": "In paragraph 5, to <u>move up the value chain</u> means to",
+        "options": [
+          "move factories to a higher place",
+          "sew garments faster than before",
+          "make products that earn more money for each piece",
+          "buy more fabric from foreign buyers"
+        ],
+        "answer": 2,
+        "why": "The next sentence explains it: “Instead of sewing garments from fabric supplied by foreign buyers, factories could learn to design, source materials and make higher-quality items that earn more per piece.”"
+      },
+      {
+        "q": "In paragraph 5, <u>incentives</u> for investment are",
+        "options": [
+          "fines for firms that do not invest",
+          "taxes paid by foreign companies",
+          "orders placed by international brands",
+          "benefits that encourage firms to invest"
+        ],
+        "answer": 3,
+        "why": "The example clue is “such as reduced taxes for firms that upgrade their machinery”. Reduced taxes are a <b>benefit</b> that encourages action, not a fine or a tax."
+      },
+      {
+        "q": "In paragraph 5, <u>diversifying</u> into other products means",
+        "options": [
+          "making a wider variety of products",
+          "making fewer products than before",
+          "making the same product more cheaply",
+          "exporting only to a single buyer"
+        ],
+        "answer": 0,
+        "why": "The examples “bags, footwear and electronic components” are different products, and the aim is to “reduce dependence on a single type of order”. Diversifying means adding <b>variety</b>."
+      }
+    ]
+  },
+  {
     "id": "reference-words-5",
     "title": "Zones of Opportunity, Zones of Risk",
     "skill": "Reference words",
@@ -1282,6 +3661,372 @@
         ],
         "answer": 2,
         "why": "The passage presents supporters’ and critics’ views and concludes that “a zone alone does not produce development”; its value “depends on how it is connected to the rest of the economy” → <b>C</b>. A and D are narrow; B is too strong."
+      }
+    ]
+  },
+  {
+    "id": "writers-purpose-5",
+    "title": "More Than Roads: Making Transport Corridors Work",
+    "skill": "Writer's purpose",
+    "goal": "Explain why the writer includes an example, a comparison, a contrast or a paragraph, and decide the overall purpose and tone of a longer text.",
+    "goalKm": "ពន្យល់ហេតុអ្វីអ្នកនិពន្ធដាក់ឧទាហរណ៍ ការប្រៀបធៀប ឬកថាខណ្ឌមួយ ហើយកំណត់គោលបំណងសរុប និងសម្លេងនៃអត្ថបទវែង។",
+    "learn": "<p>A <b>purpose question</b> asks <i>why</i> the writer does something, not <i>what</i> the text says. Use a <b>purpose verb</b> in your answer: <i>to define, to illustrate, to contrast, to criticise, to warn, to persuade, to summarise, to propose</i>.</p>\n<p><b>Strategies:</b></p>\n<ul>\n<li>Read the <b>sentence before and after</b> the part in the question. An example almost always <b>illustrates</b> the point next to it.</li>\n<li>Signals: <i>for example</i> → illustrate; <i>however</i>, <i>in contrast</i> → contrast; <i>critics note</i> → present an opposing view; <i>therefore</i> → conclude.</li>\n<li>For <b>overall purpose</b>, ask: does the writer mainly inform, persuade or warn? The options often differ in only <b>one verb</b>.</li>\n<li>For <b>tone</b>, look at adjectives and the balance of opinions: <i>balanced</i>, <i>critical</i>, <i>enthusiastic</i>, <i>cautious</i>.</li>\n</ul>",
+    "learnKm": "សំណួរគោលបំណងសួរថា ហេតុអ្វីអ្នកនិពន្ធធ្វើបែបនេះ មិនមែនសួរថាអត្ថបទនិយាយអ្វីទេ។ ចូរប្រើកិរិយាសព្ទគោលបំណង (to illustrate, to contrast, to warn) ហើយមើលប្រយោគមុន និងក្រោយ។",
+    "examples": [
+      [
+        "<i>Many offices are crowded. <b>For example</b>, one office serves 200 citizens a day.</i>",
+        "purpose of the example: <b>to illustrate</b> the point"
+      ],
+      [
+        "<i>Reforms help citizens. <b>However</b>, they cost money.</i>",
+        "purpose of the second sentence: <b>to contrast / to add a limit</b>"
+      ],
+      [
+        "<i><b>Critics note</b> that fees are high.</i>",
+        "purpose: <b>to present an opposing view</b>"
+      ],
+      [
+        "<i>Officials should publish the fees <b>so that</b> citizens know what to pay.</i>",
+        "purpose of the whole text: <b>to recommend</b>"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – describing instead of explaining.</b> The option says <i>what</i> the sentence says, not <i>why</i> the writer included it.</p>\n<p><b class=\"t\">Trap 2 – wrong verb.</b> The option has the right topic but the wrong purpose (for example <i>to criticise</i> instead of <i>to warn</i>).</p>\n<p><b class=\"t\">Trap 3 – too extreme.</b> The option says the writer <i>rejects</i> or <i>condemns</i> something when the writer is only cautious.</p>",
+    "passage": "<h3>More Than Roads: Making Transport Corridors Work</h3>\n<p><span class=\"pn\">[1]</span> A container loaded in a factory near Phnom Penh may travel to a port, then across an ocean, and finally reach a shop shelf on another continent. Every step has a cost in time and money, and the sum of those costs is what economists call logistics. For a small, trade-dependent economy, logistics can matter as much as tariffs: a country with cheap labour but slow, unreliable transport will struggle to compete with one that moves goods quickly.</p>\n<p><span class=\"pn\">[2]</span> This is why governments and regional bodies speak so often of corridors. A transport corridor is not a single road but a connected system of roads, railways, ports, border posts and storage areas along a route that carries heavy traffic between economic centres. Within the Greater Mekong Subregion, and under ASEAN’s plans for connectivity, several such routes link neighbouring countries to each other and to the sea.</p>\n<p><span class=\"pn\">[3]</span> Building the physical route is only half of the task. A highway that ends at a border where trucks wait for days brings few benefits. Customs procedures, vehicle standards and licensing rules differ between countries, and unless they are harmonised, goods must be unloaded and reloaded at each frontier. For this reason, many trade specialists argue that agreements on paperwork deserve as much attention as agreements on concrete.</p>\n<p><span class=\"pn\">[4]</span> Critics raise other concerns. New roads can bring trade to a region, but they may also bring heavy traffic, noise and accidents to the villages beside them. Farmers whose land is taken for construction may receive compensation that is late or inadequate, and a corridor may draw business to large cities while leaving small towns on the route with little to sell. Such effects are not an argument against investment, but they show why careful planning and consultation are required.</p>\n<p><span class=\"pn\">[5]</span> Looking ahead, the challenge is to ensure that corridors serve people as well as cargo. That requires measuring success not only by the volume of goods carried but also by whether local producers can reach new markets, whether travel is safer, and whether the costs are shared fairly. A corridor that moves containers efficiently but leaves its neighbours worse off has solved only part of the problem.</p>",
+    "words": [
+      [
+        "logistics",
+        "the organisation of moving and storing goods",
+        "ភស្តុភារកម្ម"
+      ],
+      [
+        "tariff",
+        "a tax on imported goods",
+        "ពន្ធគយ"
+      ],
+      [
+        "corridor",
+        "a main route linking economic centres",
+        "ច្រករបៀង"
+      ],
+      [
+        "connectivity",
+        "the links between places or systems",
+        "ការតភ្ជាប់"
+      ],
+      [
+        "customs",
+        "the control of goods crossing a border",
+        "គយ"
+      ],
+      [
+        "harmonise",
+        "to make rules similar in different places",
+        "សម្របសម្រួលឱ្យស្របគ្នា"
+      ],
+      [
+        "compensation",
+        "money paid for loss or damage",
+        "សំណង"
+      ],
+      [
+        "consultation",
+        "asking people for their opinions before deciding",
+        "ការពិគ្រោះយោបល់"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Why does the writer begin with the journey of a container?",
+        "options": [
+          "To advertise a shipping company",
+          "To criticise factory owners",
+          "To prove that goods travel only by sea",
+          "To show how many costly steps make up logistics"
+        ],
+        "answer": 3,
+        "why": "The journey has “every step… a cost in time and money”, and the sum is called logistics → <b>D</b>. The writer does not advertise or criticise anyone; the journey also includes a port and a shop, so C is wrong."
+      },
+      {
+        "q": "Why does the writer compare a country with cheap labour and slow transport with one that moves goods quickly?",
+        "options": [
+          "To show that efficient transport can matter as much as other advantages",
+          "To argue that labour should be expensive",
+          "To compare Cambodia with a European country",
+          "To explain how tariffs are calculated"
+        ],
+        "answer": 0,
+        "why": "The point is that “logistics can matter as much as tariffs”; cheap labour alone is not enough → <b>A</b>. The text does not discuss wages as a goal, a specific European country or tariff calculation."
+      },
+      {
+        "q": "What is the main purpose of paragraph 2?",
+        "options": [
+          "To list the members of ASEAN",
+          "To argue that roads are better than railways",
+          "To define a corridor and explain what it includes",
+          "To warn about heavy traffic"
+        ],
+        "answer": 2,
+        "why": "“A transport corridor is not a single road but a connected system…” → <b>C</b>, a definition with examples of regional routes. The other purposes are not found in the paragraph."
+      },
+      {
+        "q": "Why does the writer mention a highway that ends at a border where trucks wait for days?",
+        "options": [
+          "To criticise road builders",
+          "To illustrate that building the road alone does not secure the benefits",
+          "To suggest that border officials are lazy",
+          "To recommend closing borders"
+        ],
+        "answer": 1,
+        "why": "The sentence supports “building the physical route is only half of the task” → <b>B</b>. The writer blames neither builders nor officials; the problem is rules and procedures."
+      },
+      {
+        "q": "What is the purpose of the phrase “agreements on paperwork deserve as much attention as agreements on concrete”?",
+        "options": [
+          "To stress that rules and procedures are as important as construction",
+          "To say that concrete is too expensive",
+          "To suggest that officials should stop building roads",
+          "To show that paperwork is boring"
+        ],
+        "answer": 0,
+        "why": "“Paperwork” stands for customs and licensing rules, “concrete” for roads, and the sentence gives them equal weight → <b>A</b>. It does not say to stop building (C) or comment on cost or boredom."
+      },
+      {
+        "q": "What is the main purpose of paragraph 4?",
+        "options": [
+          "To argue against all investment in roads",
+          "To compare big cities with small towns",
+          "To describe how compensation is calculated",
+          "To present possible negative effects that planners must consider"
+        ],
+        "answer": 3,
+        "why": "The paragraph lists traffic, accidents, late compensation and uneven benefits, and ends with the need for careful planning → <b>D</b>. A is contradicted by the sentence “not an argument against investment”; B and C are only details."
+      },
+      {
+        "q": "Why does the writer say “Such effects are not an argument against investment”?",
+        "options": [
+          "To defend late compensation",
+          "To claim that the effects are imaginary",
+          "To make clear that the writer wants careful planning, not to reject corridors",
+          "To change the subject"
+        ],
+        "answer": 2,
+        "why": "The sentence is followed by “but they show why careful planning and consultation are required” → <b>C</b>. The writer treats the effects as real (so B is wrong) and does not defend late payment."
+      },
+      {
+        "q": "What is the overall purpose of the passage?",
+        "options": [
+          "To persuade readers to invest in logistics companies",
+          "To explain that corridors need good procedures and fair planning as well as roads",
+          "To describe the history of the Mekong",
+          "To criticise regional organisations"
+        ],
+        "answer": 1,
+        "why": "The passage defines corridors, adds that procedures matter, presents concerns and calls for fair planning → <b>B</b>. The other purposes are not supported."
+      },
+      {
+        "q": "Which word best describes the tone of the passage?",
+        "options": [
+          "Balanced and analytical",
+          "Angry",
+          "Humorous",
+          "Hopeless"
+        ],
+        "answer": 0,
+        "why": "The writer weighs benefits and concerns in a measured way → <b>A</b>. Nothing in the text is angry, humorous or hopeless."
+      },
+      {
+        "q": "Why is the last paragraph included?",
+        "options": [
+          "To apologise for earlier criticism",
+          "To argue that corridors have failed",
+          "To propose wider measures of success than the volume of cargo",
+          "To repeat the cost of a container"
+        ],
+        "answer": 2,
+        "why": "“That requires measuring success not only by the volume of goods carried but also by…” → <b>C</b>. The writer does not apologise or say corridors have failed (“solved only part of the problem”)."
+      }
+    ]
+  },
+  {
+    "id": "simple-inference-5",
+    "title": "Empty Desks",
+    "skill": "Simple inference",
+    "goal": "Make safe inferences from clues, indirect statements and quotations, and distinguish a logical inference from a stated fact or a wild guess.",
+    "goalKm": "ធ្វើការសន្និដ្ឋានដោយសុវត្ថិភាព ពីតម្រុយ ប្រយោគប្រយោល និងសម្ដីដកស្រង់ ហើយបែងចែកការសន្និដ្ឋានដែលសមហេតុផល ពីការពិតដែលបានបញ្ជាក់ ឬការទាយបន្លំ។",
+    "learn": "<p>An <b>inference</b> is a conclusion that the text <b>strongly suggests</b> but does not say directly.</p>\n<ul>\n<li><b>Combine two clues.</b> “Attendance fell at rice-planting time” + “families need children in the fields” → the absences are linked to farm work.</li>\n<li><b>Read the words behind the words.</b> <i>Quietly</i> suggests “without being noticed”; <i>even</i> suggests “surprising”; <i>assumed</i> suggests “thought without checking, perhaps wrongly”.</li>\n<li><b>Think about why.</b> Why did the writer include this example or quotation? What does it show about the person’s beliefs?</li>\n<li><b>Test it.</b> A good inference needs <b>evidence in the text</b>. If you must add new facts, it is too far.</li>\n</ul>\n<p>Look at this text: <i>“Teachers began visiting homes. They discovered that many parents had assumed that a child who missed a few days could not return.”</i></p>",
+    "learnKm": "ការសន្និដ្ឋាន គឺជាសេចក្ដីសន្និដ្ឋានដែលអត្ថបទបង្ហាញយ៉ាងខ្លាំង តែមិននិយាយត្រង់ៗ។ សូមផ្សំតម្រុយពីរ ហើយត្រូវមានភស្តុតាងក្នុងអត្ថបទ។ បើត្រូវបន្ថែមការពិតថ្មី នោះគឺឆ្ងាយពេកហើយ។",
+    "examples": [
+      [
+        "<i>Parents <u>assumed</u> that a child who missed a few days could not return.</i>",
+        "inference: the parents did not know the child was welcome, and nobody had told them"
+      ],
+      [
+        "<b>Safe inference:</b> <i>Some pupils stayed away longer than necessary because of a misunderstanding.</i>",
+        "follows directly from the clue"
+      ],
+      [
+        "<b>Too far:</b> <i>The parents did not care about education.</i>",
+        "the text says nothing like this"
+      ],
+      [
+        "<b>Stated fact (not an inference):</b> <i>Teachers visited homes.</i>",
+        "the text says it directly"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – a stated fact.</b> The option repeats the text, but the question asks for something that is <b>suggested</b>, not stated.</p>\n<p><b class=\"t\">Trap 2 – too far.</b> The option adds a cause, a feeling or a prediction for which there is no evidence.</p>\n<p><b class=\"t\">Trap 3 – only part of the evidence.</b> The option follows one clue but ignores another clue that changes the meaning.</p>",
+    "passage": "<h3>Empty Desks</h3>\n<p><span class=\"pn\">[1]</span> Every year, many children who start primary school do not finish it. In one rural commune, the head teacher noticed a pattern: attendance was high in the first weeks of the school year, but by the end of the rice-planting season, noticeably more desks in the upper grades stood empty than at the beginning. She did not need a survey to tell her where the children had gone.</p>\n<p><span class=\"pn\">[2]</span> Researchers who study school dropout say that the reasons rarely have a single cause. Poverty is the most commonly mentioned: families may need children to work in the fields, to look after younger siblings or to earn wages in a nearby town. Distance also matters; a child who must walk a long way along an unpaved road is more likely to miss lessons in the rainy season. Yet even in families that value education, a poor grade or an unkind teacher can be enough to make a child lose interest.</p>\n<p><span class=\"pn\">[3]</span> The effects are long lasting. Young people who leave early usually find it harder to get stable jobs and are more likely to accept low-paid, insecure work. Their own children, in turn, may grow up with fewer books at home and less encouragement to stay in school. In this way, one family’s decision can quietly shape the next generation.</p>\n<p><span class=\"pn\">[4]</span> Schools and communities have tried a range of remedies. Some offer free breakfast, which encourages poor families to send their children and helps pupils concentrate. Others give small scholarships to girls, or organise bicycle schemes for children who live far away. In one district, teachers began visiting the homes of absent pupils within a week, and discovered that many parents had assumed that a child who missed a few days could not return. After the visits, a number of pupils came back.</p>\n<p><span class=\"pn\">[5]</span> Education officials stress that prevention is cheaper and more effective than persuading older teenagers to return. Early warning systems that record who is absent, for how long and why allow a school to act before a pattern becomes a decision. Nevertheless, as one head teacher put it, “A register cannot help a child unless somebody reads it and cares.”</p>",
+    "words": [
+      [
+        "dropout",
+        "a pupil who leaves school before finishing",
+        "សិស្សបោះបង់ការសិក្សា"
+      ],
+      [
+        "commune",
+        "a local administrative area in Cambodia, smaller than a district",
+        "ឃុំ"
+      ],
+      [
+        "attendance",
+        "the number of people who are present, for example at school",
+        "វត្តមាន"
+      ],
+      [
+        "sibling",
+        "a brother or sister",
+        "បងប្អូនបង្កើត"
+      ],
+      [
+        "unpaved",
+        "without a hard, smooth surface",
+        "មិនទាន់ក្រាលកៅស៊ូ ឬបេតុង"
+      ],
+      [
+        "scholarship",
+        "money given to a student to help pay for education",
+        "អាហារូបករណ៍"
+      ],
+      [
+        "remedy",
+        "a way of solving a problem",
+        "ដំណោះស្រាយ"
+      ],
+      [
+        "register",
+        "an official list of names, for example of pupils present",
+        "បញ្ជីឈ្មោះ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What can be inferred from the head teacher’s observation about the rice-planting season?",
+        "options": [
+          "The school closed during the rice-planting season.",
+          "The head teacher blamed the pupils for being lazy.",
+          "Many pupils were absent because their families needed them to work.",
+          "The pupils in the upper grades did not like rice."
+        ],
+        "answer": 2,
+        "why": "Attendance fell “by the end of the rice-planting season”, and “She did not need a survey to tell her where the children had gone”. Together with paragraph 2 (“work in the fields”) this suggests the pupils were helping at home. Nothing suggests the school closed or that the teacher blamed the children."
+      },
+      {
+        "q": "What does “Yet even in families that value education” suggest?",
+        "options": [
+          "Most families do not value education.",
+          "Parents’ attitude is not the only cause of dropping out.",
+          "Poverty is not a problem for families who value education.",
+          "Unkind teachers are the most common cause of dropout."
+        ],
+        "answer": 1,
+        "why": "“Even” signals surprise: dropout can happen when parents <b>do</b> value education, so other causes such as a poor grade or an unkind teacher exist. The text says poverty is the cause “most commonly mentioned”, not teachers."
+      },
+      {
+        "q": "Why does the writer mention an unpaved road in the rainy season?",
+        "options": [
+          "to suggest that a long journey becomes harder for children when it rains",
+          "to prove that unpaved roads are cheaper to build",
+          "to say that children dislike walking",
+          "to argue that schools should close in the rainy season"
+        ],
+        "answer": 0,
+        "why": "Paragraph 2 says a child who must walk far along an unpaved road “is more likely to miss lessons in the rainy season”. A reasonable inference is that rain makes the journey harder. The other options add ideas that the text does not support."
+      },
+      {
+        "q": "What does “quietly” in the last sentence of paragraph 3 suggest?",
+        "options": [
+          "Families make the decision without speaking to each other.",
+          "Young people leave school without telling the teacher.",
+          "The next generation does not talk about education.",
+          "The effect of one family’s decision is often not noticed at the time."
+        ],
+        "answer": 3,
+        "why": "“One family’s decision can quietly shape the next generation” suggests a slow effect that nobody sees when the decision is made. The paragraph is about jobs and books at home, not about speech or telling teachers."
+      },
+      {
+        "q": "What can be inferred about the parents who assumed that their children could not return?",
+        "options": [
+          "They wanted their children to leave school permanently.",
+          "They had not been told that their children were welcome back.",
+          "They were unable to pay for school.",
+          "They had received the school’s scholarship."
+        ],
+        "answer": 1,
+        "why": "“Assumed” means they believed it without checking, and “After the visits, a number of pupils came back”. So the visits changed their belief, which suggests nobody had told them before. Nothing suggests that they wanted their children to leave."
+      },
+      {
+        "q": "Why might free breakfast “help pupils concentrate”?",
+        "options": [
+          "Hungry children find it harder to pay attention in class.",
+          "Breakfast is served during lessons.",
+          "Teachers give breakfast only to the best pupils.",
+          "Free breakfast replaces homework."
+        ],
+        "answer": 0,
+        "why": "The text says breakfast “helps pupils concentrate”; the logical inference is that hunger reduces concentration. Nothing in the text says when breakfast is served or that it is a reward."
+      },
+      {
+        "q": "Which group would probably benefit most from the bicycle schemes?",
+        "options": [
+          "children who live next to the school",
+          "children who have scholarships",
+          "children who live far from school",
+          "teachers who visit the homes of absent pupils"
+        ],
+        "answer": 2,
+        "why": "The schemes are for “children who live far away”, and distance is described in paragraph 2 as a cause of missed lessons. Pupils living next to the school have no such problem."
+      },
+      {
+        "q": "What does the head teacher’s quotation “A register cannot help a child unless somebody reads it and cares” suggest?",
+        "options": [
+          "Registers should be abolished.",
+          "Teachers do not care about absent pupils.",
+          "Early warning systems are too expensive.",
+          "Records are useful only when someone acts on them."
+        ],
+        "answer": 3,
+        "why": "The quotation follows “Nevertheless”, after the praise of early warning systems. It suggests that keeping records is not enough; people must <b>use</b> them to help children. It does not attack registers or teachers."
+      },
+      {
+        "q": "What will probably happen if a school records absences but nobody follows them up?",
+        "options": [
+          "The records alone will not bring absent pupils back.",
+          "Pupils will return when they see their names on a list.",
+          "Parents will begin to visit the school.",
+          "The school will receive extra scholarships."
+        ],
+        "answer": 0,
+        "why": "The head teacher says a register “cannot help a child unless somebody reads it and cares”. Early warnings are meant “to act before a pattern becomes a decision”. Without action, the records do not help."
+      },
+      {
+        "q": "Which statement best expresses the main idea of the passage?",
+        "options": [
+          "Poverty is the only reason why children leave school.",
+          "Children leave school for several connected reasons, so schools and communities need early and caring action.",
+          "Free breakfast has solved the problem of dropout.",
+          "Older teenagers should be persuaded to return to school."
+        ],
+        "answer": 1,
+        "why": "The passage describes several causes (2), lasting effects (3), remedies (4) and prevention (5). Poverty is only “the most commonly mentioned” cause; breakfast is one remedy among others; and officials say prevention is better than persuading older teenagers."
       }
     ]
   }
