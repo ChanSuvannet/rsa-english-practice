@@ -8,6 +8,7 @@ import { QuizStepper } from "@/components/QuizStepper";
 import { ReportLink } from "@/components/ReportLink";
 import { Examples, Glossary, Goal, Intro, LearnBlock, Trap } from "../../_components/Lesson";
 import { LockNotice } from "../../_components/LockNotice";
+import { LessonCheck, LessonTeach } from "../../_components/GrammarLesson";
 
 type Params = { params: Promise<{ level: string; topic: string }> };
 
@@ -38,9 +39,11 @@ export default async function TopicPage({ params }: Params) {
         courseHref={`/${level.slug}`} courseTitle={`${level.id} ${level.name}`} moduleLabel={moduleLabel(summary, href)}
         title={topic.title} kindLabel="Grammar" storageKey={key} modules={summary.modules} currentHref={href}
         steps={[
-          { label: "Learn", content: <><LockNotice level={level} levels={levels} /><Goal goal={topic.goal} goalKm={topic.goalKm} /><LearnBlock learn={topic.learn} learnKm={topic.learnKm} /></> },
+          { label: "Learn", content: <><LockNotice level={level} levels={levels} /><Goal goal={topic.goal} goalKm={topic.goalKm} />{topic.lesson ? <LessonTeach lesson={topic.lesson} form={topic.learn} learnKm={topic.learnKm} /> : <LearnBlock learn={topic.learn} learnKm={topic.learnKm} />}</> },
           { label: "Examples", content: <><Intro>Read each example and the note that explains the rule.</Intro><Examples examples={topic.examples} /></> },
-          { label: "Watch out", content: <><Intro>These are the traps the RSA exam uses for this rule.</Intro><Trap html={topic.trap} /><Glossary words={topic.words} /></> },
+          { label: "Watch out", content: topic.lesson
+            ? <><Intro>Avoid these mistakes, then use the steps to answer exam questions.</Intro><LessonCheck lesson={topic.lesson} trap={topic.trap} /><Glossary words={topic.words} /></>
+            : <><Intro>These are the traps the RSA exam uses for this rule.</Intro><Trap html={topic.trap} /><Glossary words={topic.words} /></> },
           { label: "Practice", content: <><QuizStepper questions={topic.questions} storageKey={key} nextHref={next?.href} nextLabel={next ? `Next: ${next.title} →` : undefined} backHref={`/${level.slug}`} /><ReportLink title={`${level.id} Grammar: ${topic.title}`} /></> },
         ]}
       />

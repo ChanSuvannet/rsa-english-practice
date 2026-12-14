@@ -14,12 +14,24 @@ export type Question = {
   why: string; // explanation, may contain simple HTML
 };
 
+/** The teacher's lesson for a grammar topic. All strings may hold simple HTML. */
+export type GrammarLesson = {
+  idea: string; // the rule in one or two plain sentences
+  uses: [string, string][]; // [when to use it, example sentence]
+  signals?: string[]; // signal words (since, for, yet …)
+  compare?: string; // one <table class="compare"> against the form learners confuse it with
+  mistakes: [string, string, string][]; // [wrong, right, why]
+  steps: string[]; // how to answer an exam question on this rule
+  remember: string[]; // short summary points
+};
+
 export type Topic = {
   id: string;
   title: string;
   goal: string;
   goalKm: string;
-  learn: string; // HTML
+  learn: string; // HTML: how to make it (the form, often a <table class="form">)
+  lesson?: GrammarLesson;
   learnKm?: string; // short Khmer note, 2–3 sentences max
   examples: [string, string][]; // [sentence HTML, note]
   trap: string; // HTML

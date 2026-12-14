@@ -1,7 +1,7 @@
 .bar { position: sticky; top: 60px; z-index: 8; color: #fff; background: var(--hero); border-bottom: 3px solid var(--lv, var(--accent)); }
 .barIn { display: flex; align-items: center; gap: 14px; height: 48px; }
-.back { color: #fff; text-decoration: none; font-weight: 600; white-space: nowrap; }
-.meta { color: rgba(255,255,255,.75); font-size: .88rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
+.back { color: #fff; text-decoration: none; font-weight: 600; white-space: nowrap; min-width: 0; overflow: hidden; text-overflow: ellipsis; flex-shrink: 1; }
+.meta { color: rgba(255,255,255,.75); font-size: .88rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; min-width: 0; }
 .sylBtn { background: rgba(255,255,255,.12); color: #fff; border: 1px solid rgba(255,255,255,.25); border-radius: 8px; padding: 6px 12px; font-weight: 700; cursor: pointer; white-space: nowrap; }
 .sylBtn:hover { background: rgba(255,255,255,.2); }
 .body { max-width: 1080px; }

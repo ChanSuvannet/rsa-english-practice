@@ -4,31 +4,43 @@
     "title": "Present simple or present continuous?",
     "goal": "Choose correctly between ‘works’ and ‘is working’ by looking at the time words and the type of verb.",
     "goalKm": "ជ្រើសរើសឲ្យបានត្រឹមត្រូវរវាង ‘works’ និង ‘is working’ ដោយមើលពាក្យបង្ហាញពេលវេលា និងប្រភេទកិរិយាស័ព្ទ។",
-    "learn": "<p>Use the <b>present simple</b> (works, does, goes) for <b>habits, routines, facts</b> and things that are\n<b>always or generally true</b>: <i>The office opens at 7:30. The Mekong flows into the sea.</i></p>\n<p>Use the <b>present continuous</b> (<b>am/is/are + -ing</b>: is working, are writing) for an action <b>happening now</b>,\na <b>temporary</b> situation, or a situation that is <b>changing</b>.</p>\n<table><thead><tr><th>Present simple – habit / fact</th><th>Present continuous – now / temporary</th></tr></thead><tbody>\n<tr><td>always, usually, often, never</td><td>now, right now, at the moment</td></tr>\n<tr><td>every day / week / year</td><td>Look! Listen! Be quiet!</td></tr>\n<tr><td>once a month, twice a year</td><td>this week / this month (only for a short time)</td></tr>\n<tr><td>How often …?</td><td>currently, at present, these days (changing)</td></tr>\n</tbody></table>\n<p><b>State verbs</b> are normally <b>not</b> used in the continuous: <i>know, understand, believe, need, want,\nbelong, own, contain, consist of, prefer, mean, seem</i>.</p>",
-    "learnKm": "ប្រើ Present simple សម្រាប់ទម្លាប់ ការពិតទូទៅ និងកាលវិភាគ (always, usually, every day)។\nប្រើ Present continuous (am/is/are + V-ing) សម្រាប់សកម្មភាពកំពុងកើតឡើងឥឡូវ ឬស្ថានភាពបណ្ដោះអាសន្ន (now, at the moment, this week)។ កិរិយាស័ព្ទស្ថានភាព ដូចជា know, believe, belong មិនប្រើក្នុងទម្រង់ continuous ទេ។",
+    "learn": "<table class=\"form\"><thead><tr><th></th><th>Present simple = base verb / verb + -s</th></tr></thead><tbody><tr><td>Positive</td><td>I / you / we / they <b>work</b> in Kampot. Sophea <b>works</b> in Kampot.</td></tr><tr><td>Negative</td><td>They <b>do not (don't) work</b> on Sunday. She <b>does not (doesn't) work</b> on Sunday.</td></tr><tr><td>Question</td><td><b>Do</b> they <b>work</b> here? <b>Does</b> she <b>work</b> here?</td></tr></tbody></table><table class=\"form\"><thead><tr><th></th><th>Present continuous = am / is / are + verb-ing</th></tr></thead><tbody><tr><td>Positive</td><td>I <b>am checking</b> the list. Dara <b>is checking</b> it. They <b>are checking</b> it.</td></tr><tr><td>Negative</td><td>Dara <b>is not (isn't) checking</b> the list now.</td></tr><tr><td>Question</td><td><b>Is</b> Dara <b>checking</b> the list? <b>Are</b> they <b>checking</b> it?</td></tr></tbody></table><p>He / she / it in the present simple: add <b>-s</b> (works, goes, has). After <b>does / doesn't</b>, use the base verb: <i>Does she <b>work</b>?</i>, not <i>Does she works?</i></p><p>The continuous always needs two parts: <b>am / is / are</b> + <b>-ing</b>. <i>Dara checking</i> is wrong.</p>",
+    "learnKm": "ប្រើ Present simple សម្រាប់ទម្លាប់ ការពិតទូទៅ និងកាលវិភាគ (always, usually, every day)។ ប្រើ Present continuous (am/is/are + V-ing) សម្រាប់សកម្មភាពកំពុងកើតឡើងឥឡូវ ឬស្ថានភាពបណ្ដោះអាសន្ន (now, at the moment, this week)។ កិរិយាស័ព្ទស្ថានភាព (know, need, belong) ជាធម្មតាមិនប្រើ -ing ទេ ហើយក្នុង Present simple ប្រធាន he/she/it ត្រូវថែម -s លើកិរិយាស័ព្ទ។",
     "examples": [
       [
-        "The Ministry of Planning <b>publishes</b> a statistics report every year.",
-        "every year = a routine → present simple"
+        "The passport office <b>opens</b> at 8:00 and <b>closes</b> at 5:00.",
+        "a fixed routine → present simple; office is singular, so -s"
       ],
       [
-        "Please be quiet. The officers <b>are counting</b> the ballot papers now.",
-        "now = happening at this moment → present continuous"
+        "Look! The workers <b>are putting</b> up the flags for the ASEAN visit.",
+        "Look! shows the action is happening now → present continuous"
       ],
       [
-        "Mr Rithy usually works in Phnom Penh, but this month he <b>is working</b> in Kep.",
-        "usually = habit; this month = temporary → present continuous"
+        "Sophea usually <b>takes</b> the bus, but this week she <b>is driving</b> to work.",
+        "usually = habit → simple; this week = temporary → continuous"
       ],
       [
-        "This land <b>belongs</b> to the state.",
-        "belong is a state verb → never ‘is belonging’"
+        "<b>Do</b> you <b>understand</b> the new form, or shall I explain it?",
+        "understand is a state verb → simple form, even about now"
       ],
       [
-        "The number of people who pay their taxes online <b>is rising</b> quickly.",
+        "More citizens <b>are paying</b> their bills online these days.",
         "a situation that is changing → present continuous"
+      ],
+      [
+        "<b>Does</b> this bus <b>stop</b> near the Royal Palace?",
+        "present simple question: does + base verb (stop, not stops)"
+      ],
+      [
+        "Vuthy <b>isn't working</b> today; he <b>is attending</b> a workshop in Kep.",
+        "today only, a temporary situation → present continuous"
+      ],
+      [
+        "This file <b>contains</b> personal information, so please keep it safe.",
+        "contain is a state verb → present simple, never ‘is containing’"
       ]
     ],
-    "trap": "<p><b class=\"t\">Trap 1 – state verbs.</b> <i>know, understand, believe, need, want, belong, contain, consist of</i>\ndo not take -ing: “I <u>am not understanding</u> the rule” is wrong → <i>I don’t understand the rule</i>.</p>\n<p><b class=\"t\">Trap 2 – the clue is in another sentence.</b> “Where is Ms Chanthy? – She ______ to the governor on the phone.”\nThe question <i>Where is …?</i> shows the action is happening now → <i>is talking</i>.</p>\n<p><b class=\"t\">Trap 3 – he / she / it + -s.</b> In the present simple, a singular subject needs <i>-s</i>:\n<i>The director usually <b>arrives</b> at 7:00</i>, not <i>arrive</i>. Questions and negatives use <i>does / doesn’t</i> + base verb.</p>\n<p><b class=\"t\">Trap 4 – What do you do? / What are you doing?</b> <i>What do you do?</i> asks about your job;\n<i>What are you doing?</i> asks about this moment.</p>",
+    "trap": "<p><b class=\"t\">Trap 1 – state verbs.</b> <i>know, understand, believe, need, want, belong, contain, prefer</i> are usually not used with -ing. “We <u>are wanting</u> a bigger room” is wrong → <i>We <b>want</b> a bigger room.</i></p><p><b class=\"t\">Trap 2 – the clue is in another sentence.</b> Sometimes there is no time word in the gap sentence. Look around it: “Can I call you back? I ______ to Takeo.” The first sentence shows it is happening now → <i>am driving</i>.</p><p><b class=\"t\">Trap 3 – a missing -s or a missing be.</b> “The officer <u>check</u> the forms every day” → <i>checks</i>. “The officer <u>checking</u> the forms now” → <i>is checking</i>. Look at the subject before you choose.</p><p><b class=\"t\">Trap 4 – What do you do? / What are you doing?</b> <i>What do you do?</i> asks about your job. <i>What are you doing?</i> asks about this moment.</p>",
     "words": [
       [
         "routine",
@@ -282,38 +294,136 @@
         "answer": 1,
         "why": "The answer gives a job, so the question is <b>What do you do?</b> (present simple for a permanent situation). <i>What are you doing?</i> asks about this moment; <i>does you</i> is wrong agreement."
       }
-    ]
+    ],
+    "lesson": {
+      "idea": "Use the <b>present simple</b> for habits, routines and facts that are generally true. Use the <b>present continuous</b> for an action happening <b>now</b> or for a short, <b>temporary</b> time.",
+      "uses": [
+        [
+          "A habit or routine (present simple)",
+          "Dara <b>checks</b> his work email every morning at eight."
+        ],
+        [
+          "A fact or a permanent situation (present simple)",
+          "Sophea <b>lives</b> in Kampot and <b>teaches</b> at a public school."
+        ],
+        [
+          "An action happening now, at the moment of speaking (continuous)",
+          "Can you call back later? Mr Vuthy <b>is chairing</b> a meeting right now."
+        ],
+        [
+          "A temporary situation, only for a short time (continuous)",
+          "Channa <b>is staying</b> in Battambang this week for a training course."
+        ],
+        [
+          "A situation that is changing (continuous)",
+          "Phnom Penh <b>is growing</b> fast, so traffic <b>is getting</b> worse."
+        ],
+        [
+          "State verbs (know, need, belong, understand) – simple form, even now",
+          "Sorry, I <b>don't know</b> the new office address."
+        ]
+      ],
+      "signals": [
+        "always",
+        "usually",
+        "often",
+        "never",
+        "every day / week",
+        "once a month",
+        "now",
+        "right now",
+        "at the moment",
+        "this week",
+        "currently",
+        "Look! / Listen!"
+      ],
+      "compare": "<table class=\"compare\"><thead><tr><th></th><th>Present simple</th><th>Present continuous</th></tr></thead><tbody><tr><td>Meaning</td><td>habit, routine, fact, permanent</td><td>happening now, temporary, changing</td></tr><tr><td>Form</td><td>works / doesn't work</td><td>is working / isn't working</td></tr><tr><td>Signal words</td><td>always, usually, never, every day, How often …?</td><td>now, at the moment, this week, currently, Look!</td></tr><tr><td>Example</td><td>Sokha <b>works</b> at the provincial hall.</td><td>Today Sokha <b>is working</b> from home.</td></tr></tbody></table>",
+      "mistakes": [
+        [
+          "The director usually arrive at seven.",
+          "The director usually arrives at seven.",
+          "he / she / it in the present simple needs -s"
+        ],
+        [
+          "She working on the budget now.",
+          "She is working on the budget now.",
+          "the continuous needs am / is / are before -ing"
+        ],
+        [
+          "I am knowing the answer.",
+          "I know the answer.",
+          "know is a state verb, so no -ing"
+        ],
+        [
+          "Does he works in the tax office?",
+          "Does he work in the tax office?",
+          "after does, use the base verb with no -s"
+        ],
+        [
+          "Every Monday we are having a staff meeting.",
+          "Every Monday we have a staff meeting.",
+          "every Monday is a routine, so use the present simple"
+        ],
+        [
+          "I am agree with your plan.",
+          "I agree with your plan.",
+          "agree is already a verb, so do not add am"
+        ]
+      ],
+      "steps": [
+        "Read the whole sentence, and the sentence before it, to find the time clue.",
+        "Habit words (usually, never, every …, How often) mean present simple.",
+        "Now, at the moment, this week, Look!, or a change in progress mean present continuous.",
+        "Is it a state verb (know, need, believe, belong)? Then use the simple form.",
+        "Check agreement: -s or does with he / she / it; am / is / are + -ing."
+      ],
+      "remember": [
+        "Habits and facts → present simple (works).",
+        "Now or temporary → present continuous (is working).",
+        "State verbs (know, need, belong) usually do not take -ing.",
+        "He / she / it: works, does, has – do not forget -s.",
+        "What do you do? = your job. What are you doing? = now."
+      ]
+    }
   },
   {
     "id": "past-simple-continuous",
     "title": "Past simple or past continuous?",
     "goal": "Use ‘was doing’ for an action in progress in the past and ‘did’ for a short, finished action, especially with when and while.",
     "goalKm": "ប្រើ ‘was doing’ សម្រាប់សកម្មភាពកំពុងកើតឡើងក្នុងអតីតកាល និង ‘did’ សម្រាប់សកម្មភាពខ្លីដែលបានបញ្ចប់ ជាពិសេសជាមួយ when និង while។",
-    "learn": "<p>Use the <b>past simple</b> (worked, went, did) for a <b>finished action</b> in the past, and for actions that\nhappen <b>one after another</b>: <i>The minister arrived, gave a speech and left.</i></p>\n<p>Use the <b>past continuous</b> (<b>was/were + -ing</b>: was working, were talking) for an action that was\n<b>in progress</b> at a past moment – often a longer “background” action that a <b>short action interrupts</b>.</p>\n<table><thead><tr><th>Past continuous – in progress</th><th>Past simple – short / complete</th></tr></thead><tbody>\n<tr><td>While I <b>was typing</b>, …</td><td>… the power <b>went</b> off.</td></tr>\n<tr><td>at 9 a.m. yesterday, this time last week</td><td>yesterday, last year, in 1999, ago</td></tr>\n<tr><td>What <b>were</b> you <b>doing</b> when …?</td><td>What <b>did</b> you <b>do</b> when …? (your reaction)</td></tr>\n<tr><td>I / he / she / it <b>was</b>; we / you / they <b>were</b></td><td>suddenly, then, first, after that</td></tr>\n</tbody></table>\n<p>Two long actions at the same time: <i>While the minister <b>was speaking</b>, the journalists <b>were taking</b> photos.</i></p>",
-    "learnKm": "ប្រើ Past simple (V2) សម្រាប់សកម្មភាពខ្លី ឬដែលបានបញ្ចប់ក្នុងអតីតកាល។\nប្រើ Past continuous (was/were + V-ing) សម្រាប់សកម្មភាពដែលកំពុងកើតឡើងនៅពេលណាមួយក្នុងអតីតកាល ជាញឹកញាប់ត្រូវសកម្មភាពខ្លីមួយទៀតកាត់ផ្ដាច់។",
+    "learn": "<table class=\"form\"><thead><tr><th></th><th>Past simple = V2 (the past form: worked, went, did)</th></tr></thead><tbody><tr><td>Positive</td><td>The team <b>visited</b> Kratie. Dara <b>wrote</b> the letter.</td></tr><tr><td>Negative</td><td>Dara <b>did not (didn't) write</b> the letter.</td></tr><tr><td>Question</td><td><b>Did</b> Dara <b>write</b> the letter?</td></tr></tbody></table><table class=\"form\"><thead><tr><th></th><th>Past continuous = was / were + verb-ing</th></tr></thead><tbody><tr><td>Positive</td><td>Sophea <b>was typing</b>. The officers <b>were waiting</b>.</td></tr><tr><td>Negative</td><td>Sophea <b>was not (wasn't) typing</b>. The officers <b>were not (weren't) waiting</b>.</td></tr><tr><td>Question</td><td><b>Was</b> Sophea <b>typing</b>? <b>Were</b> the officers <b>waiting</b>?</td></tr></tbody></table><p><b>was</b> with I / he / she / it / one person or thing; <b>were</b> with you / we / they / plural nouns.</p><p>After <b>did / didn't</b>, use the base verb: <i>Did she <b>write</b>?</i>, not <i>Did she wrote?</i></p>",
+    "learnKm": "ប្រើ Past simple (V2) សម្រាប់សកម្មភាពខ្លី ឬដែលបានបញ្ចប់ក្នុងអតីតកាល។ ប្រើ Past continuous (was/were + V-ing) សម្រាប់សកម្មភាពវែងដែលកំពុងកើតឡើងនៅពេលណាមួយក្នុងអតីតកាល ជាញឹកញាប់មានសកម្មភាពខ្លីមួយទៀតកាត់ផ្ដាច់។ while ច្រើនតែនៅមុខសកម្មភាពវែង ចំណែក when ច្រើនតែនៅមុខសកម្មភាពខ្លី។",
     "examples": [
       [
-        "At 10 a.m. yesterday, the director <b>was chairing</b> a meeting.",
+        "At nine o'clock yesterday, the deputy governor <b>was visiting</b> a health centre in Takeo.",
         "an action in progress at a past moment → past continuous"
       ],
       [
-        "While we <b>were checking</b> the documents, the power <b>went</b> off.",
-        "long background action + short interrupting action"
+        "Sophea <b>was reading</b> her emails when the director <b>called</b> her.",
+        "long action (was reading) + short action that interrupts it (called)"
       ],
       [
-        "When the governor <b>arrived</b>, everyone <b>stood</b> up.",
-        "two short actions, one after the other → past simple + past simple"
+        "The delegation <b>landed</b> in Vientiane, <b>took</b> a taxi and <b>went</b> to the hotel.",
+        "three complete actions, one after another → past simple"
       ],
       [
-        "The officers <b>were counting</b> the votes while the observers <b>were watching</b>.",
+        "While Dara <b>was presenting</b> the plan, the committee members <b>were listening</b> carefully.",
         "two long actions at the same time → past continuous twice"
       ],
       [
-        "Cambodia <b>joined</b> ASEAN in 1999.",
-        "one finished event at a finished time → past simple"
+        "Channa <b>started</b> work at the provincial hall three years ago.",
+        "ago = a finished time; one complete action → past simple"
+      ],
+      [
+        "<b>Were</b> you <b>working</b> in the office when the storm <b>began</b>?",
+        "question: were + subject + -ing; began = the short action"
+      ],
+      [
+        "The officials <b>didn't understand</b> the new form, so they <b>asked</b> for help.",
+        "understand is a state verb → past simple, not ‘weren't understanding’"
       ]
     ],
-    "trap": "<p><b class=\"t\">Trap 1 – while vs when.</b> <i>while</i> usually introduces the <b>long</b> action (past continuous):\n“<u>While</u> I <i>was waiting</i>, …”. <i>when</i> often introduces the <b>short</b> action (past simple): “… <u>when</u> the phone <i>rang</i>.”</p>\n<p><b class=\"t\">Trap 2 – read the end of the sentence.</b> “He ______ his speech when the microphone stopped working, <u>so he had to start again</u>.”\nThe end shows he was in the middle of the speech → <i>was giving</i>.</p>\n<p><b class=\"t\">Trap 3 – state verbs.</b> <i>know, understand, want, need, believe</i> are not used in the continuous:\n<i>I <b>didn’t know</b> the answer</i>, not <i>I wasn’t knowing</i>.</p>\n<p><b class=\"t\">Trap 4 – was or were?</b> Plural subjects take <i>were</i>: <i>The officials <b>were</b> waiting</i>, not <i>was waiting</i>.</p>",
+    "trap": "<p><b class=\"t\">Trap 1 – while vs when.</b> <i>while</i> usually comes before the <b>long</b> action: “<u>While</u> Channa <i>was waiting</i> for the bus, she <i>saw</i> an accident.” <i>when</i> often comes before the <b>short</b> action: “Channa <i>was waiting</i> for the bus <u>when</u> she <i>saw</i> an accident.”</p><p><b class=\"t\">Trap 2 – read the end of the sentence.</b> The end can show that the first action was cut in the middle (“…, so the work was not finished”). Then the first action was not complete → use <i>was / were + -ing</i>, not the past simple.</p><p><b class=\"t\">Trap 3 – state verbs.</b> <i>know, understand, want, need, believe</i> are usually not used in the continuous: <i>We <b>needed</b> more chairs</i>, not <i>We were needing more chairs</i>.</p><p><b class=\"t\">Trap 4 – was or were?</b> Look for the real subject, even when it is far from the verb: <i>The files on the director’s desk <b>were</b> getting wet.</i> (files = plural → were)</p>",
     "words": [
       [
         "chair (a meeting)",
@@ -567,38 +677,134 @@
         "answer": 1,
         "why": "<i>while</i> + the long action in the past → past continuous <b>was having</b>. <i>were</i> does not go with <i>I</i>; <i>am having</i> is present."
       }
-    ]
+    ],
+    "lesson": {
+      "idea": "Use the <b>past continuous</b> for a longer action that was <b>in progress</b> at a past moment. Use the <b>past simple</b> for a short or complete action – often the one that interrupts it.",
+      "uses": [
+        [
+          "A finished action at a past time (past simple)",
+          "The ministry <b>held</b> its yearly conference in Siem Reap last May."
+        ],
+        [
+          "Actions one after another (past simple)",
+          "Channa <b>locked</b> the office, <b>turned off</b> the lights and <b>went</b> home."
+        ],
+        [
+          "An action in progress at a past moment (past continuous)",
+          "At 8 p.m. last night, Dara <b>was preparing</b> his presentation."
+        ],
+        [
+          "A long action interrupted by a short one",
+          "Sokha <b>was filling in</b> the form when the printer <b>stopped</b>."
+        ],
+        [
+          "Two long actions at the same time",
+          "While the trainer <b>was explaining</b> the rules, the trainees <b>were taking</b> notes."
+        ]
+      ],
+      "signals": [
+        "while",
+        "when",
+        "at 9 a.m. yesterday",
+        "this time last week",
+        "yesterday",
+        "last week / year",
+        "ago",
+        "in 2015",
+        "suddenly",
+        "then"
+      ],
+      "compare": "<table class=\"compare\"><thead><tr><th></th><th>Past continuous</th><th>Past simple</th></tr></thead><tbody><tr><td>Meaning</td><td>in progress, a long background action</td><td>finished, a short or complete action</td></tr><tr><td>Form</td><td>was / were + -ing</td><td>V2 (worked, went, wrote)</td></tr><tr><td>Signal words</td><td>while, at 9 a.m. yesterday, this time last week</td><td>when, suddenly, yesterday, ago, last …</td></tr><tr><td>Example</td><td>Sophea <b>was writing</b> the minutes …</td><td>… when the lights <b>went</b> out.</td></tr></tbody></table>",
+      "mistakes": [
+        [
+          "They was waiting for the bus.",
+          "They were waiting for the bus.",
+          "they takes were, not was"
+        ],
+        [
+          "I was knowing the answer.",
+          "I knew the answer.",
+          "know is a state verb, so no -ing"
+        ],
+        [
+          "Did you went to the meeting?",
+          "Did you go to the meeting?",
+          "after did, use the base verb"
+        ],
+        [
+          "She was type the report when I came.",
+          "She was typing the report when I came.",
+          "was / were + verb-ing, not the base verb"
+        ],
+        [
+          "Yesterday I am very busy.",
+          "Yesterday I was very busy.",
+          "yesterday is past, so use was"
+        ],
+        [
+          "He not finished the report yesterday.",
+          "He did not finish the report yesterday.",
+          "past negative: did not + base verb"
+        ]
+      ],
+      "steps": [
+        "Find the time clue: while, when, at + a past time, yesterday, ago.",
+        "Ask: was the action long and in progress, or short and complete?",
+        "Long background action, usually the one after while → was / were + -ing.",
+        "Short action, an interruption, or a list of actions → past simple (V2).",
+        "Check the subject: was with I / he / she / it; were with you / we / they."
+      ],
+      "remember": [
+        "Long action in progress → was / were + -ing.",
+        "Short or complete action → past simple (V2).",
+        "while + long action; when + short action (usually).",
+        "State verbs: didn't know, not wasn't knowing.",
+        "was with one person or thing; were with you and plurals."
+      ]
+    }
   },
   {
     "id": "present-perfect",
     "title": "Present perfect or past simple?",
     "goal": "Choose correctly between ‘has done’ and ‘did’ in exam sentences.",
     "goalKm": "ជ្រើសរើសឲ្យបានត្រឹមត្រូវរវាង ‘has done’ និង ‘did’ ក្នុងប្រយោគប្រឡង។",
-    "learn": "<p>Use the <b>past simple</b> (worked, went, did) for a finished action at a <b>finished time</b>:\n<i>yesterday, last year, in 2019, two weeks ago, when I was a student</i>.</p>\n<p>Use the <b>present perfect</b> (<b>has/have + past participle</b>: has worked, have gone) when the time is\n<b>not finished</b> or <b>not stated</b>, and the action is still important now.</p>\n<table><thead><tr><th>Past simple – finished time</th><th>Present perfect – up to now</th></tr></thead><tbody>\n<tr><td>yesterday, last week/month/year</td><td>since 2018, for ten years</td></tr>\n<tr><td>… ago (three days ago)</td><td>already, yet, just</td></tr>\n<tr><td>in + past year (in 2020)</td><td>ever, never, so far, recently</td></tr>\n<tr><td>When …? (question about a point in time)</td><td>this week / this year (not finished)</td></tr>\n</tbody></table>",
-    "learnKm": "ប្រើ Past simple សម្រាប់សកម្មភាពដែលបានបញ្ចប់ នៅពេលវេលាជាក់លាក់ក្នុងអតីតកាល (yesterday, in 2019, ago)។\nប្រើ Present perfect (has/have + V3) នៅពេលដែលពេលវេលាមិនទាន់បញ្ចប់ ឬមិនបានបញ្ជាក់ ហើយលទ្ធផលនៅតែសំខាន់ពេលនេះ (since, for, already, yet)។",
+    "learn": "<table class=\"form\"><thead><tr><th></th><th>Present perfect = has / have + V3</th></tr></thead><tbody><tr><td>Positive</td><td>The minister <b>has approved</b> the plan. / The officers <b>have finished</b> the audit.</td></tr><tr><td>Negative</td><td>The minister <b>has not (hasn't) approved</b> it yet.</td></tr><tr><td>Question</td><td><b>Has</b> the minister <b>approved</b> it? <b>Have</b> you ever <b>worked</b> in a province?</td></tr></tbody></table><table class=\"form\"><thead><tr><th></th><th>Past simple = V2</th></tr></thead><tbody><tr><td>Positive</td><td>The minister <b>approved</b> the plan last week.</td></tr><tr><td>Negative</td><td>The minister <b>did not (didn't) approve</b> it last week.</td></tr><tr><td>Question</td><td><b>Did</b> the minister <b>approve</b> it last week?</td></tr></tbody></table><p><b>has</b> with he / she / it / one person or thing; <b>have</b> with I / you / we / they.</p><p>V3 = the past participle: worked, signed, written, sent, been, gone. Learn the irregular ones (go – went – gone).</p>",
+    "learnKm": "ប្រើ Past simple (V2) សម្រាប់សកម្មភាពដែលបានបញ្ចប់ នៅពេលវេលាជាក់លាក់ក្នុងអតីតកាល (yesterday, in 2019, ago)។ ប្រើ Present perfect (has/have + V3) នៅពេលដែលពេលវេលាមិនទាន់បញ្ចប់ ឬមិនបានបញ្ជាក់ ហើយលទ្ធផលនៅតែសំខាន់ពេលនេះ (since, for, already, yet)។ since + ចំណុចពេលវេលា ចំណែក for + រយៈពេល។",
     "examples": [
       [
-        "The Ministry of Education <b>has opened</b> 50 new schools this year.",
-        "this year is not finished → present perfect"
+        "Our department <b>has moved</b> to the third floor, so the old room is empty.",
+        "a past action with a result now; no time given → present perfect"
       ],
       [
-        "The ministry <b>opened</b> 30 schools in 2021.",
-        "in 2021 is finished → past simple"
+        "Channa <b>moved</b> to the new office <b>in March</b>.",
+        "in March = a finished, stated time → past simple"
       ],
       [
-        "Mr Sokha <b>has worked</b> at the provincial office since 2018.",
-        "since + starting point, still true now → present perfect"
+        "Sokha <b>has been</b> a tax officer <b>for</b> six years.",
+        "for + a length of time, and Sokha is still a tax officer → present perfect"
       ],
       [
-        "He <b>moved</b> to Phnom Penh three years ago.",
-        "ago → past simple"
+        "<b>Have</b> you ever <b>visited</b> the National Assembly?",
+        "ever = at any time in your life up to now → present perfect"
       ],
       [
-        "<b>Have</b> you <b>sent</b> the report yet?",
-        "yet in a question → present perfect"
+        "I <b>have already sent</b> the invitation to all the provincial governors.",
+        "already + the result matters now → present perfect"
+      ],
+      [
+        "We <b>haven't received</b> the new laptops <b>yet</b>.",
+        "yet at the end of a negative sentence → present perfect"
+      ],
+      [
+        "The committee <b>met</b> four times <b>last month</b>.",
+        "last month is finished → past simple, even with ‘four times’"
+      ],
+      [
+        "Mr Vuthy <b>retired</b> two years ago, but he <b>has visited</b> us twice since then.",
+        "ago → past simple; since then (up to now) → present perfect"
       ]
     ],
-    "trap": "<p><b class=\"t\">Trap 1 – the time word comes last.</b> The exam often puts the finished-time word at the END:\n“The committee ______ the plan <u>last Monday</u>.” Read to the end before you choose → <i>approved</i>, not <i>has approved</i>.</p>\n<p><b class=\"t\">Trap 2 – since vs for.</b> <i>since</i> + a point in time (since 2015, since Monday);\n<i>for</i> + a length of time (for ten years). Both take the present perfect when the action continues now.</p>\n<p><b class=\"t\">Trap 3 – since + clause.</b> In “Since it <u>was launched</u>, waiting times have fallen”, the part after\n<i>since</i> is a finished event, so it uses the past simple. The main clause uses the present perfect.</p>\n<p><b class=\"t\">Trap 4.</b> Never use the present perfect with <i>ago, yesterday, last …</i> or <i>in + a past year</i>.</p>",
+    "trap": "<p><b class=\"t\">Trap 1 – the time word comes last.</b> The exam often puts the finished-time word at the END: “The officers ______ the forms <u>two days ago</u>.” Read to the end before you choose → <i>checked</i>, not <i>have checked</i>.</p><p><b class=\"t\">Trap 2 – since vs for.</b> <i>since</i> + a point in time (since 2015, since Monday); <i>for</i> + a length of time (for ten years). Both take the present perfect when the situation continues now.</p><p><b class=\"t\">Trap 3 – since + clause.</b> The part after <i>since</i> names a finished starting event, so it usually uses the past simple. The main clause uses the present perfect: “Since Sokha <u>joined</u> the team, it <b>has finished</b> every project on time.”</p><p><b class=\"t\">Trap 4 – been or gone?</b> <i>She has <b>been</b> to Vietnam</i> = she went and came back. <i>She has <b>gone</b> to Vietnam</i> = she is there now. For experience (ever, never, twice), exams usually expect <i>been</i>.</p>",
     "words": [
       [
         "procurement",
@@ -726,10 +932,10 @@
           "was going",
           "has been",
           "goes",
-          "has gone"
+          "has went"
         ],
         "answer": 1,
-        "why": "<i>three times this year</i> = a number of visits in a time that is not finished → present perfect. <b>has been</b> means she went and came back. <i>has gone</i> means she is still there, which does not fit <i>three times</i>."
+        "why": "<i>three times this year</i> = a number of visits in a time that is not finished → present perfect <b>has been</b> (been = went and came back). <i>has went</i> is wrong: after <i>has</i> use V3, not V2; <i>was going</i> and <i>goes</i> do not fit a number of completed visits."
       },
       {
         "q": "In 2010, the district office ______ only five computers; now it has fifty.",
@@ -839,7 +1045,7 @@
           "wasn't reading"
         ],
         "answer": 0,
-        "why": "<i>yet</i> at the end of a negative sentence → present perfect <b>haven't read</b>. In formal and exam English, <i>didn't read … yet</i> is not accepted."
+        "why": "<i>yet</i> at the end of a negative sentence → present perfect <b>haven't read</b>. Informal American English sometimes says <i>didn't read … yet</i>, but exams expect the present perfect."
       },
       {
         "q": "Yesterday, two officials ______ the meeting early because they had to catch a bus.",
@@ -852,38 +1058,134 @@
         "answer": 1,
         "why": "<i>Yesterday</i> is a finished time → past simple <b>left</b>. The present perfect never goes with <i>yesterday</i>."
       }
-    ]
+    ],
+    "lesson": {
+      "idea": "Use the <b>present perfect</b> when the past action matters <b>now</b> and the time is not finished or not given. Use the <b>past simple</b> when the action is finished at a stated past time.",
+      "uses": [
+        [
+          "Experience – at some time up to now (no time given)",
+          "Sophea <b>has worked</b> in two different ministries."
+        ],
+        [
+          "A past action with a result now",
+          "The director <b>has signed</b> the letter, so you can send it now."
+        ],
+        [
+          "A situation that started in the past and is still true",
+          "Dara <b>has lived</b> in Kampot <b>since</b> 2019."
+        ],
+        [
+          "An unfinished time period (today, this week, this year)",
+          "The office <b>has issued</b> 300 birth certificates <b>this month</b>."
+        ],
+        [
+          "Recent actions with just, already, yet",
+          "The new forms <b>have just arrived</b> from Phnom Penh."
+        ],
+        [
+          "But: a finished, stated time → past simple",
+          "Vuthy <b>visited</b> Mondulkiri <b>last year</b>."
+        ]
+      ],
+      "signals": [
+        "since",
+        "for",
+        "already",
+        "yet",
+        "just",
+        "ever",
+        "never",
+        "so far",
+        "recently",
+        "this week / year",
+        "How long …?",
+        "the first time"
+      ],
+      "compare": "<table class=\"compare\"><thead><tr><th></th><th>Present perfect</th><th>Past simple</th></tr></thead><tbody><tr><td>Meaning</td><td>past action connected to now</td><td>past action, finished and complete</td></tr><tr><td>Time</td><td>up to now / not stated</td><td>finished, stated</td></tr><tr><td>Signal words</td><td>since, for, yet, already, ever, so far</td><td>yesterday, ago, last …, in 2020, When …?</td></tr><tr><td>Example</td><td>The office <b>has opened</b> a new counter.</td><td>The office <b>opened</b> a new counter <b>last month</b>.</td></tr></tbody></table>",
+      "mistakes": [
+        [
+          "I have finished the report yesterday.",
+          "I finished the report yesterday.",
+          "yesterday is a finished time, so use the past simple"
+        ],
+        [
+          "She works here since 2020.",
+          "She has worked here since 2020.",
+          "since + still true now, so use the present perfect"
+        ],
+        [
+          "Have you ever saw the new ministry building?",
+          "Have you ever seen the new ministry building?",
+          "after have / has use V3 (seen), not V2 (saw)"
+        ],
+        [
+          "He has finish the training.",
+          "He has finished the training.",
+          "has + V3: finished, not finish"
+        ],
+        [
+          "I live in Phnom Penh for five years.",
+          "I have lived in Phnom Penh for five years.",
+          "for + a time that continues now, so use the present perfect"
+        ]
+      ],
+      "steps": [
+        "Read the whole sentence first – the time word is often at the end.",
+        "Finished time (ago, yesterday, last …, in 2019, When …?) → past simple.",
+        "Since, yet, already, so far, ever, or for + a time up to now → present perfect.",
+        "Check the form: has / have + V3, and has with he / she / it."
+      ],
+      "remember": [
+        "Finished, stated time → past simple.",
+        "Up to now or no time → present perfect.",
+        "has / have + V3 (done, written, signed).",
+        "since + point in time; for + length of time.",
+        "been = went and came back; gone = is still there."
+      ]
+    }
   },
   {
     "id": "future-forms",
     "title": "Future forms: will, going to, present continuous",
     "goal": "Choose the right way to talk about the future, and use the present simple after when, as soon as, until and if.",
     "goalKm": "ជ្រើសរើសទម្រង់អនាគតឲ្យត្រឹមត្រូវ ហើយប្រើ present simple បន្ទាប់ពី when, as soon as, until និង if។",
-    "learn": "<p>English has several ways to talk about the future. Each one has its own job.</p>\n<table><thead><tr><th>Form</th><th>Use</th><th>Example</th></tr></thead><tbody>\n<tr><td><b>will</b> + base verb</td><td>a decision made <b>now</b>, an offer, a promise, a prediction (I think / I’m sure)</td><td><i>The phone is ringing – I’ll answer it.</i></td></tr>\n<tr><td><b>am/is/are going to</b> + base verb</td><td>a plan <b>already decided</b>; a prediction from what we can see now</td><td><i>Look at those clouds! It’s going to rain.</i></td></tr>\n<tr><td><b>present continuous</b></td><td>a fixed <b>arrangement</b> with a time and place</td><td><i>I’m meeting the governor at 3 p.m. tomorrow.</i></td></tr>\n<tr><td><b>present simple</b></td><td>timetables and official schedules</td><td><i>The flight leaves at 6:40.</i></td></tr>\n</tbody></table>\n<p><b>Time clauses:</b> after <i>when, before, after, as soon as, until</i> and <i>if</i> we use the <b>present simple</b>,\nnot <i>will</i>: <i>When the minister <b>arrives</b>, the ceremony will begin.</i></p>",
-    "learnKm": "ប្រើ will សម្រាប់ការសម្រេចចិត្តភ្លាមៗ ការសន្យា និងការទស្សន៍ទាយ ហើយប្រើ be going to សម្រាប់គម្រោងដែលបានសម្រេចរួច។ ប្រើ present continuous សម្រាប់ការណាត់ជួបដែលបានរៀបចំរួច។\nបន្ទាប់ពី when, before, as soon as, until និង if ត្រូវប្រើ present simple មិនមែន will ទេ។",
+    "learn": "<table class=\"form\"><thead><tr><th>Form</th><th>Positive</th><th>Negative</th><th>Question</th></tr></thead><tbody><tr><td>will + base verb</td><td>I <b>will (I'll) help</b> you.</td><td>I <b>will not (won't) be</b> late.</td><td><b>Will</b> you <b>help</b> me?</td></tr><tr><td>am / is / are going to + base verb</td><td>Dara <b>is going to apply</b> for a scholarship.</td><td>Dara <b>isn't going to apply</b>.</td><td><b>Is</b> Dara <b>going to apply</b>?</td></tr><tr><td>present continuous (am / is / are + -ing)</td><td>We <b>are meeting</b> the auditors at ten.</td><td>We <b>aren't meeting</b> them today.</td><td><b>Are</b> we <b>meeting</b> them at ten?</td></tr><tr><td>present simple (timetables)</td><td>The train <b>leaves</b> at 8:00.</td><td>It <b>doesn't leave</b> on Sunday.</td><td>When <b>does</b> it <b>leave</b>?</td></tr></tbody></table><p>The base verb has no -s, no -ing and no <i>to</i>: <i>will <b>go</b></i>, not <i>will to go</i> or <i>will going</i>.</p><p>After <b>when, before, after, as soon as, until, if</b>, use the present simple for the future: <i>when she <b>arrives</b></i>, not <i>when she will arrive</i>.</p>",
+    "learnKm": "ប្រើ will សម្រាប់ការសម្រេចចិត្តភ្លាមៗ ការសន្យា និងការទស្សន៍ទាយ ហើយប្រើ be going to សម្រាប់គម្រោងដែលបានសម្រេចរួច។ ប្រើ present continuous សម្រាប់ការណាត់ជួបដែលបានរៀបចំរួច។ បន្ទាប់ពី when, before, as soon as, until និង if ត្រូវប្រើ present simple មិនមែន will ទេ។",
     "examples": [
       [
-        "The printer is broken? Don’t worry, I<b>’ll call</b> the technician.",
-        "decision made at the moment of speaking → will"
+        "We need someone to meet the guests at the airport. – I<b>'ll go</b>.",
+        "a decision made at the moment of speaking → will"
       ],
       [
-        "The ministry <b>is going to open</b> a new office in Kratie next year; the plan was approved last month.",
-        "a plan already decided → going to"
+        "Vuthy <b>is going to take</b> a computer course in January. He has already paid.",
+        "a plan decided before (he has paid) → going to"
       ],
       [
-        "I<b>’m meeting</b> the deputy governor at 3 p.m. tomorrow.",
-        "a fixed arrangement with a time → present continuous"
+        "Sokha <b>is visiting</b> the district office on Wednesday at ten.",
+        "a fixed arrangement with a time and place → present continuous"
       ],
       [
-        "The bus to Battambang <b>leaves</b> at 7:00 every morning.",
+        "The last boat to Koh Rong <b>leaves</b> at 4 p.m.",
         "a timetable → present simple"
       ],
       [
-        "As soon as the results <b>arrive</b>, I <b>will send</b> them to you.",
-        "time clause (as soon as) → present simple, not will"
+        "Before the delegation <b>arrives</b>, we <b>will check</b> the meeting room.",
+        "before + present simple; the main clause uses will"
+      ],
+      [
+        "I'm sure the new website <b>will make</b> applications easier.",
+        "I'm sure + a prediction (an opinion) → will"
+      ],
+      [
+        "Be careful! That pile of files <b>is going to fall</b>.",
+        "a prediction from what we can see now → going to"
+      ],
+      [
+        "<b>Will</b> you <b>be</b> at the office after lunch?",
+        "a question about the future: will + subject + base verb"
       ]
     ],
-    "trap": "<p><b class=\"t\">Trap 1 – will after when / if.</b> “I will call you when I <u>will arrive</u>” is wrong.\nAfter <i>when, before, after, as soon as, until, if</i> use the present simple: <i>when I <b>arrive</b></i>.</p>\n<p><b class=\"t\">Trap 2 – a new decision.</b> If the speaker has <u>just</u> learned the situation (“Oh, I didn’t know!”),\nthere was no plan before → <i>I’ll …</i>, not <i>I’m going to …</i>.</p>\n<p><b class=\"t\">Trap 3 – the form of going to.</b> You need all three parts: <b>be + going + to</b> + base verb.\n<i>She going to apply</i> and <i>She is going apply</i> are both wrong.</p>\n<p><b class=\"t\">Trap 4 – will + base verb.</b> Never <i>will to go</i> or <i>will going</i>; always <i>will go</i>.</p>",
+    "trap": "<p><b class=\"t\">Trap 1 – will after when / if / until.</b> “Please wait here <u>until</u> the officer ______ your name.” The future idea is already clear, so the time clause takes the present simple → <i>calls</i>, not <i>will call</i>.</p><p><b class=\"t\">Trap 2 – a new decision or an old plan?</b> If the speaker decides at the moment of speaking, because they have only now heard about the situation (“The projector is broken.” – “OK, I’ll call the technician.”), use <i>will</i>. If the plan was made earlier (“I bought the ticket yesterday”), use <i>am / is / are going to</i>.</p><p><b class=\"t\">Trap 3 – the form of going to.</b> You need all three parts: <b>am / is / are + going + to</b> + base verb. <i>She going to apply</i> and <i>She is going apply</i> are both wrong.</p><p><b class=\"t\">Trap 4 – Will you …? or Shall I …?</b> <i>Will you …?</i> asks another person to do something. <i>Shall I …?</i> offers to do something yourself.</p>",
     "words": [
       [
         "arrangement",
@@ -1137,38 +1439,138 @@
         "answer": 2,
         "why": "To offer to do something we say <b>Shall I …?</b> <i>Will I open …?</i> asks about the future, not an offer; <i>Do I</i> and <i>Am I open</i> are wrong here."
       }
-    ]
+    ],
+    "lesson": {
+      "idea": "Use <b>will</b> for decisions made now, offers, promises and predictions. Use <b>going to</b> for plans made before, and the <b>present continuous</b> for fixed arrangements. After <b>when, if, until</b>, use the present simple.",
+      "uses": [
+        [
+          "A decision made at the moment of speaking (will)",
+          "The lift isn't working? OK, I<b>'ll take</b> the stairs."
+        ],
+        [
+          "An offer or a promise (will)",
+          "Don't worry, I <b>will finish</b> the slides tonight."
+        ],
+        [
+          "A prediction with I think / I'm sure / probably (will)",
+          "I think more tourists <b>will visit</b> Kampot next year."
+        ],
+        [
+          "A plan decided before now (going to)",
+          "Dara <b>is going to study</b> for a master's degree in Japan."
+        ],
+        [
+          "A prediction from what we can see now (going to)",
+          "The hall is almost full – we<b>'re going to need</b> more chairs."
+        ],
+        [
+          "A fixed arrangement with a time and place (present continuous)",
+          "Sophea <b>is flying</b> to Jakarta on Monday morning."
+        ]
+      ],
+      "signals": [
+        "I think / I'm sure",
+        "probably",
+        "tomorrow",
+        "next week / year",
+        "soon",
+        "Look!",
+        "already decided",
+        "at 3 p.m. on Monday",
+        "when / as soon as",
+        "until / before / if"
+      ],
+      "compare": "<table class=\"compare\"><thead><tr><th></th><th>will</th><th>be going to</th></tr></thead><tbody><tr><td>Meaning</td><td>a decision now, an offer, a promise, an opinion about the future</td><td>a plan made before, a prediction from what we see</td></tr><tr><td>When decided</td><td>at the moment of speaking</td><td>before speaking</td></tr><tr><td>Typical clues</td><td>I think, I'm sure, OK, Don't worry</td><td>already decided, booked, paid, Look!</td></tr><tr><td>Example</td><td>We have no water. – I<b>'ll buy</b> some.</td><td>I<b>'m going to buy</b> water after work. It's on my list.</td></tr></tbody></table>",
+      "mistakes": [
+        [
+          "I will call you when I will finish.",
+          "I will call you when I finish.",
+          "after when, use the present simple for the future"
+        ],
+        [
+          "She will to send the letter.",
+          "She will send the letter.",
+          "will + base verb, with no to"
+        ],
+        [
+          "We going to visit Kep next week.",
+          "We are going to visit Kep next week.",
+          "going to needs am / is / are before it"
+        ],
+        [
+          "He is going travel to Laos.",
+          "He is going to travel to Laos.",
+          "do not forget to after going"
+        ],
+        [
+          "I will waiting for you at the gate.",
+          "I will wait for you at the gate.",
+          "will + base verb, not -ing"
+        ],
+        [
+          "If the minister will come, we will need more seats.",
+          "If the minister comes, we will need more seats.",
+          "after if about the future, use the present simple"
+        ]
+      ],
+      "steps": [
+        "Look for when, as soon as, until, before or if: that clause takes the present simple.",
+        "Decision just made, offer, promise, or I think / I'm sure → will.",
+        "Plan already decided, or evidence you can see now → am / is / are going to.",
+        "Arrangement with a time and place → present continuous; timetable → present simple.",
+        "Check the form: will + base verb; be + going + to + base verb."
+      ],
+      "remember": [
+        "Decision now, offer, promise → will.",
+        "Plan made before, or what you can see → going to.",
+        "Booked arrangement → present continuous.",
+        "After when, if, until, as soon as → present simple.",
+        "Shall I …? offers help; Will you …? asks for help."
+      ]
+    }
   },
   {
     "id": "subject-verb-agreement",
     "title": "Subject–verb agreement",
     "goal": "Make the verb agree with its real subject (singular or plural), even when other words come between them.",
     "goalKm": "ធ្វើឲ្យកិរិយាស័ព្ទស៊ីគ្នានឹងប្រធានពិត (ឯកវចនៈ ឬពហុវចនៈ) ទោះបីមានពាក្យផ្សេងនៅចន្លោះក៏ដោយ។",
-    "learn": "<p>A <b>singular</b> subject takes a singular verb (<i>is, was, has, works</i>); a <b>plural</b> subject takes a plural verb\n(<i>are, were, have, work</i>). First find the <b>real subject</b>: ignore phrases like <i>of the …, in the …,\nwith …, who …</i> that come between the subject and the verb.</p>\n<p><i>The list <u>of candidates</u> <b>is</b> on the board.</i> (subject = <i>list</i>, singular)</p>\n<table><thead><tr><th>Singular verb</th><th>Plural verb</th></tr></thead><tbody>\n<tr><td>each, every, everyone, everybody, nobody</td><td>both, many, several, a few</td></tr>\n<tr><td><b>The number of</b> + plural noun</td><td><b>A number of</b> + plural noun (= many)</td></tr>\n<tr><td><b>One of</b> the + plural noun</td><td><b>Most of / All of</b> the + plural noun</td></tr>\n<tr><td>information, advice, news, equipment</td><td>There <b>are</b> + plural noun</td></tr>\n<tr><td>an amount: <i>Ten thousand dollars <b>is</b> …</i></td><td>A <b>and</b> B: <i>The minister and her deputy <b>are</b> …</i></td></tr>\n</tbody></table>\n<p><b>either … or / neither … nor / not only … but also:</b> the verb agrees with the <b>nearer</b> subject:\n<i>Neither the director nor his deputies <b>are</b> here.</i></p>",
-    "learnKm": "ត្រូវរកប្រធានពិតរបស់ប្រយោគ ហើយកុំខ្វល់ពីពាក្យនៅចន្លោះ (ដូចជា of the …)។ ប្រធានឯកវចនៈប្រើ is/has/V-s ប្រធានពហុវចនៈប្រើ are/have/V។\nពាក្យ each, every, everyone, information, news និង equipment ប្រើជាមួយកិរិយាស័ព្ទឯកវចនៈជានិច្ច។",
+    "learn": "<table class=\"form\"><thead><tr><th>Subject</th><th>be</th><th>have</th><th>Other verbs (present)</th></tr></thead><tbody><tr><td>Singular: he / she / it / one person or thing</td><td>The office <b>is</b> / <b>was</b> busy.</td><td>The office <b>has</b> a new printer.</td><td>The office <b>opens</b> at 8:00. / It <b>does not open</b> on Sunday.</td></tr><tr><td>Plural: we / you / they / two or more</td><td>The offices <b>are</b> / <b>were</b> busy.</td><td>The offices <b>have</b> new printers.</td><td>The offices <b>open</b> at 8:00. / They <b>do not open</b> on Sunday.</td></tr></tbody></table><table class=\"form\"><thead><tr><th>Pattern</th><th>The verb agrees with …</th><th>Example</th></tr></thead><tbody><tr><td>noun + of / in / with / who … + verb</td><td>usually the first noun (the real subject); but <i>a number of / a lot of</i> + plural noun → plural</td><td>The <b>box</b> <u>of old files</u> <b>is</b> heavy.</td></tr><tr><td>A <b>and</b> B</td><td>both together → plural</td><td>Sokha and Dara <b>are</b> late.</td></tr><tr><td>either … or / neither … nor</td><td>the nearer noun</td><td>Either the clerks or <b>the manager signs</b> it.</td></tr><tr><td>There is / There are + noun</td><td>the noun after the verb</td><td>There <b>are</b> two forms on the desk.</td></tr></tbody></table><p>Tip: a plural <b>noun</b> takes -s (offices), but a singular <b>verb</b> takes -s (opens). Usually only one of them has -s.</p>",
+    "learnKm": "ត្រូវរកប្រធានពិតរបស់ប្រយោគ ហើយកុំខ្វល់ពីពាក្យនៅចន្លោះ (ដូចជា of the …)។ ប្រធានឯកវចនៈប្រើ is/has/V-s ចំណែកប្រធានពហុវចនៈប្រើ are/have/V ហើយ each, every, everyone, information, news និង equipment ប្រើកិរិយាស័ព្ទឯកវចនៈ។ the number of ប្រើកិរិយាស័ព្ទឯកវចនៈ ប៉ុន្តែ a number of ប្រើកិរិយាស័ព្ទពហុវចនៈ។",
     "examples": [
       [
-        "The list of successful candidates <b>has</b> been posted.",
-        "subject = list (singular); ignore ‘of successful candidates’"
+        "The <b>quality</b> of the new roads <b>is</b> better than before.",
+        "subject = quality (singular); ‘of the new roads’ only describes it"
       ],
       [
-        "<b>The number</b> of motorbikes in Phnom Penh <b>is</b> growing.",
-        "the number of … → singular verb"
+        "<b>Both</b> applications <b>were</b> sent back for more documents.",
+        "both → plural verb"
       ],
       [
-        "<b>A number</b> of officials <b>were</b> absent.",
-        "a number of = many → plural verb"
+        "<b>Nobody</b> in the office <b>wants</b> to work late on Friday.",
+        "nobody → singular verb, so wants"
       ],
       [
-        "<b>Each</b> of the provinces <b>has</b> its own plan.",
-        "each → singular verb"
+        "Five kilometres <b>is</b> a long way to walk to school.",
+        "a distance is one amount → singular verb"
       ],
       [
-        "Neither the director nor <b>his deputies are</b> in the office.",
-        "neither … nor → the verb agrees with the nearer subject (deputies)"
+        "The <b>woman</b> who answers the phones <b>speaks</b> three languages.",
+        "subject = woman; the who-clause only describes her"
+      ],
+      [
+        "<b>The minister and the governor are</b> opening the new market today.",
+        "A and B → plural verb"
+      ],
+      [
+        "Neither the clerks nor <b>the manager has</b> the key.",
+        "neither … nor → the nearer subject (manager, singular)"
+      ],
+      [
+        "The director, as well as his two assistants, <b>is</b> travelling to Kampot.",
+        "as well as does not make the subject plural → is"
       ]
     ],
-    "trap": "<p><b class=\"t\">Trap 1 – the noun next to the verb is not the subject.</b> “The rules on the use of government <u>car</u> ______ been changed.”\nThe subject is <i>rules</i> → <i>have</i>, even though <i>car</i> is next to the verb.</p>\n<p><b class=\"t\">Trap 2 – one of the + plural noun.</b> “One of the new regulations <b>is</b> unclear.” The subject is <i>One</i>, so the verb is singular.</p>\n<p><b class=\"t\">Trap 3 – uncountable nouns.</b> <i>information, advice, news, equipment</i> are singular and have no -s:\n<i>The equipment <b>has</b> arrived</i>, not <i>The equipments have arrived</i>.</p>\n<p><b class=\"t\">Trap 4 – together with / as well as.</b> These do not make the subject plural:\n<i>The minister, together with three advisers, <b>attends</b> the meeting.</i></p>",
+    "trap": "<p><b class=\"t\">Trap 1 – the noun next to the verb is not the subject.</b> “The cost of the new <u>computers</u> ______ too high.” The subject is <i>cost</i> → <i>is</i>, even though <i>computers</i> is next to the verb.</p><p><b class=\"t\">Trap 2 – one of the + plural noun.</b> “One of my colleagues ______ in Pursat.” The subject is <i>One</i>, so the verb is singular → <i>lives</i>, not <i>live</i>.</p><p><b class=\"t\">Trap 3 – uncountable nouns.</b> <i>information, advice, news, equipment, traffic</i> are singular and usually have no -s. <i>news</i> ends in -s but is still singular: <i>Good news always <b>travels</b> fast.</i></p><p><b class=\"t\">Trap 4 – together with / as well as.</b> These words do not make the subject plural: <i>The trainer, together with her students, <b>is</b> waiting outside.</i></p>",
     "words": [
       [
         "equipment",
@@ -1422,38 +1824,140 @@
         "answer": 3,
         "why": "The subject is <i>The rules</i> (plural); <i>on the use of government cars</i> is only a description → <b>have</b> been changed."
       }
-    ]
+    ],
+    "lesson": {
+      "idea": "First find the <b>real subject</b>. A singular subject takes a singular verb (is, has, works); a plural subject takes a plural verb (are, have, work).",
+      "uses": [
+        [
+          "Words between the subject and the verb do not change it",
+          "The <b>report</b> on the three provinces <b>is</b> on your desk."
+        ],
+        [
+          "each, every, everyone, everybody, nobody → singular",
+          "<b>Everybody</b> in our unit <b>has</b> a new laptop."
+        ],
+        [
+          "Uncountable nouns (information, advice, news, equipment) → singular",
+          "The <b>advice</b> from the lawyers <b>was</b> very clear."
+        ],
+        [
+          "A and B → plural",
+          "<b>The governor and his deputy are</b> visiting the flooded villages."
+        ],
+        [
+          "the number of → singular; a number of (= many) → plural",
+          "<b>A number of</b> citizens <b>have</b> complained about the noise."
+        ],
+        [
+          "either … or / neither … nor → the nearer subject",
+          "Neither the forms nor <b>the letter is</b> ready."
+        ]
+      ],
+      "signals": [
+        "each",
+        "every",
+        "everyone",
+        "one of",
+        "the number of",
+        "a number of",
+        "there is / there are",
+        "neither … nor",
+        "either … or",
+        "together with",
+        "as well as",
+        "who / which …"
+      ],
+      "compare": "<table class=\"compare\"><thead><tr><th></th><th>the number of + plural noun</th><th>a number of + plural noun</th></tr></thead><tbody><tr><td>Meaning</td><td>the amount, the total</td><td>many, several</td></tr><tr><td>Real subject</td><td>number (one amount)</td><td>the plural noun</td></tr><tr><td>Verb</td><td>singular: is, has, grows</td><td>plural: are, have, want</td></tr><tr><td>Example</td><td>The number of complaints <b>has</b> fallen this year.</td><td>A number of complaints <b>are</b> about delays.</td></tr></tbody></table>",
+      "mistakes": [
+        [
+          "The director have a meeting at nine.",
+          "The director has a meeting at nine.",
+          "one person takes has, not have"
+        ],
+        [
+          "The list of names are on the wall.",
+          "The list of names is on the wall.",
+          "the subject is list, not names"
+        ],
+        [
+          "Everybody have to sign in at the gate.",
+          "Everybody has to sign in at the gate.",
+          "everybody takes a singular verb"
+        ],
+        [
+          "The new equipments are in the store room.",
+          "The new equipment is in the store room.",
+          "equipment is uncountable: no -s and a singular verb"
+        ],
+        [
+          "My brother he works at the ministry.",
+          "My brother works at the ministry.",
+          "do not repeat the subject with he or she"
+        ],
+        [
+          "There is three new officers in our team.",
+          "There are three new officers in our team.",
+          "after there, the verb agrees with the noun that follows"
+        ]
+      ],
+      "steps": [
+        "Find the blank verb, then ask: who or what does this action?",
+        "Cross out the words between subject and verb: of …, in …, with …, who ….",
+        "Check special words: each, every, one of, the number of → singular.",
+        "With either/or or neither/nor, use the nearer subject; after there, use the next noun.",
+        "Check the tense too: a time word like yesterday needs was or were."
+      ],
+      "remember": [
+        "Find the real subject; ignore the words in between.",
+        "each, every, everyone, one of → singular verb.",
+        "information, news, advice, equipment → singular, no -s.",
+        "the number of → singular; a number of → plural.",
+        "A and B → plural; neither … nor → the nearer subject."
+      ]
+    }
   },
   {
     "id": "articles",
     "title": "Articles: a, an, the, no article",
     "goal": "Choose correctly between a, an, the and no article in exam sentences.",
     "goalKm": "ជ្រើសរើសឲ្យបានត្រឹមត្រូវរវាង a, an, the និងការមិនប្រើ article ក្នុងប្រយោគប្រឡង។",
-    "learn": "<p>Use <b>a / an</b> with a <b>singular countable</b> noun when you mention it for the first time, when it is\n<b>one of many</b>, or to say someone’s <b>job</b>. Use <b>an</b> before a vowel <b>sound</b> (<i>an engineer, an hour</i>)\nand <b>a</b> before a consonant sound (<i>a university, a European country</i>).</p>\n<p>Use <b>the</b> when the listener knows <b>which one</b> you mean, or when there is <b>only one</b>.</p>\n<table><thead><tr><th>the</th><th>no article</th></tr></thead><tbody>\n<tr><td>something mentioned before: <i>I bought a printer. <b>The</b> printer is fast.</i></td><td>names of most countries and cities: <i>Cambodia, Phnom Penh</i></td></tr>\n<tr><td>superlatives and <i>first / last / only</i>: <i><b>the</b> largest, <b>the</b> first time</i></td><td>languages: <i>Khmer, English</i></td></tr>\n<tr><td>rivers, seas, oceans, gulfs like <i><b>the</b> Mekong, <b>the</b> Gulf of Thailand</i></td><td>general ideas: <i>Education is important.</i></td></tr>\n<tr><td>countries with plural or “of” names: <i><b>the</b> Philippines, <b>the</b> Kingdom of Cambodia</i></td><td>meals and transport: <i>have lunch, go by car</i></td></tr>\n<tr><td><b>the</b> + adjective for a group: <i><b>the</b> poor, <b>the</b> rich</i></td><td>plural or uncountable nouns in general: <i>We need new equipment.</i></td></tr>\n</tbody></table>",
-    "learnKm": "ប្រើ a/an ជាមួយនាមឯកវចនៈដែលរាប់បាន នៅពេលនិយាយដល់ជាលើកដំបូង ឬមិនជាក់លាក់ (an នៅមុខសំឡេងស្រៈ)។ ប្រើ the នៅពេលអ្នកស្ដាប់ដឹងរួចថាជារបស់មួយណា ឬមានតែមួយ។\nមិនប្រើ article ជាមួយឈ្មោះប្រទេសភាគច្រើន ទីក្រុង ភាសា និងនាមទូទៅដែលជាពហុវចនៈ ឬរាប់មិនបាន។",
+    "learn": "<table class=\"form\"><thead><tr><th>Kind of noun</th><th>Not known / one of many</th><th>The listener knows which one</th><th>In general</th></tr></thead><tbody>\n<tr><td>Singular countable (one report)</td><td><b>a</b> report / <b>an</b> office</td><td><b>the</b> report</td><td><b>a</b> + noun: <b>A</b> nurse helps sick people. (almost never alone)</td></tr>\n<tr><td>Plural countable (reports)</td><td>reports / <b>some</b> reports</td><td><b>the</b> reports</td><td>Reports must be signed. (no article)</td></tr>\n<tr><td>Uncountable (information, water)</td><td>information / <b>some</b> information</td><td><b>the</b> information</td><td>Water is precious. (no article)</td></tr>\n</tbody></table>\n<table class=\"form\"><thead><tr><th><b>a</b> + consonant sound</th><th><b>an</b> + vowel sound</th></tr></thead><tbody>\n<tr><td><b>a</b> form, <b>a</b> driver, <b>a</b> new office</td><td><b>an</b> office, <b>an</b> officer, <b>an</b> old form</td></tr>\n<tr><td><b>a</b> uniform, <b>a</b> useful idea (first sound /j/, like “you”)</td><td><b>an</b> honour, <b>an</b> honest answer (the h is silent)</td></tr>\n<tr><td><b>a</b> one-day course (first sound /w/)</td><td><b>an</b> MP, <b>an</b> SMS (letters said “em”, “es”)</td></tr>\n</tbody></table>\n<table class=\"form\"><thead><tr><th>Names with <b>the</b></th><th>Names with no article</th></tr></thead><tbody>\n<tr><td>rivers, seas, gulfs: <b>the</b> Tonle Sap River, <b>the</b> South China Sea</td><td>most countries and cities: Laos, Vietnam, Kampot, Bangkok</td></tr>\n<tr><td>plural names or names with <i>of / Kingdom / Republic</i>: <b>the</b> Netherlands, <b>the</b> Republic of Korea</td><td>languages and people’s names: Khmer, Thai, Mr Dara</td></tr>\n<tr><td><b>the</b> + adjective = a group of people: <b>the</b> elderly, <b>the</b> young</td><td>meals and transport: have breakfast, go by bus</td></tr>\n</tbody></table>\n<p>The sound decides <b>a</b> or <b>an</b>, not the letter. A singular countable noun usually needs <b>a, an, the</b> (or <i>my, this, our</i>…) in front of it.</p>",
+    "learnKm": "ភាសាខ្មែរគ្មាន article ទេ ដូច្នេះត្រូវប្រយ័ត្ន៖ នាមឯកវចនៈដែលរាប់បាន ជាធម្មតាត្រូវមាន a/an/the (ឬ my, this) នៅពីមុខ (លើកលែងតែពាក្យខ្លះ ដូចជា by car)។ ប្រើ a/an ពេលនិយាយដល់របស់មួយដែលមិនជាក់លាក់ (an នៅមុខសំឡេងស្រៈ មិនមែនអក្សរស្រៈ) ហើយប្រើ the ពេលអ្នកស្ដាប់ដឹងថាមួយណា។ នាមពហុវចនៈ ឬនាមរាប់មិនបាន ក្នុងន័យទូទៅ មិនប្រើ article ទេ។",
     "examples": [
       [
-        "Ms Srey Leak is <b>an</b> engineer at the Ministry of Public Works.",
-        "a job; engineer begins with a vowel sound → an"
+        "The Ministry of Education has sent <b>an</b> inspector to Kratie.",
+        "inspector is not a specific one and starts with a vowel sound → an"
       ],
       [
-        "The government plans to build <b>a</b> university in every region.",
-        "university begins with a /j/ (consonant) sound → a"
+        "We bought <b>a</b> new scanner. <b>The</b> scanner is in Room 4.",
+        "first mention → a; second mention, now we know which one → the"
       ],
       [
-        "<b>The</b> Mekong is the longest river in Southeast Asia.",
-        "names of rivers → the"
+        "Kampot is near <b>the</b> Gulf of Thailand.",
+        "names of seas and gulfs → the"
       ],
       [
-        "<b>Cambodia</b> and <b>the</b> Philippines are members of ASEAN.",
-        "most countries: no article; plural country names: the"
+        "Dara has worked in <b>Vietnam</b> and in <b>the</b> Republic of Korea.",
+        "most countries → no article; a name with <i>Republic … of</i> → the"
       ],
       [
-        "We usually have <b>lunch</b> at noon.",
-        "meals → no article"
+        "<b>Clean water</b> is important for every village.",
+        "water in general (uncountable) → no article"
+      ],
+      [
+        "Sokha usually goes to Kampot by <b>bus</b> and has <b>dinner</b> there.",
+        "by + transport and names of meals → no article"
+      ],
+      [
+        "This is <b>the</b> only copy of the contract, so keep it safe.",
+        "only → the: there is just one"
+      ],
+      [
+        "Channa wants to become <b>a</b> judge one day.",
+        "a job → a; judge starts with a consonant sound"
       ]
     ],
-    "trap": "<p><b class=\"t\">Trap 1 – sound, not spelling.</b> <i>an hour, an honest official</i> (the h is silent);\n<i>a university, a European company</i> (they begin with a /j/ sound). <i>an ATM</i>: the letter A is said “ay”.</p>\n<p><b class=\"t\">Trap 2 – second mention.</b> First time: <i>a</i>; after that: <i>the</i>.\n“The ministry has hired a new expert. <u>The</u> expert will start on Monday.”</p>\n<p><b class=\"t\">Trap 3 – country names.</b> No article for most countries (<i>Cambodia, Laos, Vietnam</i>),\nbut <i>the</i> for plural names or names with <i>Kingdom, Republic, States</i>: <i>the Philippines, the United States</i>.</p>\n<p><b class=\"t\">Trap 4 – superlatives and first.</b> Always <i>the largest, the most important, the first time</i> – never <i>a largest</i>.</p>",
+    "trap": "<p><b class=\"t\">Trap 1 – sound, not spelling.</b> Choose by the first <i>sound</i>: <i>an honour</i> (silent h), <i>an MP</i> (“em”); but <i>a uniform</i>, <i>a useful idea</i> (/j/ sound) and <i>a one-day course</i> (/w/ sound).</p>\n<p><b class=\"t\">Trap 2 – the missing article.</b> Khmer has no articles, so learners often drop them. A singular countable noun needs a word before it: <i>He is <u>an</u> officer</i>, not <i>He is officer</i>.</p>\n<p><b class=\"t\">Trap 3 – <i>the</i> with general ideas.</b> For plural or uncountable nouns in general, use no article: <i>Money cannot buy health</i>, not <i>The money cannot buy the health</i>.</p>\n<p><b class=\"t\">Trap 4 – names.</b> No article for most countries, cities and languages (<i>Laos, Kep, Thai</i>). Use <i>the</i> for rivers and seas, plural names, names with <i>of / Kingdom / Republic</i>, and <i>the</i> + adjective for groups (<i>the elderly</i>).</p>",
     "words": [
       [
         "engineer",
@@ -1707,38 +2211,137 @@
         "answer": 1,
         "why": "<i>ATM</i> is said “ay-tee-em”, which begins with a vowel sound → <i>an</i>. The ministry has one main gate that we know → <i>the</i>. Answer: <b>an / the</b>."
       }
-    ]
+    ],
+    "lesson": {
+      "idea": "Use <b>a / an</b> for one thing that is new or not specific, and <b>the</b> when the listener knows which one. Use <b>no article</b> for plural or uncountable nouns in a general sense.",
+      "uses": [
+        [
+          "<b>a / an</b> – one thing, mentioned for the first time",
+          "Sokha wrote <b>a</b> letter to the governor this morning."
+        ],
+        [
+          "<b>a / an</b> – to say a person’s job",
+          "Sophea is <b>a</b> nurse at the provincial hospital."
+        ],
+        [
+          "<b>the</b> – the listener knows which one (mentioned before, or clear from the situation)",
+          "We hired a driver last month. <b>The</b> driver is from Kratie."
+        ],
+        [
+          "<b>the</b> – only one exists, or with superlatives, <i>first, last, only</i>",
+          "Dara was <b>the</b> first officer to arrive at the training."
+        ],
+        [
+          "<b>no article</b> – plural or uncountable nouns in general",
+          "<b>Farmers</b> need <b>clean water</b> in the dry season."
+        ],
+        [
+          "<b>no article</b> – most names of people, cities, countries and languages",
+          "Vuthy studied <b>Japanese</b> in <b>Siem Reap</b> for two years."
+        ]
+      ],
+      "signals": [
+        "mentioned before",
+        "the first / last / only",
+        "the + -est / the most",
+        "one of the",
+        "the ... of ... (a name)",
+        "a job (is a / an ...)",
+        "by car / by bus",
+        "have breakfast / lunch",
+        "in general"
+      ],
+      "compare": "<table class=\"compare\"><thead><tr><th></th><th>a / an</th><th>the</th></tr></thead><tbody>\n<tr><td>Meaning</td><td>one of many; the listener does not know which one</td><td>a specific one; the listener knows which one</td></tr>\n<tr><td>When</td><td>first mention, a job, “one”</td><td>second mention, only one, superlatives, first / last</td></tr>\n<tr><td>Nouns</td><td>singular countable only</td><td>singular, plural and uncountable</td></tr>\n<tr><td>Example</td><td>The ministry opened <b>a</b> new office in Kep.</td><td><b>The</b> office in Kep opens at 7.30 every morning.</td></tr>\n</tbody></table>",
+      "mistakes": [
+        [
+          "My brother is teacher in Kampong Speu.",
+          "My brother is a teacher in Kampong Speu.",
+          "a job with a singular noun needs a / an"
+        ],
+        [
+          "We need an information about the new law.",
+          "We need some information about the new law.",
+          "information is uncountable: no a / an"
+        ],
+        [
+          "The Laos shares a border with Cambodia.",
+          "Laos shares a border with Cambodia.",
+          "most country names take no article"
+        ],
+        [
+          "Every officer wears an uniform on Mondays.",
+          "Every officer wears a uniform on Mondays.",
+          "uniform begins with a /j/ (you) sound, so a"
+        ],
+        [
+          "Kampot is most beautiful town I know.",
+          "Kampot is the most beautiful town I know.",
+          "a superlative needs the"
+        ],
+        [
+          "The rice is the main food in Cambodia.",
+          "Rice is the main food in Cambodia.",
+          "rice in general, uncountable: no article"
+        ]
+      ],
+      "steps": [
+        "Look at the noun: is it singular countable, plural, or uncountable?",
+        "Singular countable with nothing before it? It needs a, an or the.",
+        "Ask: does the listener know which one? Yes → the. No → a / an.",
+        "Say the next word aloud: vowel sound → an, consonant sound → a.",
+        "Check names and fixed phrases: rivers and plural countries take the; by bus, have lunch take none."
+      ],
+      "remember": [
+        "A singular countable noun almost never stands alone (except by bus, at school).",
+        "a / an = one, new, not specific.",
+        "the = the listener knows which one.",
+        "an before a vowel sound: an MP, an honour.",
+        "General plural or uncountable nouns: no article."
+      ]
+    }
   },
   {
     "id": "quantifiers",
     "title": "Countable and uncountable nouns: much, many, a few, a little, some, any",
     "goal": "Choose the right quantity word for countable and uncountable nouns in exam sentences.",
     "goalKm": "ជ្រើសរើស much/many, a few/a little, some/any ឲ្យត្រឹមត្រូវ ជាមួយនាមរាប់បាន និងនាមរាប់មិនបាន។",
-    "learn": "<p><b>Countable nouns</b> can be counted and have a plural: <i>one officer, two officers; a document, many documents</i>.\n<b>Uncountable nouns</b> have <b>no plural</b> and no <i>a/an</i>: <i>information, advice, equipment, money, evidence, furniture, feedback, traffic, news</i>.</p>\n<p>Use <b>some</b> in positive sentences and in offers and requests (<i>Would you like some tea?</i>).\nUse <b>any</b> in negative sentences and questions (<i>We don’t have any money. Do you have any questions?</i>).</p>\n<table><thead><tr><th>Countable (plural)</th><th>Uncountable</th></tr></thead><tbody>\n<tr><td>many officers – How many?</td><td>much money – How much?</td></tr>\n<tr><td>a few (= some, a small number)</td><td>a little (= some, a small amount)</td></tr>\n<tr><td>few (= not many, not enough)</td><td>little (= not much, not enough)</td></tr>\n<tr><td>fewer mistakes</td><td>less information</td></tr>\n<tr><td>a large number of reports</td><td>a large amount of rice</td></tr>\n<tr><td colspan=\"2\">both: some, any, a lot of, lots of, no</td></tr>\n</tbody></table>",
-    "learnKm": "នាមរាប់បាន (documents, officers) ប្រើជាមួយ many, a few, fewer។ នាមរាប់មិនបាន (information, advice, equipment) ប្រើជាមួយ much, a little, less ហើយមិនថែម -s ឬ a/an ទេ។ some ប្រើក្នុងប្រយោគវិជ្ជមាន ចំណែក any ប្រើក្នុងប្រយោគអវិជ្ជមាន និងសំណួរ។",
+    "learn": "<table class=\"form\"><thead><tr><th></th><th>Countable noun (you can count it)</th><th>Uncountable noun (you cannot count it)</th></tr></thead><tbody>\n<tr><td>Examples</td><td>an officer, two officer<b>s</b>; a form, ten form<b>s</b></td><td>information, advice, equipment, money, water, time</td></tr>\n<tr><td>a / an?</td><td>yes: <b>a</b> form</td><td>no: not <i>an advice</i></td></tr>\n<tr><td>Plural -s?</td><td>yes: form<b>s</b></td><td>no: not <i>informations</i></td></tr>\n<tr><td>Verb</td><td>The forms <b>are</b> ready.</td><td>The information <b>is</b> ready.</td></tr>\n</tbody></table>\n<table class=\"form\"><thead><tr><th>Quantity</th><th>+ plural countable</th><th>+ uncountable</th></tr></thead><tbody>\n<tr><td>a large quantity</td><td><b>many</b> forms, <b>a large number of</b> forms</td><td><b>much</b> time, <b>a large amount of</b> / <b>a great deal of</b> time</td></tr>\n<tr><td>small, but enough (positive)</td><td><b>a few</b> forms</td><td><b>a little</b> time</td></tr>\n<tr><td>almost none, not enough (negative)</td><td><b>few</b> forms</td><td><b>little</b> time</td></tr>\n<tr><td>comparing (+ than)</td><td><b>fewer</b> forms</td><td><b>less</b> time</td></tr>\n<tr><td>question</td><td>How <b>many</b> forms?</td><td>How <b>much</b> time?</td></tr>\n<tr><td>both kinds</td><td colspan=\"2\"><b>some, any, a lot of, lots of, plenty of, no</b></td></tr>\n</tbody></table>\n<table class=\"form\"><thead><tr><th></th><th>some</th><th>any</th></tr></thead><tbody>\n<tr><td>Positive</td><td>We have <b>some</b> envelopes.</td><td>–</td></tr>\n<tr><td>Negative</td><td>–</td><td>We don’t have <b>any</b> envelopes.</td></tr>\n<tr><td>Question</td><td>offers and requests: Would you like <b>some</b> water?</td><td>other questions: Do you have <b>any</b> envelopes?</td></tr>\n</tbody></table>\n<p><b>much</b> is common in negatives and questions. In positive sentences, <b>a lot of</b> usually sounds more natural: <i>We have a lot of work.</i></p>",
+    "learnKm": "ជាដំបូង មើលថានាមនោះរាប់បាន (មានពហុវចនៈ) ឬរាប់មិនបាន (information, advice, equipment មិនថែម -s និងមិនប្រើ a/an)។ នាមរាប់បានប្រើ many, a few, few, fewer ចំណែកនាមរាប់មិនបានប្រើ much, a little, little, less។ a few / a little = មានខ្លះ (គ្រប់គ្រាន់) ចំណែក few / little = ស្ទើរតែគ្មាន (មិនគ្រប់គ្រាន់)។",
     "examples": [
       [
-        "The office has received <b>many</b> complaints this month.",
-        "complaints = countable plural → many"
+        "How <b>many</b> copies of the report do you need?",
+        "copies is plural countable → How many"
       ],
       [
-        "We do not have <b>much</b> information about the new rule.",
-        "information = uncountable → much"
+        "There isn’t <b>much</b> space in the archive room.",
+        "space here is uncountable, and the sentence is negative → much"
       ],
       [
-        "Only <b>a few</b> officials attended the training.",
-        "a few + plural noun = a small number"
+        "We still have <b>a few</b> days before the audit, so we can check the files.",
+        "a few + plural = some, enough (a positive idea)"
       ],
       [
-        "Could you give me <b>some</b> advice about the form?",
-        "some in a polite request; advice has no -s"
+        "The mayor had <b>little</b> time for questions, so the press conference was short.",
+        "little = not enough (a negative idea)"
       ],
       [
-        "There isn’t <b>any</b> money left in the budget.",
-        "negative sentence → any"
+        "Online payment means <b>fewer</b> queues and <b>less</b> paperwork.",
+        "queues is countable → fewer; paperwork is uncountable → less"
+      ],
+      [
+        "Has the committee received <b>any</b> complaints about the new fees?",
+        "a normal question → any"
+      ],
+      [
+        "After the flood, the province received <b>a large amount of</b> rice and <b>a large number of</b> blankets.",
+        "rice is uncountable → amount; blankets is countable → number"
+      ],
+      [
+        "The <b>equipment</b> for the new laboratory <b>has</b> arrived.",
+        "equipment is uncountable → no -s and a singular verb"
       ]
     ],
-    "trap": "<p><b class=\"t\">Trap 1 – nouns that look countable but are not.</b> <i>information, advice, equipment, furniture, evidence, feedback, news, traffic, progress</i> are uncountable: never <i>informations, an advice, many equipments</i>. To count them, use <i>a piece of</i>: <i>two pieces of equipment</i>.</p>\n<p><b class=\"t\">Trap 2 – a few vs few.</b> <i>a few / a little</i> = some (a positive idea). <i>few / little</i> = almost none, not enough (a negative idea). After <i>very</i> or <i>only</i> look carefully: <i>very few, very little, only a few, only a little</i>.</p>\n<p><b class=\"t\">Trap 3 – hidden negatives.</b> <i>hardly, never, without</i> make the sentence negative, so they take <b>any</b>: <i>There is hardly any water.</i></p>\n<p><b class=\"t\">Trap 4 – fewer/less, number/amount.</b> <i>fewer</i> and <i>a number of</i> go with plural countable nouns; <i>less</i> and <i>an amount of</i> go with uncountable nouns.</p>\n<p><b class=\"t\">Trap 5 – the verb.</b> An uncountable noun takes a singular verb: <i>The news <u>is</u> good. There <u>was</u> a lot of traffic.</i></p>",
+    "trap": "<p><b class=\"t\">Trap 1 – nouns that look countable but are not.</b> <i>information, advice, equipment, furniture, evidence, feedback, progress, news, luggage</i> have no -s and no a / an. To count them, use <i>a piece of</i>: <i>two pieces of advice</i>.</p>\n<p><b class=\"t\">Trap 2 – a few or few?</b> <i>a few / a little</i> = some (a small number, but there is some). <i>few / little</i> = almost none (fewer than you expect). Ask: does the speaker mean “there is some” or “there is almost none”? Note: <i>only a few</i>, but <i>very few</i>.</p>\n<p><b class=\"t\">Trap 3 – hidden negatives.</b> <i>hardly, never, without, rarely</i> make the sentence negative, so use <b>any</b>: <i>He left without any help.</i></p>\n<p><b class=\"t\">Trap 4 – fewer / less and the verb.</b> <i>fewer, a number of</i> + plural; <i>less, an amount of</i> + uncountable. An uncountable noun takes a singular verb: <i>The advice <u>was</u> useful.</i></p>",
     "words": [
       [
         "budget",
@@ -1992,38 +2595,136 @@
         "answer": 1,
         "why": "<i>provinces</i> is countable, and “most are still working” shows a small number → <b>only a few of</b>. <i>a little</i>, <i>little</i> and <i>much</i> are for uncountable nouns."
       }
-    ]
+    ],
+    "lesson": {
+      "idea": "First decide if the noun is <b>countable</b> (it has a plural) or <b>uncountable</b> (no plural, no a / an). Then choose a quantity word that goes with that kind of noun.",
+      "uses": [
+        [
+          "A large quantity – <b>many</b> + plural, <b>much</b> + uncountable",
+          "We did not get <b>much</b> rain in March, so <b>many</b> farmers were worried."
+        ],
+        [
+          "A small quantity, but enough (a positive idea) – <b>a few / a little</b>",
+          "Sophea speaks <b>a little</b> Thai, so she helped <b>a few</b> visitors at the border."
+        ],
+        [
+          "Almost none, not enough (a negative idea) – <b>few / little</b>",
+          "<b>Few</b> students applied because there was <b>little</b> information about the scholarship."
+        ],
+        [
+          "Comparing quantities – <b>fewer</b> + plural, <b>less</b> + uncountable",
+          "The new system uses <b>less</b> paper and makes <b>fewer</b> errors."
+        ],
+        [
+          "Positive sentences and offers – <b>some</b>; negatives and questions – <b>any</b>",
+          "We have <b>some</b> forms, but we don’t have <b>any</b> envelopes."
+        ],
+        [
+          "Counting an uncountable noun – <b>a piece of, a bag of, a litre of</b>",
+          "The office ordered three <b>pieces of</b> furniture for the new room."
+        ]
+      ],
+      "signals": [
+        "How many / How much",
+        "than (fewer / less)",
+        "very / only",
+        "not / never / hardly / without",
+        "Would you like ...?",
+        "a large number of",
+        "a large amount of",
+        "a piece of"
+      ],
+      "compare": "<table class=\"compare\"><thead><tr><th></th><th>a few / a little</th><th>few / little</th></tr></thead><tbody>\n<tr><td>Meaning</td><td>some – a small number or amount, but enough</td><td>almost none – not enough</td></tr>\n<tr><td>Feeling</td><td>positive</td><td>negative</td></tr>\n<tr><td>Common partners</td><td>only a few, only a little</td><td>very few, very little, too few</td></tr>\n<tr><td>Example</td><td><b>A few</b> officers came, so we started the meeting.</td><td><b>Few</b> officers came, so we cancelled the meeting.</td></tr>\n</tbody></table>",
+      "mistakes": [
+        [
+          "The ministry gave us many informations.",
+          "The ministry gave us a lot of information.",
+          "information is uncountable: no -s, not many"
+        ],
+        [
+          "Can you give me an advice?",
+          "Can you give me a piece of advice?",
+          "advice is uncountable: no a / an"
+        ],
+        [
+          "There is less people in the office today.",
+          "There are fewer people in the office today.",
+          "people is plural countable: fewer, and are"
+        ],
+        [
+          "I don’t have some time today.",
+          "I don’t have any time today.",
+          "negative sentence → any"
+        ],
+        [
+          "How much documents do you need?",
+          "How many documents do you need?",
+          "documents is plural countable → How many"
+        ],
+        [
+          "The furnitures in the meeting room are new.",
+          "The furniture in the meeting room is new.",
+          "furniture is uncountable: no -s, singular verb"
+        ]
+      ],
+      "steps": [
+        "Find the noun: does it have a plural -s, or is it uncountable?",
+        "Plural countable → many, a few, few, fewer, a number of.",
+        "Uncountable → much, a little, little, less, an amount of.",
+        "Read the meaning: some → a few / a little; almost none → few / little.",
+        "Check the sentence type: negative or question → any; positive or offer → some."
+      ],
+      "remember": [
+        "Uncountable nouns: no a / an, no -s, singular verb.",
+        "many, few, fewer + plural nouns.",
+        "much, little, less + uncountable nouns.",
+        "a few / a little = some; few / little = almost none.",
+        "some in positive sentences and offers; any in negatives and questions."
+      ]
+    }
   },
   {
     "id": "comparatives-superlatives",
     "title": "Comparatives and superlatives",
     "goal": "Form and use comparatives (bigger, more modern … than) and superlatives (the biggest, the most modern) correctly.",
     "goalKm": "ប្រើទម្រង់ប្រៀបធៀប (-er / more … than) និងទម្រង់ឧត្តមភាព (the -est / the most) ឲ្យបានត្រឹមត្រូវ។",
-    "learn": "<p>Use a <b>comparative + than</b> to compare two things: <i>Phnom Penh is bigger than Battambang.</i>\nUse <b>the + superlative</b> to say one thing is first in a group: <i>the longest river in Southeast Asia</i>.</p>\n<table><thead><tr><th>Adjective</th><th>Comparative</th><th>Superlative</th></tr></thead><tbody>\n<tr><td>short: cheap, safe</td><td>cheaper, safer</td><td>the cheapest, the safest</td></tr>\n<tr><td>short with one vowel + consonant: big, hot</td><td>bigger, hotter</td><td>the biggest, the hottest</td></tr>\n<tr><td>ending in -y: busy, easy</td><td>busier, easier</td><td>the busiest, the easiest</td></tr>\n<tr><td>long: modern, useful, important</td><td>more modern, more useful</td><td>the most modern, the most useful</td></tr>\n<tr><td>irregular: good / bad / far</td><td>better / worse / further</td><td>the best / the worst / the furthest</td></tr>\n</tbody></table>\n<p>Other patterns: <b>as + adjective + as</b> (the same): <i>as good as</i>; <b>not as … as</b> (less); <b>less + adjective + than</b>; <b>the + comparative …, the + comparative</b>: <i>The more you practise, the better you get.</i></p>",
-    "learnKm": "ប្រៀបធៀបរបស់ពីរ៖ ប្រើ adjective-er ឬ more + adjective + than។ របស់មួយលេចធ្លោជាងគេក្នុងក្រុម៖ ប្រើ the + adjective-est ឬ the most + adjective។ កុំប្រើ more និង -er ជាមួយគ្នា (more cheaper ខុស)។",
+    "learn": "<table class=\"form\"><thead><tr><th>Adjective</th><th>Comparative (two things) + than</th><th>Superlative (one in a group)</th></tr></thead><tbody>\n<tr><td>one syllable: cheap, old</td><td>cheap<b>er</b>, old<b>er</b></td><td><b>the</b> cheap<b>est</b>, <b>the</b> old<b>est</b></td></tr>\n<tr><td>ends in -e: safe, large</td><td>safe<b>r</b>, large<b>r</b></td><td><b>the</b> safe<b>st</b>, <b>the</b> large<b>st</b></td></tr>\n<tr><td>one vowel + one consonant: big, hot, wet</td><td>big<b>ger</b>, hot<b>ter</b></td><td><b>the</b> big<b>gest</b>, <b>the</b> hot<b>test</b></td></tr>\n<tr><td>ends in consonant + -y: busy, easy</td><td>bus<b>ier</b>, eas<b>ier</b></td><td><b>the</b> bus<b>iest</b>, <b>the</b> eas<b>iest</b></td></tr>\n<tr><td>two or more syllables: modern, useful, important</td><td><b>more</b> modern, <b>more</b> useful</td><td><b>the most</b> modern, <b>the most</b> useful</td></tr>\n<tr><td>irregular: good, bad, far</td><td><b>better</b>, <b>worse</b>, <b>further / farther</b></td><td><b>the best</b>, <b>the worst</b>, <b>the furthest / farthest</b></td></tr>\n</tbody></table>\n<table class=\"form\"><thead><tr><th>Other patterns</th><th>Meaning</th><th>Example</th></tr></thead><tbody>\n<tr><td><b>as</b> + adjective + <b>as</b></td><td>the same</td><td>The new car is <b>as quick as</b> the old one.</td></tr>\n<tr><td><b>not as</b> + adjective + <b>as</b></td><td>less</td><td>Kep is <b>not as crowded as</b> Phnom Penh.</td></tr>\n<tr><td><b>less</b> + adjective + <b>than</b></td><td>the opposite of more</td><td>The train is <b>less expensive than</b> the taxi.</td></tr>\n<tr><td><b>much / far</b> + comparative</td><td>a big difference</td><td>The new road is <b>far safer</b> than the old one.</td></tr>\n<tr><td><b>one of the</b> + superlative + plural noun</td><td>in the top group</td><td>She is <b>one of the best</b> translators in the ministry.</td></tr>\n<tr><td><b>the</b> + comparative …, <b>the</b> + comparative</td><td>one change brings another</td><td><b>The earlier</b> you apply, <b>the sooner</b> you get your passport.</td></tr>\n</tbody></table>\n<p>A <b>syllable</b> is one beat of sound: <i>cheap</i> = 1, <i>mod-ern</i> = 2, <i>im-por-tant</i> = 3. Some two-syllable words can take both forms: <i>quieter / more quiet, narrower / more narrow</i>.</p>\n<p><b>Adverbs</b> work the same way: <i>fast → faster, hard → harder, early → earlier</i>, but most -ly adverbs take <b>more</b>: <i>more carefully</i>.</p>",
+    "learnKm": "ប្រៀបធៀបរបស់ពីរ៖ adjective ខ្លី + -er + than ឬ more + adjective វែង + than។ និយាយថារបស់មួយ «ជាងគេ» ក្នុងក្រុមបី ឬច្រើន៖ the + -est ឬ the most + adjective។ កុំប្រើ more ជាមួយ -er (more cheaper ខុស) ហើយ as … as ត្រូវប្រើ as ទាំងពីរ។",
     "examples": [
       [
-        "The new road is <b>safer than</b> the old one.",
-        "short adjective + -er + than"
+        "This year’s budget is <b>larger than</b> last year’s.",
+        "two things + than → comparative; large ends in -e, so add only -r"
       ],
       [
-        "Online applications are <b>more convenient than</b> paper forms.",
-        "long adjective → more … than"
+        "The road to Kep is <b>busier</b> on Sundays <b>than</b> on Mondays.",
+        "busy ends in -y → change y to i: busier"
       ],
       [
-        "The Mekong is <b>the longest</b> river in Southeast Asia.",
-        "the + -est + in + place"
+        "The new filing system is <b>more efficient than</b> the old one.",
+        "efficient is long (3 syllables) → more"
       ],
       [
-        "This year’s flood was <b>worse than</b> last year’s.",
-        "bad → worse (irregular)"
+        "Dara gave <b>the best</b> presentation of the day.",
+        "good → better → the best; <i>of the day</i> shows a group"
       ],
       [
-        "Rice is not <b>as expensive as</b> it was last year.",
-        "not as … as = less"
+        "Sokha is one of <b>the most experienced</b> officers in the department.",
+        "one of the + superlative + plural noun (officers)"
+      ],
+      [
+        "Our waiting room is <b>not as crowded as</b> the one at the passport office.",
+        "not as … as = less crowded"
+      ],
+      [
+        "<b>The more</b> carefully you check a form, <b>the fewer</b> mistakes you make.",
+        "the + comparative …, the + comparative: both parts need the"
+      ],
+      [
+        "Please write <b>more clearly</b> on the next application.",
+        "clearly is an -ly adverb → more clearly, not clearlier"
       ]
     ],
-    "trap": "<p><b class=\"t\">Trap 1 – double comparatives.</b> Never use <i>more</i> and <i>-er</i> together: <i>more cheaper, most biggest</i> are wrong.</p>\n<p><b class=\"t\">Trap 2 – than vs that / then.</b> After a comparative we use <b>than</b>: <i>faster than</i>, not <i>faster that</i> or <i>faster then</i>.</p>\n<p><b class=\"t\">Trap 3 – as … as.</b> The second word is also <i>as</i>: <i>as good as</i>, never <i>as good than</i>.</p>\n<p><b class=\"t\">Trap 4 – the.</b> A superlative needs <i>the</i> (or <i>my, our …</i>): <i>the most famous temple</i>. Look for clues like <i>in Cambodia, of all, ever, one of</i>. After <i>one of the …</i> use a superlative + a plural noun: <i>one of the most serious problems</i>.</p>\n<p><b class=\"t\">Trap 5 – the more …, the more ….</b> Both parts need <i>the</i>: <i>The more taxes people pay, the more money the government can spend.</i></p>",
+    "trap": "<p><b class=\"t\">Trap 1 – double forms.</b> Never use <i>more</i> and <i>-er</i> together, or <i>most</i> and <i>-est</i>: <i>more cheaper, most biggest</i> are wrong. Irregular words have their own forms (better, worse, further): not <i>gooder, badder, more far</i>.</p>\n<p><b class=\"t\">Trap 2 – than, not that or then.</b> After a comparative, use <b>than</b>: <i>older than</i>. In the same-level pattern, both words are <b>as</b>: <i>as quick as</i>, never <i>as quick than</i>.</p>\n<p><b class=\"t\">Trap 3 – the.</b> A superlative needs <i>the</i> (or <i>my, our …</i>). After <i>one of the</i>, use a superlative + plural noun. In <i>the more …, the more …</i>, both parts need <i>the</i>.</p>\n<p><b class=\"t\">Trap 4 – the meaning.</b> Read the whole sentence. If the result shows “less”, the answer may be <i>less … than</i> or <i>not as … as</i>, not <i>more</i>.</p>",
     "words": [
       [
         "infrastructure",
@@ -2277,38 +2978,136 @@
         "answer": 2,
         "why": "More candidates passed, so the exam was easier → <b>less difficult than</b>. <i>more difficult</i> does not match the result; <i>fewer</i> goes with plural nouns; <i>least</i> cannot go with <i>than</i>."
       }
-    ]
+    ],
+    "lesson": {
+      "idea": "Use a <b>comparative + than</b> to compare two things. Use <b>the + superlative</b> to show that one thing is first (or last) in a group of three or more.",
+      "uses": [
+        [
+          "Two things are different – comparative + <b>than</b>",
+          "Sophea’s report is <b>shorter than</b> Dara’s report."
+        ],
+        [
+          "One is first or last in a group – <b>the</b> + superlative (+ <i>in / of</i>)",
+          "Sokha is <b>the youngest</b> officer in our department."
+        ],
+        [
+          "Two things are the same – <b>as</b> + adjective + <b>as</b>",
+          "The Kampot office is <b>as busy as</b> the Kep office."
+        ],
+        [
+          "Less – <b>not as … as</b> or <b>less … than</b>",
+          "Village roads are <b>not as wide as</b> national roads."
+        ],
+        [
+          "A big difference – <b>much / far</b> + comparative",
+          "Paying online is <b>far quicker than</b> paying at the counter."
+        ],
+        [
+          "One change brings another – <b>the</b> + comparative, <b>the</b> + comparative",
+          "<b>The longer</b> we wait, <b>the higher</b> the cost will be."
+        ]
+      ],
+      "signals": [
+        "than",
+        "the ... in / of",
+        "of all",
+        "ever",
+        "one of the",
+        "as ... as",
+        "much / far + comparative",
+        "the more ..., the more ..."
+      ],
+      "compare": "<table class=\"compare\"><thead><tr><th></th><th>Comparative</th><th>Superlative</th></tr></thead><tbody>\n<tr><td>How many things</td><td>two</td><td>three or more (a group)</td></tr>\n<tr><td>Form</td><td>-er / more + adjective</td><td>the -est / the most + adjective</td></tr>\n<tr><td>Signal words</td><td>than, much, far</td><td>the, in, of all, ever, one of</td></tr>\n<tr><td>Example</td><td>This room is <b>smaller than</b> the hall.</td><td>This is <b>the smallest</b> room in the building.</td></tr>\n</tbody></table>",
+      "mistakes": [
+        [
+          "The meeting hall is more bigger than this room.",
+          "The meeting hall is bigger than this room.",
+          "never use more and -er together"
+        ],
+        [
+          "Kampot is calmer that Phnom Penh.",
+          "Kampot is calmer than Phnom Penh.",
+          "after a comparative use than, not that"
+        ],
+        [
+          "She is the most good speaker in the team.",
+          "She is the best speaker in the team.",
+          "good is irregular: better, the best"
+        ],
+        [
+          "This is most important task this week.",
+          "This is the most important task this week.",
+          "a superlative needs the"
+        ],
+        [
+          "Our budget is as large than last year's.",
+          "Our budget is as large as last year's.",
+          "as ... as: the second word is also as"
+        ],
+        [
+          "Bokor is one of the most beautiful place in Cambodia.",
+          "Bokor is one of the most beautiful places in Cambodia.",
+          "one of the + superlative + plural noun"
+        ]
+      ],
+      "steps": [
+        "Look for clues: than → comparative; the, in, of all, ever, one of → superlative.",
+        "Count syllables: one, or two ending in -y → -er / -est; others → more / most.",
+        "Remember the irregulars: good–better–best, bad–worse–worst, far–further–furthest.",
+        "Cross out double forms (more bigger, most biggest) and as … than.",
+        "Check the meaning: more, less or the same? Choose -er / more, less, or as … as."
+      ],
+      "remember": [
+        "Two things → comparative + than.",
+        "A group of three or more → the + superlative.",
+        "Short → -er / -est; long → more / most.",
+        "Never more + -er; never as … than.",
+        "one of the + superlative + plural noun."
+      ]
+    }
   },
   {
     "id": "modal-verbs",
     "title": "Modal verbs: can, could, must, have to, should, may, might",
     "goal": "Choose the modal verb that matches the meaning (ability, rule, no need, advice, possibility) and use the correct form after it.",
     "goalKm": "ជ្រើសរើសកិរិយាសព្ទជំនួយ (modal verbs) ឲ្យត្រូវនឹងអត្ថន័យ៖ សមត្ថភាព កាតព្វកិច្ច ដំបូន្មាន ឬលទ្ធភាព។",
-    "learn": "<p>A modal verb is followed by the <b>base form</b> of a verb, with no <i>to</i> and no <i>-s</i>: <i>She <b>can speak</b> Thai.</i> (not <i>can to speak, can speaks</i>). Modals do not change for <i>he/she/it</i>.\n<b>have to</b> is different: it changes like a normal verb (<i>has to, had to, don’t have to</i>).</p>\n<table><thead><tr><th>Meaning</th><th>Present / future</th><th>Past</th></tr></thead><tbody>\n<tr><td>ability</td><td>can / can’t</td><td>could / couldn’t</td></tr>\n<tr><td>permission (asking)</td><td>can I …? may I …? (more formal)</td><td>–</td></tr>\n<tr><td>a rule, something necessary</td><td>must / have to</td><td>had to</td></tr>\n<tr><td>NOT allowed</td><td>must not (mustn’t)</td><td>wasn’t allowed to</td></tr>\n<tr><td>NOT necessary</td><td>don’t have to / doesn’t have to</td><td>didn’t have to</td></tr>\n<tr><td>advice</td><td>should / shouldn’t</td><td>–</td></tr>\n<tr><td>possibility (not sure)</td><td>may / might / could</td><td>–</td></tr>\n</tbody></table>",
-    "learnKm": "បន្ទាប់ពី modal verb ត្រូវប្រើកិរិយាសព្ទដើម (គ្មាន to គ្មាន -s)។ must not = ហាមឃាត់ ចំណែក don’t have to = មិនចាំបាច់។ ទម្រង់អតីតកាលនៃ must គឺ had to។",
+    "learn": "<table class=\"form\"><thead><tr><th></th><th>Modal + base form (V1: go, sign, speak)</th></tr></thead><tbody>\n<tr><td>Positive</td><td>Sokha <b>can speak</b> Thai. / You <b>must sign</b> here.</td></tr>\n<tr><td>Negative</td><td>She <b>cannot (can’t) come</b> today. / You <b>must not (mustn’t) park</b> here.</td></tr>\n<tr><td>Question</td><td><b>Can</b> you <b>help</b> me? / <b>Should</b> I <b>call</b> the director?</td></tr>\n</tbody></table>\n<table class=\"form\"><thead><tr><th>Meaning</th><th>Present / future</th><th>Past</th></tr></thead><tbody>\n<tr><td>ability</td><td><b>can / can’t</b> (future: <b>will be able to</b>)</td><td><b>could / couldn’t</b></td></tr>\n<tr><td>asking for permission</td><td><b>Can I …? May I …?</b> (may is more formal)</td><td>–</td></tr>\n<tr><td>a rule, something necessary</td><td><b>must / have to</b></td><td><b>had to</b></td></tr>\n<tr><td>forbidden (not allowed)</td><td><b>must not (mustn’t)</b></td><td><b>wasn’t / weren’t allowed to</b></td></tr>\n<tr><td>not necessary</td><td><b>don’t / doesn’t have to</b>, <b>needn’t</b></td><td><b>didn’t have to</b></td></tr>\n<tr><td>advice</td><td><b>should / shouldn’t</b>, <b>ought to</b></td><td>–</td></tr>\n<tr><td>possibility (not sure)</td><td><b>may / might / could</b></td><td>–</td></tr>\n</tbody></table>\n<table class=\"form\"><thead><tr><th></th><th><b>have to</b> changes like a normal verb</th></tr></thead><tbody>\n<tr><td>Positive</td><td>I <b>have to</b> go. / He <b>has to</b> go.</td></tr>\n<tr><td>Negative</td><td>He <b>doesn’t have to</b> go.</td></tr>\n<tr><td>Question</td><td><b>Does</b> he <b>have to</b> go?</td></tr>\n<tr><td>Past</td><td>He <b>had to</b> go. / He <b>didn’t have to</b> go.</td></tr>\n</tbody></table>\n<p>After a modal: no <b>to</b>, no <b>-s</b>, no <b>-ing</b>. Modals have one form for every subject: <i>I can, she can, they can</i>.</p>",
+    "learnKm": "បន្ទាប់ពី modal verb (can, must, should, may, might) ត្រូវប្រើកិរិយាសព្ទដើម គ្មាន to និងគ្មាន -s។ must not = ហាមឃាត់ ចំណែក don’t have to = មិនចាំបាច់។ អតីតកាលនៃ must គឺ had to ហើយអនាគតនៃ can គឺ will be able to។",
     "examples": [
       [
-        "All applicants <b>must submit</b> a copy of their ID card.",
-        "a rule → must + base form"
+        "Every visitor <b>must show</b> an ID card at the gate.",
+        "a rule → must + base form (show, not shows or to show)"
       ],
       [
-        "You <b>don’t have to</b> print the form; you can send it online.",
-        "not necessary → don’t have to"
+        "Our team <b>couldn’t finish</b> the survey because of the floods.",
+        "past + not able → couldn’t"
       ],
       [
-        "Visitors <b>must not</b> take photos inside the courtroom.",
-        "not allowed → must not"
+        "You <b>don’t have to</b> come to the office; you can renew your licence online.",
+        "online is possible, so coming is not necessary → don’t have to"
       ],
       [
-        "Last year we <b>had to</b> work every Saturday.",
-        "past of must / have to → had to"
+        "Staff <b>must not</b> take files out of the archive room.",
+        "a rule that forbids it → must not"
       ],
       [
-        "Take a raincoat. It <b>might</b> rain this afternoon.",
-        "not sure → might"
+        "The rules <b>might change</b> next year, but nobody is sure yet.",
+        "not sure → might + base form"
+      ],
+      [
+        "You <b>should ask</b> your supervisor before you sign.",
+        "advice → should"
+      ],
+      [
+        "Sokha <b>has to</b> travel to Pursat every month for work.",
+        "a necessary duty; he / she / it → has to"
+      ],
+      [
+        "After the course, staff <b>will be able to</b> use the new software.",
+        "future ability → will be able to (not will can)"
       ]
     ],
-    "trap": "<p><b class=\"t\">Trap 1 – the form after a modal.</b> Base form only: <i>must submit</i>, not <i>must to submit</i>, <i>must submits</i> or <i>must submitted</i>. But <i>have to</i>, <i>ought to</i> and <i>be able to</i> keep their <i>to</i>.</p>\n<p><b class=\"t\">Trap 2 – mustn’t vs don’t have to.</b> <i>You mustn’t pay</i> = paying is forbidden. <i>You don’t have to pay</i> = paying is not necessary (it is free). Read the reason in the sentence.</p>\n<p><b class=\"t\">Trap 3 – the past.</b> <i>must</i> has no past form: use <b>had to</b>. The past of <i>can</i> is <b>could</b>.</p>\n<p><b class=\"t\">Trap 4 – the meaning clue.</b> “It is a rule / the law” → must; “I think / It is a good idea” → should; “I’m not sure / perhaps” → may, might; “it is free / it is not necessary” → don’t have to.</p>\n<p><b class=\"t\">Trap 5 – questions and the future.</b> <i>Do we have to …?</i> (not <i>Do we must</i>). For the future of <i>can</i>, use <i>will be able to</i> (not <i>will can</i>).</p>",
+    "trap": "<p><b class=\"t\">Trap 1 – the form after a modal.</b> Base form only: <i>should sign</i>, not <i>should to sign, should signs, should signing</i>. But <i>have to, ought to</i> and <i>be able to</i> keep their <i>to</i>.</p>\n<p><b class=\"t\">Trap 2 – mustn’t or don’t have to?</b> <i>You mustn’t pay</i> = paying is forbidden. <i>You don’t have to pay</i> = paying is not necessary (it is free). Look for the reason in the sentence.</p>\n<p><b class=\"t\">Trap 3 – past and future.</b> <i>must</i> has no past: use <b>had to</b>. The past of <i>can</i> is <b>could</b>. Two modals never go together, so the future of <i>can</i> is <b>will be able to</b>.</p>\n<p><b class=\"t\">Trap 4 – the meaning clue.</b> “law, rule” → must / mustn’t; “free, optional” → don’t have to; “I think” → should; “not sure, perhaps” → may / might; “not able, no time” → can’t.</p>",
     "words": [
       [
         "uniform",
@@ -2562,38 +3361,136 @@
         "answer": 3,
         "why": "Possibility → <b>might not finish</b>: modal + <i>not</i> + base form. <i>to finish</i> and <i>finishes</i> are wrong after a modal, and <i>not</i> comes after the modal, not before."
       }
-    ]
+    ],
+    "lesson": {
+      "idea": "A modal verb (can, must, should, may, might …) adds a <b>meaning</b> to the main verb: ability, a rule, advice or possibility. After a modal, always use the <b>base form</b> (V1).",
+      "uses": [
+        [
+          "Ability – <b>can / could</b>",
+          "Vuthy <b>can type</b> very fast in Khmer and English."
+        ],
+        [
+          "Asking for permission – <b>Can I / May I</b> (more formal)",
+          "<b>May I leave</b> the meeting early today, sir?"
+        ],
+        [
+          "A rule or something necessary – <b>must / have to</b>",
+          "Drivers <b>must have</b> a valid licence."
+        ],
+        [
+          "Forbidden – <b>must not (mustn’t)</b>",
+          "Staff <b>mustn’t share</b> their passwords with anyone."
+        ],
+        [
+          "Not necessary – <b>don’t / doesn’t have to</b>",
+          "Sophea <b>doesn’t have to</b> work on Saturdays this month."
+        ],
+        [
+          "Advice – <b>should</b>; possibility – <b>may / might</b>",
+          "You <b>should check</b> the list again. A name <b>might be</b> wrong."
+        ]
+      ],
+      "signals": [
+        "it is the law / a rule",
+        "it is free / not necessary",
+        "I think / it is a good idea",
+        "perhaps / I am not sure",
+        "when I was young (could)",
+        "last year (had to)",
+        "next week (will be able to)",
+        "May I ...?"
+      ],
+      "compare": "<table class=\"compare\"><thead><tr><th></th><th>must not (mustn’t)</th><th>don’t have to</th></tr></thead><tbody>\n<tr><td>Meaning</td><td>it is forbidden – do not do it</td><td>it is not necessary – you can choose</td></tr>\n<tr><td>Clues in the sentence</td><td>against the law, not allowed, you will be punished</td><td>it is free, it is optional, someone else will do it</td></tr>\n<tr><td>Past</td><td>wasn’t allowed to</td><td>didn’t have to</td></tr>\n<tr><td>Example</td><td>You <b>mustn’t</b> enter this room without a pass.</td><td>You <b>don’t have to</b> book a seat; just come.</td></tr>\n</tbody></table>",
+      "mistakes": [
+        [
+          "She can speaks English and French.",
+          "She can speak English and French.",
+          "after a modal, use the base form: no -s"
+        ],
+        [
+          "We must to finish the report today.",
+          "We must finish the report today.",
+          "no to after must"
+        ],
+        [
+          "Yesterday I must stay late at the office.",
+          "Yesterday I had to stay late at the office.",
+          "must has no past form → had to"
+        ],
+        [
+          "Do I must bring my passport?",
+          "Do I have to bring my passport?",
+          "do cannot go with must; use have to"
+        ],
+        [
+          "He will can use the new system next month.",
+          "He will be able to use the new system next month.",
+          "two modals cannot go together → will be able to"
+        ],
+        [
+          "You mustn't pay for this form; it is free.",
+          "You don't have to pay for this form; it is free.",
+          "free = not necessary → don't have to"
+        ]
+      ],
+      "steps": [
+        "Read the whole sentence and find the meaning clue: law, free, I think, not sure.",
+        "Match it: rule → must; free → don't have to; advice → should; not sure → may / might.",
+        "Check the time: past → could, had to, didn't have to; future ability → will be able to.",
+        "Check the form: modal + base form, with no to, no -s, no -ing.",
+        "Check have to: has to with he / she / it; questions with do / does."
+      ],
+      "remember": [
+        "Modal + base form: can go, must sign.",
+        "mustn't = forbidden; don't have to = not necessary.",
+        "Past of must → had to; past of can → could.",
+        "Future of can → will be able to.",
+        "should = advice; may / might = perhaps."
+      ]
+    }
   },
   {
     "id": "gerund-infinitive",
     "title": "Gerund or infinitive?",
     "goal": "Know which verbs are followed by -ing and which by to + verb, and use -ing after prepositions.",
     "goalKm": "ដឹងថាពេលណាប្រើ V-ing និងពេលណាប្រើ to + V បន្ទាប់ពីកិរិយាសព្ទ និងធ្នាក់។",
-    "learn": "<p>Some verbs are followed by a <b>gerund</b> (verb + -ing); others are followed by an <b>infinitive</b> (to + verb). You must learn them.</p>\n<table><thead><tr><th>Verb + -ing</th><th>Verb + to + verb</th></tr></thead><tbody>\n<tr><td>enjoy, finish, avoid, mind</td><td>decide, plan, hope, want, would like</td></tr>\n<tr><td>suggest, consider, keep, practise</td><td>agree, refuse, promise, offer</td></tr>\n<tr><td>admit, deny, delay, postpone</td><td>need, expect, manage, fail, afford</td></tr>\n</tbody></table>\n<p>After a <b>preposition</b> (in, at, of, about, before, after, without, instead of) we always use <b>-ing</b>: <i>interested <b>in working</b>, good <b>at writing</b>, <b>before leaving</b></i>.</p>\n<p>An <b>-ing</b> form can be the <b>subject</b> of a sentence: <i><b>Learning</b> English takes time.</i>\nTo give a <b>purpose</b> (why), use <b>to + verb</b>: <i>He went to the office <b>to apply</b> for a passport.</i>\nAfter <b>It is + adjective</b> use <b>to + verb</b>: <i>It is important <b>to meet</b> the deadline.</i></p>",
-    "learnKm": "កិរិយាសព្ទខ្លះតាមដោយ V-ing (enjoy, finish, avoid, suggest) ខ្លះទៀតតាមដោយ to + V (decide, plan, hope, refuse)។ បន្ទាប់ពីធ្នាក់ (in, at, before, without) ត្រូវប្រើ V-ing ជានិច្ច។ សម្រាប់បង្ហាញគោលបំណង ប្រើ to + V។",
+    "learn": "<table class=\"form\"><thead><tr><th>Pattern</th><th>Common verbs</th><th>Example</th></tr></thead><tbody>\n<tr><td>verb + <b>-ing</b></td><td>enjoy, finish, avoid, mind, suggest, consider, keep, practise, deny, delay, postpone</td><td>We <b>finished checking</b> the list.</td></tr>\n<tr><td>verb + <b>to</b> + verb</td><td>decide, plan, hope, want, would like, agree, refuse, promise, offer, need, expect, manage, fail, afford</td><td>They <b>agreed to share</b> the data.</td></tr>\n<tr><td>verb + person + <b>to</b> + verb</td><td>ask, tell, allow, invite, want, expect</td><td>The director <b>asked</b> me <b>to call</b> the hotel.</td></tr>\n</tbody></table>\n<table class=\"form\"><thead><tr><th>Where</th><th>Form</th><th>Example</th></tr></thead><tbody>\n<tr><td>after a preposition (in, at, of, for, about, before, after, without, instead of)</td><td><b>-ing</b></td><td>Channa is interested <b>in studying</b> law.</td></tr>\n<tr><td>after <i>look forward to</i>, <i>be used to</i> (here <i>to</i> is a preposition)</td><td><b>-ing</b></td><td>We look forward <b>to receiving</b> your reply.</td></tr>\n<tr><td>as the subject of a sentence</td><td><b>-ing</b></td><td><b>Planting</b> trees keeps the city cool.</td></tr>\n<tr><td>to say why (purpose)</td><td><b>to</b> + verb</td><td>Dara went to the bank <b>to open</b> an account.</td></tr>\n<tr><td>after <i>It is</i> + adjective</td><td><b>to</b> + verb</td><td>It is easy <b>to pay</b> the fee online.</td></tr>\n</tbody></table>\n<p>A <b>gerund</b> is a verb + -ing used like a noun (<i>reading, working</i>). An <b>infinitive</b> is to + base form (<i>to read, to work</i>).</p>\n<p>There is no simple rule for verbs: learn each verb with its pattern, like a word pair (<i>enjoy doing, decide to do</i>).</p>",
+    "learnKm": "កិរិយាសព្ទខ្លះតាមដោយ V-ing (enjoy, finish, avoid, suggest) ខ្លះទៀតតាមដោយ to + V (decide, plan, hope, refuse) ដូច្នេះត្រូវចាំវាជាគូ។ បន្ទាប់ពីធ្នាក់ (in, at, before, without, look forward to) ត្រូវប្រើ V-ing ជានិច្ច។ ដើម្បីប្រាប់គោលបំណង (ធ្វើដើម្បីអ្វី) ប្រើ to + V មិនមែន for + V ទេ។",
     "examples": [
       [
-        "The committee <b>decided to postpone</b> the meeting.",
-        "decide + to + verb"
+        "The committee <b>agreed to review</b> the budget again.",
+        "agree + to + verb"
       ],
       [
-        "Most officers <b>enjoy working</b> with the new system.",
-        "enjoy + -ing"
+        "The governor is <b>considering building</b> a new market in the town.",
+        "consider + -ing"
       ],
       [
-        "She is <b>interested in joining</b> the ASEAN youth programme.",
-        "preposition (in) + -ing"
+        "Sokha left the office <b>without saying</b> goodbye.",
+        "without is a preposition → -ing"
       ],
       [
-        "We are <b>looking forward to meeting</b> the delegation.",
-        "look forward to: to is a preposition → -ing"
+        "The contractor <b>failed to finish</b> the bridge on time.",
+        "fail + to + verb"
       ],
       [
-        "He went to the provincial hall <b>to apply</b> for a birth certificate.",
-        "purpose → to + verb"
+        "<b>Speaking</b> clearly is important in a job interview.",
+        "an activity as the subject → -ing"
+      ],
+      [
+        "Channa saved money <b>to buy</b> a motorbike.",
+        "purpose (why she saved) → to + verb"
+      ],
+      [
+        "We look forward <b>to receiving</b> your application.",
+        "look forward to + -ing: here to is a preposition"
+      ],
+      [
+        "It is necessary <b>to bring</b> two photos to the passport office.",
+        "It is + adjective → to + verb"
       ]
     ],
-    "trap": "<p><b class=\"t\">Trap 1 – look forward to.</b> Here <i>to</i> is a preposition, so it takes <b>-ing</b>: <i>We look forward to <u>hearing</u> from you</i> (not <i>to hear</i>).</p>\n<p><b class=\"t\">Trap 2 – suggest.</b> <i>suggest</i> takes -ing: <i>He suggested <u>sending</u> the report</i>. Never <i>suggested to send</i>.</p>\n<p><b class=\"t\">Trap 3 – purpose.</b> Use <i>to + verb</i>, not <i>for + verb</i>: <i>I came here <u>to apply</u></i>, not <i>for apply</i> or <i>for applying</i>.</p>\n<p><b class=\"t\">Trap 4 – stop doing vs stop to do.</b> <i>He stopped smoking</i> = he does not smoke any more. <i>He stopped to smoke</i> = he stopped what he was doing in order to smoke. Read the context.</p>\n<p><b class=\"t\">Trap 5 – the subject.</b> At the start of a sentence, use -ing as the subject: <i><u>Learning</u> a language takes time</i>, not <i>Learn a language takes time</i>.</p>",
+    "trap": "<p><b class=\"t\">Trap 1 – <i>to</i> as a preposition.</b> In <i>look forward to</i> and <i>be used to</i>, <i>to</i> is a preposition, so use <b>-ing</b>: <i>I am used to <u>working</u> late</i>, not <i>I am used to work late</i>.</p>\n<p><b class=\"t\">Trap 2 – suggest, avoid, enjoy, mind.</b> These take <b>-ing</b>. Learners often write <i>suggested to check</i> or <i>enjoy to meet</i>: both are wrong.</p>\n<p><b class=\"t\">Trap 3 – purpose.</b> To say why, use <i>to</i> + verb: <i>I came <u>to ask</u> a question</i>, not <i>for ask</i> or <i>for asking</i>.</p>\n<p><b class=\"t\">Trap 4 – stop doing or stop to do?</b> <i>stop + -ing</i> = do not do it any more. <i>stop + to</i> = pause another activity in order to do it. Read the context.</p>",
     "words": [
       [
         "postpone",
@@ -2847,38 +3744,134 @@
         "answer": 0,
         "why": "He gave up the habit → <b>stopped smoking</b>. <i>stopped to smoke</i> would mean he stopped another activity in order to smoke, which does not fit the doctor’s warning."
       }
-    ]
+    ],
+    "lesson": {
+      "idea": "Some verbs take a <b>gerund</b> (verb + -ing), and others take an <b>infinitive</b> (to + verb). After a <b>preposition</b>, always use -ing; to say <b>why</b>, use to + verb.",
+      "uses": [
+        [
+          "After verbs like <i>enjoy, finish, avoid, suggest</i> → <b>-ing</b>",
+          "Sophea <b>avoids driving</b> in Phnom Penh at rush hour."
+        ],
+        [
+          "After verbs like <i>decide, plan, hope, agree, refuse</i> → <b>to + verb</b>",
+          "The two provinces <b>agreed to share</b> their flood data."
+        ],
+        [
+          "After a preposition → <b>-ing</b>",
+          "Thank you <b>for helping</b> the visitors from Laos."
+        ],
+        [
+          "As the subject of a sentence → <b>-ing</b>",
+          "<b>Recycling</b> paper saves money for the ministry."
+        ],
+        [
+          "To say why (purpose) → <b>to + verb</b>",
+          "Vuthy called the hotel <b>to book</b> rooms for the delegation."
+        ],
+        [
+          "After <i>It is</i> + adjective → <b>to + verb</b>",
+          "It is not easy <b>to find</b> a parking space near the ministry."
+        ]
+      ],
+      "signals": [
+        "enjoy / finish / avoid / suggest",
+        "mind / keep / consider",
+        "decide / plan / hope / want",
+        "agree / refuse / promise / afford",
+        "in / at / of / for / about",
+        "before / after / without",
+        "instead of",
+        "look forward to",
+        "It is + adjective",
+        "purpose (why?)"
+      ],
+      "compare": "<table class=\"compare\"><thead><tr><th></th><th>-ing (gerund)</th><th>to + verb (infinitive)</th></tr></thead><tbody>\n<tr><td>Common verbs</td><td>enjoy, finish, avoid, suggest, mind, keep</td><td>decide, plan, hope, agree, refuse, afford</td></tr>\n<tr><td>Other places</td><td>after a preposition; as the subject</td><td>to show purpose; after <i>It is</i> + adjective</td></tr>\n<tr><td>With <i>stop</i></td><td>Dara stopped <b>calling</b> the hotel. = no more calls</td><td>Dara stopped <b>to call</b> the hotel. = he paused his work in order to call</td></tr>\n<tr><td>Example</td><td>We <b>finished counting</b> the votes.</td><td>We <b>decided to count</b> the votes again.</td></tr>\n</tbody></table>",
+      "mistakes": [
+        [
+          "I enjoy to meet people from other provinces.",
+          "I enjoy meeting people from other provinces.",
+          "enjoy + -ing"
+        ],
+        [
+          "He suggested to check the figures again.",
+          "He suggested checking the figures again.",
+          "suggest + -ing, not to + verb"
+        ],
+        [
+          "She went to the bank for open an account.",
+          "She went to the bank to open an account.",
+          "purpose → to + verb, not for + verb"
+        ],
+        [
+          "I look forward to see you in Kampot.",
+          "I look forward to seeing you in Kampot.",
+          "the to in look forward to is a preposition → -ing"
+        ],
+        [
+          "Before leave the office, please turn off the lights.",
+          "Before leaving the office, please turn off the lights.",
+          "after a preposition (before) → -ing"
+        ],
+        [
+          "Answer emails quickly is part of my job.",
+          "Answering emails quickly is part of my job.",
+          "an activity as the subject → -ing"
+        ]
+      ],
+      "steps": [
+        "Look at the word just before the blank.",
+        "A preposition (in, at, of, before, without, look forward to)? Choose -ing.",
+        "A verb? Recall its pair: enjoy, avoid, suggest → -ing; decide, plan, hope → to + verb.",
+        "Does the blank say why someone did something? Choose to + verb.",
+        "Is the blank the subject of the main verb? Usually choose -ing (Recycling saves money)."
+      ],
+      "remember": [
+        "enjoy, finish, avoid, mind, suggest, keep + -ing.",
+        "decide, plan, hope, agree, refuse, promise, afford + to.",
+        "Preposition + -ing: without asking, interested in learning.",
+        "Purpose (why) → to + verb, never for + verb.",
+        "look forward to + -ing."
+      ]
+    }
   },
   {
     "id": "conditionals",
     "title": "First and second conditionals",
     "goal": "Use the right verb forms in first conditionals (real future) and second conditionals (unreal or imagined situations).",
     "goalKm": "ប្រើទម្រង់កិរិយាសព្ទឲ្យត្រឹមត្រូវក្នុងប្រយោគលក្ខខណ្ឌប្រភេទទី១ និងប្រភេទទី២។",
-    "learn": "<p>The <b>first conditional</b> is for a <b>real, possible</b> situation in the future.\nThe <b>second conditional</b> is for an <b>unreal</b> or <b>imagined</b> situation now, or something very unlikely.</p>\n<table><thead><tr><th></th><th>if-clause</th><th>main clause</th></tr></thead><tbody>\n<tr><td>First (real)</td><td>if + <b>present simple</b><br><i>If it rains tomorrow,</i></td><td><b>will</b> + base form<br><i>the ceremony will move inside.</i></td></tr>\n<tr><td>Second (unreal)</td><td>if + <b>past simple</b><br><i>If I were the minister,</i></td><td><b>would</b> + base form<br><i>I would build more schools.</i></td></tr>\n</tbody></table>\n<p>The if-clause can come first (with a comma) or second (no comma): <i>The project will be late if the funds arrive late.</i>\n<b>unless</b> = <b>if … not</b>: <i>Unless you hurry, you will miss the bus</i> = <i>If you don’t hurry, …</i></p>",
-    "learnKm": "លក្ខខណ្ឌប្រភេទទី១ (អាចកើតឡើងពិត)៖ If + present simple, will + V។ លក្ខខណ្ឌប្រភេទទី២ (មិនពិត ឬស្រមៃ)៖ If + past simple, would + V។ កុំប្រើ will ក្នុងឃ្លា if ហើយ unless មានន័យថា if … not។",
+    "learn": "<table class=\"form\"><thead><tr><th>First conditional (real, possible)</th><th>if-clause = the condition</th><th>main clause = the result</th></tr></thead><tbody><tr><td>Positive</td><td>If + <b>present simple</b><br>If the inspector <b>comes</b> on Monday,</td><td><b>will</b> + base verb (go, show, sign)<br>we <b>will show</b> him the new files.</td></tr><tr><td>Negative</td><td>If the bus <b>does not (doesn’t) come</b>,</td><td>we <b>will not (won’t) arrive</b> on time.</td></tr><tr><td>Question</td><td>If the road <b>is</b> closed,</td><td>how <b>will</b> the trucks <b>get</b> to Kampot?</td></tr></tbody></table><table class=\"form\"><thead><tr><th>Second conditional (unreal, imagined)</th><th>if-clause = the condition</th><th>main clause = the result</th></tr></thead><tbody><tr><td>Positive</td><td>If + <b>past simple</b> (V2: had, lived, were)<br>If our office <b>had</b> a lift,</td><td><b>would</b> + base verb<br>older visitors <b>would find</b> it easier.</td></tr><tr><td>Negative</td><td>If Vuthy <b>did not (didn’t) live</b> so far away,</td><td>he <b>would not (wouldn’t) be</b> late so often.</td></tr><tr><td>Question</td><td>If you <b>were</b> the governor,</td><td>what <b>would</b> you <b>change</b> first?</td></tr></tbody></table><p>The if-clause can come first (put a comma after it) or second (no comma): <i>We <b>will start</b> the meeting if everyone <b>is</b> here.</i></p><p><b>unless</b> = <b>if … not</b>: <i><b>Unless</b> the director <b>signs</b> it</i> = <i>If the director <b>does not sign</b> it</i>.</p>",
+    "learnKm": "លក្ខខណ្ឌប្រភេទទី១ (អាចកើតឡើងពិត)៖ If + present simple, will + V។ លក្ខខណ្ឌប្រភេទទី២ (មិនពិតនៅពេលនេះ ឬស្រមៃ)៖ If + past simple (were), would + V។ កុំដាក់ will ឬ would ក្នុងឃ្លា if ហើយ unless = if … not ដូច្នេះកិរិយាសព្ទបន្ទាប់ពីវាជាទម្រង់វិជ្ជមាន។",
     "examples": [
       [
-        "If the budget <b>is</b> approved, we <b>will build</b> three new health centres.",
-        "real possibility → present + will"
+        "If the ministry <b>hires</b> more teachers, classes <b>will be</b> smaller.",
+        "a real plan for the future → present after if + will"
       ],
       [
-        "If I <b>were</b> the Minister of Education, I <b>would build</b> more rural schools.",
-        "imagined → past (were) + would"
+        "Dara <b>will call</b> you if the letter <b>arrives</b> this afternoon.",
+        "the if-clause comes second → no comma; still present after if"
       ],
       [
-        "The project <b>will be</b> delayed if the funds <b>arrive</b> late.",
-        "if-clause second → no comma"
+        "If you <b>don’t understand</b> the form, the officer <b>will help</b> you.",
+        "negative condition: don’t + verb, then will in the result"
       ],
       [
-        "<b>Unless</b> you <b>have</b> a valid ID card, you cannot open a bank account.",
-        "unless = if … not"
+        "<b>Unless</b> the river <b>rises</b> further, the school <b>will stay</b> open.",
+        "unless = if not, so the verb after it is positive (rises)"
       ],
       [
-        "If he <b>lived</b> closer to the office, he <b>would cycle</b> to work.",
-        "he does not live close → second conditional"
+        "If Channa <b>had</b> a driving licence, she <b>would drive</b> to Takeo herself.",
+        "she has no licence now → unreal → past (had) + would"
+      ],
+      [
+        "If Mondulkiri <b>were</b> closer to the capital, more officials <b>would visit</b> it.",
+        "imagined, not true → were (for every subject) + would"
+      ],
+      [
+        "<b>Would</b> you <b>move</b> to Battambang if the ministry <b>offered</b> you a post there?",
+        "an unlikely offer → question with would, past simple after if"
       ]
     ],
-    "trap": "<p><b class=\"t\">Trap 1 – no will in the if-clause.</b> <i>If it <u>rains</u> tomorrow</i>, not <i>If it will rain</i>. The future meaning is in the main clause.</p>\n<p><b class=\"t\">Trap 2 – match the two halves.</b> present + <i>will</i>; past + <i>would</i>. Do not mix: <i>If I have more time, I would …</i> is wrong in the exam.</p>\n<p><b class=\"t\">Trap 3 – were.</b> In the second conditional, the exam uses <b>were</b> for all subjects: <i>If I were you …, If there were no traffic …</i>.</p>\n<p><b class=\"t\">Trap 4 – unless.</b> <i>unless</i> already contains “not”, so the verb after it is positive: <i>Unless the rain <u>stops</u></i>, not <i>Unless the rain doesn’t stop</i>.</p>\n<p><b class=\"t\">Trap 5 – the past form does not mean past time.</b> In <i>If I had a car, I would drive</i>, <i>had</i> is about now (I don’t have a car), not about yesterday.</p>",
+    "trap": "<p><b class=\"t\">Trap 1 – will after if.</b> The exam often offers <i>will + verb</i> for the if-clause. It is wrong: <i>If the director <u>agrees</u></i>, not <i>If the director will agree</i>. The future meaning is in the main clause.</p><p><b class=\"t\">Trap 2 – mixed halves.</b> Match the pairs: present + <i>will</i>, past + <i>would</i>. Always look at the other half of the sentence before you choose. <i>If I have time, I would …</i> is wrong in the exam.</p><p><b class=\"t\">Trap 3 – the verb after would, and were.</b> After <i>would</i> use the base verb: <i>would take</i>, not <i>would took</i>. In the if-clause, choose <i>were</i> for every subject: <i>If she <u>were</u> here …</i></p><p><b class=\"t\">Trap 4 – unless + not.</b> <i>unless</i> already means “if not”. <i>Unless you <u>pay</u></i> is right; <i>Unless you don’t pay</i> is a double negative. Also check the meaning: <i>if</i> and <i>unless</i> give opposite results.</p>",
     "words": [
       [
         "approve",
@@ -3132,38 +4125,134 @@
         "answer": 1,
         "why": "<i>would have</i> → second conditional → past simple <b>raised</b> in the if-clause. <i>raises</i> and <i>will raise</i> match <i>will</i>, not <i>would</i>; <i>would</i> does not go after <i>if</i>."
       }
-    ]
+    ],
+    "lesson": {
+      "idea": "Use the <b>first conditional</b> (if + present, will + verb) for a <b>real</b> future possibility. Use the <b>second conditional</b> (if + past, would + verb) for a situation that is <b>not true now</b> or very unlikely.",
+      "uses": [
+        [
+          "First: a real possibility in the future",
+          "If the new bridge <b>opens</b> in June, farmers <b>will reach</b> the market faster."
+        ],
+        [
+          "First: a warning or a promise",
+          "If you <b>arrive</b> after 8:00, the guard <b>will not let</b> you in."
+        ],
+        [
+          "First with <b>unless</b> (= if … not)",
+          "<b>Unless</b> the documents <b>arrive</b> today, we <b>will postpone</b> the interview."
+        ],
+        [
+          "Second: a situation that is not true now",
+          "If our district <b>had</b> a hospital, patients <b>would not need</b> to travel so far."
+        ],
+        [
+          "Second: an imagined or very unlikely future",
+          "If I <b>won</b> a scholarship to Japan, I <b>would study</b> public policy."
+        ],
+        [
+          "Second: advice with <i>If I were you</i>",
+          "If I <b>were</b> you, I <b>would ask</b> the head of department first."
+        ]
+      ],
+      "signals": [
+        "if",
+        "unless",
+        "will / won't",
+        "would / wouldn't",
+        "If I were you",
+        "were (for all subjects)"
+      ],
+      "compare": "<table class=\"compare\"><thead><tr><th></th><th>First conditional</th><th>Second conditional</th></tr></thead><tbody><tr><td>Meaning</td><td>real, possible – it can really happen</td><td>unreal or very unlikely – imagined</td></tr><tr><td>Time</td><td>the future</td><td>now or the future (the past form does <b>not</b> mean past time)</td></tr><tr><td>Form</td><td>if + present simple, <b>will</b> + base verb</td><td>if + past simple, <b>would</b> + base verb</td></tr><tr><td>Example</td><td>If Sophea <b>passes</b> the exam, she <b>will join</b> the ministry.</td><td>If Sophea <b>spoke</b> French, she <b>would work</b> at the embassy.</td></tr></tbody></table>",
+      "mistakes": [
+        [
+          "If it will rain tomorrow, we will stay in the office.",
+          "If it rains tomorrow, we will stay in the office.",
+          "No will in the if-clause: use the present simple."
+        ],
+        [
+          "If I have more time, I would join the course.",
+          "If I had more time, I would join the course.",
+          "would needs a past form in the if-clause."
+        ],
+        [
+          "If he would know the answer, he would tell us.",
+          "If he knew the answer, he would tell us.",
+          "No would in the if-clause: use the past simple."
+        ],
+        [
+          "If I was the director, I would hire more staff.",
+          "If I were the director, I would hire more staff.",
+          "In exams and formal writing, use were for all subjects (was is informal)."
+        ],
+        [
+          "Unless you don't pay the fee, you cannot register.",
+          "Unless you pay the fee, you cannot register.",
+          "unless already means if not, so the verb is positive."
+        ],
+        [
+          "If she studied every day, she would passed.",
+          "If she studied every day, she would pass.",
+          "After would, use the base verb: pass, not passed."
+        ]
+      ],
+      "steps": [
+        "Look at the other half of the sentence first: does it have will or would?",
+        "will (or won't) in the main clause → present simple in the if-clause.",
+        "would in the main clause → past simple in the if-clause; use were for be.",
+        "Gap in the main clause? Present after if → will; past after if → would.",
+        "Never choose will or would right after if; after would, choose the base verb."
+      ],
+      "remember": [
+        "If + present, will + verb: real and possible.",
+        "If + past, would + verb: unreal or imagined.",
+        "No will or would in the if-clause.",
+        "unless = if not; the verb after unless is positive.",
+        "In the second conditional, the past form means now, not the past."
+      ]
+    }
   },
   {
     "id": "passive-voice",
     "title": "The passive: present simple and past simple",
     "goal": "Form the passive (is/are/was/were + past participle) and know when an exam sentence needs it.",
     "goalKm": "បង្កើតសំណង់កម្មវាច្យ (is/are/was/were + V3) និងដឹងថាពេលណាប្រយោគប្រឡងត្រូវការវា។",
-    "learn": "<p>In an <b>active</b> sentence the subject <b>does</b> the action: <i>The ministry issues passports.</i>\nIn a <b>passive</b> sentence the subject <b>receives</b> the action: <i>Passports are issued by the ministry.</i></p>\n<p>Form: <b>be + past participle</b> (issued, written, sent, built). The verb <i>be</i> shows the tense and agrees with the subject.\nUse the passive when the doer is <b>unknown</b>, <b>not important</b> or <b>obvious</b>. Add <b>by + doer</b> only when it is useful.</p>\n<table><thead><tr><th>Tense</th><th>Active</th><th>Passive</th></tr></thead><tbody>\n<tr><td>Present simple</td><td>The office <b>checks</b> every form.</td><td>Every form <b>is checked</b>. / The forms <b>are checked</b>.</td></tr>\n<tr><td>Past simple</td><td>The governor <b>opened</b> the school.</td><td>The school <b>was opened</b>. / The schools <b>were opened</b>.</td></tr>\n<tr><td>Negative</td><td>They <b>did not sign</b> the letter.</td><td>The letter <b>was not signed</b>.</td></tr>\n<tr><td>Question</td><td><b>Did</b> they <b>send</b> the report?</td><td><b>Was</b> the report <b>sent</b>?</td></tr>\n</tbody></table>",
-    "learnKm": "Passive = be + V3។ បច្ចុប្បន្នកាល៖ am/is/are + V3; អតីតកាល៖ was/were + V3។ ប្រើនៅពេលប្រធានមិនមែនជាអ្នកធ្វើសកម្មភាព ហើយអ្នកធ្វើមិនសំខាន់ ឬមិនស្គាល់។",
+    "learn": "<table class=\"form\"><thead><tr><th></th><th>Present simple passive = am / is / are + V3</th><th>Past simple passive = was / were + V3</th></tr></thead><tbody><tr><td>Positive</td><td>The office <b>is cleaned</b> every day. / Fees <b>are paid</b> at the bank.</td><td>The road <b>was repaired</b> in May. / The roads <b>were repaired</b>.</td></tr><tr><td>Negative</td><td>Late forms <b>are not (aren’t) accepted</b>.</td><td>The contract <b>was not (wasn’t) signed</b>.</td></tr><tr><td>Question</td><td><b>Is</b> this form <b>written</b> in Khmer?</td><td><b>Were</b> the new desks <b>delivered</b>?</td></tr><tr><td>With the doer</td><td>The plan <b>is approved by</b> the council.</td><td>The school <b>was built by</b> the community.</td></tr></tbody></table><p>V3 = past participle (done, written, sent, built, given). The verb <b>be</b> shows the tense and agrees with the subject: <b>is / was</b> for one thing, <b>are / were</b> for many.</p><p>Active → passive: the object becomes the subject. <i>The ministry <b>trains</b> new teachers.</i> → <i>New teachers <b>are trained</b> (by the ministry).</i></p>",
+    "learnKm": "Passive = be + V3 ពេលប្រធានទទួលសកម្មភាព មិនមែនជាអ្នកធ្វើ។ បច្ចុប្បន្នកាល៖ am/is/are + V3; អតីតកាល៖ was/were + V3; អ្នកធ្វើសកម្មភាពនៅក្រោយ by។ កិរិយាសព្ទ happen, occur, arrive មិនមាន passive ទេ។",
     "examples": [
       [
-        "Most government forms <b>are written</b> in Khmer.",
-        "a general fact → present simple passive: are + written"
+        "Most commune roads <b>are repaired</b> after the rainy season.",
+        "roads do not repair themselves; a regular action → are + V3"
       ],
       [
-        "The new school <b>was opened</b> by the provincial governor last year.",
-        "last year → past simple passive; by + the doer"
+        "The new tax rules <b>were explained</b> at a workshop in Kampot.",
+        "finished past event, plural subject → were + V3"
       ],
       [
-        "These rules <b>were introduced</b> in 2020.",
-        "plural subject → were, not was"
+        "Khmer silk <b>is sold</b> in many markets in Takeo.",
+        "general fact; silk is uncountable (one thing) → is + V3"
       ],
       [
-        "<b>Was</b> the letter <b>sent</b> yesterday?",
-        "question: was/were + subject + past participle"
+        "The old school in our village <b>was built</b> by the community.",
+        "by + doer, because who built it is useful information"
       ],
       [
-        "The documents <b>were not signed</b> on time.",
-        "negative: was/were + not + past participle"
+        "<b>Is</b> the training <b>paid</b> for by the ministry?",
+        "present passive question: Is + subject + V3"
+      ],
+      [
+        "The old computers <b>were not used</b> after the new system started.",
+        "negative: were + not + V3"
+      ],
+      [
+        "The meeting room <b>was booked</b> for Friday, so we met in the hall.",
+        "we do not know or care who booked it → passive"
+      ],
+      [
+        "The flood <b>happened</b> in October, and many homes <b>were damaged</b>.",
+        "happen has no passive; homes receive the damage → were damaged"
       ]
     ],
-    "trap": "<p><b class=\"t\">Trap 1 – who does the action?</b> Ask: can the subject do this action itself? A budget cannot approve\nanything, so “The budget ______ every year” needs the passive <i>is approved</i>, not <i>approves</i>.</p>\n<p><b class=\"t\">Trap 2 – be must agree.</b> Find the real subject: “The <u>reports</u> … <i>were</i> sent”, “Each <u>form</u> … <i>is</i> checked”.</p>\n<p><b class=\"t\">Trap 3 – past participle, not past simple.</b> <i>was written</i>, <i>were sent</i>, <i>was given</i> – never\n<i>was wrote</i>, <i>were send</i> or <i>was give</i>.</p>\n<p><b class=\"t\">Trap 4 – no passive for some verbs.</b> <i>happen, arrive, die, fall, occur</i> have no object, so they\nhave no passive: “The accident <i>happened</i>”, never “was happened”.</p>",
+    "trap": "<p><b class=\"t\">Trap 1 – does the subject do it or receive it?</b> <i>The new hospital ______ last year</i>: a hospital cannot build anything → <i>was built</i>. But <i>The ministry ______ a new hospital last year</i> has an object → active <i>built</i>.</p><p><b class=\"t\">Trap 2 – be agrees with the real subject.</b> <i>The <u>list</u> of new officers <b>was</b> posted on the wall</i>: the subject is <i>list</i> (one), not <i>officers</i>.</p><p><b class=\"t\">Trap 3 – V3, not V2 or the base form.</b> <i>was chosen</i>, not <i>was chose</i>; <i>were paid</i>, not <i>were pay</i>. And <i>be</i> must be there: <i>The road <u>was</u> built</i>, not <i>The road built</i>.</p><p><b class=\"t\">Trap 4 – verbs with no passive.</b> <i>happen, occur, arrive, die, fall</i> have no object, so they have no passive: <i>The delegation <u>arrived</u> at noon</i>, never <i>was arrived</i>.</p>",
     "words": [
       [
         "census",
@@ -3417,38 +4506,128 @@
         "answer": 2,
         "why": "Forms cannot fill themselves in; <i>by hand</i> tells us how people did it → passive. The story is in the past → <b>were filled in</b>. <i>were filling in</i> is active (the forms were doing the action), and <i>filled in</i>/<i>fill in</i> have no <i>be</i>."
       }
-    ]
+    ],
+    "lesson": {
+      "idea": "Use the <b>passive</b> (be + V3) when the subject <b>receives</b> the action and does not do it. We use it when the doer is unknown, not important, or obvious.",
+      "uses": [
+        [
+          "The doer is unknown",
+          "My motorbike <b>was stolen</b> outside the market last night."
+        ],
+        [
+          "The doer is not important – the action matters",
+          "Birth certificates <b>are issued</b> at the commune office."
+        ],
+        [
+          "The doer is obvious (everyone knows who does it)",
+          "The suspect <b>was arrested</b> on Monday morning."
+        ],
+        [
+          "Rules, notices and formal reports",
+          "Visitors <b>are asked</b> to show their ID card at the gate."
+        ],
+        [
+          "The doer is useful new information → <b>by</b> + doer",
+          "The new bridge <b>was designed by</b> a team of Cambodian engineers."
+        ]
+      ],
+      "signals": [
+        "by + doer",
+        "a thing as subject (a form, a road, a law)",
+        "every day / every year → is / are + V3",
+        "yesterday / last week / in 2019 → was / were + V3"
+      ],
+      "compare": "<table class=\"compare\"><thead><tr><th></th><th>Active</th><th>Passive</th></tr></thead><tbody><tr><td>The subject …</td><td><b>does</b> the action</td><td><b>receives</b> the action</td></tr><tr><td>Form</td><td>verb: checks / checked</td><td>be + V3: is checked / was checked</td></tr><tr><td>After the verb</td><td>usually an object: <i>checks <u>the forms</u></i></td><td>usually no object; often nothing, or <i>by</i> + doer</td></tr><tr><td>Example</td><td>The commune chief <b>signed</b> the letter.</td><td>The letter <b>was signed</b> by the commune chief.</td></tr></tbody></table>",
+      "mistakes": [
+        [
+          "The report was wrote by Sokha.",
+          "The report was written by Sokha.",
+          "After was/were use V3 (written), not V2 (wrote)."
+        ],
+        [
+          "The new road built last year.",
+          "The new road was built last year.",
+          "A road cannot build anything; add be: was built."
+        ],
+        [
+          "The forms is checked every day.",
+          "The forms are checked every day.",
+          "Plural subject (forms) → are, not is."
+        ],
+        [
+          "A problem was occurred with the computer system.",
+          "A problem occurred with the computer system.",
+          "occur has no object, so it has no passive."
+        ],
+        [
+          "Did the letter sent yesterday?",
+          "Was the letter sent yesterday?",
+          "Passive question: was/were + subject + V3, not did."
+        ],
+        [
+          "The commune council was built a new well.",
+          "The commune council built a new well.",
+          "The council does the action and there is an object → active."
+        ]
+      ],
+      "steps": [
+        "Ask: does the subject do the action, or receive it?",
+        "The subject receives it (a form, a road, a law) → choose be + V3.",
+        "Find the time words: every day → am/is/are; yesterday, last, in 2019 → was/were.",
+        "Check agreement: one thing → is/was; many things → are/were.",
+        "Check the verb: V3 (sent, written), never V2 or base form; no passive for happen or arrive."
+      ],
+      "remember": [
+        "Passive = be + V3 (done, sent, written).",
+        "Subject receives the action → passive; subject does it → active.",
+        "Present: am/is/are + V3. Past: was/were + V3.",
+        "The doer comes after by.",
+        "No passive for happen, arrive, occur, die."
+      ]
+    }
   },
   {
     "id": "relative-clauses",
     "title": "Relative clauses: who, which, that, whose, where",
     "goal": "Join two ideas with who, which, that, whose or where, and choose the right word for people, things and places.",
     "goalKm": "ភ្ជាប់គំនិតពីរដោយប្រើ who, which, that, whose ឬ where ហើយជ្រើសពាក្យត្រឹមត្រូវសម្រាប់មនុស្ស វត្ថុ និងទីកន្លែង។",
-    "learn": "<p>A <b>relative clause</b> gives more information about a noun. It starts with a relative word that\n<b>replaces</b> a pronoun: <i>The officer is helpful. <u>She</u> checks passports.</i> → <i>The officer <b>who</b> checks passports is helpful.</i></p>\n<table><thead><tr><th>Word</th><th>Use it for</th><th>Example</th></tr></thead><tbody>\n<tr><td><b>who</b></td><td>people</td><td>the officer <b>who</b> signed the letter</td></tr>\n<tr><td><b>which</b></td><td>things, animals, organisations</td><td>Kep, <b>which</b> is near the sea, …</td></tr>\n<tr><td><b>that</b></td><td>people or things – only <b>without commas</b></td><td>the form <b>that</b> you need</td></tr>\n<tr><td><b>whose</b></td><td>possession (= his, her, its, their) + a noun</td><td>the official <b>whose</b> car was stolen</td></tr>\n<tr><td><b>where</b></td><td>places + a full clause (subject + verb …)</td><td>the office <b>where</b> I work</td></tr>\n</tbody></table>\n<p><b>Commas:</b> with commas, the clause adds extra information about a noun we already know\n(<i>Siem Reap, which …</i>). After a comma use <i>who</i> or <i>which</i> – <b>never <i>that</i></b>.</p>",
-    "learnKm": "who សម្រាប់មនុស្ស, which សម្រាប់វត្ថុ, that សម្រាប់មនុស្ស ឬវត្ថុ (គ្មានសញ្ញាក្បៀស), whose = របស់ (+ នាម), where = ទីកន្លែង (+ ឃ្លាពេញ)។ កុំប្រើ that បន្ទាប់ពីសញ្ញាក្បៀស។",
+    "learn": "<table class=\"form\"><thead><tr><th>Word</th><th>Use it for</th><th>Pattern</th><th>Example</th></tr></thead><tbody><tr><td><b>who</b></td><td>people</td><td>person + <b>who</b> + verb / subject + verb</td><td>the clerk <b>who</b> answers the phone</td></tr><tr><td><b>which</b></td><td>things, animals, organisations</td><td>thing + <b>which</b> + verb / subject + verb</td><td>the car <b>which</b> broke down</td></tr><tr><td><b>that</b></td><td>people or things – only with <b>no commas</b></td><td>noun + <b>that</b> + …</td><td>the rule <b>that</b> changed this year</td></tr><tr><td><b>whose</b></td><td>possession (= his, her, its, their)</td><td>noun + <b>whose</b> + <b>noun</b> + verb</td><td>the farmer <b>whose land</b> flooded</td></tr><tr><td><b>where</b></td><td>places</td><td>place + <b>where</b> + <b>complete clause</b> (subject + verb …)</td><td>the school <b>where</b> Dara teaches</td></tr></tbody></table><p>The relative word replaces a pronoun: <i>I know the clerk. <u>He</u> answers the phone.</i> → <i>I know the clerk <b>who</b> answers the phone.</i> Do not keep both.</p><p><b>Commas</b> add extra information about a noun we already know: <i>Kep, <b>which</b> is by the sea, …</i> After a comma use <b>who</b>, <b>which</b>, <b>whose</b> or <b>where</b> – never <b>that</b>.</p>",
+    "learnKm": "who សម្រាប់មនុស្ស, which សម្រាប់វត្ថុ, that សម្រាប់ទាំងពីរ (តែគ្មានសញ្ញាក្បៀស)។ whose = របស់ (ត្រូវមាននាមនៅពីក្រោយ), where = នៅកន្លែងនោះ (+ ឃ្លាពេញ S + V)។ កុំប្រើ that ក្រោយសញ្ញាក្បៀស ហើយកុំដាក់ប្រធានម្តងទៀតក្រោយ who/which។",
     "examples": [
       [
-        "The officer <b>who</b> checks the passports is very helpful.",
-        "who – a person"
+        "The driver <b>who</b> took us to Kratie knew every road.",
+        "who – a person; who is the subject of <i>took</i>"
       ],
       [
-        "Kampot, <b>which</b> is famous for pepper, is near the sea.",
-        "comma + which (never comma + that)"
+        "The laptop <b>which</b> the office lent me is very slow.",
+        "which – a thing; it is the object of <i>lent</i>"
       ],
       [
-        "The form <b>that</b> you need is on my desk.",
-        "that – a thing, no commas"
+        "All the officers <b>that</b> attended the course received a certificate.",
+        "that can be used for people too, when there are no commas"
       ],
       [
-        "The official <b>whose</b> car was stolen called the police.",
-        "whose + noun = his car"
+        "Takeo, <b>which</b> is south of Phnom Penh, has many rice fields.",
+        "comma + which for a place used as a thing (never comma + that)"
       ],
       [
-        "This is the office <b>where</b> I worked for five years.",
-        "where + full clause (I worked)"
+        "We spoke to a farmer <b>whose</b> crops were damaged by the flood.",
+        "whose + noun (crops) = his crops"
+      ],
+      [
+        "The room <b>where</b> we hold interviews is on the second floor.",
+        "where + complete clause (we hold interviews) = in that room"
+      ],
+      [
+        "Ms Sophea, <b>who</b> leads the IT team, will train us next week.",
+        "comma + who: extra information about a person"
+      ],
+      [
+        "The commune office <b>which</b> we visited last month has a new roof.",
+        "<i>visited</i> needs an object (visited it) → which, not where"
       ]
     ],
-    "trap": "<p><b class=\"t\">Trap 1 – comma + that.</b> “The new hall, <u>that</u> opened last year, …” is wrong. After a comma use\n<i>which</i> (things) or <i>who</i> (people).</p>\n<p><b class=\"t\">Trap 2 – where or which?</b> Use <i>where</i> only when the clause is already complete:\n“the village <i>where</i> we stayed”. If the verb still needs an object or a preposition, use <i>which</i>:\n“the province <i>which</i> the minister visited”, “the village <i>which</i> we stayed <u>in</u>” – never “where … in”.</p>\n<p><b class=\"t\">Trap 3 – whose, not who’s.</b> <i>whose</i> + noun shows possession (<i>whose son</i>).\n<i>who’s</i> = <i>who is</i>.</p>\n<p><b class=\"t\">Trap 4 – do not repeat the subject.</b> The relative word already replaces it:\n“the documents which <u>are</u> on the table”, never “which <u>they</u> are”.</p>",
+    "trap": "<p><b class=\"t\">Trap 1 – comma + that.</b> <i>The health centre, <u>that</u> has twenty beds, …</i> is wrong. After a comma use <i>which</i> (things) or <i>who</i> (people).</p><p><b class=\"t\">Trap 2 – where or which?</b> Put <i>there</i> or <i>it</i> into the clause. <i>the office where Dara works (there)</i> → <i>where</i>. <i>the office which the governor visited (it)</i> → <i>which</i>. With a preposition at the end, use <i>which</i>: <i>the room which we met <u>in</u></i>, never <i>where … in</i>.</p><p><b class=\"t\">Trap 3 – whose, not who’s.</b> If a noun comes right after the gap and means <i>his / her / its / their</i> + noun, choose <i>whose</i>. <i>who’s</i> = <i>who is</i>. <i>whose</i> works for things and countries too.</p><p><b class=\"t\">Trap 4 – an extra subject.</b> The relative word already is the subject: <i>the bridge which <u>was</u> repaired last year</i>, never <i>which it was repaired</i>.</p>",
     "words": [
       [
         "delegate",
@@ -3702,38 +4881,134 @@
         "answer": 1,
         "why": "The clause ends with <i>in</i> (<i>stayed in</i> it), so the relative word is the object of <i>in</i> → <b>which</b>. <i>where … in</i> is wrong because <i>where</i> already means “in which”. <i>who</i> is for people; <i>whose</i> needs a noun."
       }
-    ]
+    ],
+    "lesson": {
+      "idea": "A <b>relative clause</b> tells us which person, thing or place we mean, or adds extra information. Choose the word by looking at the noun <b>before</b> the gap and the words <b>after</b> it.",
+      "uses": [
+        [
+          "<b>who</b> – a person",
+          "The nurse <b>who</b> runs the night shift speaks good English."
+        ],
+        [
+          "<b>which</b> – a thing or an organisation",
+          "The computer <b>which</b> we bought in March is already broken."
+        ],
+        [
+          "<b>that</b> – a person or a thing, with no commas",
+          "Here is the list <b>that</b> the secretary prepared."
+        ],
+        [
+          "<b>whose</b> – possession: whose + noun",
+          "We helped the family <b>whose</b> house burned down."
+        ],
+        [
+          "<b>where</b> – a place + a complete clause",
+          "This is the market <b>where</b> my mother sells vegetables."
+        ],
+        [
+          "Extra information between commas: <b>who</b> / <b>which</b>",
+          "Mr Vuthy, <b>who</b> speaks three languages, met the visitors."
+        ]
+      ],
+      "signals": [
+        "a person before the gap",
+        "a thing before the gap",
+        "a place before the gap",
+        "a comma before the gap",
+        "a noun right after the gap",
+        "a preposition at the end (in, at)"
+      ],
+      "compare": "<table class=\"compare\"><thead><tr><th></th><th>where (for a place)</th><th>which (for a place)</th></tr></thead><tbody><tr><td>What follows</td><td>a <b>complete</b> clause: subject + verb (+ object)</td><td>a clause with a <b>missing</b> part: the verb or preposition needs an object</td></tr><tr><td>Meaning</td><td>in / at that place</td><td>that place (used like a thing)</td></tr><tr><td>Test</td><td>put <i>there</i> in the clause: <i>Sokha works <u>there</u>.</i></td><td>put <i>it</i> in the clause: <i>The minister opened <u>it</u>.</i></td></tr><tr><td>Example</td><td>the hall <b>where</b> the ceremony took place</td><td>the hall <b>which</b> the minister opened</td></tr></tbody></table>",
+      "mistakes": [
+        [
+          "The man which lives next door is a police officer.",
+          "The man who lives next door is a police officer.",
+          "Use who for people, not which."
+        ],
+        [
+          "Phnom Penh, that is the capital, is very busy.",
+          "Phnom Penh, which is the capital, is very busy.",
+          "After a comma use which or who, never that."
+        ],
+        [
+          "The officer who he signed the form is not here.",
+          "The officer who signed the form is not here.",
+          "who replaces he; do not repeat the subject."
+        ],
+        [
+          "The teacher who's car broke down came late.",
+          "The teacher whose car broke down came late.",
+          "whose shows possession; who's means who is."
+        ],
+        [
+          "This is the house where my uncle built.",
+          "This is the house which my uncle built.",
+          "built needs an object, so use which (or that), not where."
+        ],
+        [
+          "The town where I grew up in is near Kampot.",
+          "The town where I grew up is near Kampot.",
+          "where already means in which; do not add in."
+        ]
+      ],
+      "steps": [
+        "Look at the noun before the gap: a person, a thing or a place?",
+        "Is a noun right after the gap (his car, their parents)? Choose whose.",
+        "Place noun: a complete clause follows → where; the verb or preposition needs an object → which.",
+        "Comma before the gap? Never choose that; who, which, whose and where are fine.",
+        "Check the clause has no extra subject (who he, which it)."
+      ],
+      "remember": [
+        "who = people; which = things; that = both, no commas.",
+        "whose + noun = his, her, its, their.",
+        "where + complete clause = in or at that place.",
+        "Never use that after a comma.",
+        "Do not repeat the subject after who or which."
+      ]
+    }
   },
   {
     "id": "prepositions-time-place",
     "title": "Prepositions of time and place: in, on, at, since, for, during, by, until",
     "goal": "Choose the correct preposition for times, dates, places and periods.",
     "goalKm": "ជ្រើសរើសធ្នាក់ (preposition) ត្រឹមត្រូវសម្រាប់ម៉ោង កាលបរិច្ឆេទ ទីកន្លែង និងរយៈពេល។",
-    "learn": "<p><b>Time: at – on – in</b> go from small to big: <b>at</b> a clock time, <b>on</b> a day or date, <b>in</b> a month,\nyear or season. <b>Place:</b> <b>at</b> a point (at the gate, at the airport), <b>in</b> a space, city or country\n(in Phnom Penh, in Cambodia), <b>on</b> a surface or a floor (on the desk, on the third floor).</p>\n<table><thead><tr><th>Word</th><th>Use</th><th>Example</th></tr></thead><tbody>\n<tr><td><b>at</b></td><td>clock time, night; a point</td><td>at 8 a.m., at night, at the main gate</td></tr>\n<tr><td><b>on</b></td><td>day, date, day + part of day</td><td>on Monday, on 9 November, on Friday afternoon</td></tr>\n<tr><td><b>in</b></td><td>month, year, season, part of day; city, country</td><td>in May, in 2019, in the morning, in Kampot</td></tr>\n<tr><td><b>since / for</b></td><td>starting point / length of time (+ present perfect)</td><td>since 2016, for six years</td></tr>\n<tr><td><b>during</b></td><td>inside an event or period (+ a noun)</td><td>during the meeting</td></tr>\n<tr><td><b>by / until</b></td><td>not later than (deadline) / continuing up to</td><td>submit by Friday, open until 5 p.m.</td></tr>\n</tbody></table>",
-    "learnKm": "at + ម៉ោង, on + ថ្ងៃ/កាលបរិច្ឆេទ, in + ខែ/ឆ្នាំ/រដូវ/ទីក្រុង/ប្រទេស។ since + ចំណុចចាប់ផ្តើម, for + រយៈពេល, by = មិនឲ្យហួសពី, until = រហូតដល់។",
+    "learn": "<table class=\"form\"><thead><tr><th>Time</th><th>Use it with</th><th>Example</th></tr></thead><tbody><tr><td><b>at</b></td><td>a clock time; night; noon</td><td>at 9 a.m., at night, at noon</td></tr><tr><td><b>on</b></td><td>a day; a date; a day + part of the day</td><td>on Tuesday, on 1 January, on Monday morning</td></tr><tr><td><b>in</b></td><td>a month, year, season; the morning / afternoon / evening</td><td>in March, in 2025, in the dry season, in the evening</td></tr><tr><td><b>since</b></td><td>a starting point (usually with has/have + V3)</td><td>since 2018, since last Monday</td></tr><tr><td><b>for</b></td><td>a length of time</td><td>for three weeks, for two hours</td></tr><tr><td><b>during</b></td><td>+ a noun: an event or a period</td><td>during the holiday, during the training</td></tr><tr><td><b>by</b></td><td>a deadline: not later than</td><td>send it by Thursday</td></tr><tr><td><b>until</b></td><td>an action or state continues up to a time</td><td>wait until noon</td></tr></tbody></table><table class=\"form\"><thead><tr><th>Place</th><th>Use it with</th><th>Example</th></tr></thead><tbody><tr><td><b>at</b></td><td>a point, or a building where something happens</td><td>at the gate, at the airport, at the bus stop</td></tr><tr><td><b>in</b></td><td>inside a space; a city, province or country</td><td>in the office, in Battambang, in Cambodia</td></tr><tr><td><b>on</b></td><td>a surface; a floor; a road or street</td><td>on the desk, on the second floor, on National Road 6</td></tr></tbody></table><p>For time, go from small to big: <b>at</b> (an exact time) → <b>on</b> (a day) → <b>in</b> (a month, a year).</p>",
+    "learnKm": "ពេលវេលា៖ at + ម៉ោង, on + ថ្ងៃ/កាលបរិច្ឆេទ, in + ខែ/ឆ្នាំ/រដូវ។ ទីកន្លែង៖ at + ចំណុចមួយ, in + ខាងក្នុង/ទីក្រុង/ប្រទេស, on + លើផ្ទៃ/ជាន់។ since + ចំណុចចាប់ផ្តើម, for + រយៈពេល, by = មិនឲ្យហួសពី (ថ្ងៃផុតកំណត់), until = រហូតដល់។",
     "examples": [
       [
-        "The meeting starts <b>at</b> 8 a.m. <b>on</b> Monday.",
-        "at + clock time; on + day"
+        "The ceremony begins <b>at</b> 7:30 <b>on</b> Saturday.",
+        "at + a clock time; on + a day"
       ],
       [
-        "The new law came into force <b>in</b> 2024.",
-        "in + year"
+        "Many farmers plant rice <b>in</b> the rainy season.",
+        "in + a season (also a month or a year)"
       ],
       [
-        "She has worked here <b>since</b> 2019 – <b>for</b> five years now.",
-        "since + starting point; for + length of time"
+        "Vuthy has lived in Kep <b>since</b> 2020.",
+        "since + a starting point, with the present perfect"
       ],
       [
-        "Please submit the report <b>by</b> Friday.",
-        "by = not later than Friday (one action, a deadline)"
+        "The new staff will train <b>for</b> two weeks.",
+        "for + a length of time (it works with any tense)"
       ],
       [
-        "The office is open <b>until</b> 5 p.m.",
-        "until = the situation continues up to 5 p.m."
+        "Please send your CV <b>by</b> noon on Wednesday.",
+        "by + a deadline for one action (send)"
+      ],
+      [
+        "We waited <b>until</b> the director arrived.",
+        "until – the waiting continued up to that moment"
+      ],
+      [
+        "Several schools closed <b>during</b> the floods.",
+        "during + a noun (an event or period)"
+      ],
+      [
+        "The visitors are waiting <b>at</b> the reception desk <b>on</b> the ground floor.",
+        "at + a point; on + a floor"
       ]
     ],
-    "trap": "<p><b class=\"t\">Trap 1 – by or until?</b> <i>by</i> is a deadline for one action (<i>finish/submit/send <u>by</u> Friday</i>).\n<i>until</i> means an action or state continues (<i>work/wait/stay open <u>until</u> Friday</i>).</p>\n<p><b class=\"t\">Trap 2 – since or for?</b> <i>since</i> + a point in time (since 2016, since Monday);\n<i>for</i> + a length of time (for six years). Both usually go with the present perfect.</p>\n<p><b class=\"t\">Trap 3 – during + noun.</b> <i>during the meeting</i>, <i>during the dry season</i>. Do not use\n<i>while</i> before a noun alone.</p>\n<p><b class=\"t\">Trap 4 – part of a day.</b> <i>in the morning</i>, but <i>on Friday afternoon</i> and\n<i>on the morning of 15 March</i>; and <i>at night</i> (no <i>the</i>).</p>",
+    "trap": "<p><b class=\"t\">Trap 1 – by or until?</b> <i>by</i> is a deadline for one action: <i>pay / send / finish <u>by</u> Monday</i>. <i>until</i> is for something that continues: <i>wait / stay / work <u>until</u> Monday</i>.</p><p><b class=\"t\">Trap 2 – since or for?</b> <i>since</i> + a point in time (since 2018, since last Monday). <i>for</i> + a length of time (for three months). With the present perfect, never <i>in 2018</i>.</p><p><b class=\"t\">Trap 3 – during or while?</b> <i>during</i> + a noun: <i>during the visit</i>. <i>while</i> + subject + verb: <i>while the minister was visiting</i>.</p><p><b class=\"t\">Trap 4 – small phrases.</b> <i>in the morning</i>, but <i>on Monday morning</i> and <i>on the morning of 2 May</i>; <i>at night</i> (no <i>the</i>). <i>on time</i> = not late; <i>in time</i> = early enough for something.</p>",
     "words": [
       [
         "delegation",
@@ -3987,38 +5262,136 @@
         "answer": 2,
         "why": "When the morning belongs to a named date, we use <b>on</b>: <i>on the morning of 15 March</i>. <i>in the morning</i> is used only without a date; <i>at</i> is for clock times; <i>since</i> needs the present perfect."
       }
-    ]
+    ],
+    "lesson": {
+      "idea": "For time, go from small to big: <b>at</b> a clock time, <b>on</b> a day, <b>in</b> a month or year. For place: <b>at</b> a point, <b>in</b> a space or city, <b>on</b> a surface or floor.",
+      "uses": [
+        [
+          "<b>at</b> – an exact time or a point",
+          "The bus leaves <b>at</b> 6:15 from the stop <b>at</b> the market."
+        ],
+        [
+          "<b>on</b> – a day or a date; a surface or a floor",
+          "The workshop is <b>on</b> Wednesday, <b>on</b> the fourth floor."
+        ],
+        [
+          "<b>in</b> – a month, year or season; a city or country",
+          "Sophea started her job <b>in</b> 2022 <b>in</b> Siem Reap."
+        ],
+        [
+          "<b>since</b> / <b>for</b> – a starting point / a length of time",
+          "Dara has led the team <b>since</b> March – <b>for</b> nine months now."
+        ],
+        [
+          "<b>during</b> – inside an event or period (+ noun)",
+          "Many roads flood <b>during</b> the rainy season."
+        ],
+        [
+          "<b>by</b> / <b>until</b> – a deadline / a situation that continues",
+          "Return the form <b>by</b> Friday; Dara will be in the office <b>until</b> 4 p.m."
+        ]
+      ],
+      "signals": [
+        "clock time → at",
+        "day or date → on",
+        "month, year, season → in",
+        "starting point → since",
+        "length of time → for",
+        "deadline → by",
+        "continuing → until",
+        "noun of an event → during"
+      ],
+      "compare": "<table class=\"compare\"><thead><tr><th></th><th>by</th><th>until</th></tr></thead><tbody><tr><td>Meaning</td><td>not later than – a deadline</td><td>up to that time, then it stops</td></tr><tr><td>Type of verb</td><td>one action: finish, send, submit, pay, arrive</td><td>an action or state that continues: wait, stay, work, be open</td></tr><tr><td>Question test</td><td><i>When, at the latest?</i></td><td><i>Up to when?</i></td></tr><tr><td>Example</td><td>Pay the fee <b>by</b> 15 January.</td><td>Sokha worked <b>until</b> midnight.</td></tr></tbody></table>",
+      "mistakes": [
+        [
+          "I will see you in Monday.",
+          "I will see you on Monday.",
+          "Days and dates take on."
+        ],
+        [
+          "She has worked here since three years.",
+          "She has worked here for three years.",
+          "A length of time takes for; since needs a starting point."
+        ],
+        [
+          "You must finish the report until Friday.",
+          "You must finish the report by Friday.",
+          "finish is one action with a deadline → by."
+        ],
+        [
+          "We arrived to Phnom Penh at night.",
+          "We arrived in Phnom Penh at night.",
+          "arrive in a city, arrive at a building; never arrive to."
+        ],
+        [
+          "He fell asleep during he was driving.",
+          "He fell asleep while he was driving.",
+          "during + noun; while + subject + verb."
+        ],
+        [
+          "The files are in the second floor.",
+          "The files are on the second floor.",
+          "Floors of a building take on."
+        ]
+      ],
+      "steps": [
+        "Decide: is the gap about time or about place?",
+        "Time: clock time → at; day or date → on; month, year or season → in.",
+        "Look at the verb: has/have + V3 → since (starting point) or for (length).",
+        "One action with a deadline → by; an action or state that continues → until.",
+        "An event or period noun after the gap → during; subject + verb → while."
+      ],
+      "remember": [
+        "at 9 a.m., on Monday, in May, in 2025.",
+        "at the gate, in Kampot, on the third floor.",
+        "since + starting point; for + length of time.",
+        "by = not later than; until = up to then.",
+        "during + noun; while + subject + verb."
+      ]
+    }
   },
   {
     "id": "linking-words",
     "title": "Linking words: because, so, but, although, however, despite",
     "goal": "Join ideas with the right linking word and the right grammar after it: a clause, a noun or a comma.",
     "goalKm": "ភ្ជាប់គំនិតដោយប្រើពាក្យតភ្ជាប់ត្រឹមត្រូវ និងវេយ្យាករណ៍ត្រឹមត្រូវបន្ទាប់ពីវា (ឃ្លា នាម ឬសញ្ញាក្បៀស)។",
-    "learn": "<p>First decide the <b>meaning</b>: is the second idea a <b>reason</b>, a <b>result</b> or a <b>contrast</b> (a surprise)?\nThen check the <b>grammar</b> after the gap: a clause (subject + verb), a noun, or a new sentence with a comma.</p>\n<table><thead><tr><th>Meaning</th><th>+ clause (subject + verb)</th><th>+ noun / -ing</th><th>New sentence</th></tr></thead><tbody>\n<tr><td>Reason</td><td><b>because</b> it rained</td><td><b>because of</b> the rain</td><td>–</td></tr>\n<tr><td>Result</td><td>…, <b>so</b> we stayed inside</td><td>–</td><td>–</td></tr>\n<tr><td>Contrast</td><td>…, <b>but</b> we went out<br><b>although</b> it rained</td><td><b>despite</b> the rain<br><b>despite</b> feeling tired</td><td>It rained. <b>However,</b> we went out.</td></tr>\n</tbody></table>",
-    "learnKm": "because/so សម្រាប់មូលហេតុ និងលទ្ធផល; but/although/however/despite សម្រាប់ការផ្ទុយគ្នា។ although + ឃ្លា (S + V), despite + នាម ឬ V-ing, However ចាប់ផ្តើមប្រយោគថ្មី ហើយមានសញ្ញាក្បៀសពីក្រោយ។",
+    "learn": "<table class=\"form\"><thead><tr><th>Meaning</th><th>+ clause (subject + verb)</th><th>+ noun / verb + -ing</th><th>Starts a new sentence</th></tr></thead><tbody><tr><td>Reason</td><td>We were late <b>because</b> the road was closed.</td><td>We were late <b>because of</b> the closed road.</td><td>–</td></tr><tr><td>Result</td><td>The road was closed, <b>so</b> we took another way.</td><td>–</td><td>–</td></tr><tr><td>Contrast</td><td>The road was closed, <b>but</b> we arrived on time.<br><b>Although</b> the road was closed, we arrived on time.</td><td><b>Despite</b> the closed road, we arrived on time.<br><b>Despite</b> leaving late, we arrived on time.</td><td>The road was closed. <b>However,</b> we arrived on time.</td></tr></tbody></table><p>A <b>clause</b> has a subject and a verb: <i>the road <b>was</b> closed</i>. A <b>noun phrase</b> has no verb: <i>the closed road</i>.</p><p>Punctuation: <i>…, so …</i> and <i>…, but …</i> (comma before). <i>… . However, …</i> (full stop before, comma after). No comma straight after <i>although</i> or <i>because</i>.</p>",
+    "learnKm": "because/because of = មូលហេតុ, so = លទ្ធផល, but/although/however/despite = ការផ្ទុយគ្នា។ although/because + ឃ្លា (S + V) ប៉ុន្តែ despite/because of + នាម ឬ V-ing។ However ចាប់ផ្តើមប្រយោគថ្មី និងមានសញ្ញាក្បៀសពីក្រោយ ហើយកុំប្រើ although និង but ជាមួយគ្នា។",
     "examples": [
       [
-        "The meeting was postponed <b>because</b> the minister was ill.",
-        "because + clause → a reason"
+        "The clinic closed early <b>because</b> the doctor was called to the hospital.",
+        "because + clause → the reason"
       ],
       [
-        "The minister was ill, <b>so</b> the meeting was postponed.",
-        "so + clause → a result"
+        "Prices rose <b>because of</b> the poor harvest.",
+        "because of + noun phrase → the reason"
       ],
       [
-        "<b>Although</b> it rained, the ceremony went ahead.",
-        "although + subject + verb; no comma straight after although"
+        "The internet was down, <b>so</b> Sophea phoned the provincial office.",
+        "so + clause → the result"
       ],
       [
-        "<b>Despite</b> the rain, the ceremony went ahead.",
-        "despite + noun (or -ing), never + a clause"
+        "The interview was short, <b>but</b> the questions were very hard.",
+        "but → a contrast inside one sentence"
       ],
       [
-        "It rained heavily. <b>However,</b> the ceremony went ahead.",
-        "however starts a new sentence and has a comma after it"
+        "<b>Although</b> Kep is small, it attracts many visitors at weekends.",
+        "although + subject + verb (Kep is)"
+      ],
+      [
+        "<b>Despite</b> the long journey, the delegates looked fresh.",
+        "despite + noun phrase, never + a clause"
+      ],
+      [
+        "The new law is clear. <b>However,</b> few people know about it yet.",
+        "However starts a new sentence and has a comma after it"
+      ],
+      [
+        "<b>Despite</b> having little money, the commune built a new well.",
+        "despite + verb + -ing"
       ]
     ],
-    "trap": "<p><b class=\"t\">Trap 1 – despite or although?</b> Look at what follows. A noun or -ing → <i>despite</i>\n(<i>despite the rain</i>). A subject + verb → <i>although</i> (<i>although it rained</i>). Never “despite it rained”.</p>\n<p><b class=\"t\">Trap 2 – However, vs Although.</b> <i>However</i> begins a new sentence and is followed by a comma:\n“… on time. <i>However,</i> …”. <i>Although</i> joins two clauses in one sentence and never has a comma straight after it.</p>\n<p><b class=\"t\">Trap 3 – because or so?</b> <i>because</i> + the cause; <i>so</i> + the result. Check the logic:\n“The road was flooded, <i>so</i> the bus could not pass.”</p>\n<p><b class=\"t\">Trap 4 – only one linker.</b> “<u>Although</u> it was late, <u>but</u> we continued” is wrong. Use\n<i>although</i> OR <i>but</i>, not both.</p>",
+    "trap": "<p><b class=\"t\">Trap 1 – despite or although?</b> Look after the gap. A noun or -ing → <i>despite</i> (<i>despite the delay</i>). A subject + verb → <i>although</i> (<i>although the bus was late</i>). Never <i>despite it was late</i>.</p><p><b class=\"t\">Trap 2 – However or although / but?</b> A full stop before the gap and a comma after it → <i>However,</i>. <i>although</i> and <i>but</i> join two clauses inside one sentence.</p><p><b class=\"t\">Trap 3 – because or so?</b> Ask which idea causes the other. <i>because</i> + the cause; <i>so</i> + the result: <i>The bridge was broken, <u>so</u> the trucks waited.</i></p><p><b class=\"t\">Trap 4 – extra words.</b> <i>Although … but</i> is wrong: use only one linker. <i>despite of</i> is wrong (but <i>in spite of</i> is right). <i>because</i> + noun is wrong: use <i>because of</i>.</p>",
     "words": [
       [
         "shortage",
@@ -4272,6 +5645,90 @@
         "answer": 1,
         "why": "A clause follows (<i>some members were …</i>) and the ideas contrast → <b>although</b>. <i>despite</i> and <i>because of</i> need a noun, not a clause; <i>however</i> cannot join two clauses without a full stop or semicolon."
       }
-    ]
+    ],
+    "lesson": {
+      "idea": "First choose the meaning: a <b>reason</b> (because), a <b>result</b> (so) or a <b>contrast</b> (but, although, however, despite). Then check what comes after the gap: a clause, a noun, or a new sentence.",
+      "uses": [
+        [
+          "<b>because</b> – the reason (+ subject + verb)",
+          "Channa stayed at home <b>because</b> her son was sick."
+        ],
+        [
+          "<b>because of</b> – the reason (+ noun)",
+          "The ceremony moved indoors <b>because of</b> the heat."
+        ],
+        [
+          "<b>so</b> – the result (+ subject + verb)",
+          "The printer was out of paper, <b>so</b> Dara went to buy some."
+        ],
+        [
+          "<b>but</b> / <b>although</b> – a contrast inside one sentence",
+          "<b>Although</b> Sokha is new, she already knows every procedure."
+        ],
+        [
+          "<b>however</b> – a contrast that starts a new sentence",
+          "The plan is good. <b>However,</b> it costs too much."
+        ],
+        [
+          "<b>despite</b> – a contrast + noun or verb + -ing",
+          "<b>Despite</b> feeling tired, Vuthy finished the report."
+        ]
+      ],
+      "signals": [
+        "reason: because, because of",
+        "result: so",
+        "contrast: but, although",
+        "contrast: however, despite",
+        "still (shows a surprise)",
+        "full stop + gap + comma → However"
+      ],
+      "compare": "<table class=\"compare\"><thead><tr><th></th><th>although</th><th>despite</th></tr></thead><tbody><tr><td>Meaning</td><td>contrast (a surprise)</td><td>contrast (a surprise) – the same meaning</td></tr><tr><td>What follows</td><td>subject + verb (a clause)</td><td>a noun, or verb + -ing</td></tr><tr><td>Same as</td><td>even though</td><td>in spite of</td></tr><tr><td>Example</td><td><b>Although</b> the road was muddy, the team reached the village.</td><td><b>Despite</b> the muddy road, the team reached the village.</td></tr></tbody></table>",
+      "mistakes": [
+        [
+          "Despite it was late, we continued the meeting.",
+          "Although it was late, we continued the meeting.",
+          "despite + noun or -ing; although + subject + verb."
+        ],
+        [
+          "Although she was tired, but she finished the work.",
+          "Although she was tired, she finished the work.",
+          "Use although or but, not both."
+        ],
+        [
+          "Because the rain, the bus was late.",
+          "Because of the rain, the bus was late.",
+          "A noun after the gap needs because of."
+        ],
+        [
+          "The office was closed, however the guard let us in.",
+          "The office was closed. However, the guard let us in.",
+          "however starts a new sentence (or follows a semicolon) and has a comma after it."
+        ],
+        [
+          "Despite of the heat, the workers continued.",
+          "Despite the heat, the workers continued.",
+          "despite has no of; in spite of has of."
+        ],
+        [
+          "The bus was late because we missed the meeting.",
+          "The bus was late, so we missed the meeting.",
+          "Missing the meeting is the result, so use so."
+        ]
+      ],
+      "steps": [
+        "Read both ideas. Is the second idea a reason, a result or a contrast?",
+        "Subject + verb after the gap → because, so, but or although.",
+        "A noun or verb + -ing after the gap → because of or despite.",
+        "A full stop before the gap and a comma after it → However.",
+        "Check that only one linker joins the two clauses."
+      ],
+      "remember": [
+        "because + clause; because of + noun.",
+        "because gives the reason; so gives the result.",
+        "although + clause; despite + noun or -ing.",
+        "However usually starts a new sentence and has a comma after it.",
+        "One linker only: never although … but."
+      ]
+    }
   }
 ]

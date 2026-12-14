@@ -72,6 +72,16 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.2; le
 .html-block th { color: var(--pencil); font-weight: 600; }
 .html-block .pn { font-family: var(--sans); font-weight: 700; color: var(--mark); }
 .html-block b.t { color: var(--gold); }
+.html-block table.form, .html-block table.compare { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; border-collapse: separate; border-spacing: 0; }
+.html-block table.form th, .html-block table.form td, .html-block table.compare th, .html-block table.compare td { padding: 8px 10px; }
+.html-block table.form thead th, .html-block table.compare thead th { background: var(--accent-soft); color: var(--ink); }
+.html-block table.compare tbody td:first-child { color: var(--pencil); font-weight: 600; }
+.html-block table.form b { color: var(--accent); }
+.html-block tr:last-child td { border-bottom: 0; }
+@media (max-width: 620px) {
+  .html-block table.form, .html-block table.compare { display: block; max-width: 100%; overflow-x: auto; font-size: .9rem; }
+  .html-block table.form th, .html-block table.form td, .html-block table.compare th, .html-block table.compare td { padding: 7px 8px; min-width: 7.5em; }
+}
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }

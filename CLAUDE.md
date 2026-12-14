@@ -69,7 +69,10 @@ npx eslint src tests
 
 ## Task: "add a B1 grammar topic"
 1. Append a `Topic` to `data/levels/b1/grammar.json` following `present-perfect`: id (kebab-case),
-   title, goal, goalKm, learn, optional learnKm, examples, trap, words, exactly 20 questions.
+   title, goal, goalKm, learn (how to make it: `<table class="form">`), optional learnKm, examples
+   (6–8, never a practice-question sentence), trap (3–4 traps), words, exactly 20 questions, and the
+   teacher's `lesson`: idea, uses (3–6 × [when, example]), signals (≤ 12), compare
+   (`<table class="compare">`), mistakes (4–6 × [wrong, right, why]), steps (3–5), remember (3–5).
 2. Append about 10 exam items for the topic to `exam.json` (`g-NNN`, tag = the topic id),
    different from the practice questions.
 

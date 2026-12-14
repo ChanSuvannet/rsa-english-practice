@@ -46,6 +46,23 @@ describe.each(levels)("$id content", (level) => {
     expect(errors).toEqual([]);
   });
 
+  it("grammar lessons have every teaching part, in the right sizes", () => {
+    const errors: string[] = [];
+    bank.topics.forEach((t) => {
+      if (level.slug === "b1" || level.slug === "b2") { if (!t.lesson) errors.push(`${t.id}: no teacher's lesson`); }
+      const l = t.lesson;
+      if (!l) return;
+      if (!l.idea?.trim()) errors.push(`${t.id}: lesson has no big idea`);
+      if (l.uses.length < 3 || l.uses.length > 6 || l.uses.some((u) => u.length !== 2 || u.some((x) => !x?.trim()))) errors.push(`${t.id}: lesson needs 3-6 complete uses`);
+      if ((l.signals?.length ?? 0) > 12) errors.push(`${t.id}: more than 12 signal words`);
+      if (l.compare && !/^<table class="compare">/.test(l.compare)) errors.push(`${t.id}: compare must be one <table class="compare">`);
+      if (l.mistakes.length < 4 || l.mistakes.length > 6 || l.mistakes.some((m) => m.length !== 3 || m.some((x) => !x?.trim()) || m[0] === m[1])) errors.push(`${t.id}: lesson needs 4-6 complete mistakes (wrong ≠ right)`);
+      if (l.steps.length < 3 || l.steps.length > 5) errors.push(`${t.id}: lesson needs 3-5 exam steps`);
+      if (l.remember.length < 3 || l.remember.length > 5) errors.push(`${t.id}: lesson needs 3-5 remember points`);
+    });
+    expect(errors).toEqual([]);
+  });
+
   it("reading passages have unique ids, a passage, and 8-10 good questions", () => {
     const errors: string[] = [];
     const ids = bank.passages.map((p) => p.id);

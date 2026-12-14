@@ -968,12 +968,12 @@
       "q": "The bridge collapsed because the engineers ignored the warnings. They ______ to the warnings.",
       "options": [
         "needn’t have listened",
-        "mustn’t have listened",
+        "should listened",
         "should have listened",
-        "can’t have listened"
+        "must listen"
       ],
       "answer": 2,
-      "why": "It was the right thing to do but they did not do it: <b>should have listened</b>. <i>can’t have listened</i> is a deduction, and the others do not fit the criticism."
+      "why": "The engineers were wrong not to listen – a criticism of the past: <b>should have listened</b>. <i>needn’t have listened</i> says listening was not necessary; <i>should listened</i> is wrong (after a modal use <i>have</i> + V3); <i>must listen</i> is about now, not the past."
     },
     {
       "id": "g-076",
