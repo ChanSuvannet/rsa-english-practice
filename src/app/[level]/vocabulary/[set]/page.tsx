@@ -22,7 +22,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { level, set } = await params;
-  return { title: `${level.toUpperCase()} Word set ${set}` };
+  return { title: `${level.toUpperCase()} Vocabulary part ${set}` };
 }
 
 export default async function SetPage({ params }: Params) {
@@ -34,7 +34,7 @@ export default async function SetPage({ params }: Params) {
   const href = `/${level.slug}/vocabulary/${set.n}`;
   const next = nextInOrder(summary.units, href);
   const key = vocabKey(level.slug, set.n);
-  const title = `Word set ${set.n}`;
+  const title = `Vocabulary part ${set.n}`;
   return (
     <main>
       <LessonShell

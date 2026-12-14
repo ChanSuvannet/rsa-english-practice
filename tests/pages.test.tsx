@@ -42,6 +42,15 @@ describe("home course", () => {
 });
 
 describe("course page (level dashboard)", () => {
+  it("lists each module's lessons in three columns – Vocabulary, Grammar, Reading – with numbered parts", () => {
+    render(<CourseDashboard summary={summary("b1", 1)} levels={LEVELS} store={memoryStore({ "rsa-b1-vocab-1": { best: 8, done: true } })} />);
+    const card = screen.getByRole("group", { name: /Module 1/ });
+    for (const h of ["Vocabulary", "Grammar", "Reading"]) expect(within(card).getByRole("heading", { name: new RegExp(`^${h}`) })).toBeInTheDocument();
+    expect(within(card).getByRole("heading", { name: /^Vocabulary/ })).toHaveTextContent("1/1");
+    expect(within(card).getByRole("link", { name: /Vocabulary part 1/ })).toHaveTextContent("8/10");
+    expect(within(card).getByRole("link", { name: /Reading part 1/ })).toHaveTextContent("Main idea");
+  });
+
   it("shows a Start learning button pointing at the first lesson and the module syllabus", () => {
     render(<CourseDashboard summary={summary("b1", 1)} levels={LEVELS} store={memoryStore()} />);
     expect(screen.getByRole("link", { name: /Start learning/ })).toHaveAttribute("href", "/b1/vocabulary/1");
@@ -50,8 +59,8 @@ describe("course page (level dashboard)", () => {
 
   it("shows an incomplete word set as Coming soon, not a link", () => {
     render(<CourseDashboard summary={summary("b1", 1)} levels={LEVELS} store={memoryStore()} />);
-    expect(screen.getByRole("link", { name: /Word set 1/ })).toHaveAttribute("href", "/b1/vocabulary/1");
-    expect(screen.getByText("Word set 2").closest("a")).toBeNull();
+    expect(screen.getByRole("link", { name: /Vocabulary part 1/ })).toHaveAttribute("href", "/b1/vocabulary/1");
+    expect(screen.getByText("Vocabulary part 2").closest("a")).toBeNull();
     expect(screen.getByText(/Coming soon/)).toBeInTheDocument();
   });
 

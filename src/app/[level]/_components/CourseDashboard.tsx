@@ -12,6 +12,7 @@ import { ProgressRing } from "@/components/ProgressRing";
 import { LockNotice } from "./LockNotice";
 import styles from "./dashboard.module.css";
 
+const COLUMN = { vocab: "Vocabulary", grammar: "Grammar", reading: "Reading" } as const;
 const KIND = { vocab: { icon: "Aa", label: "Words" }, grammar: { icon: "G", label: "Grammar" }, reading: { icon: "R", label: "Reading" } } as const;
 
 export function CourseDashboard({ summary, levels, store: injected }: { summary: LevelSummary; levels: LevelInfo[]; store?: ProgressStore }) {
@@ -35,8 +36,16 @@ export function CourseDashboard({ summary, levels, store: injected }: { summary:
   const currentModule = next ? modules.find((m) => m.units.includes(next))?.n : undefined;
   const soon = summary.sets.filter((s) => !s.complete);
 
-  const chipLabel = (u: UnitRef, m: { units: UnitRef[] }) =>
-    u.kind === "vocab" ? `Set ${u.id}` : u.kind === "grammar" ? "Grammar" : `Reading ${m.units.filter((x) => x.kind === "reading").indexOf(u) + 1}`;
+  const total = (u: UnitRef) => u.kind === "vocab" ? 10 : u.kind === "grammar" ? summary.topics.find((t) => t.id === u.id)?.count ?? 20 : summary.passages.find((x) => x.id === u.id)?.count ?? 10;
+  const rowStatus = (u: UnitRef, isNext: boolean) => {
+    if (!store) return "";
+    const r = store.get<UnitRecord>(u.key);
+    if (done(u)) return `${r?.best ?? total(u)}/${total(u)}`;
+    const a = r?.answers ? Object.keys(r.answers).length : 0;
+    return a ? `${a} answered` : isNext ? "Next" : "";
+  };
+  // Reading parts are numbered through the whole level (Reading part 1 … 50)
+  const readingNo = (u: UnitRef) => summary.passages.findIndex((x) => x.id === u.id) + 1;
 
   return (
     <div className={`lv-${slug}`}>
@@ -69,38 +78,54 @@ export function CourseDashboard({ summary, levels, store: injected }: { summary:
         <p className={styles.legend}><span className={styles.k}>Aa</span> words <span className={styles.k}>G</span> grammar <span className={styles.k}>R</span> reading · tap a lesson to open it</p>
         {modules.length === 0 && <p className={styles.soon}>This course is coming soon.</p>}
         <ol className={styles.path}>
-          {modules.map((m, i) => {
+          {modules.map((m) => {
             const d = m.units.filter(done).length;
             const complete = d === m.units.length;
             const isCurrent = m.n === currentModule;
+            const cols = (["vocab", "grammar", "reading"] as const).map((k) => ({ k, units: m.units.filter((u) => u.kind === k) }));
             return (
-              <li key={m.n} className={`${styles.stop} ${i % 2 ? styles.right : styles.left} ${complete ? styles.stopDone : ""} ${isCurrent ? styles.stopNow : ""}`}>
+              <li key={m.n} className={`${styles.stop} ${complete ? styles.stopDone : ""} ${isCurrent ? styles.stopNow : ""}`}>
                 <span className={styles.node} aria-hidden="true">{complete ? "✓" : m.n}</span>
-                <div className={styles.card}>
+                <div className={styles.card} role="group" aria-label={`Module ${m.n}: ${m.title}`}>
                   <div className={styles.cardHead}>
                     <span className={styles.modLabel}>Module {m.n}{isCurrent ? " · you are here" : ""}</span>
                     <span className={styles.modCount}>{d}/{m.units.length}</span>
                   </div>
                   <h3 className={styles.modTitle}>{m.title}</h3>
                   <ProgressBar done={d} total={m.units.length} label={`Module ${m.n}`} />
-                  <div className={styles.chips}>
-                    {m.units.map((u) => {
-                      const st = status(u);
-                      const isNext = next?.href === u.href;
-                      return (
-                        <Link key={u.href} href={u.href} title={`${u.title}${st ? ` – ${st}` : ""}`} aria-label={`${u.title} · ${KIND[u.kind].label}${st ? ` · ${st}` : ""}`}
-                          className={`${styles.chip} ${styles[u.kind]} ${done(u) ? styles.chipDone : ""} ${isNext ? styles.chipNext : ""}`}>
-                          <span className={styles.chipIco}>{done(u) ? "✓" : KIND[u.kind].icon}</span>{chipLabel(u, m)}
-                        </Link>
-                      );
-                    })}
+                  <div className={styles.cols}>
+                    {cols.map(({ k, units: list }) => (
+                      <div key={k} className={`${styles.col} ${styles[k]}`}>
+                        <h4 className={styles.colHead}>
+                          <span className={styles.chipIco} aria-hidden="true">{KIND[k].icon}</span>{COLUMN[k]}
+                          <span className={styles.colCount}>{list.filter(done).length}/{list.length}</span>
+                        </h4>
+                        {list.length === 0 && <p className={styles.none}>–</p>}
+                        {list.map((u) => {
+                          const st = status(u);
+                          const isNext = next?.href === u.href;
+                          const label = u.kind === "reading" ? `Reading part ${readingNo(u)}` : u.kind === "grammar" ? "Grammar lesson" : u.title;
+                          return (
+                            <Link key={u.href} href={u.href} title={u.title} aria-label={`${label}${u.kind !== "vocab" ? `: ${u.title}` : ""}${st ? ` · ${st}` : ""}`}
+                              className={`${styles.row} ${done(u) ? styles.rowDone : ""} ${isNext ? styles.rowNext : ""}`}>
+                              <span className={styles.rowMark} aria-hidden="true">{done(u) ? "✓" : isNext ? "▶" : "○"}</span>
+                              <span className={styles.rowText}>
+                                <b>{label}</b>
+                                {u.kind !== "vocab" && <small>{u.title}</small>}
+                              </span>
+                              <span className={styles.rowStatus}>{rowStatus(u, isNext)}</span>
+                            </Link>
+                          );
+                        })}
+                      </div>
+                    ))}
                   </div>
                 </div>
               </li>
             );
           })}
           {modules.length > 0 && (
-            <li className={`${styles.stop} ${modules.length % 2 ? styles.right : styles.left} ${styles.finish}`}>
+            <li className={`${styles.stop} ${styles.finish}`}>
               <span className={styles.node} aria-hidden="true">🏁</span>
               <div className={`${styles.card} ${styles.examCard}`}>
                 <span className={styles.modLabel}>Finish line</span>
@@ -114,7 +139,7 @@ export function CourseDashboard({ summary, levels, store: injected }: { summary:
           )}
         </ol>
         {soon.map((s) => (
-          <div key={s.n} className={styles.soonRow}><span className={styles.k}>Aa</span><span>Word set {s.n}</span><span>Coming soon ({s.count ?? 0}/20 words)</span></div>
+          <div key={s.n} className={styles.soonRow}><span className={styles.k}>Aa</span><span>Vocabulary part {s.n}</span><span>Coming soon ({s.count ?? 0}/20 words)</span></div>
         ))}
       </div>
     </div>

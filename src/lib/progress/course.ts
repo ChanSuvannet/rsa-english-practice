@@ -30,7 +30,7 @@ export function buildModules(
   topics: { id: string; title: string }[],
   passages: { id: string; title: string }[],
 ): Module[] {
-  const v: UnitRef[] = sets.filter((s) => s.complete !== false).map((s) => ({ kind: "vocab", id: String(s.n), title: `Word set ${s.n}`, href: `/${slug}/vocabulary/${s.n}`, key: vocabKey(slug, s.n) }));
+  const v: UnitRef[] = sets.filter((s) => s.complete !== false).map((s) => ({ kind: "vocab", id: String(s.n), title: `Vocabulary part ${s.n}`, href: `/${slug}/vocabulary/${s.n}`, key: vocabKey(slug, s.n) }));
   const g: UnitRef[] = topics.map((t) => ({ kind: "grammar", id: t.id, title: t.title, href: `/${slug}/grammar/${t.id}`, key: grammarKey(slug, t.id) }));
   const r: UnitRef[] = passages.map((p) => ({ kind: "reading", id: p.id, title: p.title, href: `/${slug}/reading/${p.id}`, key: readingKey(slug, p.id) }));
   // One module per grammar topic; with few topics, about 4 reading passages per module.
@@ -47,7 +47,7 @@ export function buildModules(
   const modules: Module[] = [];
   for (let i = 0; i < count; i++) {
     const units = [...vs[i], ...(g[i] ? [g[i]] : []), ...rs[i]];
-    modules.push({ n: i + 1, title: g[i]?.title ?? rs[i][0]?.title ?? `Word sets ${units[0]?.id ?? ""}`.trim(), units });
+    modules.push({ n: i + 1, title: g[i]?.title ?? rs[i][0]?.title ?? `Vocabulary parts ${units[0]?.id ?? ""}`.trim(), units });
   }
   return modules;
 }

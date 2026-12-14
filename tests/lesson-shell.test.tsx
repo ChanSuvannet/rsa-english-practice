@@ -43,7 +43,7 @@ describe("LessonShell", () => {
     render(shell(memoryStore({ [vocabKey("b1", 1)]: { best: 9 } })));
     fireEvent.click(screen.getByRole("button", { name: /Syllabus/ }));
     const panel = screen.getByRole("dialog", { name: /Syllabus/ });
-    expect(within(panel).getByRole("link", { name: /Word set 1/ })).toHaveTextContent("✓");
+    expect(within(panel).getByRole("link", { name: /Vocabulary part 1/ })).toHaveTextContent("✓");
     expect(within(panel).getByRole("link", { name: /Present perfect/ })).toHaveAttribute("aria-current", "page");
   });
 });
