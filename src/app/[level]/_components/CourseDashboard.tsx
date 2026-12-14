@@ -15,7 +15,7 @@ import styles from "./dashboard.module.css";
 const COLUMN = { vocab: "Vocabulary", grammar: "Grammar", reading: "Reading" } as const;
 const KIND = { vocab: { icon: "Aa", label: "Words" }, grammar: { icon: "G", label: "Grammar" }, reading: { icon: "R", label: "Reading" } } as const;
 
-export function CourseDashboard({ summary, levels, store: injected }: { summary: LevelSummary; levels: LevelInfo[]; store?: ProgressStore }) {
+export function CourseDashboard({ summary, levels, store: injected, children }: { summary: LevelSummary; levels: LevelInfo[]; store?: ProgressStore; children?: React.ReactNode }) {
   const store = useStore(injected);
   const { info } = summary;
   const slug = info.slug;
@@ -74,6 +74,7 @@ export function CourseDashboard({ summary, levels, store: injected }: { summary:
 
       <div className="wrap">
         <LockNotice level={info} levels={levels} store={store ?? undefined} />
+        {children}
         <h2 className={styles.h2}>Your learning path</h2>
         <p className={styles.legend}><span className={styles.k}>Aa</span> words <span className={styles.k}>G</span> grammar <span className={styles.k}>R</span> reading · tap a lesson to open it</p>
         {modules.length === 0 && <p className={styles.soon}>This course is coming soon.</p>}

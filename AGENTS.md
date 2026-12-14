@@ -30,7 +30,8 @@ All course content is JSON in the repo (no database):
 - `data/levels/<lv>/grammar.json` – grammar topics (`Topic[]`, 20 questions each).
 - `data/levels/<lv>/reading.json` – reading passages (`Passage[]`, 8–10 questions each).
 - `data/levels/<lv>/exam.json` – the level exam bank (`ExamBank`). **Append only, stable ids.**
-- `data/levels.json` – the level list (`examReady` flag per level).
+- `data/levels.json` – the level list (`examReady` flag per level, and `outcomes`: 5–6 "you will be able to"
+  lines shown in the level's course outline; add them when a level gets its content).
 - `src/types/content.ts` – the shape of every JSON item. Read it before writing content.
 - `src/lib/content/` – the content repository: pages get content only from here
   (`files.ts` imports the JSON files).

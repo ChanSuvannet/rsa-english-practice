@@ -40,6 +40,7 @@ export default async function Home() {
               <Link className={styles.cta} href="/b1">Start B1 →</Link>
               <a className={styles.ctaGhost} href="#papers">Take a practice paper</a>
             </div>
+            <p className={styles.place}>Not sure of your level? <Link href="/placement">Take the 15-minute placement test →</Link></p>
             <ul className={styles.stats}>
               {stats.map(([n, l]) => <li key={l}><b>{n}</b>{l}</li>)}
             </ul>

@@ -33,8 +33,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <span>RSA <b>English</b></span>
             </Link>
             <nav className={styles.nav}>
-              <Link href="/#course">Courses</Link>
+              <Link className={styles.hideXS} href="/#course">Courses</Link>
               <Link href="/#papers">Papers</Link>
+              <Link href="/review">Review</Link>
               <a className={styles.hideS} href={GITHUB_URL}>GitHub</a>
             </nav>
             <StreakPill />

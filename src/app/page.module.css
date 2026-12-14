@@ -25,3 +25,5 @@
 .h2 { font-size: clamp(1.4rem, 3.4vw, 1.75rem); margin: 52px 0 4px; }
 .sub { margin: 0 0 18px; color: var(--pencil); max-width: 72ch; }
 @media (max-width: 860px) { .heroIn { grid-template-columns: 1fr; } .journey { display: none; } .hero { padding: 40px 0 56px; } }
+.place { margin: 12px 0 0; color: rgba(255,255,255,.8); font-size: .95rem; }
+.place a { color: #fff; font-weight: 600; }

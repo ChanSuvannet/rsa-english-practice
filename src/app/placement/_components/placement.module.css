@@ -1,0 +1,12 @@
+.intro { background: var(--sheet); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 10px; padding: 14px 16px; margin-bottom: 18px; }
+.intro p { margin: 0; }
+.list { display: grid; gap: 14px; }
+.h2 { font-size: 1.1rem; margin: 18px 0 8px; }
+.bar { position: sticky; bottom: 0; z-index: 5; display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 18px; padding: 12px 16px; background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); font-weight: 600; }
+.result { background: var(--sheet); border: 1px solid var(--line); border-radius: 14px; padding: 22px 22px 20px; box-shadow: var(--shadow); margin-bottom: 20px; }
+.result h2 { margin: 2px 0 8px; font-size: 1.5rem; }
+.kicker { margin: 0; color: var(--pencil); font-size: .8rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.scores { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0; }
+.scoreLabel { margin: 0 0 6px; font-weight: 700; }
+.row { display: flex; flex-wrap: wrap; gap: 10px; }
+@media (max-width: 620px) { .scores { grid-template-columns: 1fr; } .result { padding: 18px 16px; } }

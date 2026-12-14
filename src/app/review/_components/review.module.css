@@ -1,0 +1,15 @@
+.note { color: var(--pencil); }
+.empty { background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
+.summary { margin: 0 0 6px; color: var(--pencil); }
+.summary b { color: var(--ink); }
+.h2 { font-size: 1.2rem; margin: 22px 0 10px; }
+.unit { display: grid; gap: 10px; margin-bottom: 18px; }
+.unitHead { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.kind { font-size: .75rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--pencil); }
+.card { background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; box-shadow: var(--shadow); }
+.hint { margin: 0 0 6px; font-size: .85rem; font-weight: 700; color: var(--accent); }
+.q { margin: 0 0 8px; font-family: var(--serif); font-size: 1.05rem; }
+.n { font-family: var(--sans); font-weight: 700; color: var(--pencil); margin-right: 4px; }
+.yours { margin: 8px 0 0; color: var(--pencil); font-size: .92rem; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 10px; }
+.ok { color: var(--mark); font-weight: 700; }

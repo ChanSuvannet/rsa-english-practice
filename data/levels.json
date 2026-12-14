@@ -5,7 +5,15 @@
     "name": "Intermediate",
     "order": 1,
     "passMark": 0.7,
-    "examReady": true
+    "examReady": true,
+    "outcomes": [
+      "Use the main tenses correctly in work sentences: present simple and continuous, past simple and continuous, present perfect and future forms.",
+      "Make subjects and verbs agree, and use articles and quantifiers (a / an / the, much / many, a few / few) correctly.",
+      "Compare things, and use modal verbs, -ing or to + verb, conditionals, the passive and relative clauses.",
+      "Know 800 common words for government and public-service work, with their Khmer meanings.",
+      "Find the main idea, details, word meanings and the writer’s purpose in texts of 250–400 words.",
+      "Answer TOEFL-style structure questions by finding the clue words first."
+    ]
   },
   {
     "id": "B2",
@@ -13,7 +21,15 @@
     "name": "Upper-intermediate",
     "order": 2,
     "passMark": 0.7,
-    "examReady": true
+    "examReady": true,
+    "outcomes": [
+      "Use perfect and continuous forms (present perfect continuous, past perfect, future perfect) to show exact time.",
+      "Use the advanced passive, the third conditional and wish, and report what people said with the right reporting verb.",
+      "Use advanced relative clauses, verbs that change meaning (stop doing / stop to do) and past modals of deduction.",
+      "Link ideas for contrast and purpose, and use so / such / too / enough, advanced comparison and dependent prepositions.",
+      "Know 800 more words for policy, economy, law and administration, with their Khmer meanings.",
+      "Read longer texts of 330–520 words: make inferences, follow reference words and match summaries."
+    ]
   },
   {
     "id": "C1",

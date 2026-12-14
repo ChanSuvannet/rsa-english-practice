@@ -66,6 +66,7 @@ export type LevelInfo = {
   order: number;
   passMark: number; // 0.7
   examReady: boolean; // false = exam is "Preview – not counted"
+  outcomes?: string[]; // "What you will be able to do" after the level
 };
 
 export type LevelBank = { words: Word[]; topics: Topic[]; passages: Passage[]; exam: ExamBank };

@@ -13,3 +13,4 @@
 .footBrand .mark { width: 26px; height: 26px; font-size: .75rem; border-radius: 8px; }
 .sp { flex: 1; }
 @media (max-width: 560px) { .hideS { display: none; } .nav { gap: 12px; } .brand > span:last-child { display: none; } }
+@media (max-width: 420px) { .hideXS { display: none; } }
