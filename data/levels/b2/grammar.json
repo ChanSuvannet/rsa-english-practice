@@ -1,1 +1,1427 @@
-[]
+[
+  {
+    "id": "used-to-would",
+    "title": "Used to, would, be used to, get used to",
+    "goal": "Choose correctly between ‘used to’, ‘would’, ‘be used to’ and ‘get used to’ in exam sentences.",
+    "goalKm": "ជ្រើសរើស used to, would, be used to និង get used to ឲ្យបានត្រឹមត្រូវក្នុងប្រយោគប្រឡង។",
+    "learn": "<p><b>used to + base verb</b> and <b>would + base verb</b> talk about the <b>past</b>. <i>used to</i> works for past habits <b>and</b> past states (it was true then, not now). <i>would</i> works only for repeated <b>actions</b>, never for states (be, have, live, know, like).</p>\n<p><b>be used to</b> and <b>get used to</b> are different: they are followed by a <b>noun or verb + -ing</b> (to is a preposition). <i>be used to</i> = already familiar with it; <i>get used to</i> = become familiar with it.</p>\n<table><thead><tr><th>Form</th><th>Meaning</th><th>Pattern</th></tr></thead><tbody>\n<tr><td>used to</td><td>past habit or state, now finished</td><td>used to + <b>verb</b></td></tr>\n<tr><td>would</td><td>repeated past action only</td><td>would + <b>verb</b></td></tr>\n<tr><td>be used to</td><td>familiar with it now (or then)</td><td>be used to + <b>-ing / noun</b></td></tr>\n<tr><td>get used to</td><td>become familiar with it</td><td>get used to + <b>-ing / noun</b></td></tr>\n<tr><td>question / negative</td><td>did you <b>use</b> to…? / didn’t <b>use</b> to…</td><td>no “d” after did / didn’t</td></tr>\n</tbody></table>",
+    "learnKm": "used to + V = ធ្លាប់ធ្វើក្នុងអតីតកាល (ឥឡូវលែងហើយ)។ would ប្រើតែសកម្មភាពដែលធ្វើម្តងហើយម្តងទៀត។\nbe used to / get used to + V-ing = ស៊ាំនឹង / ចាប់ផ្តើមស៊ាំនឹង។",
+    "examples": [
+      [
+        "Civil servants <b>used to</b> write every letter by hand.",
+        "past habit, not true now → used to + verb"
+      ],
+      [
+        "Every morning my uncle <b>would</b> read the newspaper before work.",
+        "repeated past action → would + verb"
+      ],
+      [
+        "She <b>used to be</b> a teacher before she joined the ministry.",
+        "past state → used to be (would be is wrong)"
+      ],
+      [
+        "He <b>is used to working</b> in a hot office.",
+        "familiar with it now → be used to + -ing"
+      ],
+      [
+        "It took us a month to <b>get used to using</b> the new software.",
+        "becoming familiar → get used to + -ing"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – would for a state.</b> “My office <u>would be</u> near the river” is wrong for a past state. Use <i>used to be</i>. <i>would</i> is only for repeated actions.</p>\n<p><b class=\"t\">Trap 2 – the verb after “to”.</b> After <i>used to</i> (habit) use the base verb: <i>used to work</i>. After <i>be/get used to</i> use -ing: <i>used to working</i>.</p>\n<p><b class=\"t\">Trap 3 – did / didn’t.</b> After <i>did</i> or <i>didn’t</i> the form is <i>use to</i>: “Did you <u>use</u> to live here?”</p>\n<p><b class=\"t\">Trap 4 – change or state?</b> <i>get used to</i> = the change; <i>be used to</i> = the result. “How long did it take you to <i>get</i> used to it?”</p>",
+    "words": [
+      [
+        "habit",
+        "something you do regularly",
+        "ទម្លាប់"
+      ],
+      [
+        "commute",
+        "to travel regularly between home and work",
+        "ធ្វើដំណើរទៅធ្វើការជាប្រចាំ"
+      ],
+      [
+        "accustomed",
+        "familiar with something and not surprised by it",
+        "ស៊ាំ"
+      ],
+      [
+        "routine",
+        "your usual way of doing things every day",
+        "កិច្ចការប្រចាំថ្ងៃ"
+      ],
+      [
+        "adapt",
+        "to change to fit a new situation",
+        "សម្របខ្លួន"
+      ],
+      [
+        "shift",
+        "a fixed period of work",
+        "វេនការងារ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Before online services were introduced, citizens ______ queue for hours to renew an identity card.",
+        "options": [
+          "were used to",
+          "used to",
+          "are used to",
+          "use to"
+        ],
+        "answer": 1,
+        "why": "<b>used to</b> + base verb describes a past habit that has stopped. <i>were/are used to</i> must be followed by -ing, and <i>use to</i> is only correct after <i>did/didn’t</i>."
+      },
+      {
+        "q": "Mr Vannak has worked in Siem Reap for years, so he is used to ______ long hours in the heat.",
+        "options": [
+          "work",
+          "worked",
+          "to work",
+          "working"
+        ],
+        "answer": 3,
+        "why": "<i>be used to</i> is followed by -ing: <b>working</b>. <i>work</i>, <i>worked</i> and <i>to work</i> cannot follow <i>used to</i> in this meaning (familiar with)."
+      },
+      {
+        "q": "Every harvest season, my grandfather ______ rise at four o’clock and walk to the rice fields before the sun came up.",
+        "options": [
+          "would",
+          "was used to",
+          "got used to",
+          "is used to"
+        ],
+        "answer": 0,
+        "why": "A repeated past action can be told with <b>would</b> + base verb. The other options need -ing after <i>to</i>, not the base verb <i>rise</i>."
+      },
+      {
+        "q": "It took the new officers about a month to get used to ______ the electronic filing system.",
+        "options": [
+          "use",
+          "used",
+          "using",
+          "be using"
+        ],
+        "answer": 2,
+        "why": "<i>get used to</i> is followed by -ing: <b>using</b>. The base verb <i>use</i> is for <i>used to</i> (habit); <i>used</i> and <i>be using</i> do not fit after <i>to</i>."
+      },
+      {
+        "q": "______ you use to work in the provincial office before you joined the ministry?",
+        "options": [
+          "Do",
+          "Were",
+          "Did",
+          "Have"
+        ],
+        "answer": 2,
+        "why": "A past-habit question uses <b>Did</b> + you + <i>use to</i> (no “d”). <i>Do</i> is present, and <i>were/have</i> do not form this question."
+      },
+      {
+        "q": "When he moved to the capital, he found the traffic terrible, but he soon ______ it.",
+        "options": [
+          "got used to",
+          "used to",
+          "would",
+          "use to"
+        ],
+        "answer": 0,
+        "why": "<b>got used to</b> = became familiar with. <i>used to</i> and <i>use to</i> need a verb after them, and <i>would</i> cannot take <i>it</i> as an object like this."
+      },
+      {
+        "q": "The country ______ rely heavily on imported rice, but today it exports a large surplus.",
+        "options": [
+          "is used to",
+          "was used to",
+          "gets used to",
+          "used to"
+        ],
+        "answer": 3,
+        "why": "A past situation that has changed: <b>used to</b> + base verb. <i>is/was/gets used to</i> need -ing after <i>to</i>, not <i>rely</i>."
+      },
+      {
+        "q": "Staff at the border checkpoint ______ working night shifts, so the new schedule did not trouble them.",
+        "options": [
+          "used to",
+          "were used to",
+          "would",
+          "use to"
+        ],
+        "answer": 1,
+        "why": "They were already familiar with night work: <b>were used to</b> + -ing. <i>used to</i>, <i>would</i> and <i>use to</i> cannot be followed by <i>working</i> in this way."
+      },
+      {
+        "q": "My uncle ______ a customs officer before he became a teacher.",
+        "options": [
+          "used to be",
+          "would be",
+          "is used to be",
+          "use to be"
+        ],
+        "answer": 0,
+        "why": "A past job is a state, so we use <b>used to be</b>. <i>would</i> cannot describe a state; <i>is used to be</i> and <i>use to be</i> are not correct forms."
+      },
+      {
+        "q": "Many rural families are not used to ______ their savings in banks.",
+        "options": [
+          "keep",
+          "kept",
+          "keeping",
+          "to keep"
+        ],
+        "answer": 2,
+        "why": "<i>be used to</i> + -ing: <b>keeping</b>. The base verb, the past form and <i>to keep</i> are all wrong after the preposition <i>to</i>."
+      },
+      {
+        "q": "Dara ______ to bring his lunch to the office, but now he eats at the new canteen.",
+        "options": [
+          "would",
+          "used",
+          "is used",
+          "got used"
+        ],
+        "answer": 1,
+        "why": "<b>used</b> + <i>to bring</i> is the past habit that has stopped. <i>would</i> + <i>to</i> is wrong, and <i>is used / got used</i> would need -ing."
+      },
+      {
+        "q": "After a year in Jakarta, she finally ______ the spicy food.",
+        "options": [
+          "used to",
+          "was used",
+          "would used",
+          "got used to"
+        ],
+        "answer": 3,
+        "why": "<b>got used to</b> + noun = became familiar with it. <i>used to</i> needs a verb after it, and the other two forms are incomplete or incorrect."
+      },
+      {
+        "q": "Whenever the generator failed, the clerks ______ finish their reports by candlelight.",
+        "options": [
+          "were used to",
+          "are used to",
+          "got used to",
+          "would"
+        ],
+        "answer": 3,
+        "why": "A repeated past action (<i>whenever…</i>) → <b>would</b> + base verb. The <i>used to</i> forms with <i>be/get</i> need -ing, not <i>finish</i>."
+      },
+      {
+        "q": "The governor is used to ______ questions from reporters at press conferences.",
+        "options": [
+          "answer",
+          "answering",
+          "answered",
+          "to answer"
+        ],
+        "answer": 1,
+        "why": "<i>be used to</i> is followed by -ing: <b>answering</b>. The base verb, past form and infinitive are wrong here."
+      },
+      {
+        "q": "It is difficult to get used to ______ a new language at the age of fifty.",
+        "options": [
+          "learn",
+          "to learn",
+          "learning",
+          "learned"
+        ],
+        "answer": 2,
+        "why": "<i>get used to</i> + -ing: <b>learning</b>. In this pattern <i>to</i> is a preposition, so no base verb or infinitive follows."
+      },
+      {
+        "q": "We never ______ to have a day off during the election period.",
+        "options": [
+          "used",
+          "use",
+          "are used",
+          "would used"
+        ],
+        "answer": 0,
+        "why": "The past habit pattern is <b>used to</b> + verb. <i>use</i> is wrong because there is no <i>did</i>; <i>are used</i> would need -ing; <i>would used</i> is not a form."
+      },
+      {
+        "q": "How long did it take you ______ the new tax system?",
+        "options": [
+          "getting used to",
+          "to get used to",
+          "get used to",
+          "to be used to"
+        ],
+        "answer": 1,
+        "why": "<i>take (time) + to + verb</i>: <b>to get used to</b>. <i>to be used to</i> describes a state, not the process that takes time; the other forms break the pattern."
+      },
+      {
+        "q": "The team ______ reporting directly to the director, so the system with two managers confused them.",
+        "options": [
+          "was used to",
+          "used to",
+          "would",
+          "got used"
+        ],
+        "answer": 0,
+        "why": "They already felt familiar with it: <b>was used to</b> + -ing. <i>used to</i> and <i>would</i> cannot be followed by <i>reporting</i>; <i>got used</i> is incomplete."
+      },
+      {
+        "q": "I am used to ______ to work by bicycle, so the long commute does not bother me.",
+        "options": [
+          "cycle",
+          "cycled",
+          "to cycle",
+          "cycling"
+        ],
+        "answer": 3,
+        "why": "After <i>be used to</i> we need -ing: <b>cycling</b>. The base verb, the past form and the infinitive are wrong here."
+      },
+      {
+        "q": "Years ago, the government ______ publish all notices only in newspapers, but now it also uses websites and social media.",
+        "options": [
+          "is used to",
+          "has used to",
+          "used to",
+          "would to"
+        ],
+        "answer": 2,
+        "why": "A finished past habit: <b>used to</b> + base verb. <i>is used to</i> needs -ing; <i>has used to</i> and <i>would to</i> are not correct forms."
+      }
+    ]
+  },
+  {
+    "id": "so-such-too-enough",
+    "title": "So, such, too and enough",
+    "goal": "Choose correctly between so, such, too and enough, and build ‘so … that’, ‘such … that’, ‘too … to’ and ‘enough … to’ sentences.",
+    "goalKm": "ជ្រើសរើស so, such, too និង enough ឲ្យបានត្រឹមត្រូវក្នុងប្រយោគប្រឡង។",
+    "learn": "<p><b>so</b> + adjective / adverb: <i>so difficult, so quickly</i>. <b>such</b> + (a/an) + (adjective) + noun: <i>such a difficult exam, such clear rules</i>. Both can be followed by <b>that</b> + result.</p>\n<p><b>too</b> = more than is good or possible (a negative idea): <i>too late to apply</i>. <b>enough</b> = as much as needed: it comes <b>after</b> an adjective or adverb (<i>old enough</i>) but <b>before</b> a noun (<i>enough time</i>).</p>\n<table><thead><tr><th>Pattern</th><th>Example</th></tr></thead><tbody>\n<tr><td>so + adj/adv (+ that)</td><td>The test was <b>so</b> hard <b>that</b> few passed.</td></tr>\n<tr><td>so many/much/few/little + noun (+ that)</td><td>There were <b>so many</b> forms <b>that</b> I got tired.</td></tr>\n<tr><td>such (a/an) + adj + noun (+ that)</td><td>It was <b>such a</b> hard test <b>that</b> few passed.</td></tr>\n<tr><td>too + adj (+ for … ) + to + verb</td><td>The room is <b>too</b> small <b>to</b> hold 200 people.</td></tr>\n<tr><td>adj + enough + to + verb</td><td>He is old <b>enough to</b> vote.</td></tr>\n<tr><td>enough + noun</td><td>We have <b>enough</b> staff.</td></tr>\n</tbody></table>",
+    "learnKm": "so + គុណនាម/កិរិយាវិសេសន៍; such + (a/an) + នាម។ too = ពេក (អវិជ្ជមាន); enough = គ្រប់គ្រាន់ (នៅក្រោយគុណនាម តែនៅមុននាម)។",
+    "examples": [
+      [
+        "The report was <b>so</b> long <b>that</b> nobody finished it.",
+        "so + adjective + that"
+      ],
+      [
+        "It was <b>such a</b> long report <b>that</b> nobody finished it.",
+        "such + a + adjective + noun + that"
+      ],
+      [
+        "The hall is <b>too</b> small <b>to</b> hold all the delegates.",
+        "too + adjective + to + verb (negative idea)"
+      ],
+      [
+        "The hall is not big <b>enough</b> for all the delegates.",
+        "adjective + enough"
+      ],
+      [
+        "We do not have <b>enough</b> time to check everything.",
+        "enough + noun"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – so or such?</b> <i>so</i> goes before an adjective alone; <i>such</i> before a noun (with or without an adjective). Compare: <i>so large</i> / <i>such a large office</i>.</p>\n<p><b class=\"t\">Trap 2 – the place of enough.</b> “not <u>enough</u> large” is wrong. Say <i>large enough</i> (after adjectives and adverbs) but <i>enough money</i> (before nouns).</p>\n<p><b class=\"t\">Trap 3 – too is negative.</b> <i>too … to</i> means “so … that it cannot”. “It is too late to apply” = you cannot apply. Do not use <i>too</i> for a good result.</p>\n<p><b class=\"t\">Trap 4 – so much / so many.</b> “so <i>much</i> noise” (uncountable), “so <i>many</i> errors” (countable). <i>such much</i> and <i>so a</i> are never correct.</p>",
+    "words": [
+      [
+        "deadline",
+        "the last time by which something must be done",
+        "ថ្ងៃកំណត់"
+      ],
+      [
+        "shortage",
+        "a situation in which there is not enough of something",
+        "ការខ្វះខាត"
+      ],
+      [
+        "capacity",
+        "the amount that something can hold or do",
+        "សមត្ថភាព / ចំណុះ"
+      ],
+      [
+        "sufficient",
+        "as much as is needed",
+        "គ្រប់គ្រាន់"
+      ],
+      [
+        "excessive",
+        "more than is necessary or reasonable",
+        "លើសលប់"
+      ],
+      [
+        "complicated",
+        "difficult to understand because of many parts",
+        "ស្មុគស្មាញ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "The new exam was ______ difficult that only a few candidates finished it.",
+        "options": [
+          "such",
+          "too",
+          "so",
+          "enough"
+        ],
+        "answer": 2,
+        "why": "<i>so</i> + adjective + <i>that</i> gives <b>so</b> difficult that. <i>such</i> needs a noun; <i>too</i> and <i>enough</i> do not take a <i>that</i> clause."
+      },
+      {
+        "q": "It was ______ a long meeting that several officers left before the end.",
+        "options": [
+          "such",
+          "so",
+          "too",
+          "enough"
+        ],
+        "answer": 0,
+        "why": "<i>such a</i> + adjective + noun: <b>such</b> a long meeting. <i>so a</i> is wrong; <i>too</i> and <i>enough</i> do not fit with <i>that</i>."
+      },
+      {
+        "q": "The office was ______ small to hold all the visitors.",
+        "options": [
+          "so",
+          "too",
+          "such",
+          "enough"
+        ],
+        "answer": 1,
+        "why": "<b>too</b> small to hold = it cannot hold them. <i>so small to hold</i> is wrong (we need <i>so … that</i>), and <i>such/enough</i> do not fit before an adjective like this."
+      },
+      {
+        "q": "Is the budget ______ to pay for the new school?",
+        "options": [
+          "enough large",
+          "too large",
+          "so large",
+          "large enough"
+        ],
+        "answer": 3,
+        "why": "<i>enough</i> comes after an adjective: <b>large enough</b>. <i>enough large</i> is the wrong order; <i>too large</i> would mean it is a problem."
+      },
+      {
+        "q": "There are ______ many applicants that the ministry has extended the deadline.",
+        "options": [
+          "such",
+          "too",
+          "enough",
+          "so"
+        ],
+        "answer": 3,
+        "why": "<b>so</b> many + noun + that. <i>such many</i> is never correct, and <i>too many … that</i> is not the pattern."
+      },
+      {
+        "q": "They had ______ little time that they could not check the figures twice.",
+        "options": [
+          "such",
+          "so",
+          "too",
+          "enough"
+        ],
+        "answer": 1,
+        "why": "<b>so</b> little time that = a result. <i>such little time</i> is not used for amounts, and <i>too/enough</i> do not take <i>that</i>."
+      },
+      {
+        "q": "The ministry gave ______ clear instructions that nobody made a mistake.",
+        "options": [
+          "such",
+          "so",
+          "too",
+          "enough"
+        ],
+        "answer": 0,
+        "why": "<i>such</i> + adjective + plural noun: <b>such</b> clear instructions. <i>so</i> cannot go before an adjective + noun."
+      },
+      {
+        "q": "The ministry did not act ______ to stop the problem.",
+        "options": [
+          "enough quickly",
+          "too quickly",
+          "quickly enough",
+          "so quickly"
+        ],
+        "answer": 2,
+        "why": "<i>enough</i> follows an adverb: <b>quickly enough</b>. <i>enough quickly</i> is the wrong order; <i>too/so quickly</i> do not give this meaning."
+      },
+      {
+        "q": "He spoke ______ quickly that the interpreter could not follow.",
+        "options": [
+          "such",
+          "so",
+          "too",
+          "enough"
+        ],
+        "answer": 1,
+        "why": "<b>so</b> + adverb + <i>that</i>. <i>such</i> needs a noun, and <i>too/enough</i> cannot be followed by <i>that</i> here."
+      },
+      {
+        "q": "We do not have ______ staff to process every request today.",
+        "options": [
+          "too",
+          "so",
+          "such",
+          "enough"
+        ],
+        "answer": 3,
+        "why": "<b>enough</b> goes before a noun: enough staff. <i>too staff</i>, <i>so staff</i> and <i>such staff</i> are all wrong."
+      },
+      {
+        "q": "The report contained ______ many errors to be published.",
+        "options": [
+          "so",
+          "such",
+          "too",
+          "enough"
+        ],
+        "answer": 2,
+        "why": "<b>too</b> many … to be published = cannot be published. <i>so many … to</i> is wrong (it needs <i>that</i>), and <i>such</i> cannot go before <i>many</i>."
+      },
+      {
+        "q": "The floods caused ______ serious damage that the government declared an emergency.",
+        "options": [
+          "such",
+          "so",
+          "too",
+          "enough"
+        ],
+        "answer": 0,
+        "why": "<i>such</i> + adjective + uncountable noun: <b>such</b> serious damage. <i>so</i> cannot go before an adjective + noun."
+      },
+      {
+        "q": "The deadline is ______ tight to complete the survey properly, so we must ask for more time.",
+        "options": [
+          "too",
+          "very",
+          "so",
+          "enough"
+        ],
+        "answer": 0,
+        "why": "<b>too</b> tight to complete = impossible to complete. <i>very</i> and <i>so</i> cannot be followed by <i>to</i> + verb in this meaning; <i>enough tight</i> is wrong."
+      },
+      {
+        "q": "Mr Rith is old ______ to retire with a full pension.",
+        "options": [
+          "too",
+          "so",
+          "enough",
+          "such"
+        ],
+        "answer": 2,
+        "why": "<b>old enough to</b> retire = he has reached the age. <i>too old to retire</i> has a different meaning; <i>so/such</i> do not fit."
+      },
+      {
+        "q": "It was ______ hot day that the meeting was moved indoors.",
+        "options": [
+          "so",
+          "too",
+          "enough",
+          "such a"
+        ],
+        "answer": 3,
+        "why": "<i>such a</i> + adjective + noun: <b>such a</b> hot day. <i>so hot day</i> is wrong because <i>so</i> cannot be followed by an adjective + noun."
+      },
+      {
+        "q": "There was ______ much noise in the hall that the speaker stopped.",
+        "options": [
+          "such",
+          "so",
+          "too",
+          "enough"
+        ],
+        "answer": 1,
+        "why": "<b>so</b> much noise that = a result. <i>such much</i> is wrong; <i>too much … that</i> is not the pattern."
+      },
+      {
+        "q": "Do you have ______ time to finish the survey before Friday?",
+        "options": [
+          "too",
+          "so",
+          "enough",
+          "such"
+        ],
+        "answer": 2,
+        "why": "<b>enough</b> + noun: enough time. <i>too/so/such time</i> do not make sense in this question."
+      },
+      {
+        "q": "It was ______ an unfair decision that hundreds of civil servants signed a petition.",
+        "options": [
+          "so",
+          "such",
+          "too",
+          "enough"
+        ],
+        "answer": 1,
+        "why": "<i>such an</i> + adjective + noun: <b>such</b> an unfair decision. <i>so an</i> is wrong."
+      },
+      {
+        "q": "Our staff are well trained ______ to solve the problem without help.",
+        "options": [
+          "enough",
+          "too",
+          "so",
+          "such"
+        ],
+        "answer": 0,
+        "why": "<b>well trained enough to</b> solve it = trained sufficiently. <i>too well trained to solve</i> would mean they cannot solve it."
+      },
+      {
+        "q": "The new system works ______ efficiently that the old forms are no longer needed.",
+        "options": [
+          "such",
+          "too",
+          "enough",
+          "so"
+        ],
+        "answer": 3,
+        "why": "<b>so</b> + adverb + <i>that</i>. <i>such</i> needs a noun, and <i>too/enough</i> do not take a <i>that</i> clause here."
+      }
+    ]
+  },
+  {
+    "id": "comparison-advanced",
+    "title": "Advanced comparison",
+    "goal": "Use ‘the more … the more’, ‘as … as’, ‘twice as … as’ and ‘much / far + comparative’ correctly.",
+    "goalKm": "ប្រើការប្រៀបធៀបកម្រិតខ្ពស់ៗ ឲ្យបានត្រឹមត្រូវក្នុងប្រយោគប្រឡង។",
+    "learn": "<p>At B2 you must go beyond <i>bigger than</i> and <i>the biggest</i>. Learn these patterns:</p>\n<table><thead><tr><th>Pattern</th><th>Example</th></tr></thead><tbody>\n<tr><td><b>the + comparative, the + comparative</b></td><td><b>The more</b> you practise, <b>the better</b> you write.</td></tr>\n<tr><td>comparative <b>and</b> comparative</td><td>The city is getting <b>bigger and bigger</b>.</td></tr>\n<tr><td><b>as … as</b> / <b>not as … as</b></td><td>Her salary is <b>as high as</b> mine; his is <b>not as high as</b> mine.</td></tr>\n<tr><td><b>twice / three times as … as</b></td><td>The new line is <b>twice as fast as</b> the old one.</td></tr>\n<tr><td><b>much / far / a lot / slightly</b> + comparative</td><td>Costs are <b>much higher</b> than last year. (not <i>very higher</i>)</td></tr>\n<tr><td>the same … <b>as</b></td><td>We earn <b>the same as</b> they do.</td></tr>\n<tr><td>less … than / as many … as</td><td>Rural clinics have <b>fewer</b> doctors <b>than</b> hospitals.</td></tr>\n</tbody></table>",
+    "learnKm": "the more … the more … = កាន់តែ… កាន់តែ…។ as … as = ស្មើនឹង; twice as … as = ទ្វេដង។\nmuch / far / a lot + comparative = …ជាងច្រើន (មិនប្រើ very)។",
+    "examples": [
+      [
+        "<b>The more</b> staff we train, <b>the faster</b> we can serve citizens.",
+        "the + comparative, the + comparative"
+      ],
+      [
+        "Online forms are <b>three times as fast as</b> paper forms.",
+        "multiplier + as + adjective + as"
+      ],
+      [
+        "Living costs in the capital are <b>far higher than</b> in the provinces.",
+        "far + comparative (not very)"
+      ],
+      [
+        "The new office is <b>not as</b> noisy <b>as</b> the old one.",
+        "not as + adjective + as"
+      ],
+      [
+        "Traffic is getting <b>worse and worse</b> every year.",
+        "comparative and comparative = continuing change"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the … the.</b> Both parts need <i>the</i> + comparative: “<u>The more</u> you save, <u>the safer</u> you are.” Do not drop <i>the</i>, and do not use a superlative.</p>\n<p><b class=\"t\">Trap 2 – very + comparative.</b> “very higher” is wrong. Use <i>much, far, a lot, slightly, a little</i> before a comparative; <i>very</i> goes before the plain adjective (<i>very high</i>).</p>\n<p><b class=\"t\">Trap 3 – as … as vs than.</b> <i>as</i> pairs with <i>as</i>; <i>than</i> pairs with a comparative. “twice as high <u>than</u>” and “more high as” are wrong.</p>\n<p><b class=\"t\">Trap 4 – the same … as.</b> Say <i>the same as</i>, not “the same than / like”.</p>",
+    "words": [
+      [
+        "increase",
+        "a rise in amount or number",
+        "ការកើនឡើង"
+      ],
+      [
+        "gap",
+        "a difference between two things",
+        "គម្លាត"
+      ],
+      [
+        "expenditure",
+        "the amount of money spent",
+        "ការចំណាយ"
+      ],
+      [
+        "average",
+        "the usual or typical amount",
+        "ជាមធ្យម"
+      ],
+      [
+        "significant",
+        "large or important enough to notice",
+        "គួរឲ្យកត់សម្គាល់"
+      ],
+      [
+        "rate",
+        "the speed or level at which something happens",
+        "អត្រា"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "The more training officers receive, ______ they become.",
+        "options": [
+          "more confident",
+          "the most confident",
+          "as confident",
+          "the more confident"
+        ],
+        "answer": 3,
+        "why": "<i>the more …, the + comparative</i>: <b>the more confident</b>. The second part needs <i>the</i> + comparative, not the bare comparative or a superlative."
+      },
+      {
+        "q": "The Tonle Sap is ______ larger than most lakes in the region.",
+        "options": [
+          "very",
+          "far",
+          "too",
+          "most"
+        ],
+        "answer": 1,
+        "why": "<b>far</b> + comparative is correct. <i>very larger</i> is wrong; <i>too</i> and <i>most</i> do not fit before <i>larger</i>."
+      },
+      {
+        "q": "The new office is not ______ spacious as the old one.",
+        "options": [
+          "more",
+          "than",
+          "as",
+          "most"
+        ],
+        "answer": 2,
+        "why": "<b>not as</b> + adjective + <i>as</i>. <i>more spacious</i> would need <i>than</i>, and <i>than/most</i> do not fit here."
+      },
+      {
+        "q": "Rice exports this year are twice ______ high as those of 2015.",
+        "options": [
+          "as",
+          "than",
+          "more",
+          "much"
+        ],
+        "answer": 0,
+        "why": "<b>twice as</b> high as. <i>than</i> belongs with a comparative; <i>more</i> and <i>much</i> do not fit in this multiplier pattern."
+      },
+      {
+        "q": "The harder the team works, ______ the project will finish.",
+        "options": [
+          "the sooner",
+          "sooner",
+          "the soonest",
+          "as soon"
+        ],
+        "answer": 0,
+        "why": "<i>the harder …, the + comparative</i>: <b>the sooner</b>. The bare <i>sooner</i> misses <i>the</i>; <i>the soonest</i> is a superlative."
+      },
+      {
+        "q": "Living costs in Phnom Penh are ______ than in rural provinces.",
+        "options": [
+          "more high",
+          "very higher",
+          "a lot higher",
+          "the highest"
+        ],
+        "answer": 2,
+        "why": "<i>a lot</i> + comparative: <b>a lot higher</b>. <i>more high</i> and <i>very higher</i> are wrong forms, and a superlative cannot be followed by <i>than</i>."
+      },
+      {
+        "q": "Her salary is almost the same ______ mine.",
+        "options": [
+          "than",
+          "as",
+          "to",
+          "like"
+        ],
+        "answer": 1,
+        "why": "<b>the same as</b> is the fixed pattern. <i>the same than / to / like</i> are all incorrect."
+      },
+      {
+        "q": "This year’s budget is ______ bigger than last year’s, so we can hire more staff.",
+        "options": [
+          "very",
+          "most",
+          "too",
+          "slightly"
+        ],
+        "answer": 3,
+        "why": "<b>slightly</b> + comparative is correct. <i>very bigger</i> is wrong; <i>most</i> and <i>too</i> cannot go before a comparative."
+      },
+      {
+        "q": "Online applications are three times ______ paper ones.",
+        "options": [
+          "faster as",
+          "more fast than",
+          "as fast as",
+          "as faster as"
+        ],
+        "answer": 2,
+        "why": "The pattern is <i>three times as + adjective + as</i>: <b>as fast as</b>. The other options mix up the forms."
+      },
+      {
+        "q": "The longer the queue became, ______ the customers got.",
+        "options": [
+          "the angrier",
+          "angrier",
+          "the angriest",
+          "as angry"
+        ],
+        "answer": 0,
+        "why": "<i>the longer …, the + comparative</i>: <b>the angrier</b>. A bare comparative or a superlative breaks the pattern."
+      },
+      {
+        "q": "Rural clinics do not have as ______ doctors as city hospitals.",
+        "options": [
+          "much",
+          "more",
+          "most",
+          "many"
+        ],
+        "answer": 3,
+        "why": "<i>doctors</i> is countable, so <b>as many … as</b>. <i>much</i> is for uncountable nouns; <i>more/most</i> do not fit between <i>as … as</i>."
+      },
+      {
+        "q": "The city is becoming ______ crowded every year.",
+        "options": [
+          "the more and more",
+          "more and more",
+          "most and most",
+          "much and much"
+        ],
+        "answer": 1,
+        "why": "<b>more and more</b> + adjective shows continuing change. The other forms do not exist in English."
+      },
+      {
+        "q": "Nothing is ______ important than public trust.",
+        "options": [
+          "most",
+          "more",
+          "as",
+          "so"
+        ],
+        "answer": 1,
+        "why": "<i>than</i> needs a comparative: <b>more</b> important than. <i>as/so important</i> would need <i>as</i>, not <i>than</i>."
+      },
+      {
+        "q": "______ you save, the safer your future will be.",
+        "options": [
+          "More",
+          "The most",
+          "As much as",
+          "The more"
+        ],
+        "answer": 3,
+        "why": "<i>The more …, the safer</i>: the first part also needs <b>the</b> + comparative. The others break the pattern."
+      },
+      {
+        "q": "The hotel was ______ less expensive than we had thought.",
+        "options": [
+          "far",
+          "very",
+          "so",
+          "more"
+        ],
+        "answer": 0,
+        "why": "<b>far less expensive than</b>: <i>far</i> can modify a comparative. <i>very less</i> and <i>so less</i> are wrong; <i>more less</i> makes no sense."
+      },
+      {
+        "q": "Nowhere in the country is the air as clean ______ in the mountains.",
+        "options": [
+          "than",
+          "like",
+          "as",
+          "so"
+        ],
+        "answer": 2,
+        "why": "<i>as clean <b>as</b></i>: the second <i>as</i> completes the pattern. <i>than</i> belongs with comparatives; <i>like</i> is wrong here."
+      },
+      {
+        "q": "The two ministries have almost ______ number of employees.",
+        "options": [
+          "same",
+          "as same",
+          "similar the",
+          "the same"
+        ],
+        "answer": 3,
+        "why": "<b>the same</b> number: <i>the</i> is needed. <i>same</i> alone, <i>as same</i> and <i>similar the</i> are incorrect."
+      },
+      {
+        "q": "I would rather take the bus ______ drive in this traffic.",
+        "options": [
+          "as",
+          "from",
+          "than",
+          "to"
+        ],
+        "answer": 2,
+        "why": "<i>would rather … <b>than</b></i> compares two choices. <i>as/from/to</i> are not used with <i>would rather</i>."
+      },
+      {
+        "q": "The less time we have, ______ careful we need to be.",
+        "options": [
+          "the most",
+          "the more",
+          "more",
+          "as much"
+        ],
+        "answer": 1,
+        "why": "<i>the less …, the more …</i>: <b>the more</b> careful. <i>the most</i> is superlative; <i>more</i> misses <i>the</i>."
+      },
+      {
+        "q": "Public transport in Phnom Penh is ______ it was ten years ago.",
+        "options": [
+          "much better than",
+          "much best than",
+          "more better than",
+          "as good than"
+        ],
+        "answer": 0,
+        "why": "<b>much better than</b>: <i>much</i> + comparative + <i>than</i>. <i>best</i> is superlative; <i>more better</i> is a double comparative; <i>as good than</i> mixes patterns."
+      }
+    ]
+  },
+  {
+    "id": "linking-contrast-purpose",
+    "title": "Linking words: contrast, purpose and condition",
+    "goal": "Choose the right linking word for contrast (whereas, while, in spite of), purpose (so that, in order to) and condition (as long as, unless, provided that).",
+    "goalKm": "ជ្រើសពាក្យតភ្ជាប់ whereas, in spite of, so that, in order to, unless, as long as ឲ្យបានត្រឹមត្រូវ។",
+    "learn": "<p>The linking word depends on <b>meaning</b> and on <b>what follows it</b> (a clause, a noun / -ing, or a verb).</p>\n<table><thead><tr><th>Idea</th><th>Linker</th><th>Followed by</th></tr></thead><tbody>\n<tr><td>contrast between two facts</td><td><b>whereas, while</b></td><td>a clause (subject + verb)</td></tr>\n<tr><td>contrast with a surprise</td><td><b>in spite of, despite</b></td><td>noun / -ing (or “the fact that” + clause)</td></tr>\n<tr><td>purpose</td><td><b>in order to, so as to</b><br><b>so that</b></td><td>verb<br>subject + verb (often can / could / will)</td></tr>\n<tr><td>negative purpose</td><td><b>so as not to, in order not to</b></td><td>verb</td></tr>\n<tr><td>condition</td><td><b>as long as, provided that</b><br><b>unless</b> (= if … not)</td><td>a clause in the present tense</td></tr>\n<tr><td>precaution</td><td><b>in case</b></td><td>a clause in the present tense</td></tr>\n</tbody></table>",
+    "learnKm": "whereas / while = ចំណែកឯ (ផ្ទុយគ្នា); in spite of = ទោះបីជា + នាម / V-ing។\nso that + ប្រយោគ / in order to + V = ដើម្បី; unless = លើកលែងតែ; as long as / provided that = ឲ្យតែ។",
+    "examples": [
+      [
+        "Rice is grown in Battambang, <b>whereas</b> cassava is common in Ratanakiri.",
+        "two facts contrasted → whereas + clause"
+      ],
+      [
+        "The ceremony went ahead <b>in spite of</b> the rain.",
+        "in spite of + noun"
+      ],
+      [
+        "He studied at night <b>in order to</b> pass the exam.",
+        "purpose + verb → in order to"
+      ],
+      [
+        "Open the window <b>so that</b> fresh air can come in.",
+        "purpose + clause → so that"
+      ],
+      [
+        "You may not enter <b>unless</b> you show a pass.",
+        "unless = if … not"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – noun or clause?</b> <i>in spite of / despite</i> + <b>noun or -ing</b>: “in spite of the rain”. With a clause you need <i>whereas / although</i>, or <i>in spite of the fact that</i>.</p>\n<p><b class=\"t\">Trap 2 – so that or to?</b> <i>so that</i> is followed by a clause (<i>so that people can …</i>); <i>in order to</i> by a verb (<i>in order to help</i>). Never “so that help”.</p>\n<p><b class=\"t\">Trap 3 – unless is already negative.</b> “unless you do not sign” is wrong. <i>unless you sign</i> = if you do not sign.</p>\n<p><b class=\"t\">Trap 4 – future after linkers.</b> Use the present tense after <i>as long as, provided that, unless, in case</i>: “as long as he <u>pays</u>”, not “will pay”.</p>",
+    "words": [
+      [
+        "regulation",
+        "an official rule",
+        "បទបញ្ញត្តិ"
+      ],
+      [
+        "requirement",
+        "something that you must have or do",
+        "លក្ខខណ្ឌតម្រូវ"
+      ],
+      [
+        "approval",
+        "official agreement to something",
+        "ការយល់ព្រម / ការអនុម័ត"
+      ],
+      [
+        "condition",
+        "something that must happen before another thing can happen",
+        "លក្ខខណ្ឌ"
+      ],
+      [
+        "permit",
+        "an official paper that allows you to do something",
+        "ប័ណ្ណអនុញ្ញាត"
+      ],
+      [
+        "purpose",
+        "the reason for which something is done",
+        "គោលបំណង"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Rice is the main crop in Battambang, ______ cassava is more common in Ratanakiri.",
+        "options": [
+          "whereas",
+          "in spite of",
+          "so that",
+          "unless"
+        ],
+        "answer": 0,
+        "why": "Two facts are contrasted and a clause follows: <b>whereas</b>. <i>in spite of</i> needs a noun; <i>so that</i> is purpose; <i>unless</i> is a condition."
+      },
+      {
+        "q": "______ the heavy rain, the ceremony took place as planned.",
+        "options": [
+          "Whereas",
+          "Unless",
+          "In spite of",
+          "So that"
+        ],
+        "answer": 2,
+        "why": "A noun (<i>the heavy rain</i>) follows, so <b>In spite of</b>. <i>Whereas</i> needs a clause; <i>Unless</i> and <i>So that</i> do not give contrast."
+      },
+      {
+        "q": "The ministry published the figures ______ citizens could check how the money was spent.",
+        "options": [
+          "in spite of",
+          "whereas",
+          "unless",
+          "so that"
+        ],
+        "answer": 3,
+        "why": "Purpose + clause (<i>citizens could check</i>) → <b>so that</b>. The others do not express purpose."
+      },
+      {
+        "q": "Officials may use the meeting room ______ they book it in advance.",
+        "options": [
+          "in spite of",
+          "as long as",
+          "whereas",
+          "so that"
+        ],
+        "answer": 1,
+        "why": "A condition: <b>as long as</b> they book it. <i>in spite of</i> needs a noun, <i>whereas</i> is contrast, and <i>so that</i> is purpose."
+      },
+      {
+        "q": "You will not receive a licence ______ you submit all the documents.",
+        "options": [
+          "as long as",
+          "unless",
+          "whereas",
+          "in order to"
+        ],
+        "answer": 1,
+        "why": "“will not receive … <b>unless</b> you submit” = only if you submit. <i>as long as</i> would reverse the meaning."
+      },
+      {
+        "q": "Mr Pich studied at night ______ get a promotion.",
+        "options": [
+          "so that",
+          "whereas",
+          "unless",
+          "in order to"
+        ],
+        "answer": 3,
+        "why": "A verb follows (<i>get</i>), so we need <b>in order to</b>. <i>so that</i> needs a subject + verb after it."
+      },
+      {
+        "q": "She was promoted ______ having less experience than the other candidates.",
+        "options": [
+          "whereas",
+          "so that",
+          "in spite of",
+          "as long as"
+        ],
+        "answer": 2,
+        "why": "<b>in spite of</b> + -ing (<i>having</i>). <i>whereas</i> needs a clause; the others do not show contrast."
+      },
+      {
+        "q": "The fee will be waived ______ the applicant is under eighteen.",
+        "options": [
+          "provided that",
+          "in spite of",
+          "whereas",
+          "so as"
+        ],
+        "answer": 0,
+        "why": "A condition + clause: <b>provided that</b>. <i>in spite of</i> needs a noun; <i>whereas</i> is contrast; <i>so as</i> is incomplete."
+      },
+      {
+        "q": "The report was translated into Khmer ______ rural officials could read it.",
+        "options": [
+          "in order to",
+          "unless",
+          "in spite of",
+          "so that"
+        ],
+        "answer": 3,
+        "why": "Purpose + a subject and verb (<i>officials could read</i>): <b>so that</b>. <i>in order to</i> needs a verb directly after it."
+      },
+      {
+        "q": "Some members supported the plan, ______ others thought it was too expensive.",
+        "options": [
+          "despite",
+          "while",
+          "in order to",
+          "unless"
+        ],
+        "answer": 1,
+        "why": "Two groups are contrasted, with a clause: <b>while</b>. <i>despite</i> needs a noun; <i>in order to</i> and <i>unless</i> do not fit."
+      },
+      {
+        "q": "He left home at five ______ to be late for the border meeting.",
+        "options": [
+          "so as not",
+          "so not that",
+          "not in order",
+          "unless not"
+        ],
+        "answer": 0,
+        "why": "Negative purpose + <i>to</i>: <b>so as not to</b> be late. The other options are not correct English forms."
+      },
+      {
+        "q": "______ the fact that the law is clear, many citizens still do not understand it.",
+        "options": [
+          "Although",
+          "Whereas",
+          "In spite of",
+          "Unless"
+        ],
+        "answer": 2,
+        "why": "<b>In spite of the fact that</b> + clause is correct. <i>Although the fact that</i> is wrong; <i>Whereas</i> and <i>Unless</i> do not fit the meaning."
+      },
+      {
+        "q": "We will finish the audit on Friday ______ no new problems appear.",
+        "options": [
+          "in spite of",
+          "whereas",
+          "provided that",
+          "so as to"
+        ],
+        "answer": 2,
+        "why": "A condition with a clause: <b>provided that</b>. <i>in spite of</i> needs a noun; <i>so as to</i> needs a verb."
+      },
+      {
+        "q": "Take an umbrella ______ it rains during the field visit.",
+        "options": [
+          "in case",
+          "unless",
+          "so that",
+          "whereas"
+        ],
+        "answer": 0,
+        "why": "A precaution: <b>in case</b> it rains. <i>unless</i> would say “take it only if it does not rain”; <i>so that</i> and <i>whereas</i> do not fit."
+      },
+      {
+        "q": "Fuel prices fell in March, ______ food prices continued to rise.",
+        "options": [
+          "in spite of",
+          "whereas",
+          "in order to",
+          "provided"
+        ],
+        "answer": 1,
+        "why": "Two opposite facts: <b>whereas</b>. <i>in spite of</i> needs a noun; <i>in order to</i> needs a verb; <i>provided</i> needs <i>that</i> and means condition."
+      },
+      {
+        "q": "She works two jobs ______ pay for her children’s education.",
+        "options": [
+          "so that",
+          "in spite of",
+          "unless",
+          "in order to"
+        ],
+        "answer": 3,
+        "why": "A verb follows (<i>pay</i>): <b>in order to</b>. <i>so that pay</i> is wrong because <i>so that</i> needs a subject."
+      },
+      {
+        "q": "The staff will not be paid ______ the work is completed.",
+        "options": [
+          "unless",
+          "as long as",
+          "whereas",
+          "in order to"
+        ],
+        "answer": 0,
+        "why": "“will not be paid <b>unless</b> the work is completed” = only when it is done. <i>as long as</i> would give the opposite meaning."
+      },
+      {
+        "q": "______ working long hours, the clerks were still cheerful.",
+        "options": [
+          "Whereas",
+          "Unless",
+          "So that",
+          "Despite"
+        ],
+        "answer": 3,
+        "why": "<b>Despite</b> + -ing is correct. <i>Whereas</i> needs a clause; <i>Unless</i> and <i>So that</i> do not give contrast."
+      },
+      {
+        "q": "The gates are locked at night ______ nobody can enter the archive without permission.",
+        "options": [
+          "whereas",
+          "unless",
+          "so that",
+          "despite"
+        ],
+        "answer": 2,
+        "why": "Purpose + clause (<i>nobody can enter</i>): <b>so that</b>. <i>despite</i> needs a noun; <i>whereas/unless</i> do not fit."
+      },
+      {
+        "q": "______ Cambodia has a young population, Japan has an ageing one.",
+        "options": [
+          "Despite",
+          "Whereas",
+          "Unless",
+          "So that"
+        ],
+        "answer": 1,
+        "why": "Two populations are contrasted, each with a clause: <b>Whereas</b>. <i>Despite</i> needs a noun; <i>Unless</i> and <i>So that</i> do not fit."
+      }
+    ]
+  },
+  {
+    "id": "dependent-prepositions",
+    "title": "Dependent prepositions",
+    "goal": "Choose the correct preposition after common verbs, adjectives and nouns (responsible for, depend on, apply for, result in …).",
+    "goalKm": "ជ្រើស preposition ដែលត្រូវនឹងកិរិយាសព្ទ ឬគុណនាម ឲ្យបានត្រឹមត្រូវក្នុងប្រយោគប្រឡង។",
+    "learn": "<p>Many verbs, adjectives and nouns need one <b>fixed preposition</b>. There is no rule: learn them as <b>pairs</b>. After a preposition use a <b>noun or verb + -ing</b>.</p>\n<table><thead><tr><th>Pair</th><th>Example</th></tr></thead><tbody>\n<tr><td>responsible <b>for</b>; depend <b>on</b></td><td>She is <b>responsible for</b> the budget. Success <b>depends on</b> teamwork.</td></tr>\n<tr><td>interested <b>in</b>; good <b>at</b>; afraid <b>of</b></td><td>He is <b>interested in</b> law and <b>good at</b> maths.</td></tr>\n<tr><td>apply <b>for</b> a job; apply <b>to</b> a person / rule</td><td>Apply <b>for</b> the post. The rule <b>applies to</b> everyone.</td></tr>\n<tr><td>result <b>in</b> (cause → effect); result <b>from</b> (effect ← cause)</td><td>Rain <b>resulted in</b> floods. Floods <b>resulted from</b> rain.</td></tr>\n<tr><td>consist <b>of</b>; accused <b>of</b>; suffer <b>from</b></td><td>The team <b>consists of</b> ten officers.</td></tr>\n<tr><td>deal <b>with</b>; focus <b>on</b>; insist <b>on</b></td><td>We <b>deal with</b> complaints. Insist <b>on</b> accuracy.</td></tr>\n<tr><td>succeed <b>in</b>; benefit <b>from</b>; differ <b>from</b></td><td>They <b>succeeded in</b> finishing early.</td></tr>\n</tbody></table>",
+    "learnKm": "កិរិយាសព្ទ ឬគុណនាមខ្លះតែងតែមាន preposition ជាក់លាក់ ត្រូវចាំជាគូ៖ responsible for, depend on, interested in, apply for, consist of…។\nក្រោយ preposition ប្រើនាម ឬ V-ing។",
+    "examples": [
+      [
+        "The director is <b>responsible for</b> staff safety.",
+        "responsible + for"
+      ],
+      [
+        "Promotion <b>depends on</b> performance, not age.",
+        "depend + on"
+      ],
+      [
+        "The committee <b>consists of</b> twelve members.",
+        "consist + of"
+      ],
+      [
+        "Heavy rain <b>resulted in</b> flooding in three provinces.",
+        "result in = cause → effect"
+      ],
+      [
+        "Officers must <b>deal with</b> complaints every day.",
+        "deal + with"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – no guessing from Khmer.</b> The preposition often differs from what you expect: <i>depend <u>on</u></i>, <i>interested <u>in</u></i>, <i>good <u>at</u></i>. Learn each pair as one unit.</p>\n<p><b class=\"t\">Trap 2 – result in / result from.</b> <i>X result<b>s in</b> Y</i>: X causes Y. <i>Y result<b>s from</b> X</i>: Y is caused by X. Decide which is the cause.</p>\n<p><b class=\"t\">Trap 3 – apply for / apply to.</b> You apply <b>for</b> a job or scholarship, but a rule applies <b>to</b> people, and you apply <b>to</b> an organisation.</p>\n<p><b class=\"t\">Trap 4 – -ing after the preposition.</b> “insist on <u>to check</u>” is wrong. Use <i>insist on checking</i>, <i>succeed in finishing</i>.</p>",
+    "words": [
+      [
+        "responsibility",
+        "a duty that you must take care of",
+        "ការទទួលខុសត្រូវ"
+      ],
+      [
+        "complaint",
+        "a statement that you are not satisfied",
+        "ពាក្យបណ្តឹង"
+      ],
+      [
+        "scholarship",
+        "money given to a student to pay for study",
+        "អាហារូបករណ៍"
+      ],
+      [
+        "committee",
+        "a group chosen to make decisions about something",
+        "គណៈកម្មការ"
+      ],
+      [
+        "agreement",
+        "an arrangement that people have accepted",
+        "កិច្ចព្រមព្រៀង"
+      ],
+      [
+        "inspection",
+        "an official check of a place or a system",
+        "ការត្រួតពិនិត្យ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "The director is responsible ______ the safety of all staff.",
+        "options": [
+          "of",
+          "for",
+          "to",
+          "with"
+        ],
+        "answer": 1,
+        "why": "<b>responsible for</b> is the fixed pair. <i>of/with</i> are wrong; <i>to</i> is used before a person (responsible to the minister), not before the thing."
+      },
+      {
+        "q": "Success in the exam depends ______ regular practice.",
+        "options": [
+          "of",
+          "for",
+          "in",
+          "on"
+        ],
+        "answer": 3,
+        "why": "<b>depend on</b> is the fixed pair. <i>of/for/in</i> are not used after <i>depend</i>."
+      },
+      {
+        "q": "Many young people are interested ______ working for the government.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "for"
+        ],
+        "answer": 0,
+        "why": "<b>interested in</b> is the fixed pair, followed by -ing."
+      },
+      {
+        "q": "Candidates must apply ______ the post before 30 November.",
+        "options": [
+          "to",
+          "on",
+          "for",
+          "at"
+        ],
+        "answer": 2,
+        "why": "You <b>apply for</b> a job or post. <i>apply to</i> is used before an organisation or a person; <i>on/at</i> are wrong."
+      },
+      {
+        "q": "Heavy rain resulted ______ serious flooding in three provinces.",
+        "options": [
+          "from",
+          "of",
+          "in",
+          "with"
+        ],
+        "answer": 2,
+        "why": "The rain is the cause and flooding the effect: <b>resulted in</b>. <i>from</i> would reverse cause and effect."
+      },
+      {
+        "q": "The accident, which resulted ______ careless driving, injured two officers.",
+        "options": [
+          "from",
+          "in",
+          "of",
+          "by"
+        ],
+        "answer": 0,
+        "why": "Careless driving is the cause: the accident <b>resulted from</b> it. <i>in</i> would make careless driving the effect, which is illogical."
+      },
+      {
+        "q": "The committee consists ______ twelve members from five ministries.",
+        "options": [
+          "in",
+          "from",
+          "with",
+          "of"
+        ],
+        "answer": 3,
+        "why": "<b>consist of</b> is the fixed pair. The other prepositions are never used after <i>consist</i>."
+      },
+      {
+        "q": "Local officers must deal ______ complaints from citizens every day.",
+        "options": [
+          "to",
+          "with",
+          "for",
+          "about"
+        ],
+        "answer": 1,
+        "why": "<b>deal with</b> = handle. <i>to/for/about</i> do not follow <i>deal</i> in this meaning."
+      },
+      {
+        "q": "The minister was accused ______ misusing public money.",
+        "options": [
+          "of",
+          "for",
+          "with",
+          "on"
+        ],
+        "answer": 0,
+        "why": "<b>accused of</b> + -ing is the fixed pair. <i>for/with/on</i> are wrong."
+      },
+      {
+        "q": "The government is committed ______ reducing poverty.",
+        "options": [
+          "for",
+          "in",
+          "to",
+          "with"
+        ],
+        "answer": 2,
+        "why": "<b>committed to</b> + -ing. Here <i>to</i> is a preposition, so -ing follows."
+      },
+      {
+        "q": "He is afraid ______ making mistakes in front of the director.",
+        "options": [
+          "from",
+          "of",
+          "for",
+          "about"
+        ],
+        "answer": 1,
+        "why": "<b>afraid of</b> + -ing is the fixed pair. <i>from/for/about</i> are not used this way."
+      },
+      {
+        "q": "The new policy differs ______ the old one in several ways.",
+        "options": [
+          "than",
+          "with",
+          "of",
+          "from"
+        ],
+        "answer": 3,
+        "why": "<b>differ from</b> is the fixed pair. <i>differ than/of</i> are wrong, and <i>differ with</i> means “disagree”."
+      },
+      {
+        "q": "The ministry is suffering ______ a shortage of skilled engineers.",
+        "options": [
+          "of",
+          "with",
+          "by",
+          "from"
+        ],
+        "answer": 3,
+        "why": "<b>suffer from</b> is the fixed pair. <i>of/with/by</i> do not follow <i>suffer</i> here."
+      },
+      {
+        "q": "Please contribute ______ the discussion by sharing your ideas.",
+        "options": [
+          "for",
+          "to",
+          "at",
+          "on"
+        ],
+        "answer": 1,
+        "why": "<b>contribute to</b> is the fixed pair. <i>for/at/on</i> are wrong."
+      },
+      {
+        "q": "Cambodia benefits ______ trade with its ASEAN neighbours.",
+        "options": [
+          "of",
+          "by",
+          "from",
+          "on"
+        ],
+        "answer": 2,
+        "why": "<b>benefit from</b> is the fixed pair. <i>of/by/on</i> do not follow <i>benefit</i>."
+      },
+      {
+        "q": "The report focuses ______ rural health care.",
+        "options": [
+          "on",
+          "in",
+          "at",
+          "for"
+        ],
+        "answer": 0,
+        "why": "<b>focus on</b> is the fixed pair. <i>in/at/for</i> are wrong."
+      },
+      {
+        "q": "Officials should prepare ______ the inspection well in advance.",
+        "options": [
+          "to",
+          "for",
+          "with",
+          "of"
+        ],
+        "answer": 1,
+        "why": "<b>prepare for</b> an event. <i>to/with/of</i> are wrong after <i>prepare</i> here."
+      },
+      {
+        "q": "Our team succeeded ______ finishing the project before the deadline.",
+        "options": [
+          "in",
+          "at",
+          "on",
+          "with"
+        ],
+        "answer": 0,
+        "why": "<b>succeed in</b> + -ing is the fixed pair. <i>at/on/with</i> are wrong."
+      },
+      {
+        "q": "The new rule applies ______ all staff, including part-time workers.",
+        "options": [
+          "for",
+          "on",
+          "at",
+          "to"
+        ],
+        "answer": 3,
+        "why": "A rule <b>applies to</b> people. <i>apply for</i> is for requesting something such as a job."
+      },
+      {
+        "q": "The manager insisted ______ checking every figure twice.",
+        "options": [
+          "in",
+          "for",
+          "on",
+          "at"
+        ],
+        "answer": 2,
+        "why": "<b>insist on</b> + -ing is the fixed pair. <i>in/for/at</i> are wrong."
+      }
+    ]
+  }
+]

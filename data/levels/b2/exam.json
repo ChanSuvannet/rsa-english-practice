@@ -1,5 +1,526 @@
 {
-  "grammar": [],
+  "grammar": [
+    {
+      "id": "g-081",
+      "tag": "used-to-would",
+      "q": "Many officials in the provincial office ______ walk to work, but now most ride motorbikes.",
+      "options": [
+        "are used to",
+        "get used to",
+        "used to",
+        "using to"
+      ],
+      "answer": 2,
+      "why": "A past habit that has stopped → <b>used to</b> + base verb. <i>are/get used to</i> need -ing."
+    },
+    {
+      "id": "g-082",
+      "tag": "used-to-would",
+      "q": "After the transfer, Ms Sopheap soon got used to ______ in a larger team.",
+      "options": [
+        "working",
+        "work",
+        "worked",
+        "to work"
+      ],
+      "answer": 0,
+      "why": "<i>get used to</i> + -ing → <b>working</b>."
+    },
+    {
+      "id": "g-083",
+      "tag": "used-to-would",
+      "q": "My father ______ listen to the radio every morning while he prepared breakfast.",
+      "options": [
+        "is used to",
+        "got used to",
+        "was used to",
+        "would"
+      ],
+      "answer": 3,
+      "why": "Repeated past action → <b>would</b> + base verb. The other forms need -ing after <i>to</i>."
+    },
+    {
+      "id": "g-084",
+      "tag": "used-to-would",
+      "q": "Did the interpreters ______ to travel so much before they joined the ASEAN secretariat?",
+      "options": [
+        "used",
+        "use",
+        "using",
+        "be used"
+      ],
+      "answer": 1,
+      "why": "After <i>Did</i> the form is <b>use to</b>. <i>used</i> is wrong because <i>did</i> already shows the past."
+    },
+    {
+      "id": "g-085",
+      "tag": "used-to-would",
+      "q": "Our director ______ a very strict manager, but she is much more relaxed now.",
+      "options": [
+        "would be",
+        "used to be",
+        "is used to be",
+        "use to be"
+      ],
+      "answer": 1,
+      "why": "A past state → <b>used to be</b>. <i>would</i> cannot describe a state."
+    },
+    {
+      "id": "g-086",
+      "tag": "used-to-would",
+      "q": "It is not easy for tourists to get used to ______ in riel and dollars at the same time.",
+      "options": [
+        "pay",
+        "paid",
+        "to pay",
+        "paying"
+      ],
+      "answer": 3,
+      "why": "<i>get used to</i> + -ing → <b>paying</b>."
+    },
+    {
+      "id": "g-087",
+      "tag": "used-to-would",
+      "q": "Before electricity reached the village, families ______ cook on wood fires every evening.",
+      "options": [
+        "would",
+        "are used to",
+        "were used to",
+        "got used to"
+      ],
+      "answer": 0,
+      "why": "A repeated past action → <b>would</b> + base verb. The other options need -ing, not <i>cook</i>."
+    },
+    {
+      "id": "g-088",
+      "tag": "used-to-would",
+      "q": "I ______ working without air conditioning because I grew up in a village.",
+      "options": [
+        "use to",
+        "would",
+        "am used to",
+        "used to"
+      ],
+      "answer": 2,
+      "why": "The present state of being familiar: <b>am used to</b> + -ing. <i>use to / used to / would</i> cannot be followed by <i>working</i> here."
+    },
+    {
+      "id": "g-089",
+      "tag": "so-such-too-enough",
+      "q": "The hall is not ______ to seat all the delegates.",
+      "options": [
+        "large enough",
+        "enough large",
+        "too large",
+        "so large"
+      ],
+      "answer": 0,
+      "why": "<i>enough</i> follows the adjective: <b>large enough</b>."
+    },
+    {
+      "id": "g-090",
+      "tag": "so-such-too-enough",
+      "q": "It was ______ a boring lecture that half the audience fell asleep.",
+      "options": [
+        "so",
+        "too",
+        "such",
+        "enough"
+      ],
+      "answer": 2,
+      "why": "<i>such a</i> + adjective + noun: <b>such</b> a boring lecture."
+    },
+    {
+      "id": "g-091",
+      "tag": "so-such-too-enough",
+      "q": "She worked ______ hard that she finished the audit two days early.",
+      "options": [
+        "such",
+        "so",
+        "too",
+        "enough"
+      ],
+      "answer": 1,
+      "why": "<b>so</b> + adverb + <i>that</i> + result."
+    },
+    {
+      "id": "g-092",
+      "tag": "so-such-too-enough",
+      "q": "The package was ______ heavy for one clerk to carry.",
+      "options": [
+        "so",
+        "such",
+        "enough",
+        "too"
+      ],
+      "answer": 3,
+      "why": "<b>too</b> heavy (for one clerk) to carry = it was impossible. <i>so heavy for … to</i> is wrong."
+    },
+    {
+      "id": "g-093",
+      "tag": "so-such-too-enough",
+      "q": "There were ______ few seats that many people had to stand.",
+      "options": [
+        "such",
+        "too",
+        "enough",
+        "so"
+      ],
+      "answer": 3,
+      "why": "<b>so</b> few + plural noun + <i>that</i>. <i>such few</i> is wrong."
+    },
+    {
+      "id": "g-094",
+      "tag": "so-such-too-enough",
+      "q": "Do you think the salary is ______ to support a family of five?",
+      "options": [
+        "enough high",
+        "high enough",
+        "too high",
+        "so high"
+      ],
+      "answer": 1,
+      "why": "<b>high enough</b>: <i>enough</i> after an adjective. <i>too high</i> would be a problem."
+    },
+    {
+      "id": "g-095",
+      "tag": "so-such-too-enough",
+      "q": "They gave us ______ detailed information that no further questions were needed.",
+      "options": [
+        "so",
+        "too",
+        "such",
+        "enough"
+      ],
+      "answer": 2,
+      "why": "<i>such</i> + adjective + uncountable noun: <b>such</b> detailed information."
+    },
+    {
+      "id": "g-096",
+      "tag": "so-such-too-enough",
+      "q": "He arrived ______ late to attend the opening ceremony.",
+      "options": [
+        "too",
+        "so",
+        "such",
+        "enough"
+      ],
+      "answer": 0,
+      "why": "<b>too</b> late to attend = he missed it. <i>so late to attend</i> is wrong (it needs <i>that</i>)."
+    },
+    {
+      "id": "g-097",
+      "tag": "comparison-advanced",
+      "q": "The more the ministry invests in roads, ______ trade becomes.",
+      "options": [
+        "easier",
+        "the easiest",
+        "as easy",
+        "the easier"
+      ],
+      "answer": 3,
+      "why": "<i>the more …, the + comparative</i> → <b>the easier</b>."
+    },
+    {
+      "id": "g-098",
+      "tag": "comparison-advanced",
+      "q": "The new train is twice ______ fast as the old bus.",
+      "options": [
+        "so",
+        "as",
+        "than",
+        "more"
+      ],
+      "answer": 1,
+      "why": "<b>twice as</b> fast as. <i>twice so</i> and <i>twice than</i> are wrong."
+    },
+    {
+      "id": "g-099",
+      "tag": "comparison-advanced",
+      "q": "Living in a small town is ______ cheaper than living in the capital.",
+      "options": [
+        "much",
+        "very",
+        "more",
+        "most"
+      ],
+      "answer": 0,
+      "why": "<b>much</b> + comparative. <i>very cheaper</i> is wrong; <i>more/most cheaper</i> are double comparatives."
+    },
+    {
+      "id": "g-100",
+      "tag": "comparison-advanced",
+      "q": "Fewer applicants passed this year; the test was not ______ easy as last year’s.",
+      "options": [
+        "more",
+        "than",
+        "as",
+        "most"
+      ],
+      "answer": 2,
+      "why": "<b>not as</b> easy as. <i>more</i> would need <i>easier than</i>."
+    },
+    {
+      "id": "g-101",
+      "tag": "comparison-advanced",
+      "q": "Her English is ______ better than it was a year ago.",
+      "options": [
+        "very",
+        "most",
+        "far",
+        "more"
+      ],
+      "answer": 2,
+      "why": "<b>far</b> better: <i>far</i> modifies a comparative. <i>very better</i> and <i>more better</i> are wrong."
+    },
+    {
+      "id": "g-102",
+      "tag": "comparison-advanced",
+      "q": "The salary here is the same ______ in the other ministry.",
+      "options": [
+        "as",
+        "than",
+        "like",
+        "that"
+      ],
+      "answer": 0,
+      "why": "<b>the same as</b> is the fixed pattern."
+    },
+    {
+      "id": "g-103",
+      "tag": "comparison-advanced",
+      "q": "The company grows ______ every year.",
+      "options": [
+        "the bigger and bigger",
+        "bigger and bigger",
+        "more bigger",
+        "big and big"
+      ],
+      "answer": 1,
+      "why": "<b>bigger and bigger</b> shows continuing change. The other forms are not correct."
+    },
+    {
+      "id": "g-104",
+      "tag": "comparison-advanced",
+      "q": "I think working from home is ______ than commuting in heavy traffic.",
+      "options": [
+        "very less tiring",
+        "too less tiring",
+        "more less tiring",
+        "much less tiring"
+      ],
+      "answer": 3,
+      "why": "<b>much less tiring than</b>: <i>much</i> modifies the comparative <i>less tiring</i>. <i>very/too/more</i> do not."
+    },
+    {
+      "id": "g-105",
+      "tag": "linking-contrast-purpose",
+      "q": "The office stays open late ______ people who work in the day can visit.",
+      "options": [
+        "in spite of",
+        "so that",
+        "whereas",
+        "unless"
+      ],
+      "answer": 1,
+      "why": "Purpose + clause → <b>so that</b>."
+    },
+    {
+      "id": "g-106",
+      "tag": "linking-contrast-purpose",
+      "q": "______ the traffic, we arrived on time.",
+      "options": [
+        "Whereas",
+        "Unless",
+        "So that",
+        "Despite"
+      ],
+      "answer": 3,
+      "why": "<b>Despite</b> + noun (<i>the traffic</i>) = contrast."
+    },
+    {
+      "id": "g-107",
+      "tag": "linking-contrast-purpose",
+      "q": "You may borrow the books ______ you return them within two weeks.",
+      "options": [
+        "in spite of",
+        "whereas",
+        "as long as",
+        "so that"
+      ],
+      "answer": 2,
+      "why": "A condition: <b>as long as</b> + clause."
+    },
+    {
+      "id": "g-108",
+      "tag": "linking-contrast-purpose",
+      "q": "The new building is modern, ______ the old one was dark and damp.",
+      "options": [
+        "whereas",
+        "despite",
+        "unless",
+        "in order to"
+      ],
+      "answer": 0,
+      "why": "Contrast of two facts: <b>whereas</b> + clause."
+    },
+    {
+      "id": "g-109",
+      "tag": "linking-contrast-purpose",
+      "q": "He emailed all the staff ______ remind them about the meeting.",
+      "options": [
+        "in order to",
+        "so that",
+        "unless",
+        "whereas"
+      ],
+      "answer": 0,
+      "why": "A verb follows → <b>in order to</b>. <i>so that</i> needs a subject."
+    },
+    {
+      "id": "g-110",
+      "tag": "linking-contrast-purpose",
+      "q": "The proposal will fail ______ the minister approves the funding.",
+      "options": [
+        "as long as",
+        "whereas",
+        "unless",
+        "despite"
+      ],
+      "answer": 2,
+      "why": "“will fail <b>unless</b> he approves” = if he does not approve."
+    },
+    {
+      "id": "g-111",
+      "tag": "linking-contrast-purpose",
+      "q": "She accepted the job ______ the low salary.",
+      "options": [
+        "whereas",
+        "unless",
+        "so that",
+        "in spite of"
+      ],
+      "answer": 3,
+      "why": "<b>in spite of</b> + noun (<i>the low salary</i>)."
+    },
+    {
+      "id": "g-112",
+      "tag": "linking-contrast-purpose",
+      "q": "Keep a copy of the receipt ______ the office asks for proof later.",
+      "options": [
+        "unless",
+        "in case",
+        "whereas",
+        "in spite of"
+      ],
+      "answer": 1,
+      "why": "A precaution → <b>in case</b> + clause."
+    },
+    {
+      "id": "g-113",
+      "tag": "dependent-prepositions",
+      "q": "She is responsible ______ training new staff.",
+      "options": [
+        "of",
+        "to",
+        "for",
+        "on"
+      ],
+      "answer": 2,
+      "why": "<b>responsible for</b> + -ing."
+    },
+    {
+      "id": "g-114",
+      "tag": "dependent-prepositions",
+      "q": "The success of the project depends ______ cooperation between ministries.",
+      "options": [
+        "on",
+        "of",
+        "for",
+        "in"
+      ],
+      "answer": 0,
+      "why": "<b>depend on</b>."
+    },
+    {
+      "id": "g-115",
+      "tag": "dependent-prepositions",
+      "q": "Mr Sok is interested ______ studying public law.",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "for"
+      ],
+      "answer": 1,
+      "why": "<b>interested in</b> + -ing."
+    },
+    {
+      "id": "g-116",
+      "tag": "dependent-prepositions",
+      "q": "The new road has resulted ______ much shorter travel times for farmers.",
+      "options": [
+        "from",
+        "of",
+        "by",
+        "in"
+      ],
+      "answer": 3,
+      "why": "The road is the cause, the shorter times the effect: <b>resulted in</b>."
+    },
+    {
+      "id": "g-117",
+      "tag": "dependent-prepositions",
+      "q": "The panel consists ______ five independent experts.",
+      "options": [
+        "in",
+        "from",
+        "with",
+        "of"
+      ],
+      "answer": 3,
+      "why": "<b>consist of</b>."
+    },
+    {
+      "id": "g-118",
+      "tag": "dependent-prepositions",
+      "q": "We must deal ______ this complaint immediately.",
+      "options": [
+        "to",
+        "with",
+        "for",
+        "about"
+      ],
+      "answer": 1,
+      "why": "<b>deal with</b>."
+    },
+    {
+      "id": "g-119",
+      "tag": "dependent-prepositions",
+      "q": "He applied ______ a scholarship to study in Singapore.",
+      "options": [
+        "for",
+        "to",
+        "on",
+        "at"
+      ],
+      "answer": 0,
+      "why": "You <b>apply for</b> a scholarship."
+    },
+    {
+      "id": "g-120",
+      "tag": "dependent-prepositions",
+      "q": "The firm was accused ______ ignoring safety rules.",
+      "options": [
+        "for",
+        "with",
+        "of",
+        "on"
+      ],
+      "answer": 2,
+      "why": "<b>accused of</b> + -ing."
+    }
+  ],
   "vocabulary": [],
   "reading": []
 }
