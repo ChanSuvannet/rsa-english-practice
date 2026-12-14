@@ -554,6 +554,189 @@
     ]
   },
   {
+    "id": "writers-purpose",
+    "title": "One Market, Many Economies",
+    "skill": "Writer's purpose",
+    "goal": "Choose the exact purpose verb for a sentence or paragraph (to illustrate, to concede, to qualify, to challenge) and notice how a writer uses questions and concessions to build an argument.",
+    "goalKm": "ជ្រើសកិរិយាសព្ទបង្ហាញគោលបំណងឱ្យត្រូវ (ផ្ដល់ឧទាហរណ៍ ទទួលស្គាល់ កែសេចក្ដីថ្លែងឱ្យស្រាល ឬចំជាងមុន ឬជំទាស់) ហើយយល់ពីរបៀបដែលអ្នកនិពន្ធប្រើសំណួរ និងការទទួលស្គាល់ចំណុចផ្ទុយ ដើម្បីកសាងអំណះអំណាង។",
+    "learn": "<p>At B2 level the options in a purpose question often have the <b>right topic</b> but a slightly different <b>purpose verb</b>. You must choose the verb that describes exactly what the sentence does.</p>\n<ul>\n<li><b>to illustrate</b> – to give an example of an idea that has already been stated (<i>for instance, for a farmer, this can mean …</i>).</li>\n<li><b>to concede</b> – to admit a point against the writer’s own argument (<i>admittedly, it is true that, of course</i>). The writer usually returns to the main argument afterwards.</li>\n<li><b>to qualify</b> – to make a statement less strong or more exact (<i>in part, in some sectors, at least for now</i>).</li>\n<li><b>to challenge</b> – to say that a common belief is wrong (<i>it is often assumed that … In fact, …</i>).</li>\n<li>A <b>question</b> inside a text is rarely a real question for the reader. It usually introduces the topic of the next sentences.</li>\n</ul>\n<p>Look at this text: <i>“Admittedly, lower import duties can hurt some small producers. But the gains for consumers are usually larger.”</i></p>",
+    "learnKm": "ជម្រើសច្រើនតែនិយាយពីប្រធានបទដូចគ្នា ប៉ុន្តែប្រើកិរិយាសព្ទបង្ហាញគោលបំណងខុសគ្នាបន្តិច។ ចូរសង្កេតពាក្យសញ្ញា ដូចជា for instance (ឧទាហរណ៍), admittedly (ទទួលស្គាល់), in fact (ជំទាស់) ហើយជ្រើសកិរិយាសព្ទដែលត្រូវនឹងតួនាទីពិតរបស់ប្រយោគ។",
+    "examples": [
+      [
+        "<i><u>Admittedly</u>, lower import duties can hurt some small producers.</i>",
+        "purpose: to <b>concede</b> – the writer admits a cost of the policy"
+      ],
+      [
+        "<i><u>But</u> the gains for consumers are usually larger.</i>",
+        "purpose: to return to the main argument after the concession"
+      ],
+      [
+        "<i>It is <u>often assumed</u> that a single market means a single economy. <u>In fact</u>, …</i>",
+        "purpose: to <b>challenge</b> a common belief"
+      ],
+      [
+        "<b>Wrong purpose:</b> <i>to argue that import duties should be raised again</i>",
+        "the writer only admits a cost; the main view does not change"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – a near-synonym verb.</b> “To illustrate” is not “to prove”, and “to concede” is not “to agree completely”. Match the verb to the signal word in the sentence.</p>\n<p><b class=\"t\">Trap 2 – reading the concession as the writer’s opinion.</b> After <i>admittedly</i> or <i>of course</i> the writer gives the other side for a moment and then returns to the main view. An option that treats the concession as the conclusion is wrong.</p>\n<p><b class=\"t\">Trap 3 – the wrong reader.</b> An option names a group the writer is not addressing. Look for the group that the writer speaks to directly, often in the last paragraph.</p>",
+    "passage": "<h3>One Market, Many Economies</h3>\n<p><span class=\"pn\">[1]</span> When the ASEAN Economic Community was launched at the end of 2015, some newspapers described it as the birth of a single market of more than six hundred million people. The phrase was exciting, but it was also misleading. It is often assumed that economic integration means that member states will soon share one economy, just as the provinces of a single country do. In fact, the member economies remain very different in size, income and structure, and integration is better understood as a long process than as a single event.</p>\n<p><span class=\"pn\">[2]</span> What, then, has actually changed? The clearest progress has been in the trade of goods. Most import duties between member states have been removed or reduced to very low levels, and customs procedures are gradually being simplified, partly through electronic systems that allow traders to submit their documents once rather than at every border. For a Cambodian exporter of processed food, for instance, this can mean lower costs and quicker access to neighbouring markets.</p>\n<p><span class=\"pn\">[3]</span> Admittedly, removing import duties is the easy part. Many barriers to trade are not taxes at all but rules: different product standards, slow inspections, or licences that are difficult for foreign firms to obtain. These so-called non-tariff barriers are harder to measure and harder to remove, because each one is usually defended by a government agency or a domestic industry with its own reasons. Services and the movement of workers have also advanced more slowly. Agreements allow certain professionals, such as engineers, nurses and accountants, to have their qualifications recognised more easily in other member states, yet in practice relatively few have used them.</p>\n<p><span class=\"pn\">[4]</span> Integration also produces losers as well as winners. When a market opens, efficient firms expand, but less competitive ones may struggle against cheaper imports. Small farmers and family businesses rarely have the information or the capital to take advantage of new opportunities as quickly as large companies. For this reason, the benefits of integration depend heavily on domestic policies: training for workers, affordable credit for small firms, and clear information about the trade rules of neighbouring countries.</p>\n<p><span class=\"pn\">[5]</span> None of this means that the project has failed. It means that the slogan of a “single market” should be read as a direction rather than a description. For civil servants, the practical lesson is that integration does not happen in summit meetings alone. It happens, or fails to happen, at border posts, in licensing offices and in the daily decisions of the officials who apply the rules.</p>",
+    "words": [
+      [
+        "integration",
+        "the process of joining separate economies or groups more closely together",
+        "សមាហរណកម្ម"
+      ],
+      [
+        "import duty",
+        "a tax paid on goods brought into a country",
+        "ពន្ធនាំចូល"
+      ],
+      [
+        "customs procedure",
+        "the official steps for checking goods that cross a border",
+        "នីតិវិធីគយ"
+      ],
+      [
+        "non-tariff barrier",
+        "a rule, not a tax, that makes trade more difficult",
+        "របាំងមិនមែនពន្ធគយ"
+      ],
+      [
+        "qualification",
+        "an official record that you have the training to do a job",
+        "គុណវុឌ្ឍិ"
+      ],
+      [
+        "domestic",
+        "inside one country, not foreign",
+        "ក្នុងស្រុក"
+      ],
+      [
+        "capital",
+        "money used to start or expand a business",
+        "ដើមទុន"
+      ],
+      [
+        "slogan",
+        "a short, easily remembered phrase used to promote an idea",
+        "បាវចនា / ពាក្យស្លោក"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What is the writer’s main purpose in the passage?",
+        "options": [
+          "to celebrate the creation of one shared ASEAN economy",
+          "to explain that ASEAN economic integration is a gradual process with real progress but also clear limits",
+          "to argue that ASEAN integration has failed and should be abandoned",
+          "to give exporters step-by-step instructions for selling to neighbouring countries"
+        ],
+        "answer": 1,
+        "why": "The writer corrects the idea of “a single market” (1), describes progress (2), admits the limits (3, 4) and concludes that the project has not failed but is “a direction rather than a description” (5). The writer says integration has <i>not</i> failed and that the economies remain different, and gives no step-by-step instructions."
+      },
+      {
+        "q": "Why does the writer mention that some newspapers described the launch as “the birth of a single market”?",
+        "options": [
+          "to introduce a popular view that the writer then corrects",
+          "to support the writer’s own view that integration is complete",
+          "to show that newspapers are always well informed",
+          "to give the exact population of ASEAN"
+        ],
+        "answer": 0,
+        "why": "Straight after the quotation the writer says the phrase “was also misleading” and explains why. So the quotation presents a common view in order to correct it. The writer does not agree with it, and “more than six hundred million” is a rough figure, not the point."
+      },
+      {
+        "q": "In paragraph 1, the sentences beginning “It is often assumed …” and “In fact, …” are used to",
+        "options": [
+          "concede that the newspapers were right",
+          "define the word “province”",
+          "challenge a common belief about what integration means",
+          "illustrate how the provinces of one country trade with each other"
+        ],
+        "answer": 2,
+        "why": "“It is often assumed” introduces a widely held belief, and “In fact” introduces the writer’s correction: the economies “remain very different”. This is <b>challenging</b> a belief, not agreeing with it. Provinces are only a comparison, not the subject."
+      },
+      {
+        "q": "Why does the writer begin paragraph 2 with the question “What, then, has actually changed?”",
+        "options": [
+          "to suggest that nothing at all has changed",
+          "to ask readers to send in their opinions",
+          "to criticise customs officers for working slowly",
+          "to introduce a description of the real progress that has been made"
+        ],
+        "answer": 3,
+        "why": "The question is answered immediately: “The clearest progress has been in the trade of goods”, followed by examples. It is not a real question to readers, and it leads to progress, not to the claim that nothing has changed."
+      },
+      {
+        "q": "What is the purpose of the example of a Cambodian exporter of processed food?",
+        "options": [
+          "to illustrate how lower duties and simpler customs can help a business in practice",
+          "to prove that Cambodian food is cheaper than food from other countries",
+          "to advertise a particular food company",
+          "to show that exporters no longer need any customs documents"
+        ],
+        "answer": 0,
+        "why": "The example is introduced with “for instance” and follows the description of lower duties and simpler procedures: “this can mean lower costs and quicker access”. It illustrates; it does not compare prices or name a company. Documents are still submitted, only “once rather than at every border”."
+      },
+      {
+        "q": "Why does the writer begin paragraph 3 with “Admittedly”?",
+        "options": [
+          "to give another example of easy progress",
+          "to concede that the progress described in paragraph 2 is only part of the picture",
+          "to argue that import duties should be brought back",
+          "to summarise the whole passage"
+        ],
+        "answer": 1,
+        "why": "“Admittedly, removing import duties is the easy part” admits a limit to the good news in paragraph 2, and the paragraph then describes harder barriers. The writer never suggests bringing duties back, and the summary comes in paragraph 5."
+      },
+      {
+        "q": "According to paragraph 3, why are non-tariff barriers hard to remove?",
+        "options": [
+          "They are taxes that governments depend on.",
+          "ASEAN agreements do not mention them.",
+          "Each one is usually defended by an agency or industry that has its own reasons.",
+          "Foreign firms ask governments to keep them."
+        ],
+        "answer": 2,
+        "why": "The text says they are hard to remove “because each one is usually defended by a government agency or a domestic industry with its own reasons”. They are “not taxes at all”, and nothing is said about the agreements ignoring them or about foreign firms wanting them."
+      },
+      {
+        "q": "Why does the writer mention engineers, nurses and accountants?",
+        "options": [
+          "to show that these professionals have moved abroad in large numbers",
+          "to criticise these professions for refusing to work abroad",
+          "to argue that only these jobs are important for integration",
+          "to give examples of professionals whose qualifications can be recognised more easily in other member states"
+        ],
+        "answer": 3,
+        "why": "They are introduced with “such as” as examples of “certain professionals” covered by the agreements. The writer adds that “relatively few have used them”, so large numbers are wrong; no criticism or claim about importance is made."
+      },
+      {
+        "q": "What is the main purpose of paragraph 4?",
+        "options": [
+          "to point out that integration can harm some groups and that domestic policies affect who benefits",
+          "to argue that markets should never be opened to imports",
+          "to praise large companies for using new opportunities",
+          "to explain how small firms can borrow money"
+        ],
+        "answer": 0,
+        "why": "The paragraph begins “Integration also produces losers as well as winners” and ends by saying benefits “depend heavily on domestic policies”. Credit is mentioned only as one policy, and the writer does not reject open markets or praise large companies."
+      },
+      {
+        "q": "Why does the writer end by mentioning border posts, licensing offices and the daily decisions of officials?",
+        "options": [
+          "to complain that border posts are badly managed",
+          "to stress that the success of integration depends on how officials apply the rules every day",
+          "to suggest that summit meetings should be cancelled",
+          "to describe the writer’s own job in a licensing office"
+        ],
+        "answer": 1,
+        "why": "The writer gives a “practical lesson” to civil servants: integration “does not happen in summit meetings alone” but where rules are applied. “Not … alone” means summits still matter, so cancelling them is wrong, and there is no complaint or personal detail."
+      }
+    ]
+  },
+  {
     "id": "summary-matching",
     "title": "A Society Growing Older",
     "skill": "Summary matching",
@@ -1099,6 +1282,189 @@
         ],
         "answer": 2,
         "why": "They “could not explain what had happened” → <b>C</b>. They did read aloud (slowly), so A is wrong; B and D are not stated."
+      }
+    ]
+  },
+  {
+    "id": "finding-details-2",
+    "title": "Switching On Clean Power",
+    "skill": "Finding details",
+    "goal": "Find exact details about conditions, exceptions and responsibilities in a policy text, and answer NOT / EXCEPT questions by checking every option against the passage.",
+    "goalKm": "ស្វែងរកព័ត៌មានលម្អិតឱ្យបានច្បាស់ អំពីលក្ខខណ្ឌ ករណីលើកលែង និងការទទួលខុសត្រូវ ក្នុងអត្ថបទគោលនយោបាយ ហើយឆ្លើយសំណួរ NOT / EXCEPT ដោយពិនិត្យជម្រើសនីមួយៗជាមួយអត្ថបទ។",
+    "learn": "<p>Policy texts are full of <b>conditions</b> and <b>exceptions</b>. A detail question often depends on one small linking word, so you must read the exact sentence, not just find the topic.</p>\n<ul>\n<li><b>Condition words:</b> <i>provided that</i>, <i>as long as</i>, <i>only if</i> = this must be true first. <i>Unless</i> = <i>if not</i>: “They may not sell power <u>unless</u> an agreement has been signed” means an agreement is needed.</li>\n<li><b>Exception words:</b> <i>except</i>, <i>apart from</i>, <i>however</i>, <i>but</i> show the part of the rule that is different.</li>\n<li><b>Who does what?</b> Many sentences mention two groups (companies and regulators, supporters and critics). Check which group the detail belongs to.</li>\n<li><b>NOT / EXCEPT questions:</b> three options are in the passage and one is not. Find each option in the text and cross it out. The one you <b>cannot</b> find is the answer.</li>\n</ul>\n<p>Look at this text: <i>“The contract goes to the lowest bidder, provided that the company can show it has the finance to complete the project.”</i></p>",
+    "learnKm": "អត្ថបទគោលនយោបាយមានលក្ខខណ្ឌ និងករណីលើកលែងច្រើន។ សូមសង្កេតពាក្យ provided that, only if, unless, except ហើយពិនិត្យថា ព័ត៌មាននោះជារបស់ក្រុមណា។ ចំពោះសំណួរ NOT / EXCEPT ចូររកជម្រើសនីមួយៗក្នុងអត្ថបទ ហើយជម្រើសដែលរកមិនឃើញ គឺជាចម្លើយ។",
+    "examples": [
+      [
+        "<i>The contract goes to the lowest bidder, <u>provided that</u> the company has the finance to complete the project.</i>",
+        "a low price alone is not enough – the condition must also be met"
+      ],
+      [
+        "<i>They may not sell surplus power <u>unless</u> a separate agreement has been signed.</i>",
+        "<i>unless</i> = if not → no agreement, no sale"
+      ],
+      [
+        "<b>Question:</b> <i>On what condition does the lowest bidder win?</i> <b>Answer:</b> <i>if it can show it has the finance and experience</i>",
+        "the detail after <i>provided that</i>"
+      ],
+      [
+        "<b>Trap:</b> <i>The lowest bidder always wins.</i>",
+        "ignores the condition, so it is too strong"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the condition is missing.</b> The option gives the main rule but leaves out <i>provided that</i>, <i>unless</i> or <i>only if</i>, so it says more than the passage.</p>\n<p><b class=\"t\">Trap 2 – the wrong group.</b> The option gives a detail that is true for one group (for example, critics or business owners) but the question asks about another group (for example, regulators).</p>\n<p><b class=\"t\">Trap 3 – NOT questions answered too quickly.</b> The first option you recognise is not automatically wrong or right. Check all four options before you choose.</p>",
+    "passage": "<h3>Switching On Clean Power</h3>\n<p><span class=\"pn\">[1]</span> Across Southeast Asia, demand for electricity is rising quickly as factories expand, cities grow and more households buy air conditioners and refrigerators. For many years, much of this demand was met by burning coal, oil or gas, a large part of it imported. Governments are now trying to change this pattern for three main reasons: to reduce the cost of importing fuel, to protect their economies against sudden changes in world energy prices, and to meet their commitments to cut greenhouse gas emissions.</p>\n<p><span class=\"pn\">[2]</span> The most common tool for attracting investment in large solar farms is the competitive auction. Instead of negotiating privately with a single company, the government announces how much new generating capacity it needs, and companies submit sealed bids stating the price at which they would sell electricity. The contract usually goes to the lowest bidder, provided that the company can also show that it has the finance and the technical experience to complete the project. Supporters say that auctions have pushed prices down sharply, because companies must compete openly against one another.</p>\n<p><span class=\"pn\">[3]</span> Smaller projects are treated differently. Factories and commercial buildings that install solar panels on their roofs may use the electricity themselves, but in many systems they must first register with the regulator, and they may not sell surplus power back to the grid unless a separate agreement has been signed. Some business owners are frustrated by these rules, which they see as unnecessary paperwork. Regulators reply that the operators of the national grid must know how much power is being produced, and where, in order to keep the system stable.</p>\n<p><span class=\"pn\">[4]</span> Stability is, in fact, the central technical challenge. The sun does not shine at night, and the output of solar panels can fall within minutes when clouds pass. Hydropower can help to balance the system, since water can be stored behind a dam and released when it is needed, but river flows are lower in the dry season. Battery storage is becoming cheaper, yet it remains expensive at a national scale. For these reasons, planners argue that investment in transmission lines, which carry electricity over long distances and between neighbouring countries, matters as much as investment in new power plants.</p>\n<p><span class=\"pn\">[5]</span> Finally, policy must consider who pays. If the cost of new lines and storage is simply added to household bills, poorer families may struggle. Some governments therefore protect small users by charging a lower price for the first block of electricity each month, while large users pay more. Others use part of the savings from reduced fuel imports to fund new rural connections. Whatever the method, officials agree that public support for clean, renewable energy will last only if people believe that the change is fair.</p>",
+    "words": [
+      [
+        "renewable energy",
+        "energy from sources that do not run out, such as the sun, wind and water",
+        "ថាមពលកកើតឡើងវិញ"
+      ],
+      [
+        "auction",
+        "a sale in which the contract goes to the person or company offering the best price",
+        "ការដេញថ្លៃ"
+      ],
+      [
+        "bid",
+        "an offer stating the price at which a company will do a job or sell something",
+        "សំណើតម្លៃ (ក្នុងការដេញថ្លៃ)"
+      ],
+      [
+        "capacity",
+        "the amount of electricity a power plant or system can produce",
+        "សមត្ថភាពផលិត"
+      ],
+      [
+        "regulator",
+        "an official body that makes sure a sector follows the rules",
+        "និយ័តករ"
+      ],
+      [
+        "surplus",
+        "an amount that is more than what is needed",
+        "អតិរេក / ចំនួនលើស"
+      ],
+      [
+        "grid",
+        "the network of lines that carries electricity across a country",
+        "បណ្ដាញអគ្គិសនី"
+      ],
+      [
+        "transmission line",
+        "a high-voltage cable that carries electricity over long distances",
+        "ខ្សែបញ្ជូនអគ្គិសនី"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "According to paragraph 1, governments want to change the way electricity is produced for all of the following reasons EXCEPT",
+        "options": [
+          "to reduce the cost of importing fuel",
+          "to protect their economies against sudden changes in world energy prices",
+          "to meet their commitments to cut greenhouse gas emissions",
+          "to create new jobs in the coal industry"
+        ],
+        "answer": 3,
+        "why": "Paragraph 1 lists exactly three reasons: fuel import costs, protection against price changes and emission commitments. <b>Jobs in the coal industry</b> are never mentioned – and the policy moves away from coal."
+      },
+      {
+        "q": "In a competitive auction, how do companies tell the government their price?",
+        "options": [
+          "They submit sealed bids stating the price at which they would sell electricity.",
+          "They negotiate privately with the minister.",
+          "They publish their prices in the newspapers.",
+          "They accept a price fixed by the government in advance."
+        ],
+        "answer": 0,
+        "why": "Paragraph 2: companies “<b>submit sealed bids stating the price at which they would sell electricity</b>”. Private negotiation is what auctions replace (“Instead of negotiating privately”), and nothing is said about newspapers or a fixed price."
+      },
+      {
+        "q": "The lowest bidder wins the contract only if it can also show that it",
+        "options": [
+          "has already built a solar farm in the same country",
+          "has the finance and technical experience to complete the project",
+          "will sell part of its power to neighbouring countries",
+          "will pay for new transmission lines"
+        ],
+        "answer": 1,
+        "why": "Paragraph 2: “provided that the company can also show that it has <b>the finance and the technical experience to complete the project</b>”. The other conditions are not stated."
+      },
+      {
+        "q": "According to supporters, why have auctions pushed prices down?",
+        "options": [
+          "The government pays part of the cost of each project.",
+          "Contracts are negotiated privately with one company.",
+          "Companies must compete openly against one another.",
+          "Solar panels are given to companies free of charge."
+        ],
+        "answer": 2,
+        "why": "Paragraph 2: prices fell “<b>because companies must compete openly against one another</b>”. Private negotiation is the opposite of an auction, and no subsidy or free panels are mentioned."
+      },
+      {
+        "q": "A factory with solar panels on its roof may sell surplus power to the grid only if",
+        "options": [
+          "a separate agreement has been signed",
+          "the grid is short of electricity that day",
+          "the factory has installed batteries",
+          "the regulator has inspected the panels"
+        ],
+        "answer": 0,
+        "why": "Paragraph 3: they “may not sell surplus power back to the grid <b>unless a separate agreement has been signed</b>”. <i>Unless</i> means “if not”, so the agreement is the condition. Shortages, batteries and inspections are not mentioned."
+      },
+      {
+        "q": "Why, according to regulators, must rooftop solar systems follow these rules?",
+        "options": [
+          "The rules give regulators more paperwork to process.",
+          "Grid operators must know how much power is produced, and where, to keep the system stable.",
+          "Factories are not allowed to use their own electricity.",
+          "Business owners asked for the rules to be introduced."
+        ],
+        "answer": 1,
+        "why": "Paragraph 3: “Regulators reply that the operators of the national grid <b>must know how much power is being produced, and where, in order to keep the system stable</b>.” “Paperwork” is the business owners’ complaint, and factories <i>may</i> use the electricity themselves."
+      },
+      {
+        "q": "According to paragraph 4, hydropower can help balance the electricity system because",
+        "options": [
+          "river flows are highest in the dry season",
+          "it does not need any transmission lines",
+          "water can be stored behind a dam and released when it is needed",
+          "it produces most of its power at night"
+        ],
+        "answer": 2,
+        "why": "Paragraph 4: “<b>since water can be stored behind a dam and released when it is needed</b>”. River flows are <i>lower</i> in the dry season, and the passage says nothing about hydropower without transmission lines or about it producing more at night."
+      },
+      {
+        "q": "What do planners say about investment in transmission lines?",
+        "options": [
+          "It is less important than investment in batteries.",
+          "It is needed only in the dry season.",
+          "It should be paid for by neighbouring countries.",
+          "It matters as much as investment in new power plants."
+        ],
+        "answer": 3,
+        "why": "Paragraph 4: investment in transmission lines “<b>matters as much as investment in new power plants</b>”. Neighbouring countries are mentioned only as places the lines connect, not as payers."
+      },
+      {
+        "q": "How do some governments protect small electricity users?",
+        "options": [
+          "They give free electricity to all families.",
+          "They charge large users less than small users.",
+          "They add the cost of new lines to household bills.",
+          "They charge a lower price for the first block of electricity each month."
+        ],
+        "answer": 3,
+        "why": "Paragraph 5: “charging a lower price for the first block of electricity each month, while large users pay more”. Large users pay <i>more</i>, not less; adding costs to household bills is the danger described, not the protection; free electricity is not mentioned."
+      },
+      {
+        "q": "Which statement best summarises the passage?",
+        "options": [
+          "A move to renewable energy needs not only new power plants but also clear rules, a stronger grid and fair prices.",
+          "Auctions have solved all the problems of renewable energy.",
+          "Solar power should replace hydropower completely.",
+          "Rooftop solar panels should be banned because they make the grid unstable."
+        ],
+        "answer": 0,
+        "why": "The passage covers auctions (2), rules for rooftop systems (3), grid stability and transmission (4) and fairness in pricing (5). No paragraph claims that auctions solved everything, that hydropower should be replaced or that rooftop panels should be banned."
       }
     ]
   },
@@ -1652,6 +2018,189 @@
     ]
   },
   {
+    "id": "best-ending-2",
+    "title": "Bringing Decisions Closer to the People",
+    "skill": "Best ending",
+    "goal": "Choose the ending that completes a sentence beginning both grammatically and in meaning, by following the subject, the linking word and the paragraph that the beginning comes from.",
+    "goalKm": "ជ្រើសចំណែកបញ្ចប់ដែលបំពេញដើមប្រយោគឱ្យត្រូវទាំងវេយ្យាករណ៍ និងអត្ថន័យ ដោយតាមដានប្រធាន ពាក្យតភ្ជាប់ និងកថាខណ្ឌដែលដើមប្រយោគនោះយកមក។",
+    "learn": "<p>A sentence beginning gives you three clues. Use all three before you look at the endings.</p>\n<ul>\n<li><b>The subject.</b> Who or what is the sentence about – <i>critics</i>, <i>supporters</i>, <i>some ministries</i>, <i>commune councils</i>? Find the sentence in the passage about <b>that</b> subject. Many wrong endings are true about a different group.</li>\n<li><b>The last words of the beginning.</b> They control the grammar and logic of the ending: <i>because</i> + a reason; <i>could</i> + a verb; <i>the idea that</i> + a complete statement; <i>otherwise</i> + what happens if the rule is not followed.</li>\n<li><b>The place in the text.</b> Beginnings usually follow the order of the passage, so the answer is often in the same paragraph as the previous question or the next one.</li>\n</ul>\n<p>Then read the beginning and your chosen ending together as <b>one sentence</b>. It must be true according to the passage, not just a sensible idea.</p>\n<p>Look at this text: <i>“A ministry that transfers a function must also transfer the staff and the money needed to perform it; otherwise local administrations receive duties they cannot carry out.”</i></p>",
+    "learnKm": "ដើមប្រយោគផ្ដល់តម្រុយបី៖ ប្រធាន (និយាយពីក្រុមណា) ពាក្យចុងក្រោយ (because, could, otherwise) និងទីតាំងក្នុងអត្ថបទ។ បន្ទាប់មក ចូរអានដើម និងចុងប្រយោគជាប្រយោគតែមួយ ហើយពិនិត្យថា វាត្រឹមត្រូវតាមអត្ថបទ។",
+    "examples": [
+      [
+        "<i>A ministry must also transfer staff and money; <u>otherwise</u></i> <b>local administrations receive duties they cannot carry out</b>.",
+        "<i>otherwise</i> → what happens if the rule is not followed"
+      ],
+      [
+        "<i><u>Critics</u> warn that decentralisation could</i> <b>move waste and favouritism to the provinces</b>.",
+        "subject = critics → their warning, not the supporters’ reply"
+      ],
+      [
+        "<b>Wrong:</b> <i>Critics warn that local spending is easier for citizens to watch.</i>",
+        "true in the passage, but it is the <b>supporters’</b> argument"
+      ],
+      [
+        "<b>Wrong:</b> <i>Otherwise ministries gain more influence.</i>",
+        "influence is mentioned later as a reason ministries are slow, not as the result here"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the right fact about the wrong group.</b> The ending is true in the passage, but it belongs to supporters when the beginning is about critics, or to districts when it is about communes.</p>\n<p><b class=\"t\">Trap 2 – a time mix-up.</b> The ending describes the situation in the past when the beginning is about the present (or the reverse). Watch <i>in the past</i>, <i>since</i>, <i>later</i>.</p>\n<p><b class=\"t\">Trap 3 – the opposite of the writer’s conclusion.</b> For the last question, an ending that says the reform is a <i>quick cure</i> or has <i>failed</i> contradicts a careful conclusion.</p>",
+    "passage": "<h3>Bringing Decisions Closer to the People</h3>\n<p><span class=\"pn\">[1]</span> For much of the twentieth century, governments in many developing countries were highly centralised. Decisions about roads, schools and health centres were made in the capital, often by officials who had never visited the villages concerned. Decentralisation reform aims to change this by transferring some powers, money and responsibilities from the central government to elected local bodies, on the principle that the people closest to a problem usually understand it best.</p>\n<p><span class=\"pn\">[2]</span> In Cambodia, the reform began at the lowest level. Since the early 2000s, citizens have elected councils for their communes and sangkats, and these councils receive an annual budget transfer to spend on local priorities. Many have used it to build small roads, culverts, wells and school buildings. Because the councillors live in the communities they serve, residents can raise problems with them directly rather than writing to a distant ministry.</p>\n<p><span class=\"pn\">[3]</span> Later stages of the reform have tried to give similar responsibilities to districts and provinces. This has proved more difficult. A ministry that transfers a function, such as managing primary schools or issuing certain licences, must also transfer the staff and the money needed to perform it; otherwise local administrations receive duties they cannot carry out. Some ministries have been slow to let go, partly because their officials fear that standards will fall, and partly because control over budgets brings influence.</p>\n<p><span class=\"pn\">[4]</span> Capacity is another concern. A small district office may have only a few trained staff, and they may lack experience in planning, procurement or financial reporting. Critics warn that, without proper training and supervision, decentralisation could simply move waste and favouritism from the centre to the provinces. Supporters accept the risk but argue that local spending is easier for citizens to watch: a family can see whether the new road outside its house has actually been built, whereas a large national project is far harder to check.</p>\n<p><span class=\"pn\">[5]</span> Experience in the region suggests that decentralisation works best when it is gradual, when each transferred function comes with clear rules and adequate funds, and when citizens are given real ways to hold local leaders to account. It is not a quick cure for poor public services. However, by bringing decisions closer to the people who live with their results, it can make government both more responsive and more trusted over time.</p>",
+    "words": [
+      [
+        "centralised",
+        "controlled from one central place, such as the capital",
+        "មជ្ឈការ (ប្រមូលអំណាចនៅថ្នាក់កណ្ដាល)"
+      ],
+      [
+        "decentralisation",
+        "moving power and money from the central government to local levels",
+        "វិមជ្ឈការ"
+      ],
+      [
+        "commune / sangkat",
+        "the lowest level of local administration in Cambodia (rural / urban)",
+        "ឃុំ / សង្កាត់"
+      ],
+      [
+        "budget transfer",
+        "money sent from one level of government to another",
+        "ការផ្ទេរថវិកា"
+      ],
+      [
+        "culvert",
+        "a pipe or channel that carries water under a road",
+        "លូ"
+      ],
+      [
+        "procurement",
+        "the official process of buying goods and services",
+        "លទ្ធកម្ម"
+      ],
+      [
+        "favouritism",
+        "unfairly helping one person or group more than others",
+        "បក្ខពួកនិយម"
+      ],
+      [
+        "hold to account",
+        "to make someone explain and take responsibility for their actions",
+        "ទាមទារឱ្យទទួលខុសត្រូវ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Decentralisation reform is based on the principle that",
+        "options": [
+          "all decisions about villages should be made in the capital",
+          "local bodies should collect all their own taxes",
+          "the people closest to a problem usually understand it best",
+          "officials must visit every village before making a decision"
+        ],
+        "answer": 2,
+        "why": "Paragraph 1: “on the principle that <b>the people closest to a problem usually understand it best</b>”. Decisions in the capital describe the old system the reform wants to change; taxes and compulsory visits are not mentioned."
+      },
+      {
+        "q": "In the past, decisions about roads, schools and health centres were often made by officials who",
+        "options": [
+          "had never visited the villages concerned",
+          "lived in the villages concerned",
+          "had been elected by local residents",
+          "received an annual budget transfer"
+        ],
+        "answer": 0,
+        "why": "Paragraph 1: decisions were made in the capital, “often by officials <b>who had never visited the villages concerned</b>”. Living locally, being elected and receiving a budget transfer describe today’s commune councils, not the past."
+      },
+      {
+        "q": "Since the early 2000s, commune and sangkat councils have received",
+        "options": [
+          "staff and money from ministries to manage primary schools",
+          "an annual budget transfer to spend on local priorities",
+          "a fixed list of projects chosen by the capital",
+          "funds that may be used only for school buildings"
+        ],
+        "answer": 1,
+        "why": "Paragraph 2: councils “receive <b>an annual budget transfer to spend on local priorities</b>”. Transferring school management belongs to the later stage for districts and provinces (paragraph 3), and the councils build roads, culverts and wells as well as schools."
+      },
+      {
+        "q": "Residents can raise problems with their councillors directly because",
+        "options": [
+          "the ministries have closed their local offices",
+          "the councillors are appointed by the ministry",
+          "residents are not allowed to write to ministries",
+          "the councillors live in the communities they serve"
+        ],
+        "answer": 3,
+        "why": "Paragraph 2: “<b>Because the councillors live in the communities they serve</b>, residents can raise problems with them directly.” Councillors are elected, not appointed, and the other reasons are not stated."
+      },
+      {
+        "q": "A ministry that transfers a function must also transfer the staff and money to perform it; otherwise",
+        "options": [
+          "local administrations receive duties they cannot carry out",
+          "the ministry gains more influence over the budget",
+          "standards in local schools will certainly rise",
+          "commune councils will lose their annual budget"
+        ],
+        "answer": 0,
+        "why": "Paragraph 3: “otherwise <b>local administrations receive duties they cannot carry out</b>”. Influence over budgets is a reason some ministries are slow to let go, not the result described after “otherwise”."
+      },
+      {
+        "q": "Some ministries have been slow to let go, partly because their officials",
+        "options": [
+          "want districts to have more influence",
+          "believe that districts already have too many staff",
+          "fear that standards will fall",
+          "have never been responsible for primary schools"
+        ],
+        "answer": 2,
+        "why": "Paragraph 3: “partly because their officials <b>fear that standards will fall</b>, and partly because control over budgets brings influence”. Ministries want to keep influence, not give more to districts; the other two endings are not stated."
+      },
+      {
+        "q": "According to paragraph 4, a small district office may",
+        "options": [
+          "have more trained staff than a ministry in the capital",
+          "have only a few trained staff with little experience in planning or financial reporting",
+          "be unable to build roads because it has no money",
+          "refuse to publish its spending to citizens"
+        ],
+        "answer": 1,
+        "why": "Paragraph 4: “A small district office may have <b>only a few trained staff</b>, and they may <b>lack experience in planning, procurement or financial reporting</b>.” The passage does not compare it with ministries or say it has no money or hides its spending."
+      },
+      {
+        "q": "Critics warn that, without proper training and supervision, decentralisation could",
+        "options": [
+          "make local spending easier for citizens to watch",
+          "end waste and favouritism completely",
+          "force ministries to hire more staff in the capital",
+          "move waste and favouritism from the centre to the provinces"
+        ],
+        "answer": 3,
+        "why": "Paragraph 4: critics say it “could simply <b>move waste and favouritism from the centre to the provinces</b>”. Easier watching of local spending is the <i>supporters’</i> argument, and ending waste completely is the opposite of the warning."
+      },
+      {
+        "q": "Supporters argue that local spending is easier for citizens to watch because",
+        "options": [
+          "a family can see whether a project near its home has actually been built",
+          "large national projects are always completed honestly",
+          "district offices publish more reports than ministries do",
+          "local officials have more experience in procurement"
+        ],
+        "answer": 0,
+        "why": "Paragraph 4: “<b>a family can see whether the new road outside its house has actually been built</b>, whereas a large national project is far harder to check.” The passage does not say national projects are honest or that districts publish more, and it says local staff may <i>lack</i> procurement experience."
+      },
+      {
+        "q": "The writer concludes that decentralisation",
+        "options": [
+          "will quickly solve the problem of poor public services",
+          "is not a quick cure but can gradually make government more responsive and more trusted",
+          "should be stopped until every district has enough trained staff",
+          "has failed because ministries refuse to transfer functions"
+        ],
+        "answer": 1,
+        "why": "Paragraph 5: “It is not a quick cure for poor public services. However, … it can make government both more responsive and more trusted <b>over time</b>.” The writer does not call for stopping the reform or say it has failed."
+      }
+    ]
+  },
+  {
     "id": "finding-details-3",
     "title": "Working Outside the Rules",
     "skill": "Finding details",
@@ -2197,6 +2746,189 @@
         ],
         "answer": 2,
         "why": "The passage defines risk reduction and describes village plans [3], infrastructure [4] and the argument for preparation [5] → <b>C</b>. A and B are not stated; D goes beyond the text."
+      }
+    ]
+  },
+  {
+    "id": "true-or-not-stated-3",
+    "title": "The Air We Share",
+    "skill": "True or not stated",
+    "goal": "Decide whether a statement is true, false or not stated, paying attention to who makes a claim, to time words such as still, now and in the past, and to statements that are only partly supported.",
+    "goalKm": "សម្រេចថា សេចក្ដីថ្លែងមួយពិត មិនពិត ឬមិនបានបញ្ជាក់ ដោយយកចិត្តទុកដាក់លើអ្នកដែលអះអាង ពាក្យបង្ហាញពេលវេលា ដូចជា still, now, in the past និងសេចក្ដីថ្លែងដែលត្រឹមត្រូវតែមួយផ្នែក។",
+    "learn": "<p>This passage practises three details that often decide the answer.</p>\n<ul>\n<li><b>Who says it?</b> <i>“Some environmental groups argue that …”</i> tells us what <b>some groups think</b>, not a fact the writer has proved. A statement that turns an opinion into a fact, or gives it to a different group, is not true.</li>\n<li><b>When is it true?</b> Time words change the meaning: <i>still</i> (it continues now), <i>no longer</i> (it has stopped), <i>in the past</i>, <i>today</i>, <i>now</i>. “Farmers <u>still</u> burn crop waste” makes “Farmers have stopped burning crop waste” <b>false</b>.</li>\n<li><b>Is all of it supported?</b> A statement may have two parts. If one part is in the passage but the other part is not, the whole statement is <b>not stated</b>; if the other part contradicts the passage, it is <b>false</b>.</li>\n</ul>\n<p>Some questions give the answer together with a reason, for example <i>“false: officials say cheap sensors are less accurate”</i>. Both the label and the reason must be correct.</p>\n<p>Look at this text: <i>“In the past, many cities had few monitoring stations. Today, low-cost sensors allow citizens to check air quality hour by hour.”</i></p>",
+    "learnKm": "សូមពិនិត្យថា នរណាជាអ្នកនិយាយ (មតិ ឬការពិត) ពាក្យពេលវេលា (still, no longer, in the past) និងថា ផ្នែកទាំងអស់នៃសេចក្ដីថ្លែងមានក្នុងអត្ថបទឬទេ។ បើជម្រើសមានហេតុផលភ្ជាប់ ទាំងចម្លើយ និងហេតុផល ត្រូវតែត្រឹមត្រូវ។",
+    "examples": [
+      [
+        "<b>Text:</b> <i>In the past, many cities had few monitoring stations. Today, low-cost sensors allow citizens to check air quality hour by hour.</i>",
+        "the sentences we compare with"
+      ],
+      [
+        "<b>TRUE:</b> <i>Monitoring stations used to be rare in many cities.</i>",
+        "<i>in the past … few</i> = used to be rare"
+      ],
+      [
+        "<b>FALSE:</b> <i>Citizens still have no way of checking air quality.</i>",
+        "<i>today</i> they can check it hour by hour"
+      ],
+      [
+        "<b>NOT STATED:</b> <i>The new sensors were paid for by the government.</i>",
+        "the text says nothing about who paid"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – an opinion treated as a fact.</b> The passage says <i>some groups argue</i> or <i>officials caution</i>; the statement presents the idea as a proven fact or gives it to everyone.</p>\n<p><b class=\"t\">Trap 2 – the wrong time.</b> The statement moves an event from the past to the present (or the reverse), or turns <i>still</i> into <i>no longer</i>.</p>\n<p><b class=\"t\">Trap 3 – half supported.</b> The first half of the statement is in the passage, so it looks true, but the second half (a cause, a result, a number) is not there.</p>",
+    "passage": "<h3>The Air We Share</h3>\n<p><span class=\"pn\">[1]</span> Air pollution is sometimes described as an invisible problem, but on many mornings in Southeast Asian cities it is easy to see. A grey haze hangs over the streets, and distant buildings disappear from view. The most harmful part of this haze is fine particulate matter, known as PM2.5: particles so small that they can pass deep into the lungs and even enter the bloodstream. Health experts link long exposure to such particles with heart disease, strokes and breathing problems, and children and older people are among those most at risk.</p>\n<p><span class=\"pn\">[2]</span> The sources are varied. In cities, exhaust from motorbikes, cars and trucks is a major contributor, especially from old vehicles and poor-quality fuel. Dust from construction sites and unpaved roads adds to the problem. Outside the cities, farmers in many areas still burn crop waste after the harvest because it is the cheapest way to clear their fields, and households in some places continue to burn rubbish because no collection service reaches them. Factories and brick kilns contribute as well, although their share differs greatly from one place to another.</p>\n<p><span class=\"pn\">[3]</span> Pollution also does not respect borders. During the dry season, smoke from forest and agricultural fires can travel hundreds of kilometres, affecting countries that did not start the fires. ASEAN members recognised this early in the 2000s, when they signed an agreement on transboundary haze pollution that commits them to preventing and monitoring fires and to sharing information. Some environmental groups argue that enforcement has been weak, but the agreement at least provides a framework for cooperation.</p>\n<p><span class=\"pn\">[4]</span> One of the first steps in tackling pollution is simply measuring it. In the past, many cities had few monitoring stations, so residents had little idea how clean or dirty their air was. Today, low-cost sensors and mobile phone applications allow citizens to check air quality hour by hour, and some schools now keep children indoors on days when readings are high. Officials caution, however, that cheap sensors are less accurate than professional equipment and need to be checked regularly.</p>\n<p><span class=\"pn\">[5]</span> Longer-term solutions require action in several sectors at once: stricter emission standards for vehicles, better public transport, regular rubbish collection, and support for farmers who want alternatives to burning, such as machines that collect straw for use as animal feed or compost. None of these is cheap. Yet the cost of doing nothing, measured in hospital visits, lost working days and shortened lives, is likely to be much higher.</p>",
+    "words": [
+      [
+        "haze",
+        "air that is not clear because of smoke, dust or pollution",
+        "ផ្សែងអ័ព្ទ"
+      ],
+      [
+        "particulate matter",
+        "very small pieces of solid material in the air",
+        "ភាគល្អិតធូលីក្នុងខ្យល់"
+      ],
+      [
+        "exposure",
+        "the state of being in contact with something harmful",
+        "ការប៉ះពាល់"
+      ],
+      [
+        "exhaust",
+        "the waste gas that comes out of a vehicle’s engine",
+        "ផ្សែងពីម៉ាស៊ីនយានយន្ត"
+      ],
+      [
+        "kiln",
+        "a large oven for baking bricks or pottery",
+        "ឡដុត (ឥដ្ឋ)"
+      ],
+      [
+        "transboundary",
+        "crossing the border between countries",
+        "ឆ្លងដែន"
+      ],
+      [
+        "enforcement",
+        "making sure that people obey a law or agreement",
+        "ការអនុវត្ត (ច្បាប់ ឬកិច្ចព្រមព្រៀង)"
+      ],
+      [
+        "emission standard",
+        "a legal limit on the pollution a vehicle or factory may produce",
+        "ស្តង់ដារបំភាយឧស្ម័ន"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which statement is TRUE according to paragraph 1?",
+        "options": [
+          "Air pollution can never be seen with the eye.",
+          "Only children are at risk from fine particles.",
+          "PM2.5 particles can pass into the bloodstream.",
+          "Experts have proved that haze causes every case of heart disease."
+        ],
+        "answer": 2,
+        "why": "Paragraph 1: particles “can pass deep into the lungs and <b>even enter the bloodstream</b>”. The haze is “easy to see”; children and older people are “<i>among</i> those most at risk”, not the only ones; experts “link” exposure with heart disease, which is much weaker than “every case”."
+      },
+      {
+        "q": "Which statement is TRUE according to paragraph 2?",
+        "options": [
+          "Some farmers burn crop waste because it is the cheapest way to clear their fields.",
+          "Farmers no longer burn crop waste after the harvest.",
+          "New vehicles are the main source of exhaust pollution.",
+          "Factories produce the same share of pollution everywhere."
+        ],
+        "answer": 0,
+        "why": "Paragraph 2: farmers “<b>still</b> burn crop waste … because it is the cheapest way to clear their fields”. “No longer” contradicts “still”; the text blames <i>old</i> vehicles; and the factories’ share “differs greatly from one place to another”."
+      },
+      {
+        "q": "The passage does NOT state that",
+        "options": [
+          "dust from unpaved roads adds to air pollution",
+          "some households burn rubbish because no collection service reaches them",
+          "brick kilns contribute to air pollution",
+          "construction companies are fined when they produce too much dust"
+        ],
+        "answer": 3,
+        "why": "Dust from roads, the burning of rubbish and brick kilns are all in paragraph 2. Construction dust is mentioned, but <b>fines</b> for construction companies are not mentioned anywhere, so this is not stated."
+      },
+      {
+        "q": "Which statement is TRUE according to paragraph 3?",
+        "options": [
+          "The ASEAN haze agreement was signed in the 1990s.",
+          "Smoke from fires can affect countries that did not start the fires.",
+          "All environmental groups agree that the agreement is strictly enforced.",
+          "The agreement requires countries to pay compensation for smoke."
+        ],
+        "answer": 1,
+        "why": "Paragraph 3: smoke can travel hundreds of kilometres, “<b>affecting countries that did not start the fires</b>”. The agreement was signed “early in the 2000s”; some groups say enforcement “has been <i>weak</i>”; compensation is not mentioned."
+      },
+      {
+        "q": "“Some environmental groups believe that enforcement of the haze agreement has been weak.” According to the passage, this statement is",
+        "options": [
+          "true: the passage reports this view of some environmental groups",
+          "false: the passage says enforcement has been strong",
+          "not stated: the passage does not mention enforcement",
+          "false: the passage says all ASEAN members disagree with these groups"
+        ],
+        "answer": 0,
+        "why": "Paragraph 3: “<b>Some environmental groups argue that enforcement has been weak</b>.” The statement reports their opinion, so it is true. The passage never says enforcement is strong or that member states disagree with the groups."
+      },
+      {
+        "q": "“Monitoring stations used to be rare in many cities.” According to paragraph 4, this statement is",
+        "options": [
+          "false: cities have always had many monitoring stations",
+          "true: in the past, many cities had few monitoring stations",
+          "not stated: the passage talks only about low-cost sensors",
+          "false: the passage says the stations were closed"
+        ],
+        "answer": 1,
+        "why": "Paragraph 4: “<b>In the past, many cities had few monitoring stations</b>” – the same meaning as “used to be rare”. The passage does talk about stations, and it says nothing about them being closed."
+      },
+      {
+        "q": "“Low-cost sensors are as accurate as professional equipment.” According to paragraph 4, this statement is",
+        "options": [
+          "true: sensors show air quality hour by hour",
+          "not stated: the passage does not compare the two kinds of equipment",
+          "false: officials say cheap sensors are less accurate",
+          "true: schools rely on sensors to protect children"
+        ],
+        "answer": 2,
+        "why": "Paragraph 4: “Officials caution, however, that <b>cheap sensors are less accurate than professional equipment</b>.” The passage does compare them, so “not stated” is wrong, and hourly readings say nothing about accuracy."
+      },
+      {
+        "q": "“Mobile phone applications have reduced the level of air pollution in cities.” According to the passage, this statement is",
+        "options": [
+          "true: the applications let citizens check air quality",
+          "false: the passage says pollution has risen because of mobile phones",
+          "true: schools keep children indoors because of the applications",
+          "not stated: the passage says the applications show air quality, not that they reduce pollution"
+        ],
+        "answer": 3,
+        "why": "The applications “allow citizens to <b>check</b> air quality hour by hour”. Checking is not reducing, and the passage gives no information about whether pollution has fallen or risen because of them, so the statement is <b>not stated</b>."
+      },
+      {
+        "q": "Which statement is TRUE according to paragraph 5?",
+        "options": [
+          "The long-term solutions are cheap to introduce.",
+          "Farmers will be forced by law to stop burning straw.",
+          "The writer thinks that doing nothing will probably cost more than the solutions.",
+          "Better public transport has already replaced most motorbikes."
+        ],
+        "answer": 2,
+        "why": "Paragraph 5: “None of these is cheap. Yet <b>the cost of doing nothing … is likely to be much higher</b>.” The solutions are “not cheap”; the writer suggests <i>support</i> for farmers who want alternatives, not a law; and nothing says public transport has replaced motorbikes."
+      },
+      {
+        "q": "What is the main idea of the passage?",
+        "options": [
+          "Air pollution is caused mainly by farmers who burn crop waste.",
+          "Low-cost sensors have solved the problem of dirty air.",
+          "The ASEAN haze agreement has ended pollution across borders.",
+          "Air pollution has many sources, crosses borders and needs action in several sectors at once."
+        ],
+        "answer": 3,
+        "why": "The passage describes health effects (1), several sources (2), cross-border smoke (3), measurement (4) and solutions “in several sectors at once” (5). Farmers are one source among many, sensors only measure, and the agreement is a framework, not a solution that ended the problem."
       }
     ]
   },
@@ -2750,6 +3482,189 @@
     ]
   },
   {
+    "id": "words-from-context-4",
+    "title": "Paying to Keep Forests Standing",
+    "skill": "Words from context",
+    "goal": "Work out the meaning of technical terms and short expressions in a specialised text, using the writer’s own explanation, the example that follows and the logic of the argument.",
+    "goalKm": "ស្វែងយល់អត្ថន័យនៃពាក្យបច្ចេកទេស និងកន្សោមខ្លីៗក្នុងអត្ថបទជំនាញ ដោយប្រើការពន្យល់របស់អ្នកនិពន្ធ ឧទាហរណ៍ដែលតាមក្រោយ និងតក្កវិជ្ជានៃអំណះអំណាង។",
+    "learn": "<p>Specialised texts (on climate, finance or law) use <b>technical terms</b>: ordinary-looking words with a special meaning in that field, such as <i>leakage</i> or <i>buffer</i>. Writers know readers may not know them, so they usually explain them.</p>\n<ul>\n<li><b>Explanation after a dash or colon:</b> <i>“to offset part of the pollution – balancing it with an equal reduction somewhere else”.</i></li>\n<li><b>An “if … then” example:</b> the writer describes a situation that shows the problem the term names. Ask: <i>What goes wrong in this example?</i> That is the meaning.</li>\n<li><b>A summary sentence:</b> after the example, a short sentence often repeats the idea in simple words (<i>“the damage has simply been displaced”</i>).</li>\n<li><b>Pairs of opposites:</b> <i>conservative rather than inflated</i> – if you know one word, the other has the opposite meaning.</li>\n</ul>\n<p>Be careful: a technical term often has a <b>familiar everyday meaning</b> (a <i>leakage</i> of water, a <i>conservative</i> politician). In this kind of text, the everyday meaning is usually the trap.</p>\n<p>Look at this text: <i>“A project may stop logging inside its boundary, only for the loggers to move a few kilometres away. This is called leakage.”</i></p>",
+    "learnKm": "អត្ថបទជំនាញប្រើពាក្យបច្ចេកទេស ដែលមើលទៅដូចពាក្យធម្មតា តែមានន័យពិសេស។ ចូររកការពន្យល់ក្រោយសញ្ញា – ឬ : ឧទាហរណ៍ «បើ… នោះ…» និងពាក្យផ្ទុយគ្នា។ ប្រយ័ត្ន៖ អត្ថន័យប្រចាំថ្ងៃរបស់ពាក្យ ច្រើនតែជាអន្ទាក់។",
+    "examples": [
+      [
+        "<i>… and so <b>offset</b> part of the pollution it produces – balancing it with an equal reduction somewhere else.</i>",
+        "dash + explanation → to balance one thing against another"
+      ],
+      [
+        "<i>Loggers move a few kilometres away and cut another forest. The damage has been <b>displaced</b>.</i>",
+        "the example shows the meaning → moved to another place"
+      ],
+      [
+        "<i>Use <b>conservative</b> baselines rather than <u>inflated</u> ones.</i>",
+        "opposite of “inflated” → careful, not exaggerated"
+      ],
+      [
+        "<b>Trap:</b> <i>leakage = water escaping from a pipe</i>",
+        "the everyday meaning does not fit a text about forests"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the everyday meaning.</b> The option gives the meaning the word has in daily life (a leaking pipe, a political party), not its meaning in this field.</p>\n<p><b class=\"t\">Trap 2 – a related word from the same text.</b> The option names something else in the passage (rangers, satellites, mountains) that appears near the term but is not its meaning.</p>\n<p><b class=\"t\">Trap 3 – the example instead of the meaning.</b> The option describes one example (a forest on a steep mountain) instead of the general idea the term names.</p>",
+    "passage": "<h3>Paying to Keep Forests Standing</h3>\n<p><span class=\"pn\">[1]</span> Forests absorb carbon dioxide from the atmosphere and store it in their trunks, roots and soil. When they are cleared or burned, much of that carbon is released again, adding to global warming. Forest carbon projects try to turn this simple fact into money. The idea is that a company or government that cannot yet eliminate its own emissions can pay to protect a forest elsewhere, and so offset part of the pollution it produces – balancing it with an equal reduction somewhere else.</p>\n<p><span class=\"pn\">[2]</span> The payment is made through carbon credits. Each credit represents one tonne of carbon dioxide that has been kept out of the atmosphere. To earn credits, a project must first establish a baseline: an estimate of how much forest would have been lost if the project had never existed. Only the difference between this baseline and what actually happens can be sold. In Cambodia and several neighbouring countries, projects of this kind have funded ranger patrols, community land-use planning and small grants for villages that agree to protect nearby forest.</p>\n<p><span class=\"pn\">[3]</span> Critics, however, have raised serious doubts about some projects. The first concerns additionality. If a forest was never in danger – because it lies on a steep mountain far from any road, for example – then protecting it changes nothing, and the credits it produces are, in effect, worthless. The second concern is leakage. A project may stop logging inside its boundary, only for the loggers to move a few kilometres away and cut down another forest instead. In that case the carbon has not been saved; the damage has simply been displaced.</p>\n<p><span class=\"pn\">[4]</span> A third problem is permanence. Carbon stored in a tree is valuable only if it stays there. A forest that is protected for ten years and then cleared offers little lasting benefit, and fires or illegal clearing can undo years of careful work in a few days. For this reason, many projects hold back a proportion of their credits in a reserve, sometimes called a buffer, which can be cancelled if part of the forest is lost.</p>\n<p><span class=\"pn\">[5]</span> Supporters concede that the system has flaws, yet they argue that it remains one of the few ways of channelling significant money into forest protection. To be credible, they say, projects must be checked by independent auditors, use conservative baselines rather than inflated ones, and share the benefits fairly with the communities who live in and around the forest. Without the trust of those communities, no amount of satellite monitoring is likely to keep the trees standing.</p>",
+    "words": [
+      [
+        "absorb",
+        "to take in a gas or liquid",
+        "ស្រូបយក"
+      ],
+      [
+        "carbon credit",
+        "a certificate that represents one tonne of carbon dioxide kept out of the air",
+        "ឥណទានកាបូន"
+      ],
+      [
+        "offset",
+        "to balance one thing with an equal amount of something else",
+        "ទូទាត់ / បង្គ្រប់"
+      ],
+      [
+        "baseline",
+        "a starting estimate used for comparison",
+        "កម្រិតមូលដ្ឋាន (សម្រាប់ប្រៀបធៀប)"
+      ],
+      [
+        "ranger",
+        "a person whose job is to guard a forest or park",
+        "ឆ្មាំព្រៃ"
+      ],
+      [
+        "logging",
+        "cutting down trees for wood",
+        "ការកាប់ឈើ"
+      ],
+      [
+        "auditor",
+        "a person who officially checks records and claims",
+        "សវនករ"
+      ],
+      [
+        "flaw",
+        "a weakness or mistake",
+        "ចំណុចខ្វះខាត"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "In paragraph 1, the word <u>offset</u> is closest in meaning to",
+        "options": [
+          "increase the amount of",
+          "balance with an equal amount of something else",
+          "report officially to the government",
+          "start producing again"
+        ],
+        "answer": 1,
+        "why": "The writer explains the word after the dash: “<b>balancing it with an equal reduction somewhere else</b>”. Paying to protect a forest is meant to cancel out pollution, not increase it or report it."
+      },
+      {
+        "q": "In paragraph 2, a <u>baseline</u> is",
+        "options": [
+          "an estimate of what would have happened without the project",
+          "the edge of the forest that the project protects",
+          "the lowest price at which a credit can be sold",
+          "the number of rangers a project employs"
+        ],
+        "answer": 0,
+        "why": "The colon introduces the definition: “<b>an estimate of how much forest would have been lost if the project had never existed</b>”. It is not a physical line, a price or a number of staff."
+      },
+      {
+        "q": "Based on paragraph 3, a project shows <u>additionality</u> when",
+        "options": [
+          "it plants additional trees every year",
+          "it sells additional credits to new buyers",
+          "it protects forest on a steep mountain far from any road",
+          "it protects forest that would probably have been lost without it"
+        ],
+        "answer": 3,
+        "why": "The example shows the opposite case: a forest “never in danger” gains nothing from protection, so its credits are worthless. Additionality therefore means the project <b>makes a real difference</b>. The mountain forest is the example of <i>no</i> additionality."
+      },
+      {
+        "q": "In paragraph 3, the phrase <u>in effect</u> means",
+        "options": [
+          "by law",
+          "in the future",
+          "in reality, even if not officially",
+          "only partly"
+        ],
+        "answer": 2,
+        "why": "The credits still exist on paper, but because they change nothing they are “<b>in reality</b>” worthless. The sentence is about what is really true, not about the law, the future or a part."
+      },
+      {
+        "q": "As used in paragraph 3, <u>leakage</u> refers to",
+        "options": [
+          "forest destruction moving from a protected area to an unprotected one",
+          "water escaping from a pipe or container",
+          "the theft of carbon credits from a project",
+          "secret information becoming public"
+        ],
+        "answer": 0,
+        "why": "The writer gives the example at once: loggers stop inside the boundary but “move a few kilometres away and cut down another forest”. Water, theft and secret information are everyday meanings that do not fit a forest project."
+      },
+      {
+        "q": "In paragraph 3, the word <u>displaced</u> is closest in meaning to",
+        "options": [
+          "stopped completely",
+          "moved to another place",
+          "reduced by half",
+          "reported to the police"
+        ],
+        "answer": 1,
+        "why": "The damage has not been saved but “<b>moved</b>” a few kilometres away with the loggers. “Stopped completely” is the opposite of the writer’s point."
+      },
+      {
+        "q": "In paragraph 4, <u>permanence</u> means",
+        "options": [
+          "official permission to cut trees",
+          "the speed at which trees grow",
+          "the quality of lasting for a long time",
+          "the cost of protecting a forest"
+        ],
+        "answer": 2,
+        "why": "The next sentences explain it: carbon is valuable “only if it stays there”, and a forest protected for ten years and then cleared “offers little <b>lasting</b> benefit”. Permission, growth and cost are not the idea."
+      },
+      {
+        "q": "In paragraph 4, a <u>buffer</u> is",
+        "options": [
+          "a strip of land around a protected forest",
+          "a fire that clears part of the forest",
+          "a group of villages that protect the forest",
+          "a reserve of credits that can be cancelled if part of the forest is lost"
+        ],
+        "answer": 3,
+        "why": "The sentence says “a reserve, sometimes called a buffer, which can be cancelled if part of the forest is lost” – a reserve of <b>credits</b>. A strip of land is the everyday meaning (a “buffer zone”), which does not fit “cancelled”."
+      },
+      {
+        "q": "In paragraph 5, <u>conservative</u> baselines are",
+        "options": [
+          "careful estimates that do not exaggerate the threat to the forest",
+          "baselines chosen by a political party",
+          "old-fashioned methods of measuring forests",
+          "estimates that make the expected forest loss as large as possible"
+        ],
+        "answer": 0,
+        "why": "The writer contrasts conservative baselines with “inflated ones”. Inflated means made bigger than it really is, so conservative means <b>careful and not exaggerated</b>. The last option describes an inflated baseline; politics and old-fashioned methods are everyday meanings."
+      },
+      {
+        "q": "Which statement best expresses the main idea of the passage?",
+        "options": [
+          "Forest carbon projects are a perfect solution to climate change.",
+          "Satellite monitoring alone can keep forests standing.",
+          "Forest carbon credits should be banned because they are worthless.",
+          "Forest carbon projects can pay for protection, but only if problems such as additionality, leakage and permanence are managed."
+        ],
+        "answer": 3,
+        "why": "The passage explains how credits work (1–2), describes three problems (3–4) and ends with what makes projects credible (5). Supporters “concede that the system has flaws”, so it is not perfect; the writer says satellites alone are not enough; and only credits from forests never in danger are called worthless."
+      }
+    ]
+  },
+  {
     "id": "true-or-not-stated-4",
     "title": "Government Services on a Screen",
     "skill": "True or not stated",
@@ -3299,6 +4214,189 @@
     ]
   },
   {
+    "id": "simple-inference-4",
+    "title": "Data That Belongs to Everyone",
+    "skill": "Simple inference",
+    "goal": "Infer the likely reasons, feelings and results behind the events in a text by linking clues from different paragraphs, and reject conclusions that the text does not support.",
+    "goalKm": "សន្និដ្ឋានពីមូលហេតុ អារម្មណ៍ និងលទ្ធផលដែលទំនងជាកើតមាន នៅពីក្រោយព្រឹត្តិការណ៍ក្នុងអត្ថបទ ដោយភ្ជាប់តម្រុយពីកថាខណ្ឌផ្សេងៗគ្នា ហើយបដិសេធការសន្និដ្ឋានដែលអត្ថបទមិនគាំទ្រ។",
+    "learn": "<p>Many inference questions ask <b>why</b> something probably happened, <b>how</b> a person probably feels, or <b>what</b> will probably happen next. The text does not say it directly, but it gives enough clues.</p>\n<ul>\n<li><b>Link paragraphs.</b> A problem in one paragraph often explains a solution in a later one. If paragraph 4 says staff fear being blamed for errors, and paragraph 5 says successful countries do not punish staff for errors, you can infer <i>why</i> they do not punish them.</li>\n<li><b>Look at cause and result in a story.</b> <i>She raised the matter at a meeting, and within two months the books arrived.</i> The text does not say “because”, but the order and timing suggest a link.</li>\n<li><b>Use descriptive words.</b> <i>with good connections</i>, <i>reluctant</i>, <i>admitted</i> tell you about people’s situation or feelings.</li>\n<li><b>Choose the careful option.</b> The correct inference is usually modest: <i>probably</i>, <i>may</i>, <i>suggests</i>. An option that accuses someone or predicts something dramatic usually goes too far.</li>\n</ul>\n<p>Look at this text: <i>“The director later admitted that, before the figures were published, nobody outside his department had ever asked about them.”</i></p>",
+    "learnKm": "សំណួរសន្និដ្ឋានច្រើនសួរថា ហេតុអ្វី អ្នកណាមានអារម្មណ៍យ៉ាងណា ឬអ្វីនឹងកើតឡើង។ ចូរភ្ជាប់តម្រុយពីកថាខណ្ឌផ្សេងៗ ពិនិត្យលំដាប់ហេតុ និងផល ហើយជ្រើសជម្រើសដែលប្រុងប្រយ័ត្ន មិនមែនជម្រើសដែលចោទប្រកាន់ ឬទាយហួសហេតុ។",
+    "examples": [
+      [
+        "<i>Nobody outside his department <u>had ever asked</u> about the figures.</i>",
+        "clue: before publication, no one checked the figures from outside"
+      ],
+      [
+        "<b>Safe inference:</b> <i>Publishing the figures made outside checking possible.</i>",
+        "follows from the clue and from the story of the textbooks"
+      ],
+      [
+        "<b>Too far:</b> <i>The director had stolen the textbook money.</i>",
+        "an accusation with no evidence in the text"
+      ],
+      [
+        "<b>Stated, not inferred:</b> <i>The office posted school budgets on its website.</i>",
+        "the text says this directly"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – an accusation.</b> The option blames a person (theft, lying, hiding things on purpose) when the text only shows a problem, not who caused it or why.</p>\n<p><b class=\"t\">Trap 2 – one paragraph only.</b> The option fits the paragraph in the question but ignores a clue in another paragraph that gives the real reason.</p>\n<p><b class=\"t\">Trap 3 – a stated fact.</b> The option simply repeats the text. It is true, but the question asks what is <b>suggested</b>.</p>",
+    "passage": "<h3>Data That Belongs to Everyone</h3>\n<p><span class=\"pn\">[1]</span> Governments collect enormous amounts of information: budgets, school results, road plans, hospital waiting times and the contracts they sign with private companies. For most of history, this information stayed inside ministries, available only to officials and, occasionally, to researchers with good connections. The open data movement argues that much of it should be published online, free of charge and in formats that anyone can download and analyse, unless there is a clear reason, such as privacy or national security, to keep it closed.</p>\n<p><span class=\"pn\">[2]</span> Advocates give several reasons. Citizens and journalists can use published data to check how public money is spent. Businesses can build useful services: a mobile application that shows bus routes and times, for instance, depends on transport data that only the government holds. Within government itself, departments that once had to send formal letters to request each other’s figures can simply download them.</p>\n<p><span class=\"pn\">[3]</span> A case from one provincial education office shows how this can work in practice. When the office began posting each school’s annual budget on its website, a retired teacher in a small town compared the figures with what she saw at her local primary school. The budget listed funds for new textbooks, yet the children were still sharing old ones. She raised the matter at a commune meeting, and within two months the books arrived. The office’s director later admitted that, before the figures were published, nobody outside his department had ever asked about them.</p>\n<p><span class=\"pn\">[4]</span> Publishing data is not, however, as simple as uploading files. Many datasets are incomplete, out of date or recorded in inconsistent ways, and staff may worry that errors will be exposed and blamed on them. Some officials still treat information as a private resource that gives them influence, and they are reluctant to share it even with other departments. A dataset that nobody understands is also of little use: tables full of codes and abbreviations, with no explanation, may technically be “open” while remaining closed in practice.</p>\n<p><span class=\"pn\">[5]</span> Countries that have made progress usually start small. They choose a few datasets that the public is genuinely interested in, publish them regularly, and invite users to report mistakes rather than punishing the staff who made them. Over time, the habit of openness spreads. As one data officer put it, “The first file is the hardest. After that, people start asking why the rest is still locked away.”</p>",
+    "words": [
+      [
+        "format",
+        "the way in which information is arranged or stored, for example in a file",
+        "ទម្រង់"
+      ],
+      [
+        "privacy",
+        "the right to keep personal information secret",
+        "ឯកជនភាព"
+      ],
+      [
+        "advocate",
+        "a person who publicly supports an idea or policy",
+        "អ្នកគាំទ្រ / អ្នកតស៊ូមតិ"
+      ],
+      [
+        "dataset",
+        "a collection of related data, such as a table of figures",
+        "សំណុំទិន្នន័យ"
+      ],
+      [
+        "inconsistent",
+        "not done in the same way each time",
+        "មិនស៊ីសង្វាក់គ្នា"
+      ],
+      [
+        "reluctant",
+        "not willing to do something",
+        "ស្ទាក់ស្ទើរ"
+      ],
+      [
+        "abbreviation",
+        "a short form of a word or phrase",
+        "អក្សរកាត់"
+      ],
+      [
+        "genuinely",
+        "really; truly",
+        "ពិតប្រាកដ"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What can be inferred from paragraph 1 about access to government information in the past?",
+        "options": [
+          "Most government information was published in newspapers.",
+          "Getting information sometimes depended on personal relationships rather than on clear rules.",
+          "Researchers were never allowed to see any government information.",
+          "All information was free to every citizen."
+        ],
+        "answer": 1,
+        "why": "Information was available “occasionally, to researchers <b>with good connections</b>”. This suggests access depended on who you knew. “Occasionally” shows researchers sometimes did see it, so “never” is too strong, and information “stayed inside ministries”, so it was not published or free to all."
+      },
+      {
+        "q": "What does the example of the bus application in paragraph 2 suggest?",
+        "options": [
+          "The government should build all mobile applications itself.",
+          "Bus companies refuse to tell passengers their routes.",
+          "Some useful private services cannot exist unless the government shares its data.",
+          "Most citizens prefer buses to private cars."
+        ],
+        "answer": 2,
+        "why": "The application “depends on transport data that <b>only the government holds</b>”, so without published data the service could not be built. The text says businesses build it, not the government, and nothing is said about bus companies refusing or about citizens’ preferences."
+      },
+      {
+        "q": "What can be inferred about how departments shared figures before open data?",
+        "options": [
+          "The process was slow and formal.",
+          "Departments never needed each other’s figures.",
+          "Departments already shared all their figures freely.",
+          "Departments sold their figures to one another."
+        ],
+        "answer": 0,
+        "why": "Departments “once had to send <b>formal letters</b> to request each other’s figures”, while now they “can simply download them”. This suggests the old process was slow and formal. The fact that they requested figures shows they did need them; nothing suggests selling."
+      },
+      {
+        "q": "Why did the new textbooks probably arrive within two months?",
+        "options": [
+          "The retired teacher paid for the books herself.",
+          "The school had never received any budget before.",
+          "The commune council printed the books itself.",
+          "Public attention to the difference between the budget and reality pushed officials to act."
+        ],
+        "answer": 3,
+        "why": "The teacher compared the published budget with the old books, “raised the matter at a commune meeting, and within two months the books arrived”. The order of events suggests her public question led to action. There is no evidence that she or the council provided the books, and the school did have a budget."
+      },
+      {
+        "q": "What does the director’s admission that “nobody outside his department had ever asked” about the figures suggest?",
+        "options": [
+          "The director had stolen the money for the textbooks.",
+          "Before publication, there was little outside checking of how the money was used.",
+          "The retired teacher used to work in his department.",
+          "The published figures contained many errors."
+        ],
+        "answer": 1,
+        "why": "If nobody outside had asked, nobody outside had been checking. The text gives no evidence of theft – it does not explain why the books were late – and says nothing about the teacher’s former workplace or errors in these figures."
+      },
+      {
+        "q": "What can be inferred about officials who treat information as “a private resource that gives them influence”?",
+        "options": [
+          "They may expect to lose some influence if the data becomes open.",
+          "They want their data to be published as quickly as possible.",
+          "They are criminals who should be dismissed.",
+          "They do not know how to use a computer."
+        ],
+        "answer": 0,
+        "why": "If information gives them influence and they are “<b>reluctant</b> to share it”, they probably fear that sharing would reduce that influence. Wanting quick publication is the opposite; calling them criminals or saying they cannot use a computer goes beyond the text."
+      },
+      {
+        "q": "The phrase “may technically be ‘open’ while remaining closed in practice” suggests that",
+        "options": [
+          "codes and abbreviations should be banned by law",
+          "the data is still kept secret by password",
+          "publishing data is not enough if people cannot understand it",
+          "the government’s website does not work"
+        ],
+        "answer": 2,
+        "why": "The sentence is about “tables full of codes and abbreviations, with no explanation”. Such data is published (“open”) but useless to readers (“closed in practice”). The text does not mention a law, passwords or a broken website."
+      },
+      {
+        "q": "Why do successful countries probably invite users to report mistakes rather than punish staff?",
+        "options": [
+          "Users are better than staff at collecting data.",
+          "Mistakes in published data are not important.",
+          "Staff in these countries never make mistakes.",
+          "Staff are more willing to publish data when they do not fear being blamed for errors."
+        ],
+        "answer": 3,
+        "why": "Paragraph 4 says staff “may worry that errors will be exposed and blamed on them”. Removing punishment in paragraph 5 answers this worry, so it probably makes staff more willing to publish. Inviting users to <i>report</i> mistakes shows that mistakes matter and do happen."
+      },
+      {
+        "q": "What does the data officer’s comment “The first file is the hardest” suggest?",
+        "options": [
+          "The first file always contains the most important information.",
+          "Most government data should remain locked away.",
+          "Once some data is published, public demand for more data tends to grow.",
+          "Later files are technically more difficult to publish."
+        ],
+        "answer": 2,
+        "why": "“After that, <b>people start asking why the rest is still locked away</b>.” Publication creates demand for more openness. The officer says the first file is the hardest, so later ones are easier, not harder, and nothing says the first file is the most important."
+      },
+      {
+        "q": "Which statement best expresses the main idea of the passage?",
+        "options": [
+          "All government information should be published, including private data.",
+          "Open government data can improve accountability and services, but making it useful requires effort and a change in attitudes.",
+          "Open data has already solved the problem of wasted public money.",
+          "Officials always refuse to share information with the public."
+        ],
+        "answer": 1,
+        "why": "The passage gives benefits (2), an example (3), difficulties of quality and attitude (4) and a gradual way forward (5). Paragraph 1 makes exceptions for privacy and security, the textbook case is one example rather than a complete solution, and only “some officials” are reluctant."
+      }
+    ]
+  },
+  {
     "id": "words-from-context-5",
     "title": "The Future of the Garment Industry",
     "skill": "Words from context",
@@ -3844,6 +4942,189 @@
         ],
         "answer": 2,
         "why": "“That requires measuring success not only by the volume of goods carried but also by…” → <b>C</b>. The writer does not apologise or say corridors have failed (“solved only part of the problem”)."
+      }
+    ]
+  },
+  {
+    "id": "order-of-events-5",
+    "title": "A Card Instead of a Cow",
+    "skill": "Order of events",
+    "goal": "Follow the order of events in a story that moves backwards and forwards in time, using words such as earlier, prior to, following, meanwhile, until and since then, and recognise events that happen at the same time.",
+    "goalKm": "តាមដានលំដាប់ព្រឹត្តិការណ៍ក្នុងរឿងដែលលោតទៅមុខ និងថយក្រោយតាមពេលវេលា ដោយប្រើពាក្យ earlier, prior to, following, meanwhile, until, since then ហើយស្គាល់ព្រឹត្តិការណ៍ដែលកើតឡើងក្នុងពេលតែមួយ។",
+    "learn": "<p>Stories in newspapers and reports often begin with a dramatic moment and then <b>go back</b> to explain how it happened. You must rebuild the real timeline.</p>\n<ul>\n<li><b>Going back:</b> <i>three years earlier</i>, <i>eighteen months before</i>, <i>prior to</i> + <i>-ing</i>, and the past perfect (<i>she had made a decision</i>) take you to an earlier time.</li>\n<li><b>Going forward:</b> <i>following</i> (= after), <i>a month later</i>, <i>since then</i>, <i>now</i>.</li>\n<li><b>At the same time:</b> <i>meanwhile</i>, <i>while</i>, <i>during</i>. These events are not “before” or “after” each other.</li>\n<li><b>Waiting for something:</b> <i>She had to wait <u>until</u> a nurse telephoned</i> = the phone call came first, then she could continue.</li>\n</ul>\n<p><b>Tip:</b> make a short timeline with the clear dates or ages first (three years ago, eighteen months ago, last year), then put the other events between them.</p>\n<p>Look at this text: <i>“Following a short meeting at the commune office, she registered her household. Her card arrived about a month later. Meanwhile, the officer added the family’s details to a database.”</i></p>",
+    "learnKm": "រឿងច្រើនចាប់ផ្ដើមពីព្រឹត្តិការណ៍សំខាន់ ហើយត្រឡប់ទៅពន្យល់ពីអតីតកាល។ ចូរសង្កេតពាក្យ earlier, prior to (មុន), following, since then (ក្រោយ) និង meanwhile (ក្នុងពេលជាមួយគ្នា) ហើយគូសបន្ទាត់ពេលវេលាខ្លីមួយ។",
+    "examples": [
+      [
+        "<i><u>Three years earlier</u>, a similar stay for her father had forced the family to sell two cows.</i>",
+        "the father’s stay happened <b>before</b> the story that opens the text"
+      ],
+      [
+        "<i><u>Following</u> a short meeting, she registered her household.</i>",
+        "meeting → registration"
+      ],
+      [
+        "<i>Her card arrived a month later. <u>Meanwhile</u>, the officer added her details to a database.</i>",
+        "the database entry and the wait for the card happened at the same time"
+      ],
+      [
+        "<i>She had to wait <u>until</u> a nurse telephoned the district office.</i>",
+        "phone call first, then her membership was confirmed"
+      ]
+    ],
+    "trap": "<p><b class=\"t\">Trap 1 – the first paragraph is not the first event.</b> The story opens with the hospital stay, but many events in later paragraphs happened before it.</p>\n<p><b class=\"t\">Trap 2 – “meanwhile” read as “after”.</b> Events joined by <i>meanwhile</i> or <i>during</i> happen at the same time; an option that puts one after the other is wrong.</p>\n<p><b class=\"t\">Trap 3 – “until” reversed.</b> In “she waited until the nurse telephoned”, the waiting ended when the call was made. The call did not come after she was served.</p>",
+    "passage": "<h3>A Card Instead of a Cow</h3>\n<p><span class=\"pn\">[1]</span> When Srey Pov was admitted to the provincial hospital with a serious infection last year, her first question to the nurse was not about her illness but about the cost. Three years earlier, a similar stay for her father had forced the family to sell two cows and borrow money from a neighbour. This time, however, she handed over a small plastic card, and the cashier’s office did not ask her for any payment.</p>\n<p><span class=\"pn\">[2]</span> The card was the result of a decision she had made eighteen months before. Srey Pov sells vegetables in a district market, and like most informal workers she has no employer to provide health cover. Prior to joining a voluntary community health insurance scheme, she had heard about it several times from a health centre volunteer but had dismissed it as a waste of money for someone who rarely fell ill. What changed her mind was her father’s hospital debt, which took the family almost two years to repay.</p>\n<p><span class=\"pn\">[3]</span> Joining was straightforward. Following a short meeting at the commune office, where an officer explained which treatments were covered and which were not, she registered her household and paid the first monthly contribution. A photograph was taken, and her card arrived about a month later. Meanwhile, the officer added the family’s details to a database shared with the district health centre and the provincial hospital, so that staff there could check their membership.</p>\n<p><span class=\"pn\">[4]</span> In the months before her illness, the scheme was not without frustrations. During her first visit to the health centre, the card reader was not working, and she had to wait until a nurse telephoned the district office to confirm her membership. On another occasion, she was told that a particular medicine was not covered, and she had to pay for it herself. She complained to the volunteer, who explained the rules again and passed her comment on to the scheme’s managers.</p>\n<p><span class=\"pn\">[5]</span> Srey Pov stayed in hospital for five days. On the day she was discharged, the hospital sent its bill directly to the insurance scheme rather than to her. Since then, she has persuaded two of her neighbours to join, and she has begun attending the commune’s quarterly meetings on health. “I used to think insurance was for rich people,” she says. “Now I think it is for people who cannot afford to be ill.”</p>",
+    "words": [
+      [
+        "admit",
+        "to accept someone into a hospital as a patient",
+        "ទទួលចូលសម្រាកព្យាបាល"
+      ],
+      [
+        "informal worker",
+        "a person who works without an official contract or employer, such as a market seller",
+        "កម្មករក្រៅប្រព័ន្ធ"
+      ],
+      [
+        "health cover",
+        "insurance that pays for medical treatment",
+        "ការធានារ៉ាប់រងសុខភាព"
+      ],
+      [
+        "voluntary",
+        "done by choice, not because you must",
+        "ស្ម័គ្រចិត្ត"
+      ],
+      [
+        "dismiss",
+        "to decide that something is not worth considering",
+        "មិនយកចិត្តទុកដាក់ / ច្រានចោល"
+      ],
+      [
+        "contribution",
+        "a regular payment into an insurance scheme",
+        "ភាគទាន"
+      ],
+      [
+        "discharge",
+        "to allow a patient to leave hospital",
+        "អនុញ្ញាតឱ្យចេញពីមន្ទីរពេទ្យ"
+      ],
+      [
+        "quarterly",
+        "happening four times a year",
+        "ប្រចាំត្រីមាស"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which of these events happened first?",
+        "options": [
+          "Srey Pov joined the insurance scheme.",
+          "Srey Pov was admitted with an infection.",
+          "Srey Pov’s father stayed in hospital.",
+          "Srey Pov received her insurance card."
+        ],
+        "answer": 2,
+        "why": "The father’s stay was “<b>three years earlier</b>” than Srey Pov’s own admission. She joined only eighteen months before her admission, and the card came after she joined."
+      },
+      {
+        "q": "Which event led Srey Pov to change her mind about joining the scheme?",
+        "options": [
+          "her family’s debt from her father’s hospital stay",
+          "a talk with the scheme’s managers",
+          "her own admission to the provincial hospital",
+          "a poster in the health centre"
+        ],
+        "answer": 0,
+        "why": "Paragraph 2: “<b>What changed her mind was her father’s hospital debt</b>.” Her own admission came eighteen months <i>after</i> she joined, so it could not have caused the decision."
+      },
+      {
+        "q": "What had Srey Pov thought about the scheme before she joined it?",
+        "options": [
+          "She thought it was only for informal workers.",
+          "She thought it was too difficult to join.",
+          "She thought her employer would pay for it.",
+          "She thought it was a waste of money for someone who was rarely ill."
+        ],
+        "answer": 3,
+        "why": "“<b>Prior to joining</b> … she had dismissed it as a waste of money for someone who rarely fell ill.” She has no employer, and the passage later says joining was “straightforward”."
+      },
+      {
+        "q": "What did Srey Pov do immediately after the meeting at the commune office?",
+        "options": [
+          "She received her card.",
+          "She registered her household and paid her first contribution.",
+          "She visited the health centre for the first time.",
+          "She heard about the scheme from a volunteer."
+        ],
+        "answer": 1,
+        "why": "“<b>Following</b> a short meeting at the commune office, … she registered her household and paid the first monthly contribution.” The card came about a month later, and she had heard about the scheme before joining."
+      },
+      {
+        "q": "Which event happened at about the same time as Srey Pov was waiting for her card?",
+        "options": [
+          "The officer added the family’s details to a shared database.",
+          "She was admitted to the provincial hospital.",
+          "Her family borrowed money from a neighbour.",
+          "She persuaded two neighbours to join the scheme."
+        ],
+        "answer": 0,
+        "why": "“Her card arrived about a month later. <b>Meanwhile</b>, the officer added the family’s details to a database.” <i>Meanwhile</i> means at the same time. The other events happened years earlier (the loan), about seventeen months later (her admission) or after her hospital stay (persuading neighbours)."
+      },
+      {
+        "q": "On her first visit to the health centre, Srey Pov’s membership was confirmed only after",
+        "options": [
+          "the card reader had been repaired",
+          "she had paid for a medicine herself",
+          "the volunteer had explained the rules again",
+          "a nurse telephoned the district office"
+        ],
+        "answer": 3,
+        "why": "“She had to wait <b>until a nurse telephoned the district office to confirm her membership</b>.” The card reader was not working, and the medicine and the volunteer belong to a later occasion."
+      },
+      {
+        "q": "What happened after Srey Pov complained to the volunteer?",
+        "options": [
+          "She paid for a medicine that was not covered.",
+          "The card reader at the health centre stopped working.",
+          "The volunteer passed her comment on to the scheme’s managers.",
+          "She registered her household at the commune office."
+        ],
+        "answer": 2,
+        "why": "She complained to the volunteer, “who explained the rules again and <b>passed her comment on to the scheme’s managers</b>”. Paying for the medicine caused the complaint, so it came before it; the card reader problem and registration were also earlier."
+      },
+      {
+        "q": "Which sequence is correct?",
+        "options": [
+          "She joined the scheme → her father’s hospital stay → her card arrived → she was admitted to hospital",
+          "Her father’s hospital stay → she joined the scheme → her card arrived → she was admitted to hospital",
+          "Her father’s hospital stay → her card arrived → she joined the scheme → she was admitted to hospital",
+          "Her father’s hospital stay → she joined the scheme → she was admitted to hospital → her card arrived"
+        ],
+        "answer": 1,
+        "why": "Father’s stay (three years before her admission) → joining (eighteen months before) → card (about a month after joining) → her own admission “last year”, when she handed over the card. The other orders put the card before joining, the father’s stay after joining, or the card after the admission."
+      },
+      {
+        "q": "What happened on the day Srey Pov was discharged?",
+        "options": [
+          "She paid the hospital bill at the cashier’s office.",
+          "She attended her first commune meeting on health.",
+          "She registered with the scheme for the first time.",
+          "The hospital sent its bill to the insurance scheme."
+        ],
+        "answer": 3,
+        "why": "“On the day she was discharged, <b>the hospital sent its bill directly to the insurance scheme</b> rather than to her.” She did not pay; the meetings began “since then”; and she had registered eighteen months earlier."
+      },
+      {
+        "q": "Which of these happened after Srey Pov left the hospital?",
+        "options": [
+          "She had her photograph taken for her card.",
+          "She first heard about the scheme from a volunteer.",
+          "She persuaded two of her neighbours to join the scheme.",
+          "Her family sold two cows."
+        ],
+        "answer": 2,
+        "why": "“<b>Since then</b>” (after her discharge) “she has persuaded two of her neighbours to join”. The photograph was taken when she joined, she heard about the scheme before joining, and the cows were sold three years before her admission."
       }
     ]
   },

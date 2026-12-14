@@ -75,7 +75,7 @@ npx eslint src tests
 
 ## Task: "add a B1 reading passage" (target: 50 per level = 5 for each of the 10 skills)
 1. Append a `Passage` to `data/levels/b1/reading.json` following `main-idea`: one reading skill,
-   a 250–400-word passage (`[1]`… paragraph numbers in `<span class="pn">`), 8–10 questions.
+   a passage of 250–400 words at B1 or 330–520 words at B2 and above (`[1]`… paragraph numbers in `<span class="pn">`), 8–10 questions.
 2. Exam reading passages go in `exam.json` → `reading` (`r-NN`, exactly 9 questions, `skill` =
    a skill taught in a passage).
 

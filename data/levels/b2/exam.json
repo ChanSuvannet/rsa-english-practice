@@ -3056,6 +3056,113 @@
       ]
     },
     {
+      "id": "r-05",
+      "title": "Who Checks the Workplace?",
+      "skill": "Writer's purpose",
+      "passage": "<h3>Who Checks the Workplace?</h3>\n<p><span class=\"pn\">[1]</span> Most people never meet a labour inspector, yet the work of these officials affects millions of workers every day. Their job is to visit factories, building sites, shops and farms to check that employers obey the law on wages, working hours, safety and child labour. Where they find problems, they can give advice, issue warnings and, in serious cases, recommend fines or other penalties.</p>\n<p><span class=\"pn\">[2]</span> Consider a typical visit. An inspector arrives at a small furniture workshop and finds that the electric saws have no safety guards and that two workers appear to be under the legal working age. A strict reading of the law might suggest closing the workshop at once. Experienced inspectors, however, often begin by explaining the rules, setting a deadline for improvement and returning to check. Their aim is to change behaviour, not simply to punish it.</p>\n<p><span class=\"pn\">[3]</span> This approach has its critics. Trade unions argue that repeated warnings allow dishonest employers to delay changes for years, especially where there are too few inspectors to return quickly. Employers, on the other hand, sometimes complain that inspections are unpredictable and that different inspectors interpret the same rule in different ways. Both complaints contain some truth, and both point to the same underlying weakness: inspection services are frequently short of staff, transport and training.</p>\n<p><span class=\"pn\">[4]</span> Technology offers partial solutions. Digital checklists can ensure that every inspector asks the same questions, and shared databases allow managers to see which workplaces have received warnings before, so that repeat offenders can be visited first. Some countries also publish the results of inspections, which gives responsible employers an advantage in reputation and gives buyers information about their suppliers.</p>\n<p><span class=\"pn\">[5]</span> No checklist, however, can replace an inspector’s judgement or honesty. An inspector who accepts a gift in return for overlooking a danger may share the responsibility for a later injury, or even a death. For this reason, strengthening labour inspection is not only a matter of hiring more people. It also requires fair pay, clear guidance and a culture in which inspectors are proud to protect those who have the least power in the workplace.</p>",
+      "questions": [
+        {
+          "q": "What is the writer’s main purpose in the passage?",
+          "options": [
+            "to explain the role of labour inspection, its difficulties and what is needed to strengthen it",
+            "to persuade employers to close unsafe workshops at once",
+            "to criticise trade unions for complaining about inspectors",
+            "to advertise new digital checklists to inspection services"
+          ],
+          "answer": 0,
+          "why": "The writer describes the inspectors’ job (1), their usual approach (2), criticism and the real weakness (3), technology (4) and what else is needed (5). Closing workshops at once is what experienced inspectors usually avoid; unions are reported, not attacked; checklists are only “partial solutions”."
+        },
+        {
+          "q": "Why does the writer begin with “Most people never meet a labour inspector, yet …”?",
+          "options": [
+            "to complain that inspectors are lazy",
+            "to suggest that inspectors should meet more people",
+            "to stress that inspectors’ work is important even though few people see it",
+            "to explain how to become a labour inspector"
+          ],
+          "answer": 2,
+          "why": "“Yet” contrasts how little inspectors are seen with how much their work matters: it “affects millions of workers every day”. The writer does not accuse them of laziness or give career advice."
+        },
+        {
+          "q": "Why does the writer describe the visit to the furniture workshop?",
+          "options": [
+            "to prove that most workshops employ children",
+            "to illustrate the way experienced inspectors often deal with problems",
+            "to argue that the workshop should have been closed",
+            "to describe the writer’s own experience as an inspector"
+          ],
+          "answer": 1,
+          "why": "The paragraph begins “Consider a typical visit” and shows inspectors “explaining the rules, setting a deadline … and returning to check”. One workshop cannot prove that “most” do anything, and there is no sign that the writer was there."
+        },
+        {
+          "q": "What is the function of the sentence “Their aim is to change behaviour, not simply to punish it”?",
+          "options": [
+            "to admit that inspectors never punish anyone",
+            "to warn employers that fines will rise",
+            "to introduce the trade unions’ complaint",
+            "to explain the reason behind the inspectors’ approach"
+          ],
+          "answer": 3,
+          "why": "It explains <i>why</i> inspectors explain and set deadlines first. “Not <b>simply</b> to punish” means punishment is still possible, so “never punish” is wrong; the unions’ complaint begins in the next paragraph."
+        },
+        {
+          "q": "Why does the writer mention the complaints of both trade unions and employers?",
+          "options": [
+            "to show that criticism comes from both sides and points to one shared weakness",
+            "to prove that employers are always right",
+            "to show that unions and employers agree on everything",
+            "to suggest that inspection should be stopped"
+          ],
+          "answer": 0,
+          "why": "The writer says “<b>Both complaints contain some truth, and both point to the same underlying weakness</b>”. The two groups complain about different things, so they do not agree on everything, and the writer calls for strengthening inspection, not stopping it."
+        },
+        {
+          "q": "The sentence “Both complaints contain some truth” shows that the writer’s attitude is",
+          "options": [
+            "openly hostile to trade unions",
+            "balanced",
+            "completely on the side of employers",
+            "uninterested in the problem"
+          ],
+          "answer": 1,
+          "why": "By saying that <i>both</i> complaints are partly true, the writer takes neither side. This is a <b>balanced</b> view, not hostility, support for one side or lack of interest."
+        },
+        {
+          "q": "What is the main purpose of paragraph 4?",
+          "options": [
+            "to argue that technology can replace inspectors",
+            "to complain that databases are too expensive",
+            "to describe ways in which technology can help, while suggesting that it is not a complete answer",
+            "to explain how buyers choose their suppliers"
+          ],
+          "answer": 2,
+          "why": "It begins “Technology offers <b>partial</b> solutions” and lists checklists, databases and published results. “Partial” and the next paragraph (“No checklist … can replace an inspector’s judgement”) show it is not a replacement. Cost is not mentioned."
+        },
+        {
+          "q": "Why does the writer mention an inspector who accepts a gift in return for overlooking a danger?",
+          "options": [
+            "to show that gifts to inspectors are allowed",
+            "to prove that most inspectors are dishonest",
+            "to give an example of a digital checklist",
+            "to warn that a lack of honesty can have very serious consequences"
+          ],
+          "answer": 3,
+          "why": "The inspector “may share the responsibility for a later injury, or even a death”. This is a warning about the cost of dishonesty, supporting the point that judgement and honesty cannot be replaced. One imagined case says nothing about “most” inspectors."
+        },
+        {
+          "q": "According to the passage, publishing the results of inspections",
+          "options": [
+            "gives responsible employers an advantage in reputation",
+            "allows employers to avoid fines",
+            "replaces the need for return visits",
+            "makes inspections more unpredictable"
+          ],
+          "answer": 0,
+          "why": "Paragraph 4: publishing results “<b>gives responsible employers an advantage in reputation</b> and gives buyers information about their suppliers”. The other effects are not stated."
+        }
+      ]
+    },
+    {
       "id": "r-06",
       "title": "Protecting the Shopper",
       "skill": "True or not stated",
@@ -3373,6 +3480,113 @@
           ],
           "answer": 0,
           "why": "The passage explains why the trade is profitable, what harm it does and what could reduce it → <b>A</b>. The others are far too narrow or unrelated."
+        }
+      ]
+    },
+    {
+      "id": "r-10",
+      "title": "The Basket on the Desk",
+      "skill": "Simple inference",
+      "passage": "<h3>The Basket on the Desk</h3>\n<p><span class=\"pn\">[1]</span> In her third week at the district land office, Chantha found a basket of mangoes on her desk, together with an envelope. Both had been left by a man whose application for a land title she was reviewing. The mangoes came from his own garden, he had told the receptionist; the envelope, he said, was “for your trouble”. Chantha did not open it. She carried both to her supervisor and asked him what she should do.</p>\n<p><span class=\"pn\">[2]</span> Her supervisor, Mr Rith, had worked in the office for more than twenty years. He smiled when he saw the basket. “When I started,” he said, “many of us would have accepted both without thinking. Things have changed, and they have changed for good reasons.” He explained that the office’s code of conduct allowed staff to accept small gifts of low value, such as food, provided that the gift was not connected with a decision the official was making. Money was never acceptable.</p>\n<p><span class=\"pn\">[3]</span> Together they wrote a short note to the applicant. It thanked him for his kindness but returned both the mangoes and the unopened envelope, and it explained that his application would be processed in the normal way, at no extra cost. Mr Rith also recorded the incident in the office’s gift register. “The register protects you,” he told Chantha. “If anyone ever questions your decision on this file, we can show exactly what happened.”</p>\n<p><span class=\"pn\">[4]</span> The applicant seemed embarrassed when the note was delivered. A week later, however, he came back to the office and told the receptionist that his neighbours had warned him the process would be slow and expensive unless he “showed appreciation”. He said he had been surprised to receive his title within the normal time. Since then, Mr Rith has noticed fewer envelopes arriving at the office.</p>\n<p><span class=\"pn\">[5]</span> Ethics in public service is often discussed in terms of laws and penalties. Chantha’s case suggests that small, everyday choices matter just as much. Each returned envelope tells citizens something about what the office expects, and each accepted one tells them something too.</p>",
+      "questions": [
+        {
+          "q": "Why did Chantha probably take the basket and the envelope to her supervisor?",
+          "options": [
+            "She wanted to share the money with him.",
+            "She was new to the office and unsure of the correct procedure.",
+            "She had already decided to keep the mangoes.",
+            "Her supervisor had asked to see every gift."
+          ],
+          "answer": 1,
+          "why": "She was only in her “third week” and “asked him what she should do”, which suggests she was unsure. She did not open the envelope, and nothing suggests she wanted to keep anything or that she had been told to bring gifts."
+        },
+        {
+          "q": "What does the man’s phrase “for your trouble” suggest?",
+          "options": [
+            "He hoped the money would bring him better or faster treatment.",
+            "He wanted to pay the official fee for his application.",
+            "He thought Chantha had made a mistake on his file.",
+            "He was apologising for being late with his documents."
+          ],
+          "answer": 0,
+          "why": "The money was given to the official reviewing his application, and later he explains that he had been told the process would be slow and expensive unless he “showed appreciation”. He called it “for your trouble” – a personal payment to Chantha, not an official fee – and nothing suggests a mistake or lateness."
+        },
+        {
+          "q": "What can be inferred from Mr Rith’s words “When I started, many of us would have accepted both without thinking”?",
+          "options": [
+            "Mr Rith still accepts gifts of money today.",
+            "The office has always had a strict gift register.",
+            "Mr Rith did not like the mangoes.",
+            "Accepting such gifts used to be common and was not seen as a problem."
+          ],
+          "answer": 3,
+          "why": "“Without thinking” suggests that accepting gifts was once normal. He adds that “things have changed … for good reasons”, so he does not accept money now, and nothing suggests the register is old or that he disliked the fruit."
+        },
+        {
+          "q": "Why were the mangoes also returned, even though the code of conduct allows some gifts of food?",
+          "options": [
+            "The mangoes were too expensive to accept.",
+            "The code of conduct forbids every kind of food.",
+            "The gift was connected with a decision that Chantha was making.",
+            "Chantha did not want to share them with her colleagues."
+          ],
+          "answer": 2,
+          "why": "Food is allowed only “provided that the gift was not connected with a decision the official was making”. The man’s application was on Chantha’s desk, so the condition was not met. The code does allow some food, and the price is not mentioned."
+        },
+        {
+          "q": "Why did the note say the application would be processed “at no extra cost”?",
+          "options": [
+            "to make clear that no extra payment was needed to receive the service",
+            "to tell the man that his application had been rejected",
+            "to ask the man for a smaller payment instead",
+            "to explain that the office had lost his file"
+          ],
+          "answer": 0,
+          "why": "The note returned the money and promised normal processing “at no extra cost”, which tells him that he did not need to pay anything extra. He later received his title, so it was not rejected or lost."
+        },
+        {
+          "q": "What does Mr Rith’s comment about the gift register suggest?",
+          "options": [
+            "Chantha had done something wrong and needed to be reported.",
+            "Without a written record, it could be harder for Chantha to prove that she acted honestly.",
+            "The register is used to collect gifts for the office.",
+            "Only senior staff are allowed to see the register."
+          ],
+          "answer": 1,
+          "why": "He says “The register protects you” and allows the office to “show exactly what happened” if her decision is questioned. This suggests a record is useful evidence of honest behaviour. It is not a punishment, a store of gifts or a secret list."
+        },
+        {
+          "q": "Why was the applicant probably surprised to receive his title within the normal time?",
+          "options": [
+            "He had expected the office to refuse all applications.",
+            "He had paid a large fee to a private agent.",
+            "He thought the mangoes had been accepted.",
+            "His neighbours had led him to expect delays unless he paid extra."
+          ],
+          "answer": 3,
+          "why": "His neighbours warned that the process would be “slow and expensive unless he ‘showed appreciation’”. Since he paid nothing extra, he expected delays. There is no mention of a private agent, and he knew the mangoes had been returned."
+        },
+        {
+          "q": "What does the fact that Mr Rith “has noticed fewer envelopes arriving at the office” suggest?",
+          "options": [
+            "The office has stopped accepting applications.",
+            "Staff now keep envelopes without recording them.",
+            "News that the office returns such gifts has probably spread among local people.",
+            "A new law has made all gifts illegal."
+          ],
+          "answer": 2,
+          "why": "The applicant was surprised and told the receptionist his story; he probably told his neighbours too. Fewer envelopes suggests people learned that payments are not expected. Nothing suggests closure, hidden gifts or a new law."
+        },
+        {
+          "q": "What does the last sentence, “each accepted one tells them something too”, suggest?",
+          "options": [
+            "An official who accepts money teaches citizens that such payments are expected.",
+            "Citizens should always offer envelopes to officials.",
+            "Accepting gifts has no effect on how citizens behave.",
+            "Laws and penalties are not important in public service."
+          ],
+          "answer": 0,
+          "why": "Just as a returned envelope shows what the office expects, an accepted one sends the opposite message: payments work. The writer says everyday choices matter “just as much” as laws, not that laws are unimportant."
         }
       ]
     }
