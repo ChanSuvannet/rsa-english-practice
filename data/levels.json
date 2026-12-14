@@ -13,7 +13,7 @@
     "name": "Upper-intermediate",
     "order": 2,
     "passMark": 0.7,
-    "examReady": false
+    "examReady": true
   },
   {
     "id": "C1",
