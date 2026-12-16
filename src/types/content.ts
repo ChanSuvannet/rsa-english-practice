@@ -66,6 +66,7 @@ export type ExamBank = { grammar: ExamItem[]; vocabulary: ExamItem[]; reading: E
 export type ScholarshipTest = {
   id: string; // "s-01"
   title: string;
+  year: number; // the year the test was written: tests are grouped in year folders
   grammar: (ExamItem & { level: "B1" | "B2" | "C1" })[]; // 15: 5 B1, 5 B2, 5 C1
   vocabulary: ExamItem[]; // 15
   reading: ExamPassage[]; // 2 passages × 10 questions

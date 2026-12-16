@@ -5,6 +5,13 @@ import type { ExamQuestion } from "@/lib/exam";
 export const SCHOLARSHIP_SIZE = 50;
 export const SCHOLARSHIP_MINUTES = 60;
 export const scholarshipKey = (id: string) => `rsa-scholarship-${id}`;
+export const scholarshipHref = (t: { id: string; year: number }) => `/scholarship/${t.year}/${t.id}`;
+
+/** Tests grouped in year folders, newest year first; tests keep their file order inside a year. */
+export function scholarshipYears<T extends { year: number }>(tests: T[]): { year: number; tests: T[] }[] {
+  const years = [...new Set(tests.map((t) => t.year))].sort((a, b) => b - a);
+  return years.map((year) => ({ year, tests: tests.filter((t) => t.year === year) }));
+}
 
 export type ScholarshipRecord = {
   answers?: Record<string, number>;

@@ -3,6 +3,7 @@
 // database or an API, only this module changes – pages keep calling the same functions.
 import type { ExamBank, LevelInfo, LevelSlug, Passage, ScholarshipTest, Topic, Word } from "@/types/content";
 import { levels, banks, scholarship } from "./files";
+import { scholarshipYears } from "@/lib/scholarship";
 
 export const SET_SIZE = 20;
 export type WordSet = { n: number; words: Word[]; complete: boolean };
@@ -62,6 +63,9 @@ export async function getTestSet(slug: string, n: number): Promise<TestSet | nul
 /** The scholarship practice tests, in file order. */
 export async function getScholarshipTests(): Promise<ScholarshipTest[]> {
   return scholarship;
+}
+export async function getScholarshipYears(): Promise<{ year: number; tests: ScholarshipTest[] }[]> {
+  return scholarshipYears(scholarship);
 }
 export async function getScholarshipTest(id: string): Promise<ScholarshipTest | null> {
   return scholarship.find((t) => t.id === id) ?? null;

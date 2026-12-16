@@ -1,17 +1,17 @@
 import Link from "next/link";
-import { getLevels, getScholarshipTests, getTestSets, getWords, SET_SIZE } from "@/lib/content";
+import { getLevels, getScholarshipYears, getTestSets, getWords, SET_SIZE } from "@/lib/content";
 import { levelSummary } from "@/lib/summary";
 import { getPaperGroups } from "@/lib/papers";
 import { HomeCourse } from "./_components/HomeCourse";
 import { PaperFolders } from "./_components/PapersGrid";
-import { ScholarshipCards } from "./_components/ScholarshipCards";
+import { ScholarshipFolders } from "./_components/ScholarshipCards";
 import { StudyDesk, type DailyWord } from "./_components/StudyDesk";
 import { Icon, type IconName } from "@/components/Icon";
 import styles from "./page.module.css";
 
 export default async function Home() {
   const levels = await Promise.all((await getLevels()).map(levelSummary));
-  const scholarshipTests = (await getScholarshipTests()).map((t) => ({ id: t.id, title: t.title }));
+  const scholarshipYears = (await getScholarshipYears()).map((y) => ({ year: y.year, tests: y.tests.map((t) => ({ id: t.id, title: t.title, year: t.year })) }));
   const testLevels = await Promise.all(levels.map(async (l) => {
     const sets = await getTestSets(l.info.slug);
     return { slug: l.info.slug, id: l.info.id, name: l.info.name, sets: sets.length, words: sets.reduce((n, s) => n + s.words.length, 0) };
@@ -77,8 +77,8 @@ export default async function Home() {
 
         <p className="eyebrow">04 · Prepare for a scholarship</p>
         <h2 id="scholarship" className={styles.h2}>Scholarship tests</h2>
-        <p className={styles.sub}>Hard 50-question tests for scholarship English: 15 grammar (B1 to C1), 15 vocabulary and 2 academic passages with 10 questions each. Every option looks possible – explanations after you submit.</p>
-        <ScholarshipCards tests={scholarshipTests} />
+        <p className={styles.sub}>Hard 50-question tests for scholarship English: 15 grammar (B1 to C1), 15 vocabulary and 2 academic passages with 10 questions each. Every option looks possible – explanations after you submit. Open a year folder: new tests are added each year.</p>
+        <ScholarshipFolders years={scholarshipYears} />
 
         <p className="eyebrow">05 · Prepare for TOEFL &amp; IELTS</p>
         <h2 id="toefl-ielts" className={styles.h2}>TOEFL &amp; IELTS words</h2>

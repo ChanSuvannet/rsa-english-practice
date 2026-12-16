@@ -136,6 +136,7 @@ describe("scholarship tests", () => {
     const ids = new Set<string>();
     scholarship.forEach((t) => {
       if (ids.has(t.id)) errors.push(`${t.id}: duplicate test id`);
+      if (!Number.isInteger(t.year) || t.year < 2026) errors.push(`${t.id}: needs a year (2026 or later)`);
       ids.add(t.id);
       const itemIds = [...t.grammar, ...t.vocabulary].map((x) => x.id).concat(t.reading.map((p) => p.id));
       if (new Set(itemIds).size !== itemIds.length) errors.push(`${t.id}: duplicate item ids`);

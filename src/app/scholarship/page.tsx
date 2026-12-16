@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import { getScholarshipTests } from "@/lib/content";
-import { ScholarshipCards } from "../_components/ScholarshipCards";
+import { getScholarshipYears } from "@/lib/content";
+import { ScholarshipFolders } from "../_components/ScholarshipCards";
 
 export const metadata: Metadata = { title: "Prepare for a scholarship" };
 
 export default async function ScholarshipPage() {
-  const tests = (await getScholarshipTests()).map((t) => ({ id: t.id, title: t.title }));
+  const years = (await getScholarshipYears()).map((y) => ({ year: y.year, tests: y.tests.map((t) => ({ id: t.id, title: t.title, year: t.year })) }));
   return (
     <main className="wrap" style={{ paddingBottom: 48 }}>
       <p className="eyebrow" style={{ marginTop: 28 }}>Scholarship English</p>
@@ -14,7 +14,7 @@ export default async function ScholarshipPage() {
         Hard 50-question tests like the English tests used to select scholarship candidates: 15 grammar questions from B1 to C1, 15 vocabulary questions and two academic reading passages with 10 questions each. Every option looks possible, so read carefully. Explanations come after you submit.
       </p>
       <p className="muted" lang="km">តេស្តត្រៀមប្រឡងអាហារូបករណ៍ ៥០ សំណួរ។</p>
-      <ScholarshipCards tests={tests} />
+      <ScholarshipFolders years={years} />
     </main>
   );
 }

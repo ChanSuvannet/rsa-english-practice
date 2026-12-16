@@ -92,7 +92,8 @@ npx eslint src tests
    vocabulary or TOEFL & IELTS sets. Difficulty: B1 everyday topics → C2 precise academic words.
 
 ## Task: "add a scholarship test"
-Append a `ScholarshipTest` to `data/scholarship.json` (next id `s-NN`): 15 grammar items (`s-NN-g01`…, 5 B1, 5 B2,
+Append a `ScholarshipTest` to `data/scholarship.json` (next id `s-NN`, `year` = the year it is written; tests are
+grouped in year folders on the home page, newest first; aim for a new set each year with up-to-date topics): 15 grammar items (`s-NN-g01`…, 5 B1, 5 B2,
 5 C1, each with `level` and `tag`), 15 vocabulary items (`s-NN-v01`…, tag = the word) and 2 academic passages
 (`s-NN-r1`, `s-NN-r2`, 380–560 words, numbered paragraphs) with 10 questions each. Hard: all four options must look
 possible, but exactly one is right – have a fresh reviewer argue for every wrong option.

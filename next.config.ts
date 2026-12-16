@@ -11,6 +11,8 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/index.html", destination: "/", permanent: true },
+      // The first scholarship tests (2026) were published at /scholarship/s-NN before tests were grouped by year.
+      { source: "/scholarship/:id(s-0[1-4])", destination: "/scholarship/2026/:id", permanent: true },
       { source: "/lessons/b1-grammar-01:ext(\\.html)?", destination: "/b1/grammar/present-perfect", permanent: false },
       { source: "/lessons/b1-vocabulary-01:ext(\\.html)?", destination: "/b1/vocabulary/1", permanent: false },
       { source: "/lessons/b1-reading-01:ext(\\.html)?", destination: "/b1/reading/main-idea", permanent: false },

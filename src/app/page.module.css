@@ -35,7 +35,8 @@
 @media (max-width: 860px) { .heroIn { grid-template-columns: 1fr; } .journeyCard { display: none; } .hero { padding: 44px 0 64px; } }
 @media (max-width: 520px) { .stats { grid-template-columns: 1fr 1fr; gap: 12px 18px; } }
 
-.tests { list-style: none; margin: 0 0 56px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 12px; }
+.tests { list-style: none; margin: 0 0 56px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 520px) { .tests { grid-template-columns: 1fr; } }
 .test { display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: var(--sheet); border: 1px solid var(--line); border-left: 4px solid var(--lv); border-radius: 12px; color: var(--ink); text-decoration: none; }
 .test svg { color: var(--lv); flex: none; }
 .testBadge { flex: none; width: 2.4rem; height: 2.4rem; border-radius: 10px; display: grid; place-items: center; color: #fff; background: var(--lv); font-weight: 700; }

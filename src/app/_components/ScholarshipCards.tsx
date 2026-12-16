@@ -1,28 +1,57 @@
 "use client";
-// The scholarship practice tests as cards, each with its status on this device.
+// Scholarship tests in year folders (home page and /scholarship) and one year's tests as a road.
 import Link from "next/link";
 import type { ProgressStore } from "@/lib/progress/store";
 import { useStore } from "@/lib/progress/useStore";
-import { SCHOLARSHIP_MINUTES, SCHOLARSHIP_SIZE, scholarshipKey, scholarshipStatus, type ScholarshipRecord } from "@/lib/scholarship";
+import { SCHOLARSHIP_MINUTES, SCHOLARSHIP_SIZE, scholarshipHref, scholarshipKey, scholarshipStatus, type ScholarshipRecord } from "@/lib/scholarship";
 import { Icon } from "@/components/Icon";
 import styles from "./home.module.css";
 
-export function ScholarshipCards({ tests, store: injected }: { tests: { id: string; title: string }[]; store?: ProgressStore }) {
+type TestRef = { id: string; title: string; year: number };
+
+const rec = (store: ProgressStore | null | undefined, id: string) => store?.get<ScholarshipRecord>(scholarshipKey(id));
+const taken = (r: ScholarshipRecord | null | undefined) => (r?.attempts ?? 0) > 0;
+
+export function ScholarshipFolders({ years, store: injected }: { years: { year: number; tests: TestRef[] }[]; store?: ProgressStore }) {
   const store = useStore(injected);
-  if (tests.length === 0) return <p className="muted">The scholarship tests are being written.</p>;
+  if (years.length === 0) return <p className="muted">The scholarship tests are being written.</p>;
   return (
     <div className={styles.folders}>
-      {tests.map((t) => {
-        const status = scholarshipStatus(store?.get<ScholarshipRecord>(scholarshipKey(t.id)));
+      {years.map((y) => (
+        <Link key={y.year} href={`/scholarship/${y.year}`} className={`${styles.folder} ${styles.folderSch} lift`}>
+          <span className={styles.folderKind}><span className={styles.folderIco}><Icon name="trophy" size={16} /></span>Scholarship set</span>
+          <span className={styles.folderTitle}>{y.year}</span>
+          <span className={styles.folderNote}>Hard scholarship tests written in {y.year}, with up-to-date topics and words.</span>
+          <span className={styles.folderFoot}>
+            <span>{y.tests.length} test{y.tests.length === 1 ? "" : "s"}</span>
+            <span>{y.tests.filter((t) => taken(rec(store, t.id))).length} taken</span>
+          </span>
+        </Link>
+      ))}
+    </div>
+  );
+}
+
+export function ScholarshipRoad({ tests, store: injected }: { tests: TestRef[]; store?: ProgressStore }) {
+  const store = useStore(injected);
+  const next = tests.find((t) => !taken(rec(store, t.id)));
+  return (
+    <ol className={styles.road}>
+      {tests.map((t, i) => {
+        const r = rec(store, t.id);
+        const done = taken(r);
+        const isNext = next?.id === t.id;
         return (
-          <Link key={t.id} href={`/scholarship/${t.id}`} className={`${styles.folder} ${styles.folderSch} lift`}>
-            <span className={styles.folderKind}><span className={styles.folderIco}><Icon name="trophy" size={16} /></span>Scholarship</span>
-            <span className={styles.folderTitle}>{t.title}</span>
-            <span className={styles.folderNote}>15 grammar · 15 vocabulary · 2 passages – hard</span>
-            <span className={styles.folderFoot}><span>{SCHOLARSHIP_SIZE} questions · {SCHOLARSHIP_MINUTES} min</span><span>{status}</span></span>
-          </Link>
+          <li key={t.id} className={`${styles.roadStop} ${done ? styles.roadDone : ""} ${isNext ? styles.roadNext : ""}`}>
+            <span className={styles.roadNode} aria-hidden="true">{done ? "✓" : i + 1}</span>
+            <Link className={styles.roadCard} href={scholarshipHref(t)}>
+              <span className={styles.roadTop}><b>{t.title}</b>{isNext && <em>Next</em>}</span>
+              <span className={styles.roadMeta}>15 grammar · 15 vocabulary · 2 passages · {SCHOLARSHIP_SIZE} questions · {SCHOLARSHIP_MINUTES} min</span>
+              <span className={styles.roadStatus}>{scholarshipStatus(r)}</span>
+            </Link>
+          </li>
         );
       })}
-    </div>
+    </ol>
   );
 }

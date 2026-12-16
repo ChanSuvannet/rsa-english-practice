@@ -2,14 +2,14 @@ import { describe, it, expect } from "vitest";
 import { render, screen, fireEvent } from "@testing-library/react";
 import type { Question, ScholarshipTest } from "@/types/content";
 import { memoryStore } from "@/lib/progress/store";
-import { SCHOLARSHIP_MINUTES, SCHOLARSHIP_SIZE, scholarshipBand, scholarshipKey, scholarshipQuestions, type ScholarshipRecord } from "@/lib/scholarship";
-import { getScholarshipTest, getScholarshipTests } from "@/lib/content";
+import { SCHOLARSHIP_MINUTES, SCHOLARSHIP_SIZE, scholarshipBand, scholarshipHref, scholarshipKey, scholarshipQuestions, scholarshipYears, type ScholarshipRecord } from "@/lib/scholarship";
+import { getScholarshipTest, getScholarshipTests, getScholarshipYears } from "@/lib/content";
 import { ScholarshipRunner } from "@/app/scholarship/_components/ScholarshipRunner";
-import { ScholarshipCards } from "@/app/_components/ScholarshipCards";
+import { ScholarshipFolders, ScholarshipRoad } from "@/app/_components/ScholarshipCards";
 
 const q = (s: string): Question => ({ q: `${s} ______`, options: ["right", "wrong 1", "wrong 2", "wrong 3"], answer: 0, why: `Because ${s}.` });
 const TEST: ScholarshipTest = {
-  id: "s-01", title: "Scholarship test 1",
+  id: "s-01", title: "Scholarship test 1", year: 2026,
   grammar: Array.from({ length: 15 }, (_, i) => ({ ...q(`g${i + 1}`), id: `s-01-g${String(i + 1).padStart(2, "0")}`, tag: `point-${i + 1}`, level: i < 5 ? "B1" : i < 10 ? "B2" : "C1" })),
   vocabulary: Array.from({ length: 15 }, (_, i) => ({ ...q(`v${i + 1}`), id: `s-01-v${String(i + 1).padStart(2, "0")}`, tag: `word${i + 1}` })),
   reading: [1, 2].map((n) => ({ id: `s-01-r${n}`, title: `Passage ${n}`, skill: "Inference", passage: `<h3>Passage ${n}</h3><p><span class="pn">[1]</span> Text ${n}.</p>`, questions: Array.from({ length: 10 }, (_, i) => q(`r${n}-${i + 1}`)) })),
@@ -62,13 +62,33 @@ describe("ScholarshipRunner", () => {
   });
 });
 
-describe("ScholarshipCards", () => {
-  it("shows each test with its status", () => {
+describe("scholarship tests grouped by year", () => {
+  it("groups the tests by year, newest year first, and links each test inside its year", async () => {
+    const years = scholarshipYears([{ id: "s-01", year: 2026 }, { id: "s-05", year: 2027 }, { id: "s-02", year: 2026 }]);
+    expect(years.map((y) => [y.year, y.tests.map((t) => t.id)])).toEqual([[2027, ["s-05"]], [2026, ["s-01", "s-02"]]]);
+    expect(scholarshipHref({ id: "s-01", year: 2026 })).toBe("/scholarship/2026/s-01");
+    const live = await getScholarshipYears();
+    expect(live.reduce((n, y) => n + y.tests.length, 0)).toBe((await getScholarshipTests()).length);
+  });
+
+  it("shows one folder per year with its number of tests and how many are taken", () => {
     const store = memoryStore();
     store.set(scholarshipKey("s-02"), { submitted: true, best: 41, last: 38, attempts: 2 });
-    render(<ScholarshipCards tests={[{ id: "s-01", title: "Scholarship test 1" }, { id: "s-02", title: "Scholarship test 2" }]} store={store} />);
-    expect(screen.getByRole("link", { name: /Scholarship test 1/ })).toHaveAttribute("href", "/scholarship/s-01");
-    expect(screen.getByText("Not taken yet")).toBeInTheDocument();
+    const tests = [{ id: "s-01", title: "Scholarship test 1", year: 2026 }, { id: "s-02", title: "Scholarship test 2", year: 2026 }];
+    render(<ScholarshipFolders years={[{ year: 2026, tests }]} store={store} />);
+    expect(screen.getByRole("link", { name: /2026/ })).toHaveAttribute("href", "/scholarship/2026");
+    expect(screen.getByText("2 tests")).toBeInTheDocument();
+    expect(screen.getByText("1 taken")).toBeInTheDocument();
+  });
+
+  it("shows a year's tests as a road with each test's status and the next one", () => {
+    const store = memoryStore();
+    store.set(scholarshipKey("s-01"), { submitted: true, best: 41, last: 38, attempts: 2 });
+    const tests = [{ id: "s-01", title: "Scholarship test 1", year: 2026 }, { id: "s-02", title: "Scholarship test 2", year: 2026 }];
+    render(<ScholarshipRoad tests={tests} store={store} />);
+    expect(screen.getByRole("link", { name: /Scholarship test 1/ })).toHaveAttribute("href", "/scholarship/2026/s-01");
     expect(screen.getByText("Best 41 / 50")).toBeInTheDocument();
+    expect(screen.getByText("Not taken yet")).toBeInTheDocument();
+    expect(screen.getByText("Next")).toBeInTheDocument();
   });
 });

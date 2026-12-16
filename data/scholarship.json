@@ -2,6 +2,7 @@
   {
     "id": "s-01",
     "title": "Scholarship test 1",
+    "year": 2026,
     "grammar": [
       {
         "id": "s-01-g01",
@@ -653,6 +654,7 @@
   {
     "id": "s-02",
     "title": "Scholarship test 2",
+    "year": 2026,
     "grammar": [
       {
         "id": "s-02-g01",
@@ -1304,6 +1306,7 @@
   {
     "id": "s-03",
     "title": "Scholarship test 3",
+    "year": 2026,
     "grammar": [
       {
         "id": "s-03-g01",
@@ -1955,6 +1958,7 @@
   {
     "id": "s-04",
     "title": "Scholarship test 4",
+    "year": 2026,
     "grammar": [
       {
         "id": "s-04-g01",
