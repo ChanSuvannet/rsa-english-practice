@@ -1,0 +1,1662 @@
+[
+  {
+    "topic": "Describing graphs and trends",
+    "topicKm": "ការពិពណ៌នាក្រាហ្វ និងនិន្នាការ",
+    "words": [
+      {
+        "word": "plateau",
+        "pos": "v.",
+        "meaning": "to stop rising and stay at a steady level",
+        "km": "នៅថេរបន្ទាប់ពីកើន",
+        "collocation": "plateau at; begin to plateau",
+        "example": "After rising for five years, car ownership plateaued at about sixty per cent of households."
+      },
+      {
+        "word": "plunge",
+        "pos": "v.",
+        "meaning": "to fall suddenly and steeply",
+        "km": "ធ្លាក់ចុះយ៉ាងខ្លាំង",
+        "collocation": "plunge to; plunge by 40%",
+        "example": "The company's share price plunged by nearly half in a single week after the scandal became public."
+      },
+      {
+        "word": "stagnate",
+        "pos": "v.",
+        "meaning": "to stay the same without growing or improving",
+        "km": "ជាប់គាំង មិនរីកចម្រើន",
+        "collocation": "stagnate for years; an economy stagnates",
+        "example": "Wages stagnated for most of the decade while the cost of housing kept rising."
+      },
+      {
+        "word": "upturn",
+        "pos": "n.",
+        "meaning": "a rise or improvement after a period of decline",
+        "km": "ការងើបឡើងវិញ",
+        "collocation": "an upturn in; an economic upturn",
+        "example": "There was a sharp upturn in exports in the final quarter of the year."
+      },
+      {
+        "word": "downturn",
+        "pos": "n.",
+        "meaning": "a fall in activity, especially in business",
+        "km": "ការធ្លាក់ចុះនៃសកម្មភាព",
+        "collocation": "an economic downturn; a downturn in sales",
+        "example": "The downturn in the construction industry led to thousands of job losses."
+      },
+      {
+        "word": "hover",
+        "pos": "v.",
+        "meaning": "to stay close to one level without much change",
+        "km": "ស្ថិតនៅជុំវិញកម្រិតមួយ",
+        "collocation": "hover around / at; hover near",
+        "example": "Inflation hovered around three per cent for most of the period shown."
+      },
+      {
+        "word": "marginal",
+        "pos": "adj.",
+        "meaning": "small and only just noticeable; slight",
+        "km": "បន្តិចបន្តួច",
+        "collocation": "a marginal increase; marginal change",
+        "example": "The chart shows only a marginal difference between male and female employment."
+      },
+      {
+        "word": "negligible",
+        "pos": "adj.",
+        "meaning": "so small that it is not worth considering",
+        "km": "តូចណាស់មិនសូវសំខាន់",
+        "collocation": "a negligible amount / effect",
+        "example": "The share of energy from wind in 1990 was negligible, at less than one per cent."
+      },
+      {
+        "word": "steep",
+        "pos": "adj.",
+        "meaning": "rising or falling very sharply",
+        "km": "ចោត ខ្លាំង",
+        "collocation": "a steep rise / fall / decline",
+        "example": "A steep rise in rents forced many families to move out of the city centre."
+      },
+      {
+        "word": "abrupt",
+        "pos": "adj.",
+        "meaning": "sudden and unexpected, often unpleasant",
+        "km": "ភ្លាមៗ ដោយមិនបានរំពឹង",
+        "collocation": "an abrupt change / fall",
+        "example": "The abrupt fall in demand in 2009 caught many manufacturers by surprise."
+      },
+      {
+        "word": "halve",
+        "pos": "v.",
+        "meaning": "to reduce something to half its size",
+        "km": "កាត់បន្ថយពាក់កណ្តាល",
+        "collocation": "halve in size; be halved",
+        "example": "The number of road accidents was halved after the new speed limits were introduced."
+      },
+      {
+        "word": "triple",
+        "pos": "v.",
+        "meaning": "to become three times as large",
+        "km": "កើនឡើងបីដង",
+        "collocation": "triple in size / number",
+        "example": "The number of online users tripled between 2010 and 2015, reaching six million."
+      },
+      {
+        "word": "minority",
+        "pos": "n.",
+        "meaning": "a small part of a larger group",
+        "km": "ភាគតិច",
+        "collocation": "a small minority; in the minority",
+        "example": "Only a small minority of respondents said that they walked to work every day."
+      },
+      {
+        "word": "respectively",
+        "pos": "adv.",
+        "meaning": "in the order mentioned, one for each item",
+        "km": "តាមលំដាប់នោះ រៀងគ្នា",
+        "collocation": "X and Y respectively",
+        "example": "Rice and rubber accounted for 40% and 25% of exports respectively in that year."
+      },
+      {
+        "word": "fraction",
+        "pos": "n.",
+        "meaning": "a very small part or amount of something",
+        "km": "ចំណែកតូចមួយ",
+        "collocation": "a fraction of; a tiny fraction",
+        "example": "Solar energy provided only a fraction of the country's electricity in the early 2000s."
+      },
+      {
+        "word": "dip",
+        "pos": "n.",
+        "meaning": "a small, short fall in a level or amount",
+        "km": "ការធ្លាក់ចុះបន្តិច",
+        "collocation": "a slight dip; a dip in sales",
+        "example": "The line chart shows a brief dip in rice production in 2012, followed by a recovery."
+      },
+      {
+        "word": "surge",
+        "pos": "n.",
+        "meaning": "a sudden, strong increase",
+        "km": "ការកើនឡើងភ្លាមៗ",
+        "collocation": "a surge in demand; a sudden surge",
+        "example": "There was a sharp surge in mobile phone sales just before the holiday season."
+      },
+      {
+        "word": "soar",
+        "pos": "v.",
+        "meaning": "to rise very quickly to a high level",
+        "km": "ឡើងខ្ពស់យ៉ាងលឿន",
+        "collocation": "soar to; prices soared",
+        "example": "According to the chart, online shopping soared to nearly forty per cent of all retail sales in the city by 2020."
+      },
+      {
+        "word": "dramatic",
+        "pos": "adj.",
+        "meaning": "very large and easy to notice",
+        "km": "គួរឱ្យកត់សម្គាល់ខ្លាំង",
+        "collocation": "a dramatic increase / change; dramatic growth",
+        "example": "The graph shows a dramatic increase in the use of solar panels after 2010."
+      },
+      {
+        "word": "rebound",
+        "pos": "v.",
+        "meaning": "to recover and rise again after a fall",
+        "km": "ងើបឡើងវិញ",
+        "collocation": "rebound strongly; rebound from a low",
+        "example": "After the crisis, tourism rebounded quickly and exceeded its earlier level within two years."
+      }
+    ]
+  },
+  {
+    "topic": "Essay and argument language",
+    "topicKm": "ភាសាសម្រាប់អត្ថបទ និងការជជែក",
+    "words": [
+      {
+        "word": "drawback",
+        "pos": "n.",
+        "meaning": "a disadvantage or problem that makes something less useful",
+        "km": "គុណវិបត្តិ",
+        "collocation": "a major drawback; the main drawback of",
+        "example": "The main drawback of online learning is that students may feel isolated from their classmates."
+      },
+      {
+        "word": "outweigh",
+        "pos": "v.",
+        "meaning": "to be greater or more important than something else",
+        "km": "សំខាន់ជាង មានច្រើនជាង",
+        "collocation": "outweigh the risks / disadvantages",
+        "example": "In my opinion, the benefits of tourism outweigh the damage it causes to local communities."
+      },
+      {
+        "word": "moreover",
+        "pos": "adv.",
+        "meaning": "in addition; used to add a stronger point",
+        "km": "ជាងនេះទៅទៀត",
+        "collocation": "Moreover, ...",
+        "example": "Cycling is cheap and healthy. Moreover, it produces no pollution at all."
+      },
+      {
+        "word": "nonetheless",
+        "pos": "adv.",
+        "meaning": "in spite of what has just been said",
+        "km": "ទោះជាយ៉ាងនេះក្តី",
+        "collocation": "Nonetheless, ...; but nonetheless",
+        "example": "The course was expensive; nonetheless, hundreds of adults enrolled in it."
+      },
+      {
+        "word": "conversely",
+        "pos": "adv.",
+        "meaning": "used to introduce the opposite idea",
+        "km": "ផ្ទុយទៅវិញ",
+        "collocation": "Conversely, ...",
+        "example": "Wealthy families can afford private tutors. Conversely, poor families often cannot pay even small school fees."
+      },
+      {
+        "word": "likewise",
+        "pos": "adv.",
+        "meaning": "in the same way; also",
+        "km": "ដូចគ្នា ដូចគ្នានេះដែរ",
+        "collocation": "Likewise, ...; do likewise",
+        "example": "Governments should reduce plastic waste, and companies should likewise change how they package goods."
+      },
+      {
+        "word": "undoubtedly",
+        "pos": "adv.",
+        "meaning": "without any doubt; certainly",
+        "km": "ដោយគ្មានការសង្ស័យ",
+        "collocation": "undoubtedly true; will undoubtedly",
+        "example": "Education is undoubtedly the most effective way to reduce poverty in the long term."
+      },
+      {
+        "word": "ultimately",
+        "pos": "adv.",
+        "meaning": "in the end, after everything has been considered",
+        "km": "ទីបំផុត",
+        "collocation": "Ultimately, ...; ultimately depends on",
+        "example": "Ultimately, the success of any education reform depends on well-trained and well-paid teachers."
+      },
+      {
+        "word": "controversial",
+        "pos": "adj.",
+        "meaning": "causing strong disagreement among people",
+        "km": "ដែលបង្កការចម្រូងចម្រាស",
+        "collocation": "a controversial issue / decision",
+        "example": "Nuclear power remains a controversial subject in many countries around the world."
+      },
+      {
+        "word": "merit",
+        "pos": "n.",
+        "meaning": "a good quality that deserves praise",
+        "km": "គុណតម្លៃ ចំណុចល្អ",
+        "collocation": "the merits of; have merit",
+        "example": "Each system has its merits, so it is difficult to say which one is best."
+      },
+      {
+        "word": "contend",
+        "pos": "v.",
+        "meaning": "to argue strongly that something is true",
+        "km": "អះអាងយ៉ាងមុតមាំ",
+        "collocation": "contend that; critics contend that",
+        "example": "Some economists contend that raising the minimum wage reduces the number of available jobs."
+      },
+      {
+        "word": "concede",
+        "pos": "v.",
+        "meaning": "to admit that something is true, often unwillingly",
+        "km": "ទទួលស្គាល់",
+        "collocation": "concede that; concede a point",
+        "example": "Even supporters of the plan concede that it will cost far more than expected."
+      },
+      {
+        "word": "counterargument",
+        "pos": "n.",
+        "meaning": "an argument that opposes another argument",
+        "km": "អំណះអំណាងប្រឆាំង",
+        "collocation": "offer / present a counterargument",
+        "example": "A strong essay presents a counterargument and then explains why it is not convincing."
+      },
+      {
+        "word": "exaggerate",
+        "pos": "v.",
+        "meaning": "to say that something is bigger, better or worse than it really is",
+        "km": "និយាយបំផ្លើស",
+        "collocation": "greatly exaggerate; exaggerate the importance / danger of",
+        "example": "Critics argue that the report exaggerates the benefits of the new highway and ignores its costs."
+      },
+      {
+        "word": "persuade",
+        "pos": "v.",
+        "meaning": "to make someone agree by giving good reasons",
+        "km": "បញ្ចុះបញ្ចូល",
+        "collocation": "persuade sb to do sth; persuade sb that",
+        "example": "The writer tries to persuade readers that cities should have more green spaces."
+      },
+      {
+        "word": "oppose",
+        "pos": "v.",
+        "meaning": "to disagree with and try to stop something",
+        "km": "ប្រឆាំង",
+        "collocation": "oppose a plan / a law; strongly oppose",
+        "example": "A number of residents oppose the plan to build a new highway through the village."
+      },
+      {
+        "word": "debate",
+        "pos": "n.",
+        "meaning": "a formal discussion in which people give opposing views",
+        "km": "ការជជែកដេញដោល",
+        "collocation": "a heated debate; the debate over / about",
+        "example": "There has been a long debate over whether students should wear school uniforms."
+      },
+      {
+        "word": "conclusion",
+        "pos": "n.",
+        "meaning": "a final decision or opinion reached after thinking",
+        "km": "សេចក្តីសន្និដ្ឋាន",
+        "collocation": "reach a conclusion; in conclusion",
+        "example": "In conclusion, governments should invest more in public libraries and rural schools."
+      },
+      {
+        "word": "viewpoint",
+        "pos": "n.",
+        "meaning": "a particular way of thinking about a subject",
+        "km": "ទស្សនៈ",
+        "collocation": "from a different viewpoint; a balanced viewpoint",
+        "example": "Good essays consider the issue from more than one viewpoint before reaching a decision."
+      },
+      {
+        "word": "admittedly",
+        "pos": "adv.",
+        "meaning": "used to say that something is true although it weakens your argument",
+        "km": "ត្រូវទទួលស្គាល់ថា",
+        "collocation": "Admittedly, ...",
+        "example": "Admittedly, online courses are cheaper, but they cannot replace face-to-face teaching completely."
+      }
+    ]
+  },
+  {
+    "topic": "Science and research",
+    "topicKm": "វិទ្យាសាស្ត្រ និងការស្រាវជ្រាវ",
+    "words": [
+      {
+        "word": "experiment",
+        "pos": "n.",
+        "meaning": "a scientific test done to find out or prove something",
+        "km": "ពិសោធន៍",
+        "collocation": "conduct / carry out an experiment",
+        "example": "In the experiment, one group of students slept eight hours and the other group slept five."
+      },
+      {
+        "word": "sample",
+        "pos": "n.",
+        "meaning": "a small group chosen to represent a larger one",
+        "km": "សំណាក ក្រុមតំណាង",
+        "collocation": "a representative sample; a sample of",
+        "example": "The survey used a sample of five hundred households from three different provinces."
+      },
+      {
+        "word": "observe",
+        "pos": "v.",
+        "meaning": "to watch carefully in order to learn something",
+        "km": "សង្កេត",
+        "collocation": "observe a pattern / behaviour",
+        "example": "Scientists observed the birds for six months to record how they raised their young."
+      },
+      {
+        "word": "data",
+        "pos": "n.",
+        "meaning": "facts and numbers collected for study",
+        "km": "ទិន្នន័យ",
+        "collocation": "collect / analyse data; data suggest that",
+        "example": "The data were collected from interviews with more than two hundred farmers."
+      },
+      {
+        "word": "discovery",
+        "pos": "n.",
+        "meaning": "finding something for the first time",
+        "km": "ការរកឃើញ",
+        "collocation": "make a discovery; a major discovery",
+        "example": "The discovery of penicillin in 1928 saved millions of lives in the following decades."
+      },
+      {
+        "word": "devise",
+        "pos": "v.",
+        "meaning": "to think of a new plan, method or system",
+        "km": "ចេញគំនិតបង្កើត",
+        "collocation": "devise a plan / strategy / method",
+        "example": "The committee devised a simple method for counting wild birds without disturbing their nests."
+      },
+      {
+        "word": "laboratory",
+        "pos": "n.",
+        "meaning": "a room or building used for scientific work",
+        "km": "មន្ទីរពិសោធន៍",
+        "collocation": "in the laboratory; laboratory tests",
+        "example": "Water samples were taken to the laboratory and tested for harmful bacteria."
+      },
+      {
+        "word": "evolve",
+        "pos": "v.",
+        "meaning": "to develop gradually over a long time",
+        "km": "វិវត្ត",
+        "collocation": "evolve from; evolve into",
+        "example": "According to the lecture, birds evolved from small dinosaurs over millions of years."
+      },
+      {
+        "word": "molecule",
+        "pos": "n.",
+        "meaning": "the smallest unit of a substance, made of atoms",
+        "km": "ម៉ូលេគុល",
+        "collocation": "a water molecule; molecules of",
+        "example": "A single water molecule is made up of two hydrogen atoms and one oxygen atom."
+      },
+      {
+        "word": "technique",
+        "pos": "n.",
+        "meaning": "a particular method for doing something skilled",
+        "km": "បច្ចេកទេស",
+        "collocation": "a new technique; use a technique",
+        "example": "Doctors now use a new technique that allows surgery through a very small opening."
+      },
+      {
+        "word": "findings",
+        "pos": "n.",
+        "meaning": "the results of a study or investigation",
+        "km": "លទ្ធផលស្រាវជ្រាវ",
+        "collocation": "research findings; the findings suggest",
+        "example": "The findings suggest that children learn languages faster than adults in natural settings."
+      },
+      {
+        "word": "variable",
+        "pos": "n.",
+        "meaning": "a factor that can change in an experiment",
+        "km": "អថេរ",
+        "collocation": "control a variable; an independent variable",
+        "example": "In a good experiment, only one variable is changed while all the others stay the same."
+      },
+      {
+        "word": "organism",
+        "pos": "n.",
+        "meaning": "a living thing, especially a very small one",
+        "km": "សារពាង្គកាយ",
+        "collocation": "a living organism; microscopic organisms",
+        "example": "Some organisms in the soil help plants take in nutrients through their roots."
+      },
+      {
+        "word": "gene",
+        "pos": "n.",
+        "meaning": "a part of a cell that controls a living thing's features",
+        "km": "ហ្សែន",
+        "collocation": "a gene for; a faulty gene",
+        "example": "Scientists have identified a gene that makes some rice plants more resistant to drought."
+      },
+      {
+        "word": "microscope",
+        "pos": "n.",
+        "meaning": "an instrument that makes very small things look bigger",
+        "km": "មីក្រូទស្សន៍",
+        "collocation": "under a microscope; an electron microscope",
+        "example": "Under a microscope, the students could see tiny cells moving in a drop of pond water."
+      },
+      {
+        "word": "fossil",
+        "pos": "n.",
+        "meaning": "the remains of an ancient animal or plant in rock",
+        "km": "ហ្វូស៊ីល",
+        "collocation": "a fossil record; fossil remains",
+        "example": "The fossil found in the cave is believed to be more than ten thousand years old."
+      },
+      {
+        "word": "specimen",
+        "pos": "n.",
+        "meaning": "an example of a plant, animal or material for study",
+        "km": "គំរូសម្រាប់សិក្សា",
+        "collocation": "a specimen of; collect specimens",
+        "example": "The museum keeps a specimen of every plant species that grows in the national park."
+      },
+      {
+        "word": "genetic",
+        "pos": "adj.",
+        "meaning": "relating to genes or to inherited features",
+        "km": "ទាក់ទងនឹងហ្សែន",
+        "collocation": "genetic material; a genetic disease",
+        "example": "Some genetic diseases can be passed from parents to children without being noticed early."
+      },
+      {
+        "word": "prediction",
+        "pos": "n.",
+        "meaning": "a statement about what will happen in the future",
+        "km": "ការទស្សន៍ទាយ",
+        "collocation": "make a prediction; accurate predictions",
+        "example": "The results of the experiment matched the prediction made by the research team."
+      },
+      {
+        "word": "replicate",
+        "pos": "v.",
+        "meaning": "to repeat a study to see if it gives the same result",
+        "km": "ធ្វើឡើងវិញដើម្បីផ្ទៀងផ្ទាត់",
+        "collocation": "replicate a study / results",
+        "example": "Other scientists must be able to replicate the results before the theory is accepted."
+      }
+    ]
+  },
+  {
+    "topic": "Economy and business",
+    "topicKm": "សេដ្ឋកិច្ច និងអាជីវកម្ម",
+    "words": [
+      {
+        "word": "retail",
+        "pos": "n.",
+        "meaning": "the selling of goods to the public in shops",
+        "km": "ការលក់រាយ",
+        "collocation": "the retail sector; retail sales",
+        "example": "Retail sales rose steadily as more families in towns earned a regular income."
+      },
+      {
+        "word": "wholesale",
+        "pos": "n.",
+        "meaning": "the selling of goods in large amounts to shops",
+        "km": "ការលក់ដុំ",
+        "collocation": "wholesale prices; a wholesale market",
+        "example": "Shop owners usually buy from the wholesale market because the prices are lower there."
+      },
+      {
+        "word": "merger",
+        "pos": "n.",
+        "meaning": "the joining of two companies into one",
+        "km": "ការច្របាច់បញ្ចូលក្រុមហ៊ុន",
+        "collocation": "a merger between; announce a merger",
+        "example": "The merger between the two banks created the largest financial company in the region."
+      },
+      {
+        "word": "brand",
+        "pos": "n.",
+        "meaning": "a product or company name that people recognise",
+        "km": "ម៉ាកយីហោ",
+        "collocation": "a well-known brand; brand loyalty",
+        "example": "Customers who trust a brand are usually willing to pay slightly higher prices for its products."
+      },
+      {
+        "word": "advertise",
+        "pos": "v.",
+        "meaning": "to tell the public about a product to sell it",
+        "km": "ផ្សាយពាណិជ្ជកម្ម",
+        "collocation": "advertise a product / a job; advertise on TV",
+        "example": "Companies now advertise their products mainly on social media rather than on television."
+      },
+      {
+        "word": "marketing",
+        "pos": "n.",
+        "meaning": "the work of promoting and selling products",
+        "km": "ការធ្វើទីផ្សារ",
+        "collocation": "a marketing strategy / campaign",
+        "example": "Good marketing helped the small coffee shop attract customers from all over the city."
+      },
+      {
+        "word": "workforce",
+        "pos": "n.",
+        "meaning": "all the people who work in a company or country",
+        "km": "កម្លាំងពលកម្មសរុប",
+        "collocation": "a skilled workforce; join the workforce",
+        "example": "A well-trained workforce is one of the main reasons why foreign firms choose to invest here."
+      },
+      {
+        "word": "expand",
+        "pos": "v.",
+        "meaning": "to become larger or to make something larger",
+        "km": "ពង្រីក",
+        "collocation": "expand rapidly; expand into new markets",
+        "example": "The company plans to expand into neighbouring countries over the next three years."
+      },
+      {
+        "word": "shortage",
+        "pos": "n.",
+        "meaning": "a situation where there is not enough of something",
+        "km": "ភាពខ្វះខាត",
+        "collocation": "a shortage of; a labour shortage",
+        "example": "A shortage of skilled engineers is slowing down several large building projects."
+      },
+      {
+        "word": "flourish",
+        "pos": "v.",
+        "meaning": "to grow well and be successful",
+        "km": "រីកចម្រើនលូតលាស់",
+        "collocation": "flourish in; a business flourishes",
+        "example": "Small businesses flourish when the government makes it easy to register a company."
+      },
+      {
+        "word": "downsize",
+        "pos": "v.",
+        "meaning": "to make a company smaller by reducing staff",
+        "km": "កាត់បន្ថយទំហំអង្គភាព",
+        "collocation": "downsize the workforce / a company",
+        "example": "Many firms were forced to downsize during the recession and ask staff to leave."
+      },
+      {
+        "word": "redundancy",
+        "pos": "n.",
+        "meaning": "the loss of a job because it is no longer needed",
+        "km": "ការបាត់បង់ការងារ",
+        "collocation": "face redundancy; redundancy pay",
+        "example": "Hundreds of workers faced redundancy when the factory moved its production overseas."
+      },
+      {
+        "word": "merchant",
+        "pos": "n.",
+        "meaning": "a person who buys and sells goods in large amounts",
+        "km": "ឈ្មួញ",
+        "collocation": "a local merchant; a timber merchant",
+        "example": "Merchants have traded goods along the Mekong River for many centuries."
+      },
+      {
+        "word": "competitor",
+        "pos": "n.",
+        "meaning": "a person or company that tries to win the same customers",
+        "km": "គូប្រជែង ដៃគូប្រកួតប្រជែង",
+        "collocation": "a major competitor; beat / outperform competitors",
+        "example": "The firm lowered its prices in order to attract customers away from its competitors."
+      },
+      {
+        "word": "bargain",
+        "pos": "n.",
+        "meaning": "something bought for less than its usual price",
+        "km": "ទំនិញថោក",
+        "collocation": "a real bargain; a bargain price",
+        "example": "At the end of the season, winter coats are a bargain in many department stores."
+      },
+      {
+        "word": "commission",
+        "pos": "n.",
+        "meaning": "money paid to a seller for each sale made",
+        "km": "កម្រៃជើងសា",
+        "collocation": "earn commission; on commission",
+        "example": "The estate agent earns a commission of two per cent on every house that she sells."
+      },
+      {
+        "word": "premium",
+        "pos": "n.",
+        "meaning": "an extra payment, or a regular payment for insurance",
+        "km": "បុព្វលាភ",
+        "collocation": "pay a premium; insurance premiums",
+        "example": "Customers must pay a higher premium if they want insurance that covers all kinds of accidents."
+      },
+      {
+        "word": "venture",
+        "pos": "n.",
+        "meaning": "a new business project that involves some risk",
+        "km": "គម្រោងអាជីវកម្មថ្មី",
+        "collocation": "a joint venture; a business venture",
+        "example": "The two companies formed a joint venture to build a hotel near the temples."
+      },
+      {
+        "word": "client",
+        "pos": "n.",
+        "meaning": "a person who pays a professional for a service",
+        "km": "អតិថិជនដែលប្រើសេវាវិជ្ជាជីវៈ",
+        "collocation": "a regular client; serve clients",
+        "example": "The law firm has many clients who need advice about land and property."
+      },
+      {
+        "word": "stock",
+        "pos": "n.",
+        "meaning": "the goods that a shop has available to sell",
+        "km": "ស្តុកទំនិញ",
+        "collocation": "in stock; out of stock; stock levels",
+        "example": "The shop keeps plenty of stock in the warehouse so that it never runs out of popular items."
+      }
+    ]
+  },
+  {
+    "topic": "Climate and energy",
+    "topicKm": "អាកាសធាតុ និងថាមពល",
+    "words": [
+      {
+        "word": "glacier",
+        "pos": "n.",
+        "meaning": "a very large mass of ice that moves slowly down a mountain",
+        "km": "ផ្ទាំងទឹកកកភ្នំ",
+        "collocation": "a melting glacier; glacier ice",
+        "example": "Many glaciers in the Himalayas are shrinking, which threatens the water supply of millions of people."
+      },
+      {
+        "word": "renewable",
+        "pos": "adj.",
+        "meaning": "coming from a natural source that will not run out, such as sun or wind",
+        "km": "ដែលកកើតឡើងវិញបាន",
+        "collocation": "renewable energy / sources / resources",
+        "example": "Governments are investing in renewable energy, such as solar and wind power, to reduce their reliance on imported fuel."
+      },
+      {
+        "word": "wildfire",
+        "pos": "n.",
+        "meaning": "a large fire that spreads quickly across forest or grassland",
+        "km": "ភ្លើងឆេះព្រៃ",
+        "collocation": "a raging wildfire; wildfire season",
+        "example": "Hot, dry weather has made wildfires more common and more dangerous in recent years."
+      },
+      {
+        "word": "extreme",
+        "pos": "adj.",
+        "meaning": "very great in degree, or far from normal",
+        "km": "ខ្លាំងបំផុត ធ្ងន់ធ្ងរ",
+        "collocation": "extreme weather / heat; extreme poverty",
+        "example": "Extreme weather, such as heavy storms and long droughts, is becoming more frequent worldwide."
+      },
+      {
+        "word": "melt",
+        "pos": "v.",
+        "meaning": "to change from solid to liquid because of heat",
+        "km": "រលាយ",
+        "collocation": "melt away; melting ice",
+        "example": "As global temperatures rise, the polar ice caps are melting faster than scientists expected."
+      },
+      {
+        "word": "coal",
+        "pos": "n.",
+        "meaning": "a hard black rock that is burned to produce heat or power",
+        "km": "ធ្យូងថ្ម",
+        "collocation": "burn coal; a coal-fired power station",
+        "example": "Burning coal produces more carbon pollution than any other common source of electricity."
+      },
+      {
+        "word": "petroleum",
+        "pos": "n.",
+        "meaning": "crude oil from under the ground, used to make fuel",
+        "km": "ប្រេងរ៉ែ ប្រេងឆៅ",
+        "collocation": "petroleum products; a petroleum industry",
+        "example": "Petroleum is refined to make petrol, diesel and many kinds of plastic."
+      },
+      {
+        "word": "nuclear",
+        "pos": "adj.",
+        "meaning": "using the energy released from the centre of atoms",
+        "km": "នុយក្លេអ៊ែរ",
+        "collocation": "nuclear power / energy; a nuclear plant",
+        "example": "Some countries are building new nuclear plants to produce electricity without carbon emissions."
+      },
+      {
+        "word": "depletion",
+        "pos": "n.",
+        "meaning": "the reduction of a supply until little is left",
+        "km": "ការអស់ទៅៗនៃធនធាន",
+        "collocation": "resource depletion; depletion of",
+        "example": "The depletion of fish stocks has made it harder for coastal communities to earn a living."
+      },
+      {
+        "word": "catastrophe",
+        "pos": "n.",
+        "meaning": "a sudden event that causes great damage or suffering",
+        "km": "មហន្តរាយ",
+        "collocation": "an environmental catastrophe; avoid catastrophe",
+        "example": "Scientists warn that unchecked warming could lead to an environmental catastrophe for coastal cities."
+      },
+      {
+        "word": "exhaust",
+        "pos": "n.",
+        "meaning": "waste gas that comes out of a vehicle's engine",
+        "km": "ផ្សែងរថយន្ត",
+        "collocation": "exhaust fumes; exhaust pipe",
+        "example": "Exhaust from old motorbikes is a major cause of poor air quality in many busy streets."
+      },
+      {
+        "word": "evacuate",
+        "pos": "v.",
+        "meaning": "to move people away from a place of danger",
+        "km": "ជម្លៀសចេញ",
+        "collocation": "evacuate residents / a building; evacuate from",
+        "example": "Villagers were evacuated to higher ground before the river reached its highest level."
+      },
+      {
+        "word": "turbine",
+        "pos": "n.",
+        "meaning": "a machine with blades that are turned by wind, water or steam to produce power",
+        "km": "ទួរប៊ីន",
+        "collocation": "a wind / steam turbine; turbine blades",
+        "example": "Each turbine on the coast can supply enough electricity for about a thousand homes."
+      },
+      {
+        "word": "generator",
+        "pos": "n.",
+        "meaning": "a machine that produces electricity",
+        "km": "ម៉ាស៊ីនភ្លើង",
+        "collocation": "a diesel generator; run on a generator",
+        "example": "Remote villages without a power line often rely on a diesel generator for electricity."
+      },
+      {
+        "word": "harness",
+        "pos": "v.",
+        "meaning": "to control and use a natural force to produce power",
+        "km": "ប្រើប្រាស់កម្លាំងធម្មជាតិ",
+        "collocation": "harness energy / the power of",
+        "example": "Engineers have found new ways to harness the power of ocean waves to produce electricity."
+      },
+      {
+        "word": "mitigation",
+        "pos": "n.",
+        "meaning": "action to reduce how serious or harmful something is",
+        "km": "ការកាត់បន្ថយផលប៉ះពាល់",
+        "collocation": "climate change mitigation; mitigation measures",
+        "example": "Climate change mitigation requires countries to cut emissions as quickly as possible."
+      },
+      {
+        "word": "adaptation",
+        "pos": "n.",
+        "meaning": "a change made so as to fit a new situation",
+        "km": "ការសម្របខ្លួន",
+        "collocation": "adaptation to climate change; adaptation strategies",
+        "example": "Adaptation to climate change includes building stronger sea walls and growing drought-resistant crops."
+      },
+      {
+        "word": "resilience",
+        "pos": "n.",
+        "meaning": "the ability to recover quickly from difficulty",
+        "km": "ភាពធន់",
+        "collocation": "build resilience; economic resilience",
+        "example": "Planting trees along the coast can build resilience against storms and rising seas."
+      },
+      {
+        "word": "cyclone",
+        "pos": "n.",
+        "meaning": "a violent storm with very strong circular winds",
+        "km": "ព្យុះស៊ីក្លូន",
+        "collocation": "a tropical cyclone; hit by a cyclone",
+        "example": "The cyclone brought heavy rain and winds strong enough to tear roofs off houses."
+      },
+      {
+        "word": "polar",
+        "pos": "adj.",
+        "meaning": "relating to the regions near the North or South Pole",
+        "km": "ទាក់ទងនឹងប៉ូល",
+        "collocation": "polar ice; polar regions",
+        "example": "Scientists measure the thickness of polar ice to understand how quickly the climate is changing."
+      }
+    ]
+  },
+  {
+    "topic": "Globalisation and culture",
+    "topicKm": "សកលភាវូបនីយកម្ម និងវប្បធម៌",
+    "words": [
+      {
+        "word": "multinational",
+        "pos": "adj.",
+        "meaning": "operating in several countries",
+        "km": "ពហុជាតិ",
+        "collocation": "a multinational company / corporation",
+        "example": "Multinational companies often move production to countries where labour costs are lower."
+      },
+      {
+        "word": "cosmopolitan",
+        "pos": "adj.",
+        "meaning": "containing people and influences from many countries",
+        "km": "ដែលមានវប្បធម៌ពិភពលោក",
+        "collocation": "a cosmopolitan city / atmosphere",
+        "example": "Singapore is a cosmopolitan city where many languages and cuisines can be found together."
+      },
+      {
+        "word": "homogeneous",
+        "pos": "adj.",
+        "meaning": "made up of parts that are all the same kind",
+        "km": "ដូចគ្នាទាំងអស់",
+        "collocation": "a homogeneous society / group",
+        "example": "Critics fear that global media will turn the world's diverse cultures into one homogeneous culture."
+      },
+      {
+        "word": "expatriate",
+        "pos": "n.",
+        "meaning": "a person who lives outside their own country",
+        "km": "ជនបរទេសដែលរស់នៅក្រៅប្រទេសខ្លួន",
+        "collocation": "expatriate workers; an expatriate community",
+        "example": "Many expatriates in Phnom Penh work for international organisations or teach English."
+      },
+      {
+        "word": "emigrate",
+        "pos": "v.",
+        "meaning": "to leave your own country to live in another",
+        "km": "ចាកចេញទៅរស់នៅបរទេស",
+        "collocation": "emigrate to / from; emigrate abroad",
+        "example": "Large numbers of young people emigrate every year in search of better paid jobs."
+      },
+      {
+        "word": "citizenship",
+        "pos": "n.",
+        "meaning": "the legal right to belong to a country",
+        "km": "ភាពជាពលរដ្ឋ សញ្ជាតិ",
+        "collocation": "apply for citizenship; dual citizenship",
+        "example": "After living in the country for ten years, she applied for citizenship and passed the language test."
+      },
+      {
+        "word": "ethnic",
+        "pos": "adj.",
+        "meaning": "relating to a group of people who share the same culture, origin or language",
+        "km": "ទាក់ទងនឹងក្រុមជនជាតិ",
+        "collocation": "an ethnic group / minority; ethnic diversity",
+        "example": "Several ethnic groups in the north-east of Cambodia have their own languages and traditions."
+      },
+      {
+        "word": "dialect",
+        "pos": "n.",
+        "meaning": "a form of a language used in one region or group",
+        "km": "គ្រាមភាសា",
+        "collocation": "a local / regional dialect",
+        "example": "Some words in the northern dialect are not understood by speakers from the south."
+      },
+      {
+        "word": "delicacy",
+        "pos": "n.",
+        "meaning": "a rare or special food that people like very much",
+        "km": "ម្ហូបពិសេសកម្រ",
+        "collocation": "a local delicacy; regard as a delicacy",
+        "example": "Fermented fish paste is a local delicacy that visitors are often encouraged to taste."
+      },
+      {
+        "word": "erode",
+        "pos": "v.",
+        "meaning": "to gradually destroy or weaken something",
+        "km": "ធ្វើឱ្យកាន់តែចុះខ្សោយ",
+        "collocation": "erode trust / traditions; erode away",
+        "example": "Some people believe that foreign television programmes erode local traditions among young viewers."
+      },
+      {
+        "word": "authentic",
+        "pos": "adj.",
+        "meaning": "real and true, not copied or false",
+        "km": "ពិតប្រាកដ",
+        "collocation": "an authentic experience; authentic food",
+        "example": "Tourists increasingly want an authentic experience rather than a hotel designed only for visitors."
+      },
+      {
+        "word": "adopt",
+        "pos": "v.",
+        "meaning": "to start using a new idea, method or custom",
+        "km": "ទទួលយកមកប្រើ",
+        "collocation": "adopt a policy / a method; adopt a habit",
+        "example": "Many countries have adopted English as the main language of business and higher education."
+      },
+      {
+        "word": "tolerance",
+        "pos": "n.",
+        "meaning": "willingness to accept other people's different views",
+        "km": "ការអត់ឱន ការទទួលយក",
+        "collocation": "religious tolerance; tolerance of",
+        "example": "Living in a multicultural society can encourage tolerance and respect for different beliefs."
+      },
+      {
+        "word": "worldwide",
+        "pos": "adv.",
+        "meaning": "in every part of the world",
+        "km": "ទូទាំងពិភពលោក",
+        "collocation": "sold worldwide; known worldwide",
+        "example": "The film was released worldwide and earned a large audience in dozens of countries."
+      },
+      {
+        "word": "interconnected",
+        "pos": "adj.",
+        "meaning": "closely linked, so that each part affects the others",
+        "km": "ទាក់ទងគ្នាយ៉ាងជិតស្និទ្ធ",
+        "collocation": "an interconnected world / economy",
+        "example": "Our economies are so interconnected that a crisis in one region quickly affects the others."
+      },
+      {
+        "word": "native",
+        "pos": "adj.",
+        "meaning": "connected with the place where you were born",
+        "km": "ដើមកំណើត កំណើតដើម",
+        "collocation": "a native speaker; native language",
+        "example": "Learners can improve their accents by listening carefully to native speakers of English."
+      },
+      {
+        "word": "blend",
+        "pos": "v.",
+        "meaning": "to mix things together so that they form a whole",
+        "km": "លាយបញ្ចូលគ្នា",
+        "collocation": "blend A with B; blend in",
+        "example": "The music of the festival blends traditional instruments with modern electronic sounds."
+      },
+      {
+        "word": "heritage",
+        "pos": "n.",
+        "meaning": "traditions and culture handed down from the past",
+        "km": "បេតិកភណ្ឌ",
+        "collocation": "cultural heritage; a rich heritage",
+        "example": "Schools can teach pupils to value their national heritage and to protect old buildings."
+      },
+      {
+        "word": "mother tongue",
+        "pos": "n.",
+        "meaning": "the first language that a person learns as a child",
+        "km": "ភាសាកំណើត",
+        "collocation": "speak in your mother tongue",
+        "example": "Research suggests that children learn better when they are first taught in their mother tongue."
+      },
+      {
+        "word": "cross-cultural",
+        "pos": "adj.",
+        "meaning": "involving two or more different cultures",
+        "km": "ឆ្លងវប្បធម៌",
+        "collocation": "cross-cultural communication / understanding",
+        "example": "Cross-cultural training helps employees avoid misunderstandings when they work with foreign partners."
+      }
+    ]
+  },
+  {
+    "topic": "Psychology and behaviour",
+    "topicKm": "ចិត្តវិទ្យា និងឥរិយាបថ",
+    "words": [
+      {
+        "word": "cognitive",
+        "pos": "adj.",
+        "meaning": "relating to thinking, learning and understanding",
+        "km": "ទាក់ទងនឹងការគិតយល់ដឹង",
+        "collocation": "cognitive skills / development; cognitive ability",
+        "example": "Reading to young children helps their cognitive development and prepares them for school."
+      },
+      {
+        "word": "perception",
+        "pos": "n.",
+        "meaning": "the way that you see or understand something",
+        "km": "ការយល់ឃើញ",
+        "collocation": "public perception; perception of",
+        "example": "Public perception of the police improved after officers began to meet local people regularly."
+      },
+      {
+        "word": "instinct",
+        "pos": "n.",
+        "meaning": "a natural way of behaving without having to learn it",
+        "km": "សភាវគតិ",
+        "collocation": "natural instinct; survival instinct; by instinct",
+        "example": "Newborn babies have an instinct to search for food as soon as they are held."
+      },
+      {
+        "word": "routine",
+        "pos": "n.",
+        "meaning": "the usual set of things that a person does regularly",
+        "km": "ទម្លាប់ប្រចាំថ្ងៃ",
+        "collocation": "a daily routine; follow a routine",
+        "example": "A regular study routine helps students to prepare for exams without feeling stressed."
+      },
+      {
+        "word": "trait",
+        "pos": "n.",
+        "meaning": "a particular quality in a person's character",
+        "km": "លក្ខណៈពិសេសនៃចរិត",
+        "collocation": "a personality trait; a common trait",
+        "example": "Patience is a useful trait for anyone who wants to work as a teacher."
+      },
+      {
+        "word": "self-esteem",
+        "pos": "n.",
+        "meaning": "the feeling of being satisfied with yourself and your value",
+        "km": "ការឱ្យតម្លៃលើខ្លួនឯង",
+        "collocation": "low / high self-esteem; boost self-esteem",
+        "example": "Praise from teachers can build self-esteem in children who find school difficult."
+      },
+      {
+        "word": "anxiety",
+        "pos": "n.",
+        "meaning": "a strong feeling of worry about what may happen",
+        "km": "ភាពថប់បារម្ភ",
+        "collocation": "suffer from anxiety; anxiety about",
+        "example": "Many students experience anxiety before important exams and find it hard to sleep."
+      },
+      {
+        "word": "depression",
+        "pos": "n.",
+        "meaning": "a mental condition of deep sadness and loss of energy",
+        "km": "ជំងឺធ្លាក់ទឹកចិត្ត",
+        "collocation": "suffer from depression; clinical depression",
+        "example": "Depression can affect anyone, and talking to a doctor early often helps recovery."
+      },
+      {
+        "word": "subconscious",
+        "pos": "adj.",
+        "meaning": "existing in the mind without a person being aware",
+        "km": "ក្រោមស្មារតី",
+        "collocation": "the subconscious mind; subconscious fear",
+        "example": "Advertisers often try to influence the subconscious mind of shoppers with colour and music."
+      },
+      {
+        "word": "reinforce",
+        "pos": "v.",
+        "meaning": "to make an idea or behaviour stronger",
+        "km": "ពង្រឹង",
+        "collocation": "reinforce a belief / behaviour; reinforce learning",
+        "example": "Regular quizzes reinforce what students have learned and help them remember it longer."
+      },
+      {
+        "word": "trigger",
+        "pos": "v.",
+        "meaning": "to cause something to start, especially a reaction",
+        "km": "បង្កឱ្យមាន",
+        "collocation": "trigger a reaction / memory; trigger an attack",
+        "example": "The smell of fresh bread can trigger happy memories of childhood in many people."
+      },
+      {
+        "word": "memory",
+        "pos": "n.",
+        "meaning": "the ability to remember, or something remembered",
+        "km": "ការចងចាំ",
+        "collocation": "a good memory; short-term memory",
+        "example": "Sleep plays an important role in turning short-term memory into long-term memory."
+      },
+      {
+        "word": "recall",
+        "pos": "v.",
+        "meaning": "to remember something from the past",
+        "km": "នឹកឃើញ ចងចាំឡើងវិញ",
+        "collocation": "recall details / events; clearly recall",
+        "example": "Witnesses were asked to recall exactly what they had seen on the night of the accident."
+      },
+      {
+        "word": "bias",
+        "pos": "n.",
+        "meaning": "an unfair preference for or against someone or something",
+        "km": "ភាពលម្អៀង",
+        "collocation": "show bias; bias against; a cultural bias",
+        "example": "Teachers should be aware of bias so that they treat all pupils fairly."
+      },
+      {
+        "word": "perceive",
+        "pos": "v.",
+        "meaning": "to see or understand something in a particular way",
+        "km": "យល់ឃើញ",
+        "collocation": "perceive sth as; be perceived to be",
+        "example": "Older people tend to be perceived as less able to learn new technology than young people."
+      },
+      {
+        "word": "tendency",
+        "pos": "n.",
+        "meaning": "a way of behaving that a person often shows",
+        "km": "និន្នាការបុគ្គល ទំនោរ",
+        "collocation": "a tendency to; have a tendency to",
+        "example": "Some people have a tendency to remember bad experiences more clearly than good ones."
+      },
+      {
+        "word": "aggression",
+        "pos": "n.",
+        "meaning": "angry or violent behaviour towards others",
+        "km": "ភាពឈ្លានពាន ការប្រើហិង្សា",
+        "collocation": "show aggression; verbal aggression",
+        "example": "Psychologists have studied whether violent video games increase aggression in teenagers."
+      },
+      {
+        "word": "suppress",
+        "pos": "v.",
+        "meaning": "to stop a feeling or reaction from showing",
+        "km": "សង្កត់ អត់ទប់",
+        "collocation": "suppress emotions / a laugh",
+        "example": "Trying to suppress strong emotions for a long time can be harmful to a person's health."
+      },
+      {
+        "word": "reaction",
+        "pos": "n.",
+        "meaning": "what you do or feel because of something that happens",
+        "km": "ប្រតិកម្ម",
+        "collocation": "a strong reaction; reaction to",
+        "example": "The audience's reaction to the speech showed how deeply the issue worried them."
+      },
+      {
+        "word": "isolation",
+        "pos": "n.",
+        "meaning": "the state of being alone or apart from other people",
+        "km": "ភាពឯកោ",
+        "collocation": "social isolation; in isolation",
+        "example": "Social isolation among older people can seriously damage both their mental and physical health."
+      }
+    ]
+  },
+  {
+    "topic": "Transport and urban planning",
+    "topicKm": "ការដឹកជញ្ជូន និងផែនការទីក្រុង",
+    "words": [
+      {
+        "word": "sprawl",
+        "pos": "n.",
+        "meaning": "the uncontrolled spread of a city into the countryside",
+        "km": "ទីក្រុងរីកដាលហួសការគ្រប់គ្រង",
+        "collocation": "urban sprawl",
+        "example": "Urban sprawl has taken over farmland that once supplied vegetables to the capital."
+      },
+      {
+        "word": "roundabout",
+        "pos": "n.",
+        "meaning": "a circular junction where traffic moves in one direction",
+        "km": "រង្វង់មូល",
+        "collocation": "at the roundabout; a busy roundabout",
+        "example": "A roundabout is often safer than traffic lights because vehicles must slow down."
+      },
+      {
+        "word": "detour",
+        "pos": "n.",
+        "meaning": "a longer route you take to avoid a blocked or busy road",
+        "km": "ផ្លូវវាងជៀស",
+        "collocation": "make / take a detour; a detour around the city centre",
+        "example": "While the bridge is being repaired, drivers must take a detour of about five kilometres."
+      },
+      {
+        "word": "subway",
+        "pos": "n.",
+        "meaning": "an underground railway system in a city",
+        "km": "រថភ្លើងក្រោមដី",
+        "collocation": "take the subway; a subway station",
+        "example": "Passengers can cross the whole city in half an hour by taking the subway."
+      },
+      {
+        "word": "tram",
+        "pos": "n.",
+        "meaning": "an electric vehicle that runs on rails along city streets",
+        "km": "ត្រាំ រថភ្លើងក្នុងទីក្រុង",
+        "collocation": "a tram line; travel by tram",
+        "example": "The new tram line connects the old town with the university and the main station."
+      },
+      {
+        "word": "residential",
+        "pos": "adj.",
+        "meaning": "containing houses rather than offices or factories",
+        "km": "សម្រាប់លំនៅដ្ឋាន",
+        "collocation": "a residential area / street",
+        "example": "Noisy factories should be kept away from quiet residential areas."
+      },
+      {
+        "word": "commercial",
+        "pos": "adj.",
+        "meaning": "relating to buying and selling goods or services",
+        "km": "ពាណិជ្ជកម្ម",
+        "collocation": "a commercial district / centre",
+        "example": "The commercial district contains banks, shopping malls and the head offices of large firms."
+      },
+      {
+        "word": "rush hour",
+        "pos": "n.",
+        "meaning": "the time of day when roads are busiest",
+        "km": "ម៉ោងមមាញឹក ម៉ោងកកស្ទះចរាចរណ៍",
+        "collocation": "in the rush hour; rush-hour traffic",
+        "example": "During the rush hour, a short trip across the city can take more than an hour."
+      },
+      {
+        "word": "gridlock",
+        "pos": "n.",
+        "meaning": "a situation where traffic cannot move at all",
+        "km": "ការស្ទះចរាចរណ៍ទាំងស្រុង",
+        "collocation": "traffic gridlock; cause gridlock",
+        "example": "An accident on the main bridge caused complete gridlock across the city centre."
+      },
+      {
+        "word": "parking",
+        "pos": "n.",
+        "meaning": "leaving a vehicle in a place for a period of time",
+        "km": "ការចតរថយន្ត",
+        "collocation": "a parking space / fee; parking problems",
+        "example": "Limited parking in the old town encourages visitors to use buses instead of private cars."
+      },
+      {
+        "word": "cyclist",
+        "pos": "n.",
+        "meaning": "a person who rides a bicycle",
+        "km": "អ្នកជិះកង់",
+        "collocation": "an experienced cyclist; cyclists and drivers",
+        "example": "Protected lanes make it much safer for cyclists to share busy roads with cars."
+      },
+      {
+        "word": "harbour",
+        "pos": "n.",
+        "meaning": "a protected area of water where ships can stay safely",
+        "km": "កំពង់ផែតូច",
+        "collocation": "a busy harbour; a fishing harbour",
+        "example": "Fishing boats return to the harbour each evening with the day's catch."
+      },
+      {
+        "word": "aviation",
+        "pos": "n.",
+        "meaning": "the business of flying aircraft",
+        "km": "អាកាសចរណ៍",
+        "collocation": "the aviation industry; civil aviation",
+        "example": "The aviation industry produces a small but fast-growing share of global carbon emissions."
+      },
+      {
+        "word": "runway",
+        "pos": "n.",
+        "meaning": "a long strip of ground where planes take off and land",
+        "km": "ផ្លូវរត់យន្តហោះ",
+        "collocation": "a long runway; on the runway",
+        "example": "The airport is building a longer runway so that it can receive larger passenger planes."
+      },
+      {
+        "word": "highway",
+        "pos": "n.",
+        "meaning": "a main road for fast traffic between towns",
+        "km": "ផ្លូវហាយវេ",
+        "collocation": "a major highway; highway construction",
+        "example": "The new highway cut the journey between the two cities from five hours to three."
+      },
+      {
+        "word": "tunnel",
+        "pos": "n.",
+        "meaning": "a passage built under the ground or through a hill",
+        "km": "ផ្លូវរូងក្រោមដី",
+        "collocation": "build a tunnel; a railway tunnel",
+        "example": "The tunnel under the river was built to ease the heavy traffic on the old bridge."
+      },
+      {
+        "word": "density",
+        "pos": "n.",
+        "meaning": "the number of people or things in a given area",
+        "km": "ដង់ស៊ីតេ",
+        "collocation": "population density; high density",
+        "example": "Cities with a high population density can provide public transport more cheaply."
+      },
+      {
+        "word": "overpopulated",
+        "pos": "adj.",
+        "meaning": "having too many people for the space or resources",
+        "km": "មានប្រជាជនច្រើនពេក",
+        "collocation": "an overpopulated city / area",
+        "example": "Overpopulated cities often struggle to provide enough clean water, housing and jobs."
+      },
+      {
+        "word": "inner city",
+        "pos": "n.",
+        "meaning": "the central part of a large city, often crowded",
+        "km": "កណ្តាលទីក្រុង",
+        "collocation": "inner-city areas; an inner-city school",
+        "example": "Some areas in the inner city have been improved by new parks and better street lighting."
+      },
+      {
+        "word": "mass transit",
+        "pos": "n.",
+        "meaning": "public transport systems that carry many people",
+        "km": "ប្រព័ន្ធដឹកជញ្ជូនសាធារណៈធំៗ",
+        "collocation": "a mass transit system / network",
+        "example": "A mass transit network could reduce the number of private cars on the capital's roads."
+      }
+    ]
+  },
+  {
+    "topic": "Crime and justice",
+    "topicKm": "ឧក្រិដ្ឋកម្ម និងយុត្តិធម៌",
+    "words": [
+      {
+        "word": "theft",
+        "pos": "n.",
+        "meaning": "the crime of stealing something",
+        "km": "ការលួច",
+        "collocation": "commit theft; car / identity theft",
+        "example": "Police reported a rise in bicycle theft near the university during the exam period."
+      },
+      {
+        "word": "burglary",
+        "pos": "n.",
+        "meaning": "the crime of entering a building to steal",
+        "km": "ការលួចចូលផ្ទះ",
+        "collocation": "commit a burglary; a burglary at",
+        "example": "Better street lighting has helped to reduce burglary in the neighbourhood."
+      },
+      {
+        "word": "robbery",
+        "pos": "n.",
+        "meaning": "the crime of stealing from a person using force",
+        "km": "ការប្លន់",
+        "collocation": "an armed robbery; a bank robbery",
+        "example": "The robbery took place at midnight, and the two men escaped on a motorbike."
+      },
+      {
+        "word": "assault",
+        "pos": "n.",
+        "meaning": "a violent attack on a person",
+        "km": "ការវាយប្រហារ",
+        "collocation": "a serious assault; charged with assault",
+        "example": "The man was charged with assault after a fight outside a restaurant."
+      },
+      {
+        "word": "kidnap",
+        "pos": "v.",
+        "meaning": "to take someone away illegally by force, often to demand money",
+        "km": "ចាប់ពង្រត់ ចាប់ជំរិត",
+        "collocation": "kidnap a child; be kidnapped",
+        "example": "The gang planned to kidnap the businessman and demand money from his family."
+      },
+      {
+        "word": "vandalism",
+        "pos": "n.",
+        "meaning": "the crime of damaging public property on purpose",
+        "km": "ការបំផ្លាញទ្រព្យសម្បត្តិសាធារណៈ",
+        "collocation": "an act of vandalism; acts of vandalism",
+        "example": "Vandalism in the park, such as broken benches and painted walls, costs the council a lot every year."
+      },
+      {
+        "word": "punish",
+        "pos": "v.",
+        "meaning": "to make someone suffer because they did something wrong",
+        "km": "ដាក់ទណ្ឌកម្ម",
+        "collocation": "punish severely; punish sb for sth",
+        "example": "Schools should punish bullying clearly, but they should also teach students to behave better."
+      },
+      {
+        "word": "deter",
+        "pos": "v.",
+        "meaning": "to make someone decide not to do something",
+        "km": "រារាំង បង្ការមិនឱ្យធ្វើ",
+        "collocation": "deter sb from doing sth; deter crime",
+        "example": "Strict penalties may deter people from dumping waste in rivers and canals."
+      },
+      {
+        "word": "deterrent",
+        "pos": "n.",
+        "meaning": "something that discourages people from doing wrong",
+        "km": "អ្វីដែលរារាំងអំពើខុស",
+        "collocation": "a strong deterrent; act as a deterrent",
+        "example": "Visible police patrols act as a deterrent and make would-be thieves think twice."
+      },
+      {
+        "word": "offender",
+        "pos": "n.",
+        "meaning": "a person who has committed a crime",
+        "km": "អ្នកប្រព្រឹត្តល្មើស",
+        "collocation": "a first-time offender; a young offender",
+        "example": "Young offenders are more likely to stop committing crimes if they receive training and support."
+      },
+      {
+        "word": "prisoner",
+        "pos": "n.",
+        "meaning": "a person kept in prison as a punishment",
+        "km": "អ្នកទោស",
+        "collocation": "a political prisoner; release a prisoner",
+        "example": "The prisoner was released early because of his good behaviour during his time in jail."
+      },
+      {
+        "word": "jail",
+        "pos": "n.",
+        "meaning": "a place where criminals are kept as punishment",
+        "km": "គុក",
+        "collocation": "go to jail; a jail term",
+        "example": "He was sentenced to two years in jail for taking money from the company."
+      },
+      {
+        "word": "accomplice",
+        "pos": "n.",
+        "meaning": "a person who helps another person to commit a crime",
+        "km": "សមគ្រិន",
+        "collocation": "an accomplice in; act as an accomplice",
+        "example": "The driver was an accomplice who waited outside while the others entered the shop."
+      },
+      {
+        "word": "detective",
+        "pos": "n.",
+        "meaning": "a police officer who investigates serious crimes",
+        "km": "ប៉ូលិសស៊ើបអង្កេត",
+        "collocation": "a private detective; a detective inspector",
+        "example": "The detective questioned several witnesses before identifying the person responsible."
+      },
+      {
+        "word": "forensic",
+        "pos": "adj.",
+        "meaning": "using scientific methods to solve crimes",
+        "km": "កោសល្យវិច្ច័យ",
+        "collocation": "forensic evidence / science; a forensic expert",
+        "example": "Forensic evidence, such as DNA, now plays a major role in many court cases."
+      },
+      {
+        "word": "fingerprint",
+        "pos": "n.",
+        "meaning": "the mark left by the tip of a finger, unique to each person",
+        "km": "ស្នាមម្រាមដៃ",
+        "collocation": "leave a fingerprint; fingerprint evidence",
+        "example": "The police found a clear fingerprint on the window and matched it to a suspect."
+      },
+      {
+        "word": "crackdown",
+        "pos": "n.",
+        "meaning": "strict action taken by authorities against illegal activity",
+        "km": "ការបង្ក្រាបយ៉ាងតឹងរ៉ឹង",
+        "collocation": "a crackdown on; launch a crackdown",
+        "example": "The government announced a crackdown on illegal fishing in the lake."
+      },
+      {
+        "word": "lenient",
+        "pos": "adj.",
+        "meaning": "not as strict or severe as expected",
+        "km": "ធូរស្រាល មិនតឹងរ៉ឹង",
+        "collocation": "a lenient sentence / judge; lenient with",
+        "example": "Many citizens felt that the sentence was too lenient for such a serious crime."
+      },
+      {
+        "word": "murder",
+        "pos": "n.",
+        "meaning": "the crime of deliberately killing a person",
+        "km": "ឃាតកម្ម",
+        "collocation": "commit murder; a murder trial",
+        "example": "The murder shocked the small town, where serious crime had been extremely rare."
+      },
+      {
+        "word": "harsh",
+        "pos": "adj.",
+        "meaning": "cruel or more severe than necessary",
+        "km": "ធ្ងន់ធ្ងរ តឹងតែងពេក",
+        "collocation": "harsh punishment / treatment; a harsh sentence",
+        "example": "Some people argue that harsh punishments do not necessarily make a society safer."
+      }
+    ]
+  },
+  {
+    "topic": "The arts and history",
+    "topicKm": "សិល្បៈ និងប្រវត្តិសាស្ត្រ",
+    "words": [
+      {
+        "word": "masterpiece",
+        "pos": "n.",
+        "meaning": "an outstanding work of art or literature",
+        "km": "ស្នាដៃឆ្នើម",
+        "collocation": "a literary masterpiece; paint a masterpiece",
+        "example": "Angkor Wat is widely regarded as a masterpiece of world architecture."
+      },
+      {
+        "word": "sculpture",
+        "pos": "n.",
+        "meaning": "a work of art carved or shaped in stone, metal or clay",
+        "km": "ចម្លាក់",
+        "collocation": "a stone sculpture; carve a sculpture",
+        "example": "The museum's finest sculpture shows a standing figure carved from a single block of stone."
+      },
+      {
+        "word": "portrait",
+        "pos": "n.",
+        "meaning": "a painting or photograph of a person",
+        "km": "រូបគំនូរ ឬរូបថតបុគ្គល",
+        "collocation": "paint a portrait; a portrait of",
+        "example": "The artist painted a portrait of the king that still hangs in the national gallery."
+      },
+      {
+        "word": "gallery",
+        "pos": "n.",
+        "meaning": "a building or room where art is shown",
+        "km": "ហ្គាលឡើរី កន្លែងតាំងសិល្បៈ",
+        "collocation": "an art gallery; a gallery owner",
+        "example": "The art gallery offers free entry on Sundays so that more families can visit."
+      },
+      {
+        "word": "artefact",
+        "pos": "n.",
+        "meaning": "an object made by people in the past, of historical interest",
+        "km": "វត្ថុបុរាណ",
+        "collocation": "an ancient artefact; historical artefacts",
+        "example": "Archaeologists discovered several artefacts, including pots and tools, in the ruins of the village."
+      },
+      {
+        "word": "ancient",
+        "pos": "adj.",
+        "meaning": "belonging to a time very long ago",
+        "km": "បុរាណ",
+        "collocation": "ancient history; an ancient civilisation",
+        "example": "Ancient peoples relied on the stars to decide when to plant and harvest their crops."
+      },
+      {
+        "word": "empire",
+        "pos": "n.",
+        "meaning": "a group of countries or regions ruled by one government",
+        "km": "ចក្រភព អាណាចក្រ",
+        "collocation": "the Khmer Empire; build an empire",
+        "example": "The Khmer Empire controlled large parts of mainland Southeast Asia between the ninth and fifteenth centuries."
+      },
+      {
+        "word": "dynasty",
+        "pos": "n.",
+        "meaning": "a series of rulers who belong to the same family",
+        "km": "រាជវង្ស",
+        "collocation": "the ruling dynasty; the Ming dynasty",
+        "example": "The dynasty ruled the country for almost three hundred years before it was overthrown."
+      },
+      {
+        "word": "civilisation",
+        "pos": "n.",
+        "meaning": "an advanced human society with its own culture and laws",
+        "km": "អរិយធម៌",
+        "collocation": "an ancient civilisation; the rise of a civilisation",
+        "example": "The Indus Valley civilisation built planned cities with advanced drainage systems."
+      },
+      {
+        "word": "colony",
+        "pos": "n.",
+        "meaning": "a country or area controlled by another country",
+        "km": "អាណានិគម",
+        "collocation": "a former colony; a British colony",
+        "example": "The country was a colony for more than seventy years before it gained independence."
+      },
+      {
+        "word": "ruins",
+        "pos": "n.",
+        "meaning": "the broken remains of an old building or city",
+        "km": "ប្រាសាទបាក់បែក សំណល់បុរាណ",
+        "collocation": "ancient ruins; in ruins",
+        "example": "Thousands of tourists visit the ruins of the old temple every day of the dry season."
+      },
+      {
+        "word": "archaeologist",
+        "pos": "n.",
+        "meaning": "a person who studies the past by digging up objects",
+        "km": "អ្នកបុរាណវិទ្យា",
+        "collocation": "an archaeologist discovers; a team of archaeologists",
+        "example": "The archaeologist spent three seasons excavating the site before publishing her findings."
+      },
+      {
+        "word": "monument",
+        "pos": "n.",
+        "meaning": "a building or statue built to remember a person or event",
+        "km": "វិមាន",
+        "collocation": "a national monument; build a monument",
+        "example": "The Independence Monument is a symbol of national pride for many Cambodians."
+      },
+      {
+        "word": "era",
+        "pos": "n.",
+        "meaning": "a long period of history with a particular character",
+        "km": "សម័យកាល",
+        "collocation": "a new era; in the digital era",
+        "example": "The invention of the steam engine marked the beginning of a new era of transport."
+      },
+      {
+        "word": "medieval",
+        "pos": "adj.",
+        "meaning": "relating to the Middle Ages, about 500 to 1500 AD",
+        "km": "ពាក់ព័ន្ធនឹងយុគកណ្តាល",
+        "collocation": "a medieval castle / town; medieval Europe",
+        "example": "Many medieval towns in Europe still have narrow streets and walls built hundreds of years ago."
+      },
+      {
+        "word": "conquer",
+        "pos": "v.",
+        "meaning": "to take control of a place by force",
+        "km": "វាយយកបាន ដណ្តើមបាន",
+        "collocation": "conquer a country; conquer new lands",
+        "example": "The army conquered the neighbouring kingdom and forced its people to pay heavy taxes."
+      },
+      {
+        "word": "reign",
+        "pos": "n.",
+        "meaning": "the period when a king or queen rules",
+        "km": "រជ្ជកាល",
+        "collocation": "during the reign of; a long reign",
+        "example": "Many of the great temples were built during the reign of King Jayavarman VII."
+      },
+      {
+        "word": "inscription",
+        "pos": "n.",
+        "meaning": "words that are cut or written on a hard surface",
+        "km": "សិលាចារឹក",
+        "collocation": "a stone inscription; an ancient inscription",
+        "example": "An inscription carved in stone tells us who built the temple and why it was built."
+      },
+      {
+        "word": "manuscript",
+        "pos": "n.",
+        "meaning": "a very old book or document written by hand",
+        "km": "ឯកសារសរសេរដោយដៃ",
+        "collocation": "an ancient manuscript; a handwritten manuscript",
+        "example": "The library keeps a rare manuscript written on palm leaves more than two centuries ago."
+      },
+      {
+        "word": "architecture",
+        "pos": "n.",
+        "meaning": "the style or art of designing buildings",
+        "km": "ស្ថាបត្យកម្ម",
+        "collocation": "traditional architecture; Khmer architecture",
+        "example": "The architecture of the old city combines Chinese, French and local Khmer styles."
+      }
+    ]
+  }
+]

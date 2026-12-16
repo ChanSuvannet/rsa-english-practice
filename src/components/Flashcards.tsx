@@ -58,6 +58,7 @@ export function Flashcards({ words, storageKey, store: injected }: { words: Word
               <span className={styles.backIn}>
                 <span className={styles.meaning}>{w.meaning}</span>
                 <span className={styles.km} lang="km">{w.km}</span>
+                {w.collocation && <span className={styles.col}><small>Useful phrases</small>{w.collocation}</span>}
                 <span className={styles.ex}>“{w.example}”</span>
               </span>
             )}

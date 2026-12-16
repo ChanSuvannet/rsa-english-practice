@@ -4,6 +4,7 @@ import { getLevel, getLevels } from "@/lib/content";
 import { levelSummary } from "@/lib/summary";
 import { CourseDashboard } from "./_components/CourseDashboard";
 import { CourseOutline } from "./_components/CourseOutline";
+import { TestWordsSection } from "./_components/TestWordsSection";
 
 type Params = { params: Promise<{ level: string }> };
 
@@ -25,6 +26,7 @@ export default async function LevelPage({ params }: Params) {
       <CourseDashboard summary={summary} levels={levels}>
         <CourseOutline levelId={level.id} outcomes={level.outcomes} modules={summary.modules} />
       </CourseDashboard>
+      <TestWordsSection level={level} />
     </main>
   );
 }

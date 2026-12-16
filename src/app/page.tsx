@@ -1,15 +1,21 @@
 import Link from "next/link";
-import { getLevels, getWords, SET_SIZE } from "@/lib/content";
+import { getLevels, getScholarshipTests, getTestSets, getWords, SET_SIZE } from "@/lib/content";
 import { levelSummary } from "@/lib/summary";
 import { getPaperGroups } from "@/lib/papers";
 import { HomeCourse } from "./_components/HomeCourse";
 import { PaperFolders } from "./_components/PapersGrid";
+import { ScholarshipCards } from "./_components/ScholarshipCards";
 import { StudyDesk, type DailyWord } from "./_components/StudyDesk";
 import { Icon, type IconName } from "@/components/Icon";
 import styles from "./page.module.css";
 
 export default async function Home() {
   const levels = await Promise.all((await getLevels()).map(levelSummary));
+  const scholarshipTests = (await getScholarshipTests()).map((t) => ({ id: t.id, title: t.title }));
+  const testLevels = await Promise.all(levels.map(async (l) => {
+    const sets = await getTestSets(l.info.slug);
+    return { slug: l.info.slug, id: l.info.id, name: l.info.name, sets: sets.length, words: sets.reduce((n, s) => n + s.words.length, 0) };
+  }));
   const paperGroups = getPaperGroups();
   const sum = (f: (l: (typeof levels)[number]) => number) => levels.reduce((s, l) => s + f(l), 0);
   const words = sum((l) => l.sets.reduce((s, x) => s + (x.count ?? 0), 0));
@@ -68,6 +74,26 @@ export default async function Home() {
         <h2 id="papers" className={styles.h2}>Practice papers</h2>
         <p className={styles.sub}>The full exam: 100 questions in 90 minutes, with explanations after you submit. Open a folder: the real past papers, or the papers written each year.</p>
         <PaperFolders groups={paperGroups} />
+
+        <p className="eyebrow">04 · Prepare for a scholarship</p>
+        <h2 id="scholarship" className={styles.h2}>Scholarship tests</h2>
+        <p className={styles.sub}>Hard 50-question tests for scholarship English: 15 grammar (B1 to C1), 15 vocabulary and 2 academic passages with 10 questions each. Every option looks possible – explanations after you submit.</p>
+        <ScholarshipCards tests={scholarshipTests} />
+
+        <p className="eyebrow">05 · Prepare for TOEFL &amp; IELTS</p>
+        <h2 id="toefl-ielts" className={styles.h2}>TOEFL &amp; IELTS words</h2>
+        <p className={styles.sub}>Extra word sets for international exams, at every level: lecture and reading topics, essay language and graph language – with Khmer, useful phrases and a quiz.</p>
+        <ul className={styles.tests}>
+          {testLevels.map((t) => (
+            <li key={t.slug}>
+              <Link href={`/toefl-ielts#${t.slug}`} className={`lv-${t.slug} ${styles.test} lift`}>
+                <span className={styles.testBadge}>{t.id}</span>
+                <span className={styles.testTxt}><b>{t.name}</b><small>{t.words ? `${t.words} words · ${t.sets} sets` : "being written"}</small></span>
+                <Icon name="words" size={18} />
+              </Link>
+            </li>
+          ))}
+        </ul>
       </main>
     </>
   );

@@ -30,6 +30,8 @@ All course content is JSON in the repo (no database):
 - `data/levels/<lv>/grammar.json` – grammar topics (`Topic[]`, 20 questions each).
 - `data/levels/<lv>/reading.json` – reading passages (`Passage[]`, 8–10 questions each).
 - `data/levels/<lv>/exam.json` – the level exam bank (`ExamBank`). **Append only, stable ids.**
+- `data/levels/<lv>/toefl-ielts.json` – the level's TOEFL & IELTS word sets (`TestWordSet[]`, 20 words each). **Append only.**
+- `data/scholarship.json` – the scholarship practice tests (`ScholarshipTest[]`). **Append only, stable ids.**
 - `data/levels.json` – the level list (`examReady` flag per level, and `outcomes`: 5–6 "you will be able to"
   lines shown in the level's course outline; add them when a level gets its content).
 - `src/types/content.ts` – the shape of every JSON item. Read it before writing content.
@@ -82,6 +84,18 @@ npx eslint src tests
    a passage of 250–400 words at B1 or 330–520 words at B2 and above (`[1]`… paragraph numbers in `<span class="pn">`), 8–10 questions.
 2. Exam reading passages go in `exam.json` → `reading` (`r-NN`, exactly 9 questions, `skill` =
    a skill taught in a passage).
+
+## Task: "add TOEFL & IELTS words" (any level)
+1. Append a set to `data/levels/<lv>/toefl-ielts.json`: `{ topic, topicKm, words }` with exactly 20 words, each
+   `{ word, pos, meaning, km, collocation, example }` (collocation = 1–3 natural phrases, "; " between them; the
+   example is a lecture/essay/graph-style sentence containing `word`). No word may already exist in any level's
+   vocabulary or TOEFL & IELTS sets. Difficulty: B1 everyday topics → C2 precise academic words.
+
+## Task: "add a scholarship test"
+Append a `ScholarshipTest` to `data/scholarship.json` (next id `s-NN`): 15 grammar items (`s-NN-g01`…, 5 B1, 5 B2,
+5 C1, each with `level` and `tag`), 15 vocabulary items (`s-NN-v01`…, tag = the word) and 2 academic passages
+(`s-NN-r1`, `s-NN-r2`, 380–560 words, numbered paragraphs) with 10 questions each. Hard: all four options must look
+possible, but exactly one is right – have a fresh reviewer argue for every wrong option.
 
 ## Task: "make the B1 exam ready"
 When `exam.json` has ≥ 120 grammar, ≥ 90 vocabulary items and ≥ 10 reading passages, set

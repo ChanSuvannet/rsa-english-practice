@@ -1,0 +1,2606 @@
+[
+  {
+    "id": "s-01",
+    "title": "Scholarship test 1",
+    "grammar": [
+      {
+        "id": "s-01-g01",
+        "level": "B1",
+        "tag": "present-perfect-since",
+        "q": "Since the new director arrived in March, the department ______ three training workshops.",
+        "options": [
+          "held",
+          "has held",
+          "had held",
+          "is holding"
+        ],
+        "answer": 1,
+        "why": "<b>Since + a past point</b> (arrived in March) describes a period that continues up to now, so the main clause needs the <b>present perfect</b>: <i>has held</i>. <i>Held</i> (past simple) is for a finished time and does not go with <i>since</i> here. <i>Had held</i> (past perfect) needs a later past reference point, which the sentence does not have. <i>Is holding</i> (present continuous) cannot count completed events (three workshops) over a period starting in the past."
+      },
+      {
+        "id": "s-01-g02",
+        "level": "B1",
+        "tag": "gerund-after-avoid",
+        "q": "Most applicants avoid ______ their personal statements until the last week before the deadline.",
+        "options": [
+          "writing",
+          "to write",
+          "to writing",
+          "write"
+        ],
+        "answer": 0,
+        "why": "The verb <b>avoid</b> is always followed by a <b>gerund</b> (-ing form): <i>avoid writing</i>. <i>To write</i> is wrong because <i>avoid</i> never takes a to-infinitive (compare <i>refuse to write</i>). <i>To writing</i> is used only after expressions where <i>to</i> is a preposition (<i>look forward to writing</i>), not after <i>avoid</i>. <i>Write</i> (bare infinitive) cannot follow <i>avoid</i>."
+      },
+      {
+        "id": "s-01-g03",
+        "level": "B1",
+        "tag": "little-a-little",
+        "q": "There is ______ information about the selection criteria on the ministry's website, so applicants often have to telephone the office.",
+        "options": [
+          "a few",
+          "a little",
+          "little",
+          "few"
+        ],
+        "answer": 2,
+        "why": "<i>Information</i> is uncountable, so only <i>little / a little</i> are possible. The result clause (<i>so applicants often have to telephone</i>) shows there is <b>not enough</b> information, which is the negative meaning of <b>little</b>. <i>A little</i> means 'some, enough to help' and does not explain why people must call. <i>A few</i> and <i>few</i> are used only with plural countable nouns (<i>a few documents</i>)."
+      },
+      {
+        "id": "s-01-g04",
+        "level": "B1",
+        "tag": "first-conditional",
+        "q": "If the committee ______ your application by Friday, you will receive a confirmation email early next week.",
+        "options": [
+          "will approve",
+          "would approve",
+          "approved",
+          "approves"
+        ],
+        "answer": 3,
+        "why": "This is a <b>first conditional</b> about a real future possibility: <i>if + present simple, ... will + verb</i>. So the if-clause needs <i>approves</i>. <i>Will approve</i> is wrong because English does not normally use <i>will</i> in an if-clause of condition. <i>Would approve</i> and <i>approved</i> belong to the second conditional (unreal situations) and do not match <i>you will receive</i> in the main clause."
+      },
+      {
+        "id": "s-01-g05",
+        "level": "B1",
+        "tag": "comparative-modifier",
+        "q": "The second interview was ______ than the first one, so many candidates felt nervous.",
+        "options": [
+          "more much difficult",
+          "much more difficult",
+          "very more difficult",
+          "most difficult"
+        ],
+        "answer": 1,
+        "why": "To make a comparative stronger we put <b>much / far / a lot</b> before it: <i>much more difficult than</i>. <i>More much difficult</i> has the words in the wrong order. <i>Very</i> cannot modify a comparative (<i>very more</i> is never correct). <i>Most difficult</i> is a superlative and cannot be followed by <i>than</i>."
+      },
+      {
+        "id": "s-01-g06",
+        "level": "B2",
+        "tag": "present-perfect-passive",
+        "q": "The results of the written test ______ on the ministry's website since Monday morning.",
+        "options": [
+          "have been posted",
+          "have posted",
+          "were posted",
+          "are posting"
+        ],
+        "answer": 0,
+        "why": "The results do not post themselves; someone posts them, so we need a <b>passive</b>. <i>Since Monday morning</i> shows a period up to now, so the tense is <b>present perfect passive</b>: <i>have been posted</i>. <i>Have posted</i> is active and would mean the results did the posting. <i>Were posted</i> is passive but past simple, which does not go with <i>since</i>. <i>Are posting</i> is active continuous and also has the wrong meaning."
+      },
+      {
+        "id": "s-01-g07",
+        "level": "B2",
+        "tag": "relative-whose",
+        "q": "The professor ______ recommendation letter helped me most has since retired from the university.",
+        "options": [
+          "who",
+          "whom",
+          "whose",
+          "which"
+        ],
+        "answer": 2,
+        "why": "The gap is followed directly by a noun (<i>recommendation letter</i>) that belongs to the professor, so we need the possessive relative <b>whose</b> (= the professor's letter). <i>Who</i> and <i>whom</i> replace a person as subject or object; they cannot be followed by a noun that shows possession. <i>Which</i> is for things, and <i>which recommendation letter</i> would make no sense here."
+      },
+      {
+        "id": "s-01-g08",
+        "level": "B2",
+        "tag": "reported-question",
+        "q": "During the interview, the panel chair asked me why ______ to study abroad rather than in Cambodia.",
+        "options": [
+          "did I want",
+          "I wanted",
+          "do I want",
+          "had I wanted"
+        ],
+        "answer": 1,
+        "why": "In a <b>reported (indirect) question</b> we use normal statement word order (subject + verb), not question order, and we usually move the tense back: <i>asked me why I wanted</i>. <i>Did I want</i> and <i>do I want</i> keep direct-question order, which is wrong after <i>asked me why</i>. <i>Had I wanted</i> also uses question (inverted) order."
+      },
+      {
+        "id": "s-01-g09",
+        "level": "B2",
+        "tag": "modal-perfect-deduction",
+        "q": "Your essay has no conclusion and several unfinished sentences; you ______ it in a hurry.",
+        "options": [
+          "should have written",
+          "can have written",
+          "must write",
+          "must have written"
+        ],
+        "answer": 3,
+        "why": "The speaker sees evidence (no conclusion, unfinished sentences) and makes a confident <b>deduction about the past</b>: <i>must have + past participle</i>, so <i>must have written</i>. <i>Should have written</i> expresses criticism of something not done, and nobody would say you ought to have written in a hurry. <i>Can have written</i> is not used in positive statements (only <i>can't have</i>). <i>Must write</i> refers to the present or future, not to a finished essay."
+      },
+      {
+        "id": "s-01-g10",
+        "level": "B2",
+        "tag": "agreement-the-number-of",
+        "q": "The number of applicants from rural provinces ______ risen sharply over the past three years.",
+        "options": [
+          "have",
+          "has",
+          "are",
+          "is"
+        ],
+        "answer": 1,
+        "why": "The subject is <b>the number</b> (singular), not <i>applicants</i>, so the verb is singular: <i>has risen</i>. <i>Have</i> agrees wrongly with the nearer plural noun <i>applicants</i> (compare <i>A number of applicants have...</i>, which is different). <i>Are</i> and <i>is</i> + <i>risen</i> are not correct forms: <i>rise</i> is intransitive and has no passive, and <i>over the past three years</i> needs the present perfect."
+      },
+      {
+        "id": "s-01-g11",
+        "level": "C1",
+        "tag": "inversion-not-until",
+        "q": "Not until the final results were published ______ how close the competition had been.",
+        "options": [
+          "did we realise",
+          "we realised",
+          "had we realised",
+          "we did realise"
+        ],
+        "answer": 0,
+        "why": "When a sentence begins with the negative expression <b>Not until ...</b>, the main clause uses <b>inversion</b> (auxiliary + subject): <i>did we realise</i>. <i>We realised</i> and <i>we did realise</i> keep normal word order, which is wrong after a fronted <i>Not until</i>. <i>Had we realised</i> is inverted but uses the past perfect, which would place the realising <i>before</i> the publication; this contradicts the meaning of <i>not until</i> (the realising came after)."
+      },
+      {
+        "id": "s-01-g12",
+        "level": "C1",
+        "tag": "mixed-conditional",
+        "q": "If she ______ the scholarship offer last year, she would be finishing her master's degree in Japan now.",
+        "options": [
+          "accepted",
+          "would have accepted",
+          "had accepted",
+          "has accepted"
+        ],
+        "answer": 2,
+        "why": "This is a <b>mixed conditional</b>: an unreal past condition (<i>last year</i>) with a present result (<i>would be finishing ... now</i>). The past condition needs the <b>past perfect</b>: <i>had accepted</i>. <i>Accepted</i> (past simple) in an unreal if-clause refers to the present, not to <i>last year</i>. <i>Would have accepted</i> is a result form and is not used in the if-clause. <i>Has accepted</i> is a real present perfect and cannot express an unreal past."
+      },
+      {
+        "id": "s-01-g13",
+        "level": "C1",
+        "tag": "perfect-participle-clause",
+        "q": "______ the interview an hour earlier, the candidates were still waiting in the lobby for the results.",
+        "options": [
+          "Completing",
+          "Completed",
+          "Having completed",
+          "To complete"
+        ],
+        "answer": 2,
+        "why": "The interview was finished <b>before</b> the waiting (<i>an hour earlier</i>), so we need a <b>perfect participle clause</b> to show the earlier action: <i>Having completed</i>. <i>Completing</i> shows an action happening at the same time as the main verb, which contradicts <i>an hour earlier</i>. <i>Completed</i> is a past participle with passive meaning, as if the candidates themselves had been completed. <i>To complete</i> expresses purpose, but the candidates were not waiting in order to complete an interview that had already ended."
+      },
+      {
+        "id": "s-01-g14",
+        "level": "C1",
+        "tag": "it-cleft-sentence",
+        "q": "It was only after her scholarship had been confirmed ______ she resigned from her post at the provincial office.",
+        "options": [
+          "so",
+          "which",
+          "then",
+          "that"
+        ],
+        "answer": 3,
+        "why": "This is an <b>it-cleft</b> sentence that emphasises a time phrase: <i>It was + (focus) + that + clause</i>. So the linking word is <i>that</i>: <i>It was only after ... that she resigned</i>. <i>So</i> expresses a result and cannot complete the <i>It was ... that</i> pattern. <i>Which</i> refers back to a noun, not to a time clause. <i>Then</i> is an adverb, not a connector, and would leave the sentence without the required <i>that</i>-clause."
+      },
+      {
+        "id": "s-01-g15",
+        "level": "C1",
+        "tag": "parallel-structure",
+        "q": "The programme aims to strengthen research skills, ______, and build professional networks across ASEAN.",
+        "options": [
+          "improving academic writing",
+          "improve academic writing",
+          "improves academic writing",
+          "the improvement of academic writing"
+        ],
+        "answer": 1,
+        "why": "Items in a list must be <b>parallel</b>. The list depends on <i>aims to</i>: <i>to strengthen ..., improve ..., and build ...</i>, so the middle item must also be a bare infinitive: <i>improve academic writing</i>. <i>Improving</i> is a gerund, <i>improves</i> is a finite verb, and <i>the improvement of</i> is a noun phrase; none of them matches <i>strengthen</i> and <i>build</i>."
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "s-01-v01",
+        "tag": "comprehensive",
+        "q": "The report offers a ______ review of education policy, covering every level from pre-school to university.",
+        "options": [
+          "comprehensible",
+          "comprehensive",
+          "compulsive",
+          "complacent"
+        ],
+        "answer": 1,
+        "why": "<b>Comprehensive</b> means complete, including all parts (ទូលំទូលាយ); <i>covering every level</i> shows the review is complete. <i>Comprehensible</i> means 'easy to understand' and says nothing about coverage. <i>Compulsive</i> describes behaviour people cannot stop (a compulsive gambler). <i>Complacent</i> means too satisfied to see problems, which describes people, not a review."
+      },
+      {
+        "id": "s-01-v02",
+        "tag": "corroborate",
+        "q": "Her research findings <u>corroborate</u> earlier studies of rural poverty in the region. The underlined word is closest in meaning to",
+        "options": [
+          "contradict",
+          "summarise",
+          "confirm",
+          "precede"
+        ],
+        "answer": 2,
+        "why": "To <b>corroborate</b> is to support or <b>confirm</b> something with new evidence (បញ្ជាក់). <i>Contradict</i> is the opposite (to disagree with). <i>Summarise</i> means to give the main points, which is not the same as giving supporting evidence. <i>Precede</i> means to come before in time; her findings came after the earlier studies."
+      },
+      {
+        "id": "s-01-v03",
+        "tag": "unanimous",
+        "q": "All nine members voted in favour, so the committee reached a ______ decision.",
+        "options": [
+          "mutual",
+          "uniform",
+          "unilateral",
+          "unanimous"
+        ],
+        "answer": 3,
+        "why": "A <b>unanimous</b> decision is one that everyone in a group agrees with (ឯកច្ឆន្ទ), as when all nine members vote yes. <i>Mutual</i> is used for feelings or agreements shared between two parties (a mutual decision to part), not for a vote of a whole committee. <i>Uniform</i> means the same everywhere (uniform standards) and does not collocate with <i>decision</i> in this sense. <i>Unilateral</i> means made by one side only, the opposite of the meaning here."
+      },
+      {
+        "id": "s-01-v04",
+        "tag": "supplement",
+        "q": "The scholarship covers tuition fees but not living costs, so many recipients take part-time jobs to ______ their income.",
+        "options": [
+          "supplement",
+          "implement",
+          "replenish",
+          "supplant"
+        ],
+        "answer": 0,
+        "why": "To <b>supplement</b> income is to add to it (បំពេញបន្ថែម), which is exactly why students take part-time jobs. <i>Implement</i> means to put a plan or policy into action, not to add money. <i>Replenish</i> means to refill a stock that has been used up (replenish supplies), not to add to a regular income. <i>Supplant</i> means to replace something completely, which is not the idea of an extra job."
+      },
+      {
+        "id": "s-01-v05",
+        "tag": "eloquent",
+        "q": "The candidate gave an <u>eloquent</u> answer that impressed every member of the panel. The underlined word is closest in meaning to",
+        "options": [
+          "long and detailed",
+          "polite and respectful",
+          "hesitant and unsure",
+          "fluent and persuasive"
+        ],
+        "answer": 3,
+        "why": "<b>Eloquent</b> means expressing ideas fluently and persuasively (មានវោហារ). <i>Long and detailed</i> describes length, but a long answer is not necessarily eloquent. <i>Polite and respectful</i> describes manners, not skill with words. <i>Hesitant and unsure</i> (pausing, lacking confidence) is almost the opposite of eloquent."
+      },
+      {
+        "id": "s-01-v06",
+        "tag": "pragmatic",
+        "q": "Rather than waiting for a perfect long-term plan, the district took a ______ approach and repaired the most dangerous roads first.",
+        "options": [
+          "dogmatic",
+          "pragmatic",
+          "idealistic",
+          "sporadic"
+        ],
+        "answer": 1,
+        "why": "A <b>pragmatic</b> approach deals with problems in a practical, realistic way (ជាក់ស្តែង), as opposed to waiting for a perfect plan. <i>Dogmatic</i> means insisting rigidly that one's beliefs are right, which does not fit fixing the worst roads first. <i>Idealistic</i> is the attitude the sentence contrasts with (<i>a perfect long-term plan</i>). <i>Sporadic</i> means happening irregularly, but the district acted in a clear order (the most dangerous roads first)."
+      },
+      {
+        "id": "s-01-v07",
+        "tag": "divergent",
+        "q": "The two research teams reached <u>divergent</u> conclusions about the causes of the decline. The underlined word is closest in meaning to",
+        "options": [
+          "differing",
+          "tentative",
+          "well-supported",
+          "similar"
+        ],
+        "answer": 0,
+        "why": "<b>Divergent</b> means going in different directions, so divergent conclusions are <b>differing</b> ones (ខុសគ្នា). <i>Similar</i> is the opposite. <i>Tentative</i> means not yet certain, and <i>well-supported</i> means backed by good evidence; both describe the quality of a conclusion, not whether the two conclusions agree."
+      },
+      {
+        "id": "s-01-v08",
+        "tag": "substantiate",
+        "q": "The supervisor asked students to ______ every claim in their theses with evidence from reliable sources.",
+        "options": [
+          "stipulate",
+          "speculate",
+          "substantiate",
+          "postulate"
+        ],
+        "answer": 2,
+        "why": "To <b>substantiate</b> a claim is to prove or support it with evidence (បញ្ជាក់ដោយភស្តុតាង); <i>with evidence</i> confirms this. <i>Stipulate</i> means to state a condition in a rule or contract (the contract stipulates that ...). <i>Speculate</i> means to guess without firm evidence, the opposite idea. <i>Postulate</i> means to suggest something as a basic assumption, not to back it up with evidence."
+      },
+      {
+        "id": "s-01-v09",
+        "tag": "contingent on",
+        "q": "Funding for the second phase of the project is <u>contingent on</u> the results of the pilot study. The underlined phrase is closest in meaning to",
+        "options": [
+          "responsible for",
+          "dependent on",
+          "related to",
+          "harmful to"
+        ],
+        "answer": 1,
+        "why": "<b>Contingent on</b> means <b>dependent on</b>: the funding will happen only if the pilot results are good (អាស្រ័យលើ). <i>Related to</i> is too weak; two things can be related without one depending on the other. <i>Responsible for</i> means being the cause of or in charge of something. <i>Harmful to</i> means causing damage, which has nothing to do with the meaning."
+      },
+      {
+        "id": "s-01-v10",
+        "tag": "convoluted",
+        "q": "The applicant's essay was so ______ that the panel could not follow her main argument.",
+        "options": [
+          "concise",
+          "coherent",
+          "cogent",
+          "convoluted"
+        ],
+        "answer": 3,
+        "why": "<b>Convoluted</b> means extremely complicated and hard to follow (ស្មុគស្មាញ), which explains why the panel could not follow the argument. <i>Concise</i> (short and clear), <i>coherent</i> (logical and well connected) and <i>cogent</i> (clear and convincing) are all positive qualities that would make an argument easier, not harder, to follow."
+      },
+      {
+        "id": "s-01-v11",
+        "tag": "ubiquitous",
+        "q": "Mobile phones are now <u>ubiquitous</u>, even in remote villages. The underlined word is closest in meaning to",
+        "options": [
+          "expensive",
+          "essential",
+          "widespread",
+          "unreliable"
+        ],
+        "answer": 2,
+        "why": "<b>Ubiquitous</b> means found everywhere, very <b>widespread</b> (មាននៅគ្រប់ទីកន្លែង); <i>even in remote villages</i> supports this. <i>Essential</i> means necessary; phones may be essential, but that is not what ubiquitous means. <i>Expensive</i> and <i>unreliable</i> describe cost and quality, not how common something is."
+      },
+      {
+        "id": "s-01-v12",
+        "tag": "deteriorate",
+        "q": "Without regular maintenance, unpaved rural roads ______ quickly during the rainy season.",
+        "options": [
+          "deteriorate",
+          "depreciate",
+          "dissipate",
+          "devalue"
+        ],
+        "answer": 0,
+        "why": "To <b>deteriorate</b> is to become worse in condition (កាន់តែខូច), which is what happens to unmaintained roads in heavy rain. <i>Depreciate</i> means to lose financial value (a car depreciates), not to break up physically. <i>Dissipate</i> means to disappear or spread out (the fog dissipated). <i>Devalue</i> is transitive and means to reduce the value of something, usually a currency."
+      },
+      {
+        "id": "s-01-v13",
+        "tag": "meticulous",
+        "q": "She is known for her ______ record-keeping; not a single receipt has ever gone missing from her files.",
+        "options": [
+          "meddlesome",
+          "meticulous",
+          "mediocre",
+          "momentous"
+        ],
+        "answer": 1,
+        "why": "<b>Meticulous</b> means extremely careful and precise (ល្អិតល្អន់), which explains why no receipt is ever missing. <i>Meddlesome</i> describes a person who interferes in others' affairs. <i>Mediocre</i> means only average or fairly poor, which contradicts the second clause. <i>Momentous</i> means very important (a momentous decision) and does not describe the quality of record-keeping."
+      },
+      {
+        "id": "s-01-v14",
+        "tag": "curtail",
+        "q": "The government plans to <u>curtail</u> spending on non-essential travel this year. The underlined word is closest in meaning to",
+        "options": [
+          "justify",
+          "monitor",
+          "approve",
+          "reduce"
+        ],
+        "answer": 3,
+        "why": "To <b>curtail</b> something is to <b>reduce</b> or limit it (កាត់បន្ថយ). <i>Monitor</i> means to watch or check, without necessarily cutting. <i>Justify</i> means to give reasons for spending, and <i>approve</i> means to allow it; both suggest keeping the spending, not limiting it."
+      },
+      {
+        "id": "s-01-v15",
+        "tag": "articulate",
+        "q": "The panel will ask about your long-term goals, so be ready to ______ how the degree fits your career plan.",
+        "options": [
+          "pronounce",
+          "announce",
+          "articulate",
+          "proclaim"
+        ],
+        "answer": 2,
+        "why": "To <b>articulate</b> an idea is to express it clearly in words (បញ្ចេញឱ្យច្បាស់), which is what an interview panel expects. <i>Pronounce</i> is about saying sounds correctly, or making an official judgement (pronounce a verdict). <i>Announce</i> and <i>proclaim</i> mean to make something known publicly and formally, often news; they do not mean explaining your reasoning clearly."
+      }
+    ],
+    "reading": [
+      {
+        "id": "s-01-r1",
+        "title": "Small Loans, Mixed Results: Microfinance and Rural Households",
+        "skill": "Main idea",
+        "passage": "<h3>Small Loans, Mixed Results: Microfinance and Rural Households</h3><p><span class=\"pn\">[1]</span> For several decades, microfinance was promoted as one of the most promising tools for reducing rural poverty. The idea was simple. Poor households, especially those headed by women, often lack the collateral that commercial banks demand, so they are shut out of formal credit. By offering very small loans, typically repaid in weekly instalments and guaranteed by a group of fellow borrowers rather than by property, microfinance institutions hoped to let families start small businesses, smooth their spending through difficult seasons, and gradually climb out of poverty.</p><p><span class=\"pn\">[2]</span> Early evaluations seemed to confirm this optimism. Repayment rates were remarkably high, often above 95 percent, and many borrowers reported that they had bought livestock, opened small shops or paid school fees. However, these early studies usually compared borrowers with non-borrowers, and the two groups were not alike: people who choose to take a loan may already be more entrepreneurial or better connected than their neighbours. As a result, it was difficult to tell whether the loans caused the improvements or simply went to households that would have done well anyway.</p><p><span class=\"pn\">[3]</span> When researchers later ran randomised trials, opening microfinance branches in some villages but not in others, with a lottery deciding which was which, the picture became more modest. In several such studies, households with access to credit did invest more in their businesses, and some existing enterprises grew. Yet average household income and consumption rose only slightly, if at all, and there was little evidence that children's schooling or women's decision-making power changed significantly within the first few years. These findings did not show that microfinance was harmful, but they challenged the claim that it was a reliable route out of poverty.</p><p><span class=\"pn\">[4]</span> One reason for the gap between expectations and results is that many loans are not used for business at all. Rural incomes are irregular: harvests fail, family members fall ill, and festivals and funerals bring sudden expenses. For many families, a loan is less a source of investment capital than a way to manage these shocks without selling land or animals. This use is valuable in itself, but it rarely produces the steady growth that early advocates promised. Moreover, where several lenders compete in the same area, some households take a new loan to repay an old one, and the burden of debt can become heavy.</p><p><span class=\"pn\">[5]</span> Today, most specialists take a more balanced view. Microfinance appears to work best when it is combined with other services, such as savings accounts, insurance against crop failure, and basic training in bookkeeping. Small loans alone are unlikely to transform a village, but as one part of a wider set of financial tools, they can give poor households more choices and greater security in an uncertain world.</p>",
+        "questions": [
+          {
+            "q": "What is the passage mainly about?",
+            "options": [
+              "How views of microfinance have changed as better evidence about its effects has appeared",
+              "Why commercial banks refuse to lend money to poor rural families",
+              "Why microfinance has failed to help rural households in most countries",
+              "How group guarantees allow microfinance institutions to achieve high repayment rates"
+            ],
+            "answer": 0,
+            "why": "The passage moves from early optimism [1]–[2], to more modest results from careful trials [3], to reasons for the gap [4] and today's balanced view [5]: it is about how views changed as evidence improved. Banks' refusal to lend is only background in [1] (too narrow). 'Failed' is too strong: [3] says microfinance was not harmful and had some benefits, and the passage names no countries. Group guarantees and repayment rates are details in [1] and [2], not the main topic."
+          },
+          {
+            "q": "According to paragraph 1, microfinance loans differ from ordinary bank loans in that they",
+            "options": [
+              "are given only to women who head their households",
+              "are guaranteed by other borrowers instead of by property",
+              "must be repaid in a single payment after the harvest",
+              "are designed mainly to pay for children's school fees"
+            ],
+            "answer": 1,
+            "why": "Paragraph [1] says the loans are 'guaranteed by a group of fellow borrowers rather than by property', while banks demand collateral. The passage says 'especially' women, not 'only' women. Repayment is in 'weekly instalments', not a single payment. School fees are mentioned in [2] as one thing some borrowers paid for, not the main design purpose."
+          },
+          {
+            "q": "The word <i>smooth</i> in paragraph 1 is closest in meaning to",
+            "options": [
+              "reduce",
+              "polish",
+              "keep steady",
+              "delay"
+            ],
+            "answer": 2,
+            "why": "To 'smooth their spending through difficult seasons' [1] means to keep spending steady instead of letting it fall sharply in bad months. 'Reduce' is the opposite of the goal: the loans help families avoid cutting spending. 'Polish' is the physical meaning of smooth and does not fit spending. 'Delay' would mean postponing spending, which is not what the sentence describes."
+          },
+          {
+            "q": "Why, according to paragraph 2, was it difficult to know whether loans caused the improvements reported in early studies?",
+            "options": [
+              "Borrowers often gave false information about how they used their loans.",
+              "Repayment rates were too high to be believed.",
+              "The studies were carried out over too short a period.",
+              "Borrowers may have been different from non-borrowers even before they took loans."
+            ],
+            "answer": 3,
+            "why": "Paragraph [2] explains that borrowers 'may already be more entrepreneurial or better connected than their neighbours', so the groups were not comparable. The passage never says borrowers gave false information or that the repayment rates were unbelievable (it calls them 'remarkably high' but reports them as fact). Study length is not mentioned in [2]; the 'first few years' appears in [3] about later trials."
+          },
+          {
+            "q": "The word <i>others</i> in paragraph 3 refers to",
+            "options": [
+              "researchers",
+              "villages",
+              "branches",
+              "trials"
+            ],
+            "answer": 1,
+            "why": "The sentence says branches were opened 'in some villages but not in others', so <i>others</i> means other villages. 'Branches' is what was opened, not where. 'Researchers' and 'trials' are mentioned in the same sentence but do not fit the contrast 'some ... but not in others' with the preposition <i>in</i>."
+          },
+          {
+            "q": "According to paragraph 3, all of the following were found in the randomised trials EXCEPT that",
+            "options": [
+              "households with credit invested more in their businesses",
+              "some existing enterprises grew larger",
+              "women gained much more power over household decisions",
+              "average household income rose only slightly or not at all"
+            ],
+            "answer": 2,
+            "why": "Paragraph [3] says there was 'little evidence that ... women's decision-making power changed significantly', so this was NOT found. The other three are stated in [3]: households 'did invest more in their businesses', 'some existing enterprises grew', and income and consumption 'rose only slightly, if at all'."
+          },
+          {
+            "q": "What can be inferred from paragraph 4 about competition among lenders in the same area?",
+            "options": [
+              "It can make it easier for some households to fall deeper into debt.",
+              "It usually lowers interest rates for poor borrowers.",
+              "It encourages borrowers to invest in new businesses.",
+              "It was the main reason early studies were too optimistic."
+            ],
+            "answer": 0,
+            "why": "Paragraph [4] says that where several lenders compete, 'some households take a new loan to repay an old one, and the burden of debt can become heavy', so competition can make deeper debt easier. Interest rates are never mentioned. Nothing links competition to more business investment; [4] is about loans not used for business. The over-optimism of early studies is explained in [2] by the comparison problem, not by competition."
+          },
+          {
+            "q": "Why does the writer mention harvests, illness, festivals and funerals in paragraph 4?",
+            "options": [
+              "To argue that rural families spend money unwisely",
+              "To suggest that lenders should refuse loans for non-business purposes",
+              "To compare rural spending habits with urban ones",
+              "To explain why many households use loans to cope with irregular income and sudden costs"
+            ],
+            "answer": 3,
+            "why": "These examples illustrate that 'rural incomes are irregular' and that families face 'sudden expenses', which is why loans are often used to 'manage these shocks' [4]. The writer calls this use 'valuable in itself', so the writer is not criticising families as unwise or saying such loans should be refused. Urban spending is never mentioned."
+          },
+          {
+            "q": "Which sentence best expresses the essential information in this sentence from paragraph 5? <i>Small loans alone are unlikely to transform a village, but as one part of a wider set of financial tools, they can give poor households more choices and greater security in an uncertain world.</i>",
+            "options": [
+              "Small loans can transform a village if enough households in it receive them.",
+              "Poor households should rely on savings and insurance instead of taking loans.",
+              "Loans by themselves rarely change a village greatly, but combined with other financial services they can make poor families more secure.",
+              "Villages become more uncertain places when households depend on many different financial tools."
+            ],
+            "answer": 2,
+            "why": "The original contrasts two ideas: loans alone will probably not transform a village, but with other tools they add choice and security. Only this option keeps both parts. The first option contradicts 'unlikely to transform'. The second wrongly says households should avoid loans; [5] presents loans as 'one part' of the toolkit. The last option reverses the meaning: the tools give security in an uncertain world; they do not create uncertainty."
+          },
+          {
+            "q": "Which statement would the writer most probably agree with?",
+            "options": [
+              "Microfinance should be abandoned because it does more harm than good.",
+              "Microfinance is useful, but its benefits were overstated in the past.",
+              "Randomised trials have proved that microfinance cannot reduce poverty.",
+              "Early evaluations were deliberately designed to mislead donors."
+            ],
+            "answer": 1,
+            "why": "The writer describes early optimism [1]–[2], more modest trial results [3] and a 'more balanced view' [5] in which loans still 'give poor households more choices and greater security': useful but overstated. [3] says the findings 'did not show that microfinance was harmful', so the first option is wrong. The trials 'challenged the claim' that it was a reliable route out of poverty; they did not prove it 'cannot' reduce poverty. The early studies are described as flawed in method, not as deliberately misleading."
+          }
+        ]
+      },
+      {
+        "id": "s-01-r2",
+        "title": "Why Coral Reefs Turn White, and How They Recover",
+        "skill": "Inference",
+        "passage": "<h3>Why Coral Reefs Turn White, and How They Recover</h3><p><span class=\"pn\">[1]</span> Coral reefs cover only a tiny fraction of the ocean floor, yet they support roughly a quarter of all known marine species and provide food, coastal protection and tourism income for hundreds of millions of people. A reef may look like rock, but it is built by living animals. Each coral is a colony of tiny polyps, and inside the tissue of most reef-building corals live microscopic algae. This partnership is the secret of the reef's success: the algae use sunlight to produce sugars and pass most of this food to the coral, which in return gives the algae shelter and the nutrients they need. The algae also give corals much of their colour.</p><p><span class=\"pn\">[2]</span> Bleaching occurs when this partnership breaks down. When seawater stays unusually warm for several weeks, sometimes only one or two degrees above the normal summer maximum, the algae's food-making machinery is damaged and begins to produce harmful chemicals. The coral responds by expelling the algae from its tissue. Without them, the tissue becomes nearly transparent, and the white limestone skeleton shows through. Strong sunlight, pollution and sudden drops in salinity after heavy rain can trigger the same reaction, but marine heatwaves are by far the most common cause of large-scale bleaching.</p><p><span class=\"pn\">[3]</span> A bleached coral is not dead, at least not immediately. It is, however, starving, because it has lost its main source of food. If temperatures return to normal within a few weeks, the coral can take in new algae from the surrounding water and regain its colour over several months. If the heat lasts longer, the coral is likely to die, and its skeleton is soon covered by seaweed. Even corals that survive are often weakened: they grow more slowly, reproduce less, and are more vulnerable to disease for a year or more afterwards.</p><p><span class=\"pn\">[4]</span> Whether a reef as a whole recovers depends largely on what happens next. Young corals settle only on hard, clean surfaces, so a reef where plant-eating fish keep seaweed under control has a far better chance of being recolonised than one where overfishing has removed these grazers. Reefs that are connected by ocean currents to healthy reefs nearby also recover faster, because they receive a steady supply of coral larvae. Under good conditions, a heavily damaged reef can regain much of its coral cover within ten to fifteen years.</p><p><span class=\"pn\">[5]</span> The difficulty is time. As ocean temperatures rise, severe bleaching events that once struck a given reef perhaps every twenty-five or thirty years are now happening far more often in many regions. If the gap between heatwaves becomes shorter than the time a reef needs to recover, the reef will gradually lose its corals even if each individual event seems survivable. For this reason, scientists argue that local protection, such as reducing pollution and limiting fishing, is essential but not sufficient on its own: it buys reefs time, while only a slowdown in global warming can address the underlying cause.</p>",
+        "questions": [
+          {
+            "q": "What is the main purpose of the passage?",
+            "options": [
+              "To argue that tourism is the greatest threat to coral reefs",
+              "To describe the anatomy of coral polyps in detail",
+              "To explain what causes coral bleaching and what determines whether reefs recover",
+              "To compare the effects of pollution and overfishing on marine life"
+            ],
+            "answer": 2,
+            "why": "The passage explains the coral–algae partnership [1], how heat breaks it [2], what happens to bleached corals [3], what helps reefs recover [4] and why recovery time is now the problem [5]. Tourism is mentioned in [1] only as a benefit of reefs, not as a threat. Polyps are mentioned briefly in [1], not described in detail. Pollution and overfishing appear as factors, but the passage never compares them with each other."
+          },
+          {
+            "q": "According to paragraph 1, the algae that live inside corals",
+            "options": [
+              "supply the coral with most of its food",
+              "build the limestone skeleton of the reef",
+              "protect the coral from strong sunlight",
+              "obtain their nutrients mainly from the seawater"
+            ],
+            "answer": 0,
+            "why": "Paragraph [1] says the algae 'pass most of this food to the coral'. The skeleton is built by the coral animals ('built by living animals'), not by the algae. Protection from sunlight is not mentioned; in fact [2] lists strong sunlight as a trigger of bleaching. The algae receive 'the nutrients they need' from the coral, not mainly from seawater."
+          },
+          {
+            "q": "The word <i>expelling</i> in paragraph 2 is closest in meaning to",
+            "options": [
+              "digesting",
+              "absorbing",
+              "attacking",
+              "pushing out"
+            ],
+            "answer": 3,
+            "why": "The next sentence says 'Without them, the tissue becomes nearly transparent', so the coral gets rid of the algae: <i>expelling</i> means pushing out. 'Absorbing' is the opposite (taking in). 'Digesting' would mean breaking them down as food, which the passage does not say. 'Attacking' adds a meaning of aggression that is not stated and does not explain why the algae are gone."
+          },
+          {
+            "q": "Which of the following is NOT mentioned in paragraph 2 as a possible cause of bleaching?",
+            "options": [
+              "Strong sunlight",
+              "Pollution",
+              "Increasing ocean acidity",
+              "A fall in salinity after heavy rain"
+            ],
+            "answer": 2,
+            "why": "Paragraph [2] lists 'strong sunlight, pollution and sudden drops in salinity after heavy rain' (as well as heat). Ocean acidity is not mentioned anywhere in the passage, even though it is a real threat to reefs; the question asks only what the paragraph says."
+          },
+          {
+            "q": "The word <i>trigger</i> in paragraph 2 is closest in meaning to",
+            "options": [
+              "cause",
+              "prevent",
+              "worsen",
+              "follow"
+            ],
+            "answer": 0,
+            "why": "Sunlight, pollution and low salinity 'can trigger the same reaction', meaning they can cause bleaching to start. 'Prevent' is the opposite. 'Worsen' would mean making an existing reaction stronger, but the sentence presents these as separate starting causes alongside heat ('the most common cause'). 'Follow' reverses the order of cause and effect."
+          },
+          {
+            "q": "What can be inferred from paragraph 3 about a coral that survives bleaching?",
+            "options": [
+              "It returns to full strength as soon as it regains its colour.",
+              "It may remain at greater risk than an unbleached coral for some time.",
+              "It no longer needs algae to obtain its food.",
+              "It is quickly covered by a layer of seaweed."
+            ],
+            "answer": 1,
+            "why": "Paragraph [3] says survivors 'grow more slowly, reproduce less, and are more vulnerable to disease for a year or more afterwards', so they remain at greater risk for a while. Regaining colour does not mean full strength, so the first option contradicts [3]. Corals regain colour by taking in 'new algae', so they still need them. Seaweed covers the skeletons of corals that die, not survivors."
+          },
+          {
+            "q": "The phrase <i>these grazers</i> in paragraph 4 refers to",
+            "options": [
+              "young corals",
+              "coral larvae",
+              "people who fish",
+              "plant-eating fish"
+            ],
+            "answer": 3,
+            "why": "<i>These grazers</i> are the animals that eat ('graze on') seaweed and that overfishing removes: the 'plant-eating fish' mentioned earlier in the same sentence. Young corals and coral larvae are what settle on the reef, not what eats seaweed. People who fish are the cause of overfishing, not the animals removed by it."
+          },
+          {
+            "q": "Based on paragraph 4, which reef would probably recover most quickly after a bleaching event?",
+            "options": [
+              "An isolated reef where seaweed covers most hard surfaces",
+              "A reef linked by currents to healthy reefs and with many plant-eating fish",
+              "A reef where fishing has removed most of the fish that eat seaweed",
+              "A reef with clean surfaces but far from any other living reef"
+            ],
+            "answer": 1,
+            "why": "Paragraph [4] names two helpful conditions: plant-eating fish that keep surfaces clean, and currents bringing larvae from healthy reefs nearby. Only this option has both. The first and third options describe seaweed-covered or overfished reefs, which recover poorly. The last option has clean surfaces but, being far from other reefs, lacks the 'steady supply of coral larvae', so it would recover more slowly."
+          },
+          {
+            "q": "What can be inferred from paragraph 5 about a reef that survives each individual bleaching event?",
+            "options": [
+              "It can still lose its corals over time if heatwaves come too close together.",
+              "It will eventually become resistant to marine heatwaves.",
+              "It no longer needs protection from pollution and fishing.",
+              "It will recover within ten to fifteen years whatever the conditions."
+            ],
+            "answer": 0,
+            "why": "Paragraph [5] says that if the gap between heatwaves is shorter than recovery time, 'the reef will gradually lose its corals even if each individual event seems survivable'. Resistance to heat is never mentioned. Local protection is called 'essential', so the reef still needs it. The ten-to-fifteen-year figure in [4] applies only 'under good conditions', not 'whatever the conditions'."
+          },
+          {
+            "q": "According to paragraph 5, why do scientists consider local protection 'not sufficient on its own'?",
+            "options": [
+              "Because pollution and fishing have no real effect on reef recovery",
+              "Because local measures are too expensive for most coastal communities",
+              "Because it cannot stop the rising temperatures that cause bleaching",
+              "Because it makes corals more vulnerable to disease"
+            ],
+            "answer": 2,
+            "why": "Paragraph [5] says local protection 'buys reefs time, while only a slowdown in global warming can address the underlying cause', i.e. rising temperatures. The first option contradicts the passage: local protection is 'essential' and [4] shows that fishing affects recovery. Cost is never mentioned. Disease is linked to bleaching in [3], not to local protection."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s-02",
+    "title": "Scholarship test 2",
+    "grammar": [
+      {
+        "id": "s-02-g01",
+        "level": "B1",
+        "tag": "present-perfect-vs-past-simple",
+        "q": "Since she joined the ministry in 2019, Ms Dara ______ three training courses abroad.",
+        "options": [
+          "attended",
+          "has attended",
+          "was attending",
+          "had attended"
+        ],
+        "answer": 1,
+        "why": "<b>Since + a past point</b> with a main clause about the period up to now needs the <b>present perfect</b>: <i>has attended</i>. <i>Attended</i> (past simple) does not go with a 'since' period that continues to now. <i>Was attending</i> describes one action in progress, not a total of three courses. <i>Had attended</i> (past perfect) needs a later past moment as reference, and there is none."
+      },
+      {
+        "id": "s-02-g02",
+        "level": "B1",
+        "tag": "gerund-after-avoid",
+        "q": "Applicants who are unsure about the requirements should avoid ______ the form until they have spoken to an adviser.",
+        "options": [
+          "to submit",
+          "submit",
+          "submitting",
+          "to be submitted"
+        ],
+        "answer": 2,
+        "why": "The verb <b>avoid</b> is always followed by the <b>-ing form</b>: <i>avoid submitting</i>. <i>To submit</i> is the infinitive, which 'avoid' never takes. <i>Submit</i> (bare verb) cannot follow 'avoid'. <i>To be submitted</i> is a passive infinitive – wrong after 'avoid' and wrong in meaning, because the applicants are the ones who submit the form."
+      },
+      {
+        "id": "s-02-g03",
+        "level": "B1",
+        "tag": "future-time-clause",
+        "q": "The results will be announced as soon as the committee ______ all the interviews.",
+        "options": [
+          "will finish",
+          "finishes",
+          "would finish",
+          "finished"
+        ],
+        "answer": 1,
+        "why": "After time words such as <b>as soon as, when, until, before</b>, English uses a <b>present tense</b> for future meaning: <i>as soon as the committee finishes</i>. <i>Will finish</i> is the common learner error – 'will' is not used in the time clause. <i>Would finish</i> belongs to past or conditional sentences, not to 'will be announced'. <i>Finished</i> is past and does not match the future main clause."
+      },
+      {
+        "id": "s-02-g04",
+        "level": "B1",
+        "tag": "comparatives",
+        "q": "The second interview was ______ than the first, so most candidates felt more relaxed.",
+        "options": [
+          "much less formal",
+          "more less formal",
+          "the least formal",
+          "less formally"
+        ],
+        "answer": 0,
+        "why": "A comparison with <b>than</b> needs a comparative adjective; <b>much</b> can strengthen it: <i>much less formal than</i>. <i>More less formal</i> uses two comparative words together, which is wrong. <i>The least formal</i> is a superlative and cannot be followed by 'than'. <i>Less formally</i> is an adverb, but after the linking verb 'was' we need an adjective."
+      },
+      {
+        "id": "s-02-g05",
+        "level": "B1",
+        "tag": "zero-article",
+        "q": "She hopes to study ______ public health at a university in Australia.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "(no article)"
+        ],
+        "answer": 3,
+        "why": "Names of academic subjects (<i>public health, economics, law</i>) are uncountable and take <b>no article</b>: <i>study public health</i>. <i>The</i> would refer to a specific, already known 'public health', which is not the meaning here. <i>A</i> and <i>an</i> are used only with singular countable nouns, and a subject of study is not countable."
+      },
+      {
+        "id": "s-02-g06",
+        "level": "B2",
+        "tag": "passive-voice",
+        "q": "The new scholarship scheme, which ______ by the ministry since early last year, will be launched in June.",
+        "options": [
+          "has been planned",
+          "was planned",
+          "is planning",
+          "has been planning"
+        ],
+        "answer": 0,
+        "why": "The scheme does not plan anything – it receives the action, so we need the <b>passive</b>; and <b>since early last year</b> needs the <b>present perfect</b>: <i>has been planned</i>. <i>Was planned</i> is passive but past simple, which does not combine with 'since'. <i>Is planning</i> and <i>has been planning</i> are active, so they would mean the scheme itself is doing the planning."
+      },
+      {
+        "id": "s-02-g07",
+        "level": "B2",
+        "tag": "be-used-to",
+        "q": "After two years in London, she is now used to ______ on the left side of the road.",
+        "options": [
+          "drive",
+          "drove",
+          "driving",
+          "be driving"
+        ],
+        "answer": 2,
+        "why": "<b>be used to</b> (= be accustomed to) is followed by a noun or an <b>-ing</b> form: <i>is used to driving</i>. <i>drive</i> would follow <i>used to</i> without <i>be</i> (a past habit), which does not fit <i>is now</i>; <i>drove</i> and <i>be driving</i> cannot follow the preposition <i>to</i>."
+      },
+      {
+        "id": "s-02-g08",
+        "level": "B2",
+        "tag": "reported-question",
+        "q": "The visa officer asked me ______ any relatives living in the United Kingdom.",
+        "options": [
+          "if I had",
+          "did I have",
+          "whether had I",
+          "if do I have"
+        ],
+        "answer": 0,
+        "why": "A reported yes/no question uses <b>if/whether + normal statement word order</b>, and after the past verb 'asked' the tense moves back: <i>asked me if I had</i>. <i>Did I have</i> keeps the direct-question order. <i>Whether had I</i> has the right linking word but inverted word order. <i>If do I have</i> mixes the reporting word with question order and the wrong tense."
+      },
+      {
+        "id": "s-02-g09",
+        "level": "B2",
+        "tag": "needn't-have",
+        "q": "You ______ so early – the interview did not start until ten o'clock, so you waited for two hours.",
+        "options": [
+          "mustn't have arrived",
+          "couldn't have arrived",
+          "needn't have arrived",
+          "shouldn't arrive"
+        ],
+        "answer": 2,
+        "why": "<b>Needn't have + past participle</b> means you did something that was not necessary: you arrived early, but it was not needed. <i>Mustn't have arrived</i> is not the normal way to show necessity, and as a guess (mainly American) it would mean you did not arrive, which contradicts 'you waited'. <i>Couldn't have arrived</i> means it was impossible, which is false. <i>Shouldn't arrive</i> refers to the present or future, not to a past action."
+      },
+      {
+        "id": "s-02-g10",
+        "level": "B2",
+        "tag": "subject-verb-agreement",
+        "q": "Neither the director nor her deputies ______ available for comment yesterday.",
+        "options": [
+          "was",
+          "were",
+          "has been",
+          "is"
+        ],
+        "answer": 1,
+        "why": "With <b>neither … nor</b>, the verb agrees with the <b>nearer subject</b>; here that is the plural <i>deputies</i>, and 'yesterday' needs the past: <i>were</i>. <i>Was</i> agrees with 'the director', the subject further away. <i>Has been</i> and <i>is</i> are singular and also do not match the finished past time 'yesterday'."
+      },
+      {
+        "id": "s-02-g11",
+        "level": "C1",
+        "tag": "inversion-hardly",
+        "q": "Hardly ______ the scholarship interviews begun when the power failed across the building.",
+        "options": [
+          "did",
+          "had",
+          "has",
+          "is"
+        ],
+        "answer": 1,
+        "why": "After <i>Hardly</i> at the start of a sentence we invert, and with <i>when</i> the pattern is <b>Hardly had + subject + past participle</b> (<i>begun</i>). <i>did</i> would need the base form (<i>begin</i>), not <i>begun</i>; <i>has</i> and <i>is</i> do not match the past time of <i>failed</i>."
+      },
+      {
+        "id": "s-02-g12",
+        "level": "C1",
+        "tag": "mixed-conditional",
+        "q": "If she had not won the scholarship in 2020, she ______ a senior adviser at the ministry now.",
+        "options": [
+          "would not have been",
+          "will not be",
+          "would not be",
+          "had not been"
+        ],
+        "answer": 2,
+        "why": "This is a <b>mixed conditional</b>: an unreal past condition (<i>had not won … in 2020</i>) with a present result (<i>now</i>), so the result uses <b>would + base verb</b>: <i>would not be</i>. <i>Would not have been</i> is for a past result and clashes with 'now'. <i>Will not be</i> belongs to real, possible conditions. <i>Had not been</i> is a past perfect form, which cannot be the result clause."
+      },
+      {
+        "id": "s-02-g13",
+        "level": "C1",
+        "tag": "mandative-subjunctive",
+        "q": "It is essential that every candidate ______ present at the briefing on Monday.",
+        "options": [
+          "being",
+          "will be",
+          "was",
+          "be"
+        ],
+        "answer": 3,
+        "why": "After <b>It is essential/vital/important that …</b>, formal English uses the <b>subjunctive</b> (the base form for every subject): <i>that every candidate be present</i>. (British English also allows <i>should be</i> or, less formally, <i>is</i>, but neither is offered here.) <i>Being</i> is not a finite verb and cannot complete the clause. <i>Will be</i> is not used after 'essential that': the adjective already expresses the requirement, so no future 'will' is added. <i>Was</i> is past and does not fit a requirement about next Monday."
+      },
+      {
+        "id": "s-02-g14",
+        "level": "C1",
+        "tag": "participle-clause",
+        "q": "______ in 1953, the university has trained many of the country's senior officials.",
+        "options": [
+          "Founding",
+          "Having founded",
+          "It was founded",
+          "Founded"
+        ],
+        "answer": 3,
+        "why": "The university was founded by someone, so the opening clause needs a <b>past participle</b> with passive meaning: <i>Founded in 1953, the university …</i>. <i>Founding</i> and <i>Having founded</i> are active and would mean the university founded something. <i>It was founded</i> is a full clause; joining it to the next clause with only a comma creates a comma splice."
+      },
+      {
+        "id": "s-02-g15",
+        "level": "C1",
+        "tag": "inversion-such",
+        "q": "______ the demand for places on the programme that the university opened a second campus.",
+        "options": [
+          "So was",
+          "Such were",
+          "It was such",
+          "Such was"
+        ],
+        "answer": 3,
+        "why": "<b>Such was + noun + that …</b> is a formal inversion meaning 'the demand was so great that …'. <i>So was</i> needs an adjective after <i>so</i> (<i>So great was the demand</i>); <i>Such were</i> does not agree with the singular <i>demand</i>; <i>It was such the demand</i> is wrong because <i>such</i> before a noun needs <i>a</i> and no <i>the</i> (<i>It was such a demand that …</i>)."
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "s-02-v01",
+        "tag": "establish",
+        "q": "Several studies have ______ a link between adequate sleep and academic performance.",
+        "options": [
+          "established",
+          "founded",
+          "set up",
+          "constituted"
+        ],
+        "answer": 0,
+        "why": "To <b>establish a link/connection</b> means to show that it really exists (បញ្ជាក់ឱ្យឃើញ). <i>Founded</i> is used for creating organisations, cities or schools, not facts. <i>Set up</i> means to arrange or start something (a meeting, a company, a video link), not to prove a relationship. <i>Constituted</i> means 'formed' or 'made up' and does not collocate with 'a link between'."
+      },
+      {
+        "id": "s-02-v02",
+        "tag": "inconclusive",
+        "q": "The findings of the pilot study were <u>inconclusive</u>, so the team decided to collect more data. The underlined word is closest in meaning to",
+        "options": [
+          "clearly wrong",
+          "not leading to a firm result",
+          "kept confidential",
+          "too difficult to explain"
+        ],
+        "answer": 1,
+        "why": "<b>Inconclusive</b> means the results did not settle the question – they gave no firm answer (មិនទាន់សន្និដ្ឋានបាន). That is why the team needs more data. <i>Clearly wrong</i> is too strong – the results were not proved false. <i>Kept confidential</i> is about secrecy, not certainty. <i>Too difficult to explain</i> is about complexity; inconclusive results may be easy to explain but still not decisive."
+      },
+      {
+        "id": "s-02-v03",
+        "tag": "elaborate",
+        "q": "In your personal statement, you should ______ on how your studies will benefit your home institution.",
+        "options": [
+          "explain",
+          "describe",
+          "elaborate",
+          "clarify"
+        ],
+        "answer": 2,
+        "why": "Only <b>elaborate</b> is followed by <b>on</b>: to <i>elaborate on</i> something is to give more detail about it (ពន្យល់លម្អិត). <i>Explain</i>, <i>describe</i> and <i>clarify</i> are near-synonyms, but they take a direct object (<i>explain how …</i>, <i>describe how …</i>) – '<i>explain on</i>', '<i>describe on</i>' and '<i>clarify on</i>' are not standard English."
+      },
+      {
+        "id": "s-02-v04",
+        "tag": "detrimental",
+        "q": "The new fee policy had a ______ effect on enrolment: student numbers fell by almost a third in two years.",
+        "options": [
+          "negligible",
+          "beneficial",
+          "deliberate",
+          "detrimental"
+        ],
+        "answer": 3,
+        "why": "<b>Detrimental</b> means harmful (ដែលបង្កផលអាក្រក់), which matches a fall of almost a third. <i>Negligible</i> means very small, but a one-third fall is large. <i>Beneficial</i> means good, the opposite of what happened. <i>Deliberate</i> means intentional; it describes actions, and 'a deliberate effect' is not a natural collocation and says nothing about the drop."
+      },
+      {
+        "id": "s-02-v05",
+        "tag": "curb",
+        "q": "The government plans to <u>curb</u> spending on non-essential overseas travel. The underlined word is closest in meaning to",
+        "options": [
+          "limit",
+          "increase",
+          "justify",
+          "review"
+        ],
+        "answer": 0,
+        "why": "To <b>curb</b> something is to control or <b>limit</b> it (ទប់ស្កាត់ / កំណត់). <i>Increase</i> is the opposite. <i>Justify</i> means to give reasons for spending, not to reduce it. <i>Review</i> means to examine; a government may review spending without reducing it, so it is not the same meaning."
+      },
+      {
+        "id": "s-02-v06",
+        "tag": "comply",
+        "q": "All candidates must ______ with the guidelines on word count and formatting.",
+        "options": [
+          "obey",
+          "comply",
+          "follow",
+          "respect"
+        ],
+        "answer": 1,
+        "why": "The gap is followed by <b>with</b>, and only <b>comply</b> takes 'with': <i>comply with the guidelines</i> (គោរពតាម). <i>Obey</i>, <i>follow</i> and <i>respect</i> have similar meanings but take a direct object with no preposition (<i>follow the guidelines</i>), so '<i>obey with</i>', '<i>follow with</i>' and '<i>respect with</i>' are wrong."
+      },
+      {
+        "id": "s-02-v07",
+        "tag": "tentative",
+        "q": "The two universities have reached a <u>tentative</u> agreement to exchange students from 2027. The underlined word is closest in meaning to",
+        "options": [
+          "generous",
+          "secret",
+          "not yet final",
+          "long-term"
+        ],
+        "answer": 2,
+        "why": "A <b>tentative</b> agreement is provisional – it is <b>not yet final</b> and may still change (បណ្ដោះអាសន្ន). <i>Generous</i> describes the terms, not how certain the agreement is. <i>Secret</i> is about who knows, not about certainty. <i>Long-term</i> is about duration; the exchange may last many years, but that is not what 'tentative' means."
+      },
+      {
+        "id": "s-02-v08",
+        "tag": "intended",
+        "q": "This scholarship is ______ for mid-career civil servants under the age of 40.",
+        "options": [
+          "eligible",
+          "entitled",
+          "qualified",
+          "intended"
+        ],
+        "answer": 3,
+        "why": "A scheme that is <b>intended for</b> a group is designed for that group (រៀបចំឡើងសម្រាប់). The other three describe the <b>people</b>, not the scholarship: candidates are <i>eligible for</i> a scholarship, <i>entitled to</i> a benefit and <i>qualified for</i> a post. Saying 'the scholarship is eligible/qualified for civil servants' reverses the meaning, and 'entitled' also needs 'to'."
+      },
+      {
+        "id": "s-02-v09",
+        "tag": "substantial",
+        "q": "Her thesis makes a <u>substantial</u> contribution to research on rural health care. The underlined word is closest in meaning to",
+        "options": [
+          "considerable",
+          "theoretical",
+          "temporary",
+          "original"
+        ],
+        "answer": 0,
+        "why": "<b>Substantial</b> means large in size or importance – <b>considerable</b> (ច្រើនគួរសម / សំខាន់). <i>Theoretical</i> describes the type of contribution, not its size. <i>Temporary</i> is about time. <i>Original</i> means new or not copied; a contribution can be original but small, so it is not the same meaning."
+      },
+      {
+        "id": "s-02-v10",
+        "tag": "pursue",
+        "q": "After five years at the provincial office, she intends to ______ a master's degree in development economics.",
+        "options": [
+          "persecute",
+          "pursue",
+          "conduct",
+          "perform"
+        ],
+        "answer": 1,
+        "why": "To <b>pursue</b> a degree, a career or a goal is to work towards it over time (បន្តការសិក្សា). <i>Persecute</i> looks and sounds similar but means to treat people cruelly or unfairly. <i>Conduct</i> collocates with research, a survey or an interview, not with a degree. <i>Perform</i> collocates with a task, an operation or a duty, not a degree."
+      },
+      {
+        "id": "s-02-v11",
+        "tag": "highlight",
+        "q": "The report <u>highlights</u> the widening gap between urban and rural schools. The underlined word is closest in meaning to",
+        "options": [
+          "reduces",
+          "explains the causes of",
+          "draws attention to",
+          "exaggerates"
+        ],
+        "answer": 2,
+        "why": "To <b>highlight</b> something is to <b>draw attention to</b> it or emphasise it (លើកឡើងឱ្យឃើញច្បាស់). <i>Reduces</i> would mean the report makes the gap smaller, which a report cannot do. <i>Explains the causes of</i> is a different action; a report can highlight a problem without explaining it. <i>Exaggerates</i> means making it seem bigger than it is, which adds a negative meaning that 'highlights' does not have."
+      },
+      {
+        "id": "s-02-v12",
+        "tag": "abandon",
+        "q": "The irrigation project was ______ halfway through because the donor withdrew its funding.",
+        "options": [
+          "abolished",
+          "abandoned",
+          "resigned",
+          "deserted"
+        ],
+        "answer": 1,
+        "why": "To <b>abandon</b> a project or plan is to stop it before it is finished (បោះបង់). <i>Abolished</i> is used for laws, systems or practices that are officially ended, such as slavery or a tax, not a half-built project. <i>Resigned</i> is what a person does when leaving a job. <i>Deserted</i> describes leaving a place or person (a deserted village), not stopping a project."
+      },
+      {
+        "id": "s-02-v13",
+        "tag": "candid",
+        "q": "In the interview, the minister gave a <u>candid</u> account of the problems facing the health sector. The underlined word is closest in meaning to",
+        "options": [
+          "detailed",
+          "brief",
+          "optimistic",
+          "frank"
+        ],
+        "answer": 3,
+        "why": "<b>Candid</b> means honest and open, even about unpleasant facts – <b>frank</b> (ស្មោះត្រង់ / និយាយត្រង់ៗ). <i>Detailed</i> is about the amount of information; an account can be detailed but not honest. <i>Brief</i> is about length. <i>Optimistic</i> means hopeful, which is not implied – a candid account of problems is usually the opposite of falsely positive."
+      },
+      {
+        "id": "s-02-v14",
+        "tag": "prerequisite",
+        "q": "A good command of academic English is a ______ for admission to the programme.",
+        "options": [
+          "prerogative",
+          "prerequisite",
+          "prescription",
+          "presumption"
+        ],
+        "answer": 1,
+        "why": "A <b>prerequisite</b> is something you must have before you can do or get something else (លក្ខខណ្ឌតម្រូវជាមុន). <i>Prerogative</i> looks similar but means a special right that belongs to a person or office (the minister's prerogative). <i>Prescription</i> is a doctor's written order for medicine, or a rule. <i>Presumption</i> is an assumption that something is true."
+      },
+      {
+        "id": "s-02-v15",
+        "tag": "corroborate",
+        "q": "The new survey data <u>corroborate</u> the findings of the earlier study. The underlined word is closest in meaning to",
+        "options": [
+          "contradict",
+          "replace",
+          "confirm",
+          "summarise"
+        ],
+        "answer": 2,
+        "why": "To <b>corroborate</b> findings is to give further evidence that they are correct – to <b>confirm</b> them (បញ្ជាក់ / គាំទ្រ). <i>Contradict</i> is the opposite: to show they may be wrong. <i>Replace</i> means the new data take the place of the old, which is not stated. <i>Summarise</i> means to give the main points briefly, not to support them with new evidence."
+      }
+    ],
+    "reading": [
+      {
+        "id": "s-02-r1",
+        "title": "Learning Without a Campus",
+        "skill": "Main idea and supporting details",
+        "passage": "<h3>Learning Without a Campus</h3><p><span class=\"pn\">[1]</span> When universities first began offering complete degree courses over the internet, many observers predicted that the traditional campus would soon become a relic. Lectures could be recorded once and watched by thousands; reading lists could be opened on any device; and students in small towns would no longer need to move to expensive capital cities. Two decades later, the campus has not disappeared, but online study has become a permanent part of higher education. The more useful question today is not whether online courses work, but for whom and under what conditions they work well.</p><p><span class=\"pn\">[2]</span> The most obvious advantage is access. A civil servant with a full-time job and a family, for example, may be unable to spend two years abroad, yet she can follow a part-time online master's programme in the evenings. Online courses also allow learners to control their own pace. A student who finds a statistics lecture difficult can pause it, replay a section or look up an unfamiliar term, something that is impossible in a crowded lecture hall. For learners who are studying in a second language, this flexibility can be particularly valuable.</p><p><span class=\"pn\">[3]</span> Cost is a more complicated matter. Tuition for online degrees is often lower, and students save on travel and accommodation. However, the expense of producing high-quality courses is considerable: good video lectures, interactive exercises and well-trained tutors are not cheap. Some institutions have tried to reduce costs by enrolling very large numbers of students for each tutor, and this is where problems begin to appear.</p><p><span class=\"pn\">[4]</span> Research in several countries suggests that completion rates for fully online courses are frequently lower than for comparable classroom courses. The reasons are not hard to find. Without fixed timetables, it is easy to postpone work; without classmates nearby, it is easy to feel isolated; and without a tutor who notices when a student stops participating, nobody may intervene until it is too late. Students who already have strong study habits tend to do well online, while those who most need support are the most likely to drop out. In other words, a format that was meant to widen opportunity can, if poorly designed, reinforce existing inequalities.</p><p><span class=\"pn\">[5]</span> None of this means that online learning has failed. Rather, it shows that technology alone does not make education effective. The most successful programmes combine online materials with regular live discussions, set clear deadlines, and give each student a named tutor who follows their progress. Many also offer short periods of face-to-face study. Such 'blended' designs keep much of the flexibility of online study while restoring some of the structure and human contact that a campus provides. For governments and scholarship bodies deciding whether to fund online degrees, the lesson is clear: the quality of the design matters far more than the delivery method.</p>",
+        "questions": [
+          {
+            "q": "What is the main idea of the passage?",
+            "options": [
+              "Online courses have now replaced the traditional campus in most countries.",
+              "Online courses can be valuable, but their success depends largely on how they are designed.",
+              "Online courses are cheaper than classroom courses and should therefore be funded by governments.",
+              "Students who study online are generally less motivated than students on campus."
+            ],
+            "answer": 1,
+            "why": "The passage weighs advantages ([2]) against problems ([3]–[4]) and concludes in [5] that 'the quality of the design matters far more than the delivery method'. The first option is contradicted by [1] ('the campus has not disappeared'). The third is too simple: [3] says cost is 'a more complicated matter', and the writer does not argue for automatic funding. The fourth is not stated – [4] blames structure and isolation, not motivation, and it covers only one part of the passage."
+          },
+          {
+            "q": "According to paragraph 2, why can online study be especially useful for learners studying in a second language?",
+            "options": [
+              "They can pause and replay lectures and look up words they do not know.",
+              "They can choose courses that are taught in their first language.",
+              "They receive extra help from specially trained language tutors.",
+              "They do not need to move to an expensive capital city."
+            ],
+            "answer": 0,
+            "why": "In [2], 'this flexibility' – being able to 'pause it, replay a section or look up an unfamiliar term' – is what the writer says is 'particularly valuable' for second-language learners. Choosing courses in one's first language is not mentioned. Language tutors are not mentioned. Not moving to a capital city is an advantage from [1] for all students in small towns, not the reason given for second-language learners."
+          },
+          {
+            "q": "The word <i>relic</i> in paragraph 1 is closest in meaning to",
+            "options": [
+              "a place of great value",
+              "something left over from an earlier time",
+              "a building that is no longer safe",
+              "an institution that costs too much"
+            ],
+            "answer": 1,
+            "why": "Observers thought online study would make the campus out of date – something that survives from the past but no longer has a real role: <b>something left over from an earlier time</b> ([1]). 'A place of great value' gives a positive meaning the writer does not intend. 'A building that is no longer safe' adds an idea of danger that is not in the text. 'An institution that costs too much' uses the cost theme from [1], but 'relic' is about being old-fashioned, not expensive."
+          },
+          {
+            "q": "In paragraph 3, the word <i>this</i> in 'this is where problems begin to appear' refers to",
+            "options": [
+              "the lower tuition fees for online degrees",
+              "the high cost of producing good courses",
+              "enrolling very large numbers of students for each tutor",
+              "the money students save on travel and accommodation"
+            ],
+            "answer": 2,
+            "why": "'This' points back to the action in the same sentence: institutions 'enrolling very large numbers of students for each tutor' to cut costs ([3]). Paragraph [4] then describes the resulting problem – no tutor notices when students stop participating. Lower tuition and savings on travel are advantages, not the start of problems. The high production cost is the reason institutions try to save money, but it is not what 'this' refers to."
+          },
+          {
+            "q": "What can be inferred from paragraph 4 about many students who drop out of online courses?",
+            "options": [
+              "They had weaker study habits before the course began.",
+              "They left mainly because the tuition fees were too high.",
+              "They usually stopped studying during the first week.",
+              "Their tutors had not been properly trained."
+            ],
+            "answer": 0,
+            "why": "[4] contrasts students who 'already have strong study habits' and 'tend to do well' with 'those who most need support', who 'are the most likely to drop out'. So many who drop out probably had weaker habits to begin with. Fees are not given as a reason in [4]. No time such as 'the first week' is mentioned. The problem in [4] is that tutors may not notice absent students (because they have too many), not that tutors are badly trained."
+          },
+          {
+            "q": "Which of the following is NOT given in paragraph 4 as a reason for low completion rates?",
+            "options": [
+              "It is easy to delay work when there is no fixed timetable.",
+              "Students may feel lonely without classmates nearby.",
+              "Nobody may notice when a student stops taking part.",
+              "The course materials are often too difficult for students."
+            ],
+            "answer": 3,
+            "why": "[4] gives three reasons: no fixed timetables ('easy to postpone work'), no classmates nearby ('easy to feel isolated'), and no tutor who notices when a student stops participating. These match the first three options. The difficulty of the materials is never given as a reason – the 'difficult' statistics lecture in [2] is used to show a benefit of online study, not a cause of dropping out."
+          },
+          {
+            "q": "Why does the writer mention 'a civil servant with a full-time job and a family' in paragraph 2?",
+            "options": [
+              "To give an example of a person for whom online study makes a degree possible",
+              "To show that civil servants are the main users of online courses",
+              "To argue that governments should pay for their employees' online degrees",
+              "To explain why online students often fail to complete their courses"
+            ],
+            "answer": 0,
+            "why": "[2] begins 'The most obvious advantage is access', and the civil servant is introduced with 'for example': she cannot go abroad for two years but can study online. The writer never claims civil servants are the main users. Funding is discussed only in [5], and not for employees in particular. Dropping out is the topic of [4], not [2]."
+          },
+          {
+            "q": "Which sentence best expresses the essential information in this sentence from paragraph 4: 'a format that was meant to widen opportunity can, if poorly designed, reinforce existing inequalities'?",
+            "options": [
+              "Online courses were designed to make education fairer, and they have succeeded.",
+              "Badly designed online courses may widen the gap between stronger and weaker students instead of narrowing it.",
+              "Online courses are always unequal because some students have better internet access than others.",
+              "Poorly designed online courses should be replaced by classroom teaching."
+            ],
+            "answer": 1,
+            "why": "The sentence says that online study was meant to increase opportunity but, when badly designed, can make existing gaps bigger – those who already study well succeed and those needing support drop out ([4]). The first option ignores the warning. The third adds internet access, which the passage does not mention, and the word 'always' contradicts 'if poorly designed'. The fourth gives a solution the writer does not propose; [5] recommends better design, not a return to the classroom."
+          },
+          {
+            "q": "According to paragraph 5, what is one feature of the most successful online programmes?",
+            "options": [
+              "They are delivered entirely online to keep costs down.",
+              "They let students set their own deadlines.",
+              "Each student has a named tutor who follows their progress.",
+              "They replace live discussions with recorded lectures."
+            ],
+            "answer": 2,
+            "why": "[5] lists the features: online materials with 'regular live discussions', 'clear deadlines' and 'a named tutor who follows their progress'. The first option is wrong because many also offer 'short periods of face-to-face study'. The second contradicts 'set clear deadlines' – the programme sets them. The fourth reverses the text: live discussions are added, not replaced."
+          },
+          {
+            "q": "Which statement would the writer most probably agree with?",
+            "options": [
+              "Online degrees should receive no public funding until their completion rates equal those of classroom courses.",
+              "The traditional campus is likely to disappear within the next twenty years.",
+              "Technology is the main reason why some online courses succeed.",
+              "A scholarship body should judge an online degree mainly by the quality of its design."
+            ],
+            "answer": 3,
+            "why": "[5] ends: 'For governments and scholarship bodies deciding whether to fund online degrees … the quality of the design matters far more than the delivery method.' The first option sets a strict condition the writer never suggests. The second repeats the early prediction in [1], which the writer shows was wrong. The third contradicts [5]: 'technology alone does not make education effective'."
+          }
+        ]
+      },
+      {
+        "id": "s-02-r2",
+        "title": "Water and the Rise of Ancient Cities",
+        "skill": "Inference",
+        "passage": "<h3>Water and the Rise of Ancient Cities</h3><p><span class=\"pn\">[1]</span> A city cannot exist without a reliable supply of food, and in many parts of the ancient world food depended on water that did not fall where or when farmers needed it. Rain might arrive in a single short season, or rivers might flood at the wrong time of year. The societies that built the earliest large cities were therefore often those that learned to move water across the landscape. Irrigation did not simply increase harvests; it changed how people lived, worked and were governed.</p><p><span class=\"pn\">[2]</span> In southern Mesopotamia, the flat plain between the Tigris and Euphrates rivers received little rain, yet its soils were fertile. Farmers dug canals to carry river water to their fields, and over centuries these channels grew into extensive networks. A dependable surplus of grain allowed some people to stop farming altogether and to become priests, craftsmen, traders or officials. Keeping the canals free of silt, however, required regular labour, and disputes over water had to be settled. Some historians argue that the need to organise this work encouraged the growth of written records and of administrative officials, although others believe that cities and governments developed first and large-scale irrigation followed.</p><p><span class=\"pn\">[3]</span> Irrigation also carried hidden dangers. When water evaporates from poorly drained fields in a hot climate, it leaves behind the salts it contained. Over generations, these salts can build up until crops struggle to grow. Many scholars believe that this gradual salinisation reduced yields in parts of southern Mesopotamia and led farmers to grow more barley and less wheat, since barley tolerates salt better. The very system that had made the cities possible thus slowly undermined the land on which they depended.</p><p><span class=\"pn\">[4]</span> In Southeast Asia, the Khmer capital at Angkor offers a different example. Between roughly the ninth and fifteenth centuries, its rulers built enormous rectangular reservoirs, known as barays, together with canals, embankments and moats. Surveys using airborne laser scanning have revealed that the urban area was far larger than once thought, with neighbourhoods and rice fields spread across a wide landscape. Whether the barays were mainly practical or mainly religious has long been debated. They may have stored water for the dry season, but they also represented the oceans surrounding the sacred mountain at the centre of the universe in Hindu and Buddhist belief, and the two purposes need not have been in conflict.</p><p><span class=\"pn\">[5]</span> Angkor's water network also shows how a successful system can become fragile. Evidence from tree rings and lake sediments suggests that the region experienced long droughts interrupted by unusually heavy monsoons in the fourteenth and fifteenth centuries. Some researchers argue that these extremes damaged channels and overwhelmed an infrastructure that had become too complex to repair easily. Most agree, however, that political and economic changes also played a part in the capital's decline.</p><p><span class=\"pn\">[6]</span> These cases suggest a broader lesson. Ancient irrigation allowed large populations to live in places that could not otherwise have fed them, but it also tied those populations to systems that needed constant maintenance and were vulnerable to environmental change. Modern societies that depend on dams and canals face similar trade-offs.</p>",
+        "questions": [
+          {
+            "q": "Which of the following best states the main idea of the passage?",
+            "options": [
+              "Mesopotamia was the first civilisation to invent irrigation.",
+              "Angkor declined because its reservoirs were built mainly for religious purposes.",
+              "Ancient irrigation made large cities possible but also created long-term risks.",
+              "Irrigation was more successful in Southeast Asia than in Mesopotamia."
+            ],
+            "answer": 2,
+            "why": "Every paragraph supports the idea that irrigation supported cities ([1], [2], [4]) while bringing dangers – salinisation ([3]) and fragility ([5]) – summed up in [6]. The passage never says Mesopotamia invented irrigation first. The second option mixes two separate points: the religious meaning of the barays ([4]) is not given as a cause of decline ([5]). The fourth makes a comparison the writer never makes; Angkor is called 'a different example', not a more successful one."
+          },
+          {
+            "q": "According to paragraph 2, what allowed some people in Mesopotamia to stop farming?",
+            "options": [
+              "the development of written records",
+              "a dependable surplus of grain",
+              "an increase in rainfall",
+              "the settlement of disputes over water"
+            ],
+            "answer": 1,
+            "why": "[2] states: 'A dependable surplus of grain allowed some people to stop farming altogether'. Written records are mentioned later in [2] as a possible result of organising irrigation work, not as what freed people from farming. The plain 'received little rain', so more rainfall is wrong. Settling water disputes was a task that had to be done, not the reason people could leave farming."
+          },
+          {
+            "q": "What can be inferred from paragraph 2 about the relationship between irrigation and government in Mesopotamia?",
+            "options": [
+              "Historians agree that irrigation caused governments to develop.",
+              "Scholars are not certain which developed first.",
+              "Mesopotamian governments did not keep written records.",
+              "Large-scale irrigation was impossible without a king."
+            ],
+            "answer": 1,
+            "why": "[2] gives two opposite views: 'Some historians argue' that organising irrigation encouraged administration, 'although others believe' that cities and governments came first. So scholars are not certain. The first option is wrong because historians do not agree. The third contradicts [2], which mentions 'the growth of written records'. Kings are not mentioned, so the fourth goes beyond the text."
+          },
+          {
+            "q": "The word <i>undermined</i> in paragraph 3 is closest in meaning to",
+            "options": [
+              "supported from below",
+              "flooded",
+              "made more productive",
+              "gradually weakened"
+            ],
+            "answer": 3,
+            "why": "Salt slowly built up until 'crops struggle to grow' ([3]), so the irrigation system <b>gradually weakened</b> the land. 'Supported from below' is a trap based on the parts 'under' + 'mine'; the meaning is the opposite. 'Flooded' links to the water theme, but the problem described is salt left after evaporation, not flooding. 'Made more productive' contradicts 'reduced yields'."
+          },
+          {
+            "q": "According to paragraph 3, why did farmers in parts of southern Mesopotamia grow more barley?",
+            "options": [
+              "Barley could tolerate salty soil better than wheat.",
+              "Barley needed less water than wheat.",
+              "Barley was more valuable to traders than wheat.",
+              "Barley could be grown during the dry season."
+            ],
+            "answer": 0,
+            "why": "[3] says salinisation 'led farmers to grow more barley and less wheat, since barley tolerates salt better'. The water needs of barley are not mentioned. Its value to traders is not mentioned (traders appear only in [2], as one of the new jobs). The dry season is discussed only for Angkor's reservoirs in [4], not for Mesopotamian crops."
+          },
+          {
+            "q": "In paragraph 4, the phrase <i>the two purposes</i> refers to",
+            "options": [
+              "growing rice and housing the population",
+              "irrigation and transport",
+              "storing water and representing the sacred oceans",
+              "defending the city and controlling floods"
+            ],
+            "answer": 2,
+            "why": "The sentence just before gives two possible uses of the barays: they 'may have stored water for the dry season', but 'they also represented the oceans surrounding the sacred mountain' ([4]). This is the 'practical or religious' debate. Rice fields and neighbourhoods are mentioned in [4], but as features of the city, not purposes of the barays. Transport, defence and flood control are not mentioned as purposes."
+          },
+          {
+            "q": "According to paragraphs 4 and 5, which of the following is NOT true of Angkor?",
+            "options": [
+              "Its urban area was larger than scholars had once believed.",
+              "Its reservoirs may have had both practical and religious functions.",
+              "Its decline is now explained entirely by extreme weather.",
+              "Its region experienced both long droughts and very heavy monsoons."
+            ],
+            "answer": 2,
+            "why": "[5] says 'Some researchers' link the decline to climate extremes, but 'Most agree, however, that political and economic changes also played a part' – so the decline is not explained entirely by weather. The other three are true: laser surveys showed the city was 'far larger than once thought' ([4]); the barays may have stored water and also had religious meaning ([4]); and the region had 'long droughts interrupted by unusually heavy monsoons' ([5])."
+          },
+          {
+            "q": "What is the main purpose of paragraph 3?",
+            "options": [
+              "To describe how canals were built in Mesopotamia",
+              "To explain a harmful long-term effect of irrigation",
+              "To compare the food value of wheat and barley",
+              "To argue that Mesopotamian farmers were careless"
+            ],
+            "answer": 1,
+            "why": "[3] opens with 'Irrigation also carried hidden dangers' and explains how salts slowly built up and reduced harvests – a harmful long-term effect. Canal building belongs to [2]. Wheat and barley are mentioned only as an example of the effect of salt, not compared as foods. The writer does not blame the farmers; the problem is described as a natural result of evaporation in a hot climate."
+          },
+          {
+            "q": "What does the writer suggest by saying that Angkor's infrastructure 'had become too complex to repair easily' (paragraph 5)?",
+            "options": [
+              "A highly developed system can be harder to restore after it is damaged.",
+              "The Khmer did not understand how their own canals worked.",
+              "The canals had been built too quickly and badly.",
+              "Repairs to the reservoirs were forbidden for religious reasons."
+            ],
+            "answer": 0,
+            "why": "The phrase links complexity with fragility: [5] begins 'a successful system can become fragile', so a large, complicated network was harder to fix after floods and droughts. Nothing suggests the Khmer did not understand their system. Building speed or poor quality is not mentioned. The religious meaning of the barays ([4]) is never connected with a ban on repairs."
+          },
+          {
+            "q": "Which of the following would the writer most likely agree with?",
+            "options": [
+              "Modern dams and canals do not face the problems of ancient irrigation systems.",
+              "Ancient irrigation was a mistake that modern societies should learn to avoid.",
+              "Angkor had the most advanced irrigation system of the ancient world.",
+              "Societies that rely on large water systems must plan for maintenance and environmental change."
+            ],
+            "answer": 3,
+            "why": "[6] says irrigation tied people to systems 'that needed constant maintenance and were vulnerable to environmental change', and that modern societies 'face similar trade-offs' – so planning for both is wise. The first option contradicts 'similar trade-offs'. The second is too negative: irrigation 'allowed large populations to live' where they otherwise could not ([6]). The third makes a 'most advanced' claim that the passage never makes."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s-03",
+    "title": "Scholarship test 3",
+    "grammar": [
+      {
+        "id": "s-03-g01",
+        "level": "B1",
+        "tag": "past-simple-vs-present-perfect",
+        "q": "My supervisor ______ the report yesterday, so we can discuss it at today's meeting.",
+        "options": [
+          "has finished",
+          "finished",
+          "had finished",
+          "was finishing"
+        ],
+        "answer": 1,
+        "why": "<b>finished</b>: <i>yesterday</i> is a finished past time, so we use the past simple. <i>has finished</i> cannot be used with a finished time word like <i>yesterday</i>. <i>had finished</i> needs another past event to be 'before', and there is none. <i>was finishing</i> describes an action in progress, so the report might not be complete – but the meeting depends on it being done."
+      },
+      {
+        "id": "s-03-g02",
+        "level": "B1",
+        "tag": "verb-infinitive",
+        "q": "The ministry has decided ______ the deadline for applications by two weeks.",
+        "options": [
+          "extending",
+          "to extending",
+          "to extend",
+          "extend"
+        ],
+        "answer": 2,
+        "why": "<b>to extend</b>: <i>decide</i> is followed by the to-infinitive (<i>decide to do</i>). <i>extending</i> is the -ing form, used after verbs like <i>consider</i> or <i>avoid</i>, not <i>decide</i>. <i>to extending</i> is only used where <i>to</i> is a preposition (<i>look forward to extending</i>). The bare form <i>extend</i> cannot follow <i>decided</i> directly."
+      },
+      {
+        "id": "s-03-g03",
+        "level": "B1",
+        "tag": "comparative-modifiers",
+        "q": "Most candidates agreed that this year's scholarship interview was ______ than last year's.",
+        "options": [
+          "very more difficult",
+          "more difficult as",
+          "the most difficult",
+          "much more difficult"
+        ],
+        "answer": 3,
+        "why": "<b>much more difficult</b>: a comparative with <i>than</i> is made stronger with <i>much</i>, <i>far</i> or <i>a lot</i>. <i>very</i> cannot modify a comparative (<i>very more</i> is wrong). <i>more … as</i> mixes two patterns; it must be <i>more … than</i> or <i>as … as</i>. <i>the most difficult</i> is a superlative and cannot be followed by <i>than</i>."
+      },
+      {
+        "id": "s-03-g04",
+        "level": "B1",
+        "tag": "first-conditional",
+        "q": "If the funding ______ approved next month, the project will start in April.",
+        "options": [
+          "is",
+          "will be",
+          "would be",
+          "was"
+        ],
+        "answer": 0,
+        "why": "<b>is</b>: in a first conditional about a real future possibility, the <i>if</i>-clause uses the present simple and the main clause uses <i>will</i>. <i>will be</i> is not used in the <i>if</i>-clause for a future condition. <i>would be</i> belongs in the result clause of an unreal conditional. <i>was</i> does not fit <i>next month</i> with <i>will start</i>; a past form here would make an unreal (second) conditional, which needs <i>would</i> in the main clause."
+      },
+      {
+        "id": "s-03-g05",
+        "level": "B1",
+        "tag": "quantifiers-uncountable",
+        "q": "Unfortunately, we did not receive ______ useful information from the survey.",
+        "options": [
+          "many",
+          "several",
+          "a few",
+          "much"
+        ],
+        "answer": 3,
+        "why": "<b>much</b>: <i>information</i> is an uncountable noun, so it takes <i>much</i>, especially in negative sentences. <i>many</i>, <i>several</i> and <i>a few</i> are only used with plural countable nouns (<i>many surveys, several answers, a few replies</i>), so they cannot go with <i>information</i>."
+      },
+      {
+        "id": "s-03-g06",
+        "level": "B2",
+        "tag": "present-continuous-passive",
+        "q": "The new bridge across the river ______ at the moment, so traffic is being diverted through the town centre.",
+        "options": [
+          "is building",
+          "is being built",
+          "has been built",
+          "builds"
+        ],
+        "answer": 1,
+        "why": "<b>is being built</b>: the bridge receives the action (people build it), so we need the passive, and <i>at the moment</i> needs the continuous: <i>is being built</i>. <i>is building</i> is active and would mean the bridge itself is building something. <i>has been built</i> means the work is finished, so traffic would not need to be diverted. <i>builds</i> is active present simple and does not describe an action happening now."
+      },
+      {
+        "id": "s-03-g07",
+        "level": "B2",
+        "tag": "preposition-relative-pronoun",
+        "q": "The professor ______ I spoke at the conference has agreed to supervise my research.",
+        "options": [
+          "whom",
+          "with that",
+          "to whom",
+          "which"
+        ],
+        "answer": 2,
+        "why": "<b>to whom</b>: the full idea is <i>I spoke to the professor</i>, so the preposition <i>to</i> must stay with the relative pronoun: <i>to whom I spoke</i>. <i>whom</i> alone leaves <i>spoke</i> without its preposition (we would need <i>whom I spoke to</i>). A preposition can never come before <i>that</i>, so <i>with that</i> is wrong. <i>which</i> is used for things, not people."
+      },
+      {
+        "id": "s-03-g08",
+        "level": "B2",
+        "tag": "reported-question",
+        "q": "At the interview, the officer asked me where ______ my master's degree.",
+        "options": [
+          "had I completed",
+          "did I complete",
+          "have I completed",
+          "I had completed"
+        ],
+        "answer": 3,
+        "why": "<b>I had completed</b>: in a reported question the word order is like a statement (subject before verb), and the tense moves back after <i>asked</i>. <i>had I completed</i>, <i>did I complete</i> and <i>have I completed</i> all keep the question word order (verb before subject), which is only correct in a direct question such as <i>Where did you complete …?</i>"
+      },
+      {
+        "id": "s-03-g09",
+        "level": "B2",
+        "tag": "modal-perfect-deduction",
+        "q": "The files are not on my desk any more. Someone ______ them to the archive by mistake.",
+        "options": [
+          "must have taken",
+          "should have taken",
+          "must take",
+          "had to take"
+        ],
+        "answer": 0,
+        "why": "<b>must have taken</b>: <i>must have + past participle</i> is a confident guess about the past, based on evidence (the files are gone). <i>should have taken</i> means it was the right thing to do but did not happen – this contradicts both the missing files and <i>by mistake</i>. <i>must take</i> refers to the present or future. <i>had to take</i> means someone was obliged to take them, which does not fit <i>by mistake</i>."
+      },
+      {
+        "id": "s-03-g10",
+        "level": "B2",
+        "tag": "wish-past-regret",
+        "q": "Dara failed the scholarship interview last year. Now he wishes he ______ more carefully for it.",
+        "options": [
+          "has prepared",
+          "had prepared",
+          "would prepare",
+          "will prepare"
+        ],
+        "answer": 1,
+        "why": "<b>had prepared</b>: to express regret about the past after <i>wish</i>, we use the past perfect. <i>has prepared</i> and <i>will prepare</i> are never used after <i>wish</i> in this way. <i>would prepare</i> after <i>wish</i> expresses a desire for someone to change their behaviour now or in the future, not a regret about last year."
+      },
+      {
+        "id": "s-03-g11",
+        "level": "C1",
+        "tag": "inversion-only",
+        "q": "______ the true scale of the problem become clear to the authorities.",
+        "options": [
+          "Only later",
+          "Only later it did",
+          "Only later did",
+          "Later only did"
+        ],
+        "answer": 2,
+        "why": "<b>Only later did</b>: when a sentence begins with <i>Only + time expression</i>, the subject and auxiliary are inverted: <i>Only later did the scale … become</i>. <i>Only later</i> alone leaves the base form <i>become</i> without an auxiliary (we would need <i>became</i>). <i>Only later it did</i> adds an extra subject <i>it</i> and has no inversion. <i>Later only did</i> puts <i>only</i> in the wrong place; the fixed pattern is <i>Only later</i>."
+      },
+      {
+        "id": "s-03-g12",
+        "level": "C1",
+        "tag": "past-participle-clause",
+        "q": "______ by the results of the pilot study, the ministry extended the programme to five more provinces.",
+        "options": [
+          "Encouraging",
+          "Encouraged",
+          "Having encouraged",
+          "To encourage"
+        ],
+        "answer": 1,
+        "why": "<b>Encouraged</b>: the ministry was encouraged by the results, so we need a passive (past participle) clause. <i>Encouraging</i> is active and would mean the ministry encouraged someone. <i>Having encouraged</i> is also active; the passive form would be <i>Having been encouraged</i>. <i>To encourage</i> expresses purpose and cannot be followed by <i>by the results</i> with this meaning."
+      },
+      {
+        "id": "s-03-g13",
+        "level": "C1",
+        "tag": "mandative-subjunctive",
+        "q": "The selection panel insisted that every candidate ______ an original copy of their academic transcript.",
+        "options": [
+          "submit",
+          "submitting",
+          "to submit",
+          "be submitted"
+        ],
+        "answer": 0,
+        "why": "<b>submit</b>: after verbs of demand such as <i>insist</i>, <i>require</i> or <i>recommend</i> + <i>that</i>, formal English uses the subjunctive – the base form of the verb for every subject. A <i>that</i>-clause needs a finite verb, so <i>submitting</i> and <i>to submit</i> are wrong. <i>be submitted</i> is passive and would mean the candidate was submitted, which makes no sense."
+      },
+      {
+        "id": "s-03-g14",
+        "level": "C1",
+        "tag": "wh-cleft-sentence",
+        "q": "______ most impressed the panel was her clear plan for using the degree in her home province.",
+        "options": [
+          "That",
+          "Which",
+          "It",
+          "What"
+        ],
+        "answer": 3,
+        "why": "<b>What</b>: this is a <i>wh</i>-cleft sentence; <i>What</i> means 'the thing that' and makes the clause <i>What most impressed the panel</i> the subject of <i>was</i>. <i>That</i> and <i>Which</i> cannot begin a subject clause with this meaning (we would need <i>The thing that/which</i>). <i>It most impressed the panel</i> is already a complete clause, so the sentence would have two main verbs."
+      },
+      {
+        "id": "s-03-g15",
+        "level": "C1",
+        "tag": "mixed-conditional",
+        "q": "If she ______ the scholarship in 2022, she would be working in the ministry's policy unit now.",
+        "options": [
+          "had not accepted",
+          "did not accept",
+          "would not have accepted",
+          "has not accepted"
+        ],
+        "answer": 0,
+        "why": "<b>had not accepted</b>: this is a mixed conditional – an unreal past condition (<i>in 2022</i>) with a present result (<i>would be working … now</i>), so the <i>if</i>-clause needs the past perfect. <i>did not accept</i> is the second-conditional form for present situations and does not match <i>in 2022</i>. <i>would not have accepted</i> belongs in the result clause, not the <i>if</i>-clause. <i>has not accepted</i> is a real present perfect and cannot express an unreal condition."
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "s-03-v01",
+        "tag": "shield",
+        "q": "The government introduced cash transfers to ______ poor households from sudden rises in food prices.",
+        "options": [
+          "mitigate",
+          "alleviate",
+          "shield",
+          "prevent"
+        ],
+        "answer": 2,
+        "why": "<b>shield</b> (ការពារ): we <i>shield someone from</i> a danger – the pattern <i>shield X from Y</i> fits exactly. <i>mitigate</i> and <i>alleviate</i> take the problem as their object (<i>mitigate the effects, alleviate poverty</i>), not the people, and do not take <i>from</i>. <i>prevent X from</i> must be followed by an -ing verb (<i>prevent households from falling into debt</i>), not a noun like <i>rises</i>."
+      },
+      {
+        "id": "s-03-v02",
+        "tag": "corroborate",
+        "q": "The new findings <u>corroborate</u> earlier research on rural-to-urban migration. The underlined word is closest in meaning to",
+        "options": [
+          "confirm",
+          "extend",
+          "question",
+          "summarise"
+        ],
+        "answer": 0,
+        "why": "<b>confirm</b> (បញ្ជាក់): to <i>corroborate</i> is to give support or evidence that something is true. <i>extend</i> means to add to research, not to support it. <i>question</i> is almost the opposite. <i>summarise</i> means to give the main points of something briefly; it says nothing about whether the earlier research is true."
+      },
+      {
+        "id": "s-03-v03",
+        "tag": "concise",
+        "q": "The committee praised her proposal as ______: it covered every key point in just two pages.",
+        "options": [
+          "curt",
+          "abrupt",
+          "blunt",
+          "concise"
+        ],
+        "answer": 3,
+        "why": "<b>concise</b> (ខ្លី តែច្បាស់): giving all the important information in few words – a positive quality, which fits <i>praised</i>. <i>curt</i> and <i>abrupt</i> also mean short, but in a rude or unfriendly way, and usually describe speech or manner. <i>blunt</i> means direct to the point of being impolite. None of these would be used as praise for a well-written proposal."
+      },
+      {
+        "id": "s-03-v04",
+        "tag": "discontinue",
+        "q": "The pilot scheme was <u>discontinued</u> after two years because of disappointing results. The underlined word is closest in meaning to",
+        "options": [
+          "postponed",
+          "ended",
+          "interrupted",
+          "reduced"
+        ],
+        "answer": 1,
+        "why": "<b>ended</b> (បញ្ឈប់): to <i>discontinue</i> a scheme or product is to stop it permanently. <i>postponed</i> means moved to a later time, not stopped. <i>interrupted</i> means stopped for a short time before continuing. <i>reduced</i> means made smaller, but it still continues."
+      },
+      {
+        "id": "s-03-v05",
+        "tag": "articulate",
+        "q": "Before the interview, review your study plan so that you can ______ your goals clearly and confidently.",
+        "options": [
+          "pronounce",
+          "articulate",
+          "utter",
+          "intone"
+        ],
+        "answer": 1,
+        "why": "<b>articulate</b> (បង្ហាញ/ពន្យល់ឱ្យច្បាស់): to express ideas or feelings clearly in words – we <i>articulate goals, a vision, a position</i>. <i>pronounce</i> is about producing the sounds of words correctly, not explaining ideas. <i>intone</i> means to say something slowly in a flat, chanting voice, as in a ceremony – it describes the sound of the voice, not clear explanation. <i>utter</i> simply means to make a sound or say something, with no sense of clear explanation, and it does not collocate with <i>goals</i>."
+      },
+      {
+        "id": "s-03-v06",
+        "tag": "divergent",
+        "q": "The two studies reached <u>divergent</u> conclusions about the value of school meal programmes. The underlined word is closest in meaning to",
+        "options": [
+          "similar",
+          "tentative",
+          "incorrect",
+          "different"
+        ],
+        "answer": 3,
+        "why": "<b>different</b> (ខុសគ្នា): <i>divergent</i> conclusions move apart from each other. <i>similar</i> is the opposite. <i>tentative</i> means not yet certain – a conclusion can be tentative without differing from another. <i>incorrect</i> is a judgement of truth; divergent conclusions are not necessarily wrong."
+      },
+      {
+        "id": "s-03-v07",
+        "tag": "entitled",
+        "q": "Teachers who work in remote provinces are ______ to an extra monthly allowance.",
+        "options": [
+          "entitled",
+          "eligible",
+          "qualified",
+          "authorised"
+        ],
+        "answer": 0,
+        "why": "<b>entitled</b> (មានសិទ្ធិ): <i>be entitled to + noun</i> means to have the right to receive something. <i>eligible</i> takes <i>for</i> before a noun (<i>eligible for an allowance</i>); <i>eligible to</i> is followed by a verb. <i>qualified to</i> and <i>authorised to</i> are also followed by a verb (<i>qualified to teach, authorised to sign</i>), not by a noun like <i>allowance</i>."
+      },
+      {
+        "id": "s-03-v08",
+        "tag": "reluctant",
+        "q": "At first, officials were <u>reluctant</u> to share the data with outside researchers. The underlined word is closest in meaning to",
+        "options": [
+          "unable",
+          "forbidden",
+          "unwilling",
+          "unprepared"
+        ],
+        "answer": 2,
+        "why": "<b>unwilling</b> (មិនចង់ / ស្ទាក់ស្ទើរ): <i>reluctant</i> describes not wanting to do something. <i>unable</i> is about ability, not wish. <i>forbidden</i> means someone else did not allow it. <i>unprepared</i> means not ready, which is a different reason for not doing something."
+      },
+      {
+        "id": "s-03-v09",
+        "tag": "counterproductive",
+        "q": "The reforms proved ______: instead of reducing paperwork, they actually doubled it.",
+        "options": [
+          "unproductive",
+          "superfluous",
+          "redundant",
+          "counterproductive"
+        ],
+        "answer": 3,
+        "why": "<b>counterproductive</b> (ផ្ទុយពីគោលបំណង): having the opposite effect to the one intended – the reforms were meant to reduce paperwork but increased it. <i>unproductive</i> only means producing little or no result, not the opposite result. <i>superfluous</i> and <i>redundant</i> mean unnecessary or more than is needed; they say nothing about making the problem worse."
+      },
+      {
+        "id": "s-03-v10",
+        "tag": "candid",
+        "q": "The evaluation gives a <u>candid</u> assessment of the programme's weaknesses. The underlined word is closest in meaning to",
+        "options": [
+          "frank",
+          "brief",
+          "cautious",
+          "detailed"
+        ],
+        "answer": 0,
+        "why": "<b>frank</b> (ត្រង់ៗ ស្មោះត្រង់): a <i>candid</i> assessment is open and honest, even about unpleasant facts. <i>brief</i> refers to length. <i>cautious</i> is close to the opposite – careful not to say too much. <i>detailed</i> refers to the amount of information, not honesty."
+      },
+      {
+        "id": "s-03-v11",
+        "tag": "ample",
+        "q": "Despite ______ evidence that the scheme was working, its funding was cut.",
+        "options": [
+          "plenty",
+          "ample",
+          "numerous",
+          "a lot"
+        ],
+        "answer": 1,
+        "why": "<b>ample</b> (ច្រើនគ្រប់គ្រាន់): an adjective meaning 'more than enough', used directly before uncountable nouns (<i>ample evidence, ample time</i>). <i>plenty</i> and <i>a lot</i> need <i>of</i> before a noun (<i>plenty of evidence, a lot of evidence</i>). <i>numerous</i> is only used with plural countable nouns (<i>numerous studies</i>), and <i>evidence</i> is uncountable."
+      },
+      {
+        "id": "s-03-v12",
+        "tag": "feasible",
+        "q": "The reviewers agreed that her plan to open a teacher-training centre in her home province was <u>feasible</u>. The underlined word is closest in meaning to",
+        "options": [
+          "ambitious",
+          "admirable",
+          "achievable",
+          "affordable"
+        ],
+        "answer": 2,
+        "why": "<b>achievable</b> (អាចធ្វើបាន): a <i>feasible</i> plan is one that can realistically be carried out. <i>ambitious</i> suggests a plan that is large and perhaps difficult – almost the opposite emphasis. <i>admirable</i> means deserving respect, which says nothing about whether it can be done. <i>affordable</i> is only about cost; a plan can be affordable but still impossible for other reasons."
+      },
+      {
+        "id": "s-03-v13",
+        "tag": "persuasive",
+        "q": "The panel found her argument highly ______ because she supported every claim with clear evidence.",
+        "options": [
+          "persuasive",
+          "persuaded",
+          "pervasive",
+          "permissive"
+        ],
+        "answer": 0,
+        "why": "<b>persuasive</b> (បញ្ចុះបញ្ចូលបាន): able to make people believe or agree – evidence for every claim makes an argument persuasive. <i>persuaded</i> describes a person who has been convinced, not an argument. <i>pervasive</i> means spreading everywhere (<i>a pervasive smell</i>). <i>permissive</i> means allowing too much freedom (<i>permissive rules</i>)."
+      },
+      {
+        "id": "s-03-v14",
+        "tag": "ambiguous",
+        "q": "The minister's reply to the journalist was deliberately <u>ambiguous</u>. The underlined word is closest in meaning to",
+        "options": [
+          "difficult to hear",
+          "full of technical terms",
+          "longer than necessary",
+          "open to more than one interpretation"
+        ],
+        "answer": 3,
+        "why": "<b>open to more than one interpretation</b> (មានន័យច្រើនយ៉ាង មិនច្បាស់): an <i>ambiguous</i> reply can be understood in different ways, which a speaker may choose in order to avoid a clear answer. <i>difficult to hear</i> describes sound (<i>inaudible</i>). <i>full of technical terms</i> describes jargon. <i>longer than necessary</i> means wordy; none of these is the meaning of <i>ambiguous</i>."
+      },
+      {
+        "id": "s-03-v15",
+        "tag": "resilience",
+        "q": "Successful scholarship candidates often show <u>resilience</u> when their first plans do not work out. The underlined word is closest in meaning to",
+        "options": [
+          "patience with other people",
+          "strong ambition",
+          "the ability to recover from setbacks",
+          "careful planning"
+        ],
+        "answer": 2,
+        "why": "<b>the ability to recover from setbacks</b> (ភាពធន់): <i>resilience</i> is the quality of recovering quickly after difficulties. <i>patience with other people</i> is tolerance, a different quality. <i>strong ambition</i> is a desire to succeed, not the ability to bounce back. <i>careful planning</i> happens before problems, while resilience is how you respond after them."
+      }
+    ],
+    "reading": [
+      {
+        "id": "s-03-r1",
+        "title": "Why antibiotics are losing their power",
+        "skill": "Cause and effect",
+        "passage": "<h3>Why Antibiotics Are Losing Their Power</h3><p><span class=\"pn\">[1]</span> When penicillin came into wide use in the 1940s, many doctors believed that bacterial infections would soon cease to be a serious threat. Infections that had once killed millions, such as pneumonia and infected wounds, could suddenly be cured within days. Yet even the scientist who discovered penicillin warned that bacteria might learn to survive it. Eight decades later, his warning appears remarkably far-sighted. Infections that were easy to treat a generation ago are becoming difficult, and in some cases impossible, to cure.</p><p><span class=\"pn\">[2]</span> Resistance is, at its root, a matter of natural selection. In any large population of bacteria, a few cells may carry a chance genetic change that allows them to withstand a particular drug. When an antibiotic is used, the vulnerable bacteria die, but these few survivors remain and multiply, sometimes within hours. Before long, the resistant strain can dominate. Bacteria can also pass genes for resistance directly to one another, even across different species, which means that a defence that evolves in one organism does not stay there for long.</p><p><span class=\"pn\">[3]</span> Human behaviour has greatly accelerated this process. Antibiotics are frequently prescribed for colds and influenza, which are caused by viruses and therefore cannot be treated with these drugs at all. In many countries, antibiotics can be bought without a prescription, and patients who feel better after two or three days often stop taking their tablets early, leaving the hardiest bacteria alive. The problem extends well beyond hospitals and pharmacies. In some regions, the majority of antibiotics are given not to people but to farm animals, frequently in small daily doses intended to make them grow faster rather than to cure disease. Resistant bacteria from farms can then reach people through food, water and soil.</p><p><span class=\"pn\">[4]</span> Several features of the modern world help resistant strains travel. Hospitals bring together very sick patients, many of whom receive powerful drugs, creating ideal conditions for resistant bacteria to emerge and pass from person to person. Poor sanitation allows bacteria to move through drinking water. International travel and trade mean that a strain first identified on one continent can be found on another within months. For this reason, experts often describe resistance as a problem that no country can solve on its own.</p><p><span class=\"pn\">[5]</span> Meanwhile, the supply of new drugs has slowed dramatically. Developing an antibiotic is expensive and slow, and because new antibiotics are often held in reserve for the most serious cases, the companies that make them may sell relatively few doses. Many companies have therefore left the field. Health agencies now argue that the most effective response combines several measures: using existing drugs more carefully, improving hygiene and vaccination so that fewer infections occur in the first place, and finding new ways to reward the development of medicines that, ideally, will rarely be used.</p>",
+        "questions": [
+          {
+            "q": "What is the passage mainly about?",
+            "options": [
+              "The history of how penicillin was discovered and first used",
+              "Why bacteria become resistant to antibiotics and what helps resistance spread",
+              "How farmers can reduce their use of antibiotics in animals",
+              "Why drug companies have stopped developing new medicines of all kinds"
+            ],
+            "answer": 1,
+            "why": "The passage explains the cause of resistance (natural selection, [2]), the human behaviour that speeds it up ([3]), how it spreads ([4]) and the shortage of new drugs ([5]). Penicillin's history is only the introduction in [1] (too narrow). Farming is one example in [3] (too narrow), and the passage gives no advice to farmers. [5] says many companies have left the antibiotic field, not that they stopped developing all medicines (distorted)."
+          },
+          {
+            "q": "The word <i>far-sighted</i> in paragraph 1 is closest in meaning to",
+            "options": [
+              "wise about the future",
+              "pessimistic",
+              "unclear",
+              "exaggerated"
+            ],
+            "answer": 0,
+            "why": "In [1] the scientist's warning that bacteria might learn to survive penicillin has come true eighty years later, so it showed good judgement about the future. <i>pessimistic</i> means expecting bad things, but the word praises the warning for being correct, not gloomy. <i>unclear</i> and <i>exaggerated</i> contradict the point that the warning was accurate."
+          },
+          {
+            "q": "According to paragraph 2, how does a resistant strain come to dominate a population of bacteria?",
+            "options": [
+              "The antibiotic changes the genes of the bacteria so that they can survive it.",
+              "The drug kills the vulnerable bacteria, leaving the resistant few to multiply.",
+              "Resistant bacteria attack and destroy the weaker bacteria around them.",
+              "Resistant bacteria always multiply faster than other bacteria, even without the drug."
+            ],
+            "answer": 1,
+            "why": "[2] says the vulnerable bacteria die when an antibiotic is used, while the few survivors 'remain and multiply'. The genetic change is described as 'chance' and already present – the drug does not cause it, so the first option is wrong. Nothing is said about resistant bacteria attacking others, or multiplying faster when no drug is present."
+          },
+          {
+            "q": "The word <i>there</i> in paragraph 2 refers to",
+            "options": [
+              "one organism",
+              "a large population of bacteria",
+              "a different species",
+              "the antibiotic"
+            ],
+            "answer": 0,
+            "why": "The sentence says 'a defence that evolves in one organism does not stay <i>there</i> for long' – the defence does not stay in the organism where it first evolved, because genes pass to other bacteria. 'a different species' is where the gene goes, not where it starts. 'a large population' appears earlier in [2] but is not the place mentioned in this sentence. 'the antibiotic' is not a place where a defence evolves."
+          },
+          {
+            "q": "According to paragraph 3, all of the following speed up antibiotic resistance EXCEPT",
+            "options": [
+              "using antibiotics for illnesses caused by viruses",
+              "stopping a course of tablets once the patient feels better",
+              "giving farm animals small daily doses to make them grow faster",
+              "using vaccines so that fewer infections occur"
+            ],
+            "answer": 3,
+            "why": "Vaccination is mentioned only in [5], as part of the <i>solution</i>, because it means fewer infections need treating. The other three are all given in [3] as behaviour that accelerates resistance: antibiotics for colds and influenza (viral), stopping tablets early, and small daily doses for animal growth."
+          },
+          {
+            "q": "What can be inferred from paragraph 3 about patients who stop taking antibiotics after two or three days?",
+            "options": [
+              "Their infections were probably caused by viruses rather than bacteria.",
+              "They usually bought their antibiotics without a prescription.",
+              "Feeling better does not necessarily mean that all the harmful bacteria have been killed.",
+              "They are more likely than other patients to pass bacteria to farm animals."
+            ],
+            "answer": 2,
+            "why": "[3] says these patients 'feel better' but stopping early leaves 'the hardiest bacteria alive', so feeling better is not proof that the infection has gone. The passage mentions viral illnesses and buying without a prescription in the same paragraph, but it does not say these patients are the same people. Nothing links them to farm animals."
+          },
+          {
+            "q": "Why does the writer mention international travel and trade in paragraph 4?",
+            "options": [
+              "To show how quickly resistant bacteria can spread between countries",
+              "To argue that international travel should be restricted",
+              "To explain why resistant bacteria first appear in hospitals",
+              "To give an example of poor sanitation"
+            ],
+            "answer": 0,
+            "why": "[4] says that because of travel and trade a strain found on one continent 'can be found on another within months', which supports the conclusion that no country can solve the problem alone. The writer never recommends restricting travel. Hospitals and sanitation are separate points in the same paragraph, not what travel and trade illustrate."
+          },
+          {
+            "q": "The phrase <i>held in reserve</i> in paragraph 5 is closest in meaning to",
+            "options": [
+              "sold at a high price",
+              "tested for many years",
+              "kept back for use only when really needed",
+              "produced in small factories"
+            ],
+            "answer": 2,
+            "why": "[5] says new antibiotics are held in reserve 'for the most serious cases', so they are kept back and used only when other drugs fail – which is why companies sell few doses. The passage does not say they are expensive to buy, tested for years after approval, or made in small factories."
+          },
+          {
+            "q": "It can be inferred from paragraph 5 that an ideal new antibiotic would be commercially unattractive mainly because",
+            "options": [
+              "it would take too long to be approved by health agencies",
+              "doctors would be asked to use it as little as possible",
+              "bacteria would quickly become resistant to it",
+              "farmers would refuse to buy it for their animals"
+            ],
+            "answer": 1,
+            "why": "[5] says new antibiotics are kept for the most serious cases, so companies 'may sell relatively few doses', and ideally they 'will rarely be used'. Low use means low sales. The passage says development is slow, but not that approval is the problem. Quick resistance is the reason careful use is needed, not the reason given for low sales. Farmers are not mentioned in [5]."
+          },
+          {
+            "q": "Which statement best summarises the writer's view of how resistance should be tackled?",
+            "options": [
+              "It can be stopped mainly by inventing new antibiotics.",
+              "Only richer countries can afford to take effective action.",
+              "Reducing antibiotic use on farms would be enough on its own.",
+              "A combination of careful use, fewer infections and new incentives for drug development is needed."
+            ],
+            "answer": 3,
+            "why": "The last sentence of [5] says the most effective response 'combines several measures': careful use, better hygiene and vaccination, and new rewards for developing medicines. New drugs and farm use are each only one part (too narrow). The passage says no country can solve the problem alone ([4]), but it never says only richer countries can act."
+          }
+        ]
+      },
+      {
+        "id": "s-03-r2",
+        "title": "Moving people, not just cars",
+        "skill": "Writer's purpose",
+        "passage": "<h3>Moving People, Not Just Cars</h3><p><span class=\"pn\">[1]</span> For much of the twentieth century, city planners had a simple answer to traffic jams: build more roads. If a highway was crowded, it was widened; if a junction was slow, a flyover was added. The logic seemed obvious. More space for cars, planners assumed, would mean faster journeys. In city after city, however, the new lanes filled up within a few years, and journeys became as slow as before, sometimes slower.</p><p><span class=\"pn\">[2]</span> Transport researchers call this effect \"induced demand\". When a road becomes faster, it attracts drivers who previously travelled at other times, used other routes or took the bus. Some people who once lived near their workplace move further out, knowing they can drive in. The extra capacity is quickly used up, and the city is left with more traffic, more pollution and the same delays. This does not mean that new roads are never useful, but it does suggest that building alone cannot keep pace with demand in a growing city.</p><p><span class=\"pn\">[3]</span> Many cities have therefore shifted their attention from moving vehicles to moving people. A single bus lane, for example, can carry far more passengers per hour than a lane of private cars, because each bus replaces dozens of vehicles. Bus rapid transit systems, which give buses their own lanes and allow passengers to pay before boarding, offer some of the speed of a metro at a fraction of the cost. Safe pavements and protected cycle lanes make short trips possible without a car, while better links between buses, trains and walking routes reduce the need to drive for longer ones.</p><p><span class=\"pn\">[4]</span> A second approach is to make drivers pay more directly for the road space they use. Under congestion charging, motorists pay a fee to enter the busiest districts at peak times. Where such schemes have been introduced, traffic in the charged zone has typically fallen noticeably, and the money raised has often been spent on public transport. Parking policy works in a similar way: when parking in the centre is cheap and plentiful, people have little reason to leave their cars at home. Such measures are rarely popular at first. In several cities, public opinion turned in their favour only after residents saw quieter streets and faster buses for themselves.</p><p><span class=\"pn\">[5]</span> None of these tools works in isolation. A congestion charge without good buses simply punishes people who have no alternative, while new buses stuck in the same traffic as cars will win few passengers. Planning matters too: when homes, schools, shops and offices are located close together, many journeys become short enough to walk. The cities that have made the most progress tend to be those that have treated transport, housing and land use as a single problem rather than as separate ones.</p>",
+        "questions": [
+          {
+            "q": "What is the writer's main purpose in the passage?",
+            "options": [
+              "To describe the history of road building in the twentieth century",
+              "To explain why building more roads often fails and to outline better ways of reducing congestion",
+              "To argue that cities should ban private cars from their centres",
+              "To compare the costs of metro systems and bus rapid transit"
+            ],
+            "answer": 1,
+            "why": "[1]–[2] explain why extra roads do not cure congestion, and [3]–[5] describe alternatives (public transport, charging, parking policy, planning). Road-building history is only the opening of [1] (too narrow). The writer never proposes banning cars (too strong). Metro and bus costs are compared in one sentence of [3] (too narrow)."
+          },
+          {
+            "q": "According to paragraph 1, what usually happened after roads were widened?",
+            "options": [
+              "Journeys became permanently faster.",
+              "Planners stopped building flyovers.",
+              "The new space filled with traffic and journeys slowed again.",
+              "Many drivers moved to public transport."
+            ],
+            "answer": 2,
+            "why": "[1] says 'the new lanes filled up within a few years, and journeys became as slow as before, sometimes slower'. 'Permanently faster' is what planners assumed, not what happened. The paragraph does not say planners stopped building flyovers, and a move to public transport is the opposite of what [2] describes."
+          },
+          {
+            "q": "The word <i>induced</i> in paragraph 2 is closest in meaning to",
+            "options": [
+              "reduced",
+              "caused",
+              "measured",
+              "predicted"
+            ],
+            "answer": 1,
+            "why": "'Induced demand' is demand that the faster road itself <i>causes</i> or creates, by attracting new drivers ([2]). <i>reduced</i> is the opposite of what happens – demand grows. <i>measured</i> and <i>predicted</i> are things researchers might do, but the term describes where the demand comes from, not how it is studied."
+          },
+          {
+            "q": "According to paragraph 2, a faster road attracts all of the following EXCEPT",
+            "options": [
+              "people who used to travel at other times",
+              "people who used to take the bus",
+              "people who move further away from their workplace",
+              "people who previously worked from home"
+            ],
+            "answer": 3,
+            "why": "Working from home is not mentioned anywhere in the passage. [2] names drivers who 'travelled at other times, used other routes or took the bus', and people who 'move further out' from their workplace because they can drive in."
+          },
+          {
+            "q": "What does the sentence 'This does not mean that new roads are never useful' in paragraph 2 suggest about the writer?",
+            "options": [
+              "The writer believes all road building should stop.",
+              "The writer accepts that roads have some value but doubts they can solve congestion alone.",
+              "The writer thinks new roads are more useful than public transport.",
+              "The writer is not sure whether induced demand really exists."
+            ],
+            "answer": 1,
+            "why": "The writer qualifies the argument: roads can be useful, 'but … building alone cannot keep pace with demand'. This rules out the claim that all road building should stop. Nothing says roads are better than public transport – [3] suggests the opposite. The writer presents induced demand as an established effect, so there is no doubt about it."
+          },
+          {
+            "q": "According to paragraph 3, why can a bus lane carry more people per hour than a lane of private cars?",
+            "options": [
+              "Each bus takes the place of many private vehicles.",
+              "Buses travel faster than cars on every kind of road.",
+              "Passengers pay before they get on the bus.",
+              "Bus lanes are usually wider than other lanes."
+            ],
+            "answer": 0,
+            "why": "[3] gives the reason directly: 'because each bus replaces dozens of vehicles'. The passage never says buses are faster on every road. Paying before boarding is a feature of bus rapid transit that adds speed, but it is not the reason given for the higher capacity of a bus lane. Lane width is not mentioned."
+          },
+          {
+            "q": "The phrase <i>longer ones</i> in paragraph 3 refers to",
+            "options": [
+              "longer trips",
+              "longer cycle lanes",
+              "longer pavements",
+              "longer bus lanes"
+            ],
+            "answer": 0,
+            "why": "The sentence contrasts 'short trips' made without a car with the need to drive 'for longer ones' – that is, longer trips. Cycle lanes, pavements and bus lanes are all mentioned nearby, but the contrast is between short and long journeys, not the length of lanes or pavements."
+          },
+          {
+            "q": "According to paragraph 4, how did public opinion about measures such as congestion charging change in several cities?",
+            "options": [
+              "People opposed the measures more strongly once they had to pay.",
+              "People supported the measures from the start because they raised money.",
+              "People became more supportive after seeing the benefits for themselves.",
+              "People accepted the measures only when parking became cheaper."
+            ],
+            "answer": 2,
+            "why": "[4] says these measures 'are rarely popular at first' and that opinion 'turned in their favour only after residents saw quieter streets and faster buses for themselves'. This contradicts both stronger opposition and support from the start. Cheaper parking would work against the scheme; [4] presents cheap parking as a cause of driving."
+          },
+          {
+            "q": "The word <i>plentiful</i> in paragraph 4 is closest in meaning to",
+            "options": [
+              "convenient",
+              "free of charge",
+              "well organised",
+              "available in large amounts"
+            ],
+            "answer": 3,
+            "why": "<i>plentiful</i> means existing in large quantities; [4] means that there are many parking spaces in the centre. <i>convenient</i> is a possible result of plentiful parking but is not the meaning of the word. <i>free of charge</i> is close to 'cheap', which is a separate word in the same phrase ('cheap and plentiful'). <i>well organised</i> describes management, not quantity."
+          },
+          {
+            "q": "Which of the following best expresses the essential information in the last sentence of paragraph 5?",
+            "options": [
+              "Cities that plan transport, housing and land use together have usually done best.",
+              "Cities should create separate departments for transport, housing and land use.",
+              "Housing problems are more serious than transport problems in most cities.",
+              "Progress in transport depends mainly on building more homes in city centres."
+            ],
+            "answer": 0,
+            "why": "The sentence says the most successful cities 'treated transport, housing and land use as a single problem rather than as separate ones'. Separate departments is the opposite idea. The sentence does not rank housing above transport, and it does not say progress depends mainly on building homes in the centre."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s-04",
+    "title": "Scholarship test 4",
+    "grammar": [
+      {
+        "id": "s-04-g01",
+        "level": "B1",
+        "tag": "used-to",
+        "q": "When I was a student, I ______ to the library every evening, but now I study at home.",
+        "options": [
+          "use to go",
+          "used to go",
+          "was used to go",
+          "am used to going"
+        ],
+        "answer": 1,
+        "why": "<b>used to + base verb</b> describes a past habit that has stopped: <i>I used to go</i>. <i>use to go</i> is only correct after <i>did/didn't</i>; <i>was used to go</i> mixes two structures (<i>be used to</i> needs <i>-ing</i>: <i>was used to going</i>); <i>am used to going</i> is present tense and means 'am accustomed to', which does not fit the past time <i>When I was a student</i>."
+      },
+      {
+        "id": "s-04-g02",
+        "level": "B1",
+        "tag": "gerund-after-preposition",
+        "q": "Before ______ the application form, candidates should read the guidelines carefully.",
+        "options": [
+          "submit",
+          "to submit",
+          "submitting",
+          "submitted"
+        ],
+        "answer": 2,
+        "why": "<b>Before</b> is a preposition here, and a verb after a preposition takes the <b>-ing</b> form: <b>before submitting</b>. <i>Submit</i> (base form) and <i>to submit</i> (infinitive) cannot follow a preposition. <i>Submitted</i> would need a subject and a finite clause (<i>before they submitted</i>) and would also have the wrong time for advice about the future."
+      },
+      {
+        "id": "s-04-g03",
+        "level": "B1",
+        "tag": "first-conditional",
+        "q": "If the committee ______ your proposal, you will receive an email by Friday.",
+        "options": [
+          "approves",
+          "will approve",
+          "approved",
+          "would approve"
+        ],
+        "answer": 0,
+        "why": "This is a first conditional (a real future possibility): <b>if + present simple</b>, then <b>will</b> in the main clause, so <b>approves</b>. <i>Will approve</i> is not used in the if-clause for a simple future condition. <i>Approved</i> and <i>would approve</i> belong to the second (unreal) conditional, which would need <i>would receive</i>, not <i>will receive</i>."
+      },
+      {
+        "id": "s-04-g04",
+        "level": "B1",
+        "tag": "as-as",
+        "q": "The new online application form is not ______ the old paper one, so most people finish it in ten minutes.",
+        "options": [
+          "so complicated than",
+          "complicated as",
+          "as complicated than",
+          "as complicated as"
+        ],
+        "answer": 3,
+        "why": "Equal comparison uses <b>as + adjective + as</b>: <i>not as complicated as</i>. <i>than</i> belongs to comparatives (<i>more complicated than</i>), so <i>so … than</i> and <i>as … than</i> are wrong; <i>complicated as</i> is missing the first <i>as</i>."
+      },
+      {
+        "id": "s-04-g05",
+        "level": "B1",
+        "tag": "quantifiers-uncountable",
+        "q": "There is ______ useful information on the scholarship website, so you rarely need to phone the office.",
+        "options": [
+          "many",
+          "a few",
+          "plenty of",
+          "several"
+        ],
+        "answer": 2,
+        "why": "<b>Information</b> is uncountable in English, so it needs a quantifier that works with uncountable nouns: <b>plenty of</b>. <i>Many</i>, <i>a few</i> and <i>several</i> are used only with plural countable nouns (<i>many websites, a few forms, several emails</i>), so they cannot go with <i>information</i>."
+      },
+      {
+        "id": "s-04-g06",
+        "level": "B2",
+        "tag": "passive-with-modal",
+        "q": "All supporting documents ______ to the selection committee before 30 June.",
+        "options": [
+          "must send",
+          "must be sent",
+          "must have sent",
+          "must be sending"
+        ],
+        "answer": 1,
+        "why": "The documents do not send anything; they receive the action, so we need the passive after a modal: <b>must + be + past participle</b> = <b>must be sent</b>. <i>Must send</i> and <i>must be sending</i> are active, so they would mean the documents themselves send something. <i>Must have sent</i> is an active modal perfect used for deductions about the past, which does not fit a future deadline."
+      },
+      {
+        "id": "s-04-g07",
+        "level": "B2",
+        "tag": "tell-to-infinitive",
+        "q": "At the embassy, the officer told us ______ our passports at the front desk before the interview.",
+        "options": [
+          "leaving",
+          "that leave",
+          "leave",
+          "to leave"
+        ],
+        "answer": 3,
+        "why": "Reported instructions use <b>tell + object + to-infinitive</b>: <i>told us to leave</i>. <i>leaving</i> and <i>leave</i> do not follow <i>tell + object</i> in this meaning, and <i>that leave</i> has no subject or modal (it would need <i>that we should leave</i>)."
+      },
+      {
+        "id": "s-04-g08",
+        "level": "B2",
+        "tag": "relative-pronoun-after-preposition",
+        "q": "The professor ______ I sent my research proposal replied within a week.",
+        "options": [
+          "to whom",
+          "whom",
+          "which",
+          "to that"
+        ],
+        "answer": 0,
+        "why": "We send something <b>to</b> a person, and the preposition can move to the front of the relative clause: <b>to whom</b> I sent my proposal. <i>Whom</i> alone leaves the preposition missing (it would need <i>whom I sent my proposal to</i>). <i>Which</i> is for things, not people. <i>That</i> can never come directly after a preposition, so <i>to that</i> is impossible."
+      },
+      {
+        "id": "s-04-g09",
+        "level": "B2",
+        "tag": "third-conditional",
+        "q": "If I ______ the deadline more carefully, I would not have missed the application window.",
+        "options": [
+          "checked",
+          "would have checked",
+          "had checked",
+          "have checked"
+        ],
+        "answer": 2,
+        "why": "The main clause <i>would not have missed</i> shows a third conditional (an unreal past), so the if-clause needs the past perfect: <b>had checked</b>. <i>Checked</i> is for the second conditional (present/future). <i>Would have checked</i> is not used in the if-clause in standard English. <i>Have checked</i> (present perfect) does not fit an imagined past situation."
+      },
+      {
+        "id": "s-04-g10",
+        "level": "B2",
+        "tag": "wish-present-situation",
+        "q": "Many applicants wish they ______ more time to prepare before next month's test.",
+        "options": [
+          "have",
+          "had",
+          "will have",
+          "are having"
+        ],
+        "answer": 1,
+        "why": "For a wish about a present or near-future situation that is not true, English uses <b>wish + past simple</b>: <b>wish they had</b> (they do not have enough time now). <i>Have</i>, <i>will have</i> and <i>are having</i> are not used after <i>wish</i> for unreal situations; the verb must shift back to the past."
+      },
+      {
+        "id": "s-04-g11",
+        "level": "C1",
+        "tag": "inversion-no-sooner",
+        "q": "No sooner ______ the results been announced than the phones in the office started ringing.",
+        "options": [
+          "have",
+          "did",
+          "were",
+          "had"
+        ],
+        "answer": 3,
+        "why": "<b>No sooner had + subject + past participle … than …</b> describes one past event immediately followed by another. <i>have</i> does not match the past <i>started</i>; <i>did</i> and <i>were</i> cannot combine with <i>been announced</i>."
+      },
+      {
+        "id": "s-04-g12",
+        "level": "C1",
+        "tag": "inverted-conditional-were",
+        "q": "______ the committee to reject your application, you could still appeal within thirty days.",
+        "options": [
+          "Were",
+          "Should",
+          "If",
+          "Did"
+        ],
+        "answer": 0,
+        "why": "<b>Were + subject + to-infinitive</b> is a formal inverted conditional (= <i>If the committee were to reject</i>). <i>Should the committee reject</i> is also correct English but needs the base form, not <i>to reject</i>; <i>If the committee to reject</i> has no verb; <i>Did</i> cannot be followed by <i>to reject</i>."
+      },
+      {
+        "id": "s-04-g13",
+        "level": "C1",
+        "tag": "past-participle-clause",
+        "q": "______ by the long delay, the applicants asked the office for an explanation.",
+        "options": [
+          "Frustrating",
+          "Frustrated",
+          "Having frustrated",
+          "To frustrate"
+        ],
+        "answer": 1,
+        "why": "The applicants were frustrated <i>by</i> the delay (passive meaning), so the clause needs the past participle: <b>Frustrated by the long delay</b>. <i>Frustrating</i> is active and would mean the applicants caused frustration. <i>Having frustrated</i> is also active: it means the applicants had frustrated someone else. <i>To frustrate</i> expresses purpose and makes no sense with <i>by the long delay</i>."
+      },
+      {
+        "id": "s-04-g14",
+        "level": "C1",
+        "tag": "needn't-have-done",
+        "q": "I ______ so much money on test-preparation books; the university library had all of them for free.",
+        "options": [
+          "mustn't have spent",
+          "can't have spent",
+          "needn't have spent",
+          "needn't spend"
+        ],
+        "answer": 2,
+        "why": "<b>Needn't have + past participle</b> means you did something in the past that was not necessary: the speaker spent money, but it was unnecessary. <i>Mustn't have spent</i> and <i>can't have spent</i> express a guess that something did not happen, but the speaker knows they spent the money, so a guess makes no sense. <i>Needn't spend</i> refers to the present or future, not to a past action."
+      },
+      {
+        "id": "s-04-g15",
+        "level": "C1",
+        "tag": "high-time-past",
+        "q": "The rules are now twenty years old; it's high time the ministry ______ them.",
+        "options": [
+          "updates",
+          "will update",
+          "has updated",
+          "updated"
+        ],
+        "answer": 3,
+        "why": "After <b>it's (high) time</b> + subject we use the <b>past simple</b> with a present meaning, to say something should already be happening: <i>it's high time the ministry updated them</i>. The present, future and present perfect forms are not used in this pattern."
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "s-04-v01",
+        "tag": "articulate",
+        "q": "Your personal statement should clearly ______ how the degree will help you serve your ministry after you return.",
+        "options": [
+          "articulate",
+          "pronounce",
+          "announce",
+          "utter"
+        ],
+        "answer": 0,
+        "why": "<b>Articulate</b> means to express an idea or plan clearly in words, which is what a personal statement does (បង្ហាញឲ្យច្បាស់). <i>Pronounce</i> is about the sound of words. <i>Announce</i> means to tell the public about a decision or event, not to explain an argument. <i>Utter</i> means simply to make a sound or say a word aloud, not to explain something clearly in writing."
+      },
+      {
+        "id": "s-04-v02",
+        "tag": "meticulous",
+        "q": "The interviewer was impressed by her <u>meticulous</u> research plan. The underlined word is closest in meaning to",
+        "options": [
+          "ambitious",
+          "original",
+          "careful and detailed",
+          "brief"
+        ],
+        "answer": 2,
+        "why": "<b>Meticulous</b> means showing great attention to every detail (ល្អិតល្អន់). <i>Ambitious</i> means aiming for something large or difficult. <i>Original</i> means new and different. <i>Brief</i> means short. A plan can be all of these, but none of them means paying close attention to detail."
+      },
+      {
+        "id": "s-04-v03",
+        "tag": "prerequisite",
+        "q": "A minimum IELTS score of 6.5 is a ______ for the scholarship; without it, your application will not be considered.",
+        "options": [
+          "preference",
+          "prerequisite",
+          "premise",
+          "precaution"
+        ],
+        "answer": 1,
+        "why": "A <b>prerequisite</b> is something that is required before something else can happen (លក្ខខណ្ឌតម្រូវជាមុន); the second half of the sentence shows that the score is required. A <i>preference</i> is something liked more but not required. A <i>premise</i> is an idea that an argument is based on. A <i>precaution</i> is an action taken to avoid danger or a problem."
+      },
+      {
+        "id": "s-04-v04",
+        "tag": "tangible",
+        "q": "The new irrigation scheme brought <u>tangible</u> benefits to farmers within a year. The underlined word is closest in meaning to",
+        "options": [
+          "unexpected",
+          "temporary",
+          "widely discussed",
+          "real and measurable"
+        ],
+        "answer": 3,
+        "why": "<b>Tangible</b> benefits are real and can be clearly seen or measured (ជាក់ស្តែង). <i>Unexpected</i> means surprising, <i>temporary</i> means lasting only a short time, and <i>widely discussed</i> means many people talk about them. Benefits could have any of these qualities, but none of them means real and measurable."
+      },
+      {
+        "id": "s-04-v05",
+        "tag": "substantiate",
+        "q": "Please provide evidence to ______ the claims made in your research proposal.",
+        "options": [
+          "ratify",
+          "authorise",
+          "substantiate",
+          "testify"
+        ],
+        "answer": 2,
+        "why": "To <b>substantiate</b> a claim is to support it with evidence and show that it is true (បញ្ជាក់ដោយភស្តុតាង). <i>Ratify</i> means to approve a treaty or agreement formally. <i>Authorise</i> means to give official permission. <i>Testify</i> means to give evidence in court and is followed by <i>to</i> (<i>testify to something</i>), so <i>testify the claims</i> is wrong."
+      },
+      {
+        "id": "s-04-v06",
+        "tag": "curtail",
+        "q": "The government plans to <u>curtail</u> spending on non-essential travel. The underlined word is closest in meaning to",
+        "options": [
+          "reduce",
+          "review",
+          "justify",
+          "postpone"
+        ],
+        "answer": 0,
+        "why": "To <b>curtail</b> something is to reduce or limit it (កាត់បន្ថយ). <i>Review</i> means to examine again, <i>justify</i> means to give reasons for, and <i>postpone</i> means to move to a later time. A government could do any of these to its spending, but only <i>reduce</i> has the same meaning as <i>curtail</i>."
+      },
+      {
+        "id": "s-04-v07",
+        "tag": "deter",
+        "q": "The high cost of living in some capital cities may ______ candidates from applying to universities there.",
+        "options": [
+          "avert",
+          "deter",
+          "refrain",
+          "repel"
+        ],
+        "answer": 1,
+        "why": "To <b>deter</b> someone <b>from</b> doing something is to make them decide not to do it (បង្អាក់ចិត្ត). <i>Avert</i> means to prevent an event such as a crisis, and is not used with a person + <i>from</i>. <i>Refrain</i> has no object: you <i>refrain from</i> doing something yourself. <i>Repel</i> means to push or drive away physically, or to disgust."
+      },
+      {
+        "id": "s-04-v08",
+        "tag": "ambiguous",
+        "q": "The instructions in the email were <u>ambiguous</u>, so several applicants sent the wrong documents. The underlined word is closest in meaning to",
+        "options": [
+          "too long",
+          "written in a formal style",
+          "open to more than one interpretation",
+          "sent too late"
+        ],
+        "answer": 2,
+        "why": "<b>Ambiguous</b> means having more than one possible meaning (មិនច្បាស់លាស់ អាចយល់បានច្រើនយ៉ាង), which explains why applicants sent the wrong documents. <i>Too long</i>, <i>formal style</i> and <i>sent too late</i> could also cause problems, but none of them is the meaning of <i>ambiguous</i>."
+      },
+      {
+        "id": "s-04-v09",
+        "tag": "comprehensive",
+        "q": "The survey was ______ in scope, covering all 25 provinces and more than 4,000 households.",
+        "options": [
+          "comprehensible",
+          "compulsory",
+          "complacent",
+          "comprehensive"
+        ],
+        "answer": 3,
+        "why": "<b>Comprehensive</b> means including everything or nearly everything (ទូលំទូលាយ), which matches <i>covering all 25 provinces</i>; it also collocates with <i>in scope</i>. <i>Comprehensible</i> means easy to understand, a common confusion. <i>Compulsory</i> means required by a rule. <i>Complacent</i> means too satisfied with oneself to see problems."
+      },
+      {
+        "id": "s-04-v10",
+        "tag": "endorse",
+        "q": "In her speech, the minister <u>endorsed</u> the plan to open more vocational schools. The underlined word is closest in meaning to",
+        "options": [
+          "criticised",
+          "publicly supported",
+          "described",
+          "delayed"
+        ],
+        "answer": 1,
+        "why": "To <b>endorse</b> a plan is to say publicly that you support or approve of it (គាំទ្រជាសាធារណៈ). <i>Criticised</i> is almost the opposite. <i>Described</i> is neutral and does not show support. <i>Delayed</i> means made later. Only <i>publicly supported</i> has the same meaning."
+      },
+      {
+        "id": "s-04-v11",
+        "tag": "resilient",
+        "q": "After two years of drought, the farmers proved remarkably ______, quickly switching to crops that need less water.",
+        "options": [
+          "resilient",
+          "resistant",
+          "reluctant",
+          "relentless"
+        ],
+        "answer": 0,
+        "why": "<b>Resilient</b> people recover quickly and adapt after difficulties (ធន់ និងងើបឡើងវិញបានលឿន), which is what the farmers did. <i>Resistant</i> means opposing something or not affected by it, and usually needs <i>to</i> (<i>resistant to change</i>); it does not mean adapting. <i>Reluctant</i> means unwilling, the opposite of <i>quickly switching</i>. <i>Relentless</i> means never stopping, usually of something harsh or intense, and does not describe adapting to difficulty."
+      },
+      {
+        "id": "s-04-v12",
+        "tag": "inadvertently",
+        "q": "He <u>inadvertently</u> uploaded the wrong file to the application portal. The underlined word is closest in meaning to",
+        "options": [
+          "deliberately",
+          "hastily",
+          "accidentally",
+          "repeatedly"
+        ],
+        "answer": 2,
+        "why": "<b>Inadvertently</b> means without intending to, by accident (ដោយអចេតនា). <i>Deliberately</i> is the opposite. <i>Hastily</i> means quickly and without enough care; haste may cause a mistake, but it does not mean the action was unintended. <i>Repeatedly</i> means many times."
+      },
+      {
+        "id": "s-04-v13",
+        "tag": "feasible",
+        "q": "The engineers concluded that building a second dam was not ______ with the funds available.",
+        "options": [
+          "plausible",
+          "probable",
+          "eligible",
+          "feasible"
+        ],
+        "answer": 3,
+        "why": "<b>Feasible</b> means possible to do in practice (អាចធ្វើទៅបាន), and it fits <i>with the funds available</i>. <i>Plausible</i> means believable, used of an explanation or claim, not a project. <i>Probable</i> means likely to happen, which does not match the idea of having enough money to do something. <i>Eligible</i> describes a person who meets the conditions for something."
+      },
+      {
+        "id": "s-04-v14",
+        "tag": "consolidate",
+        "q": "The two ministries agreed to <u>consolidate</u> their training programmes into a single course. The underlined word is closest in meaning to",
+        "options": [
+          "expand",
+          "combine",
+          "evaluate",
+          "cancel"
+        ],
+        "answer": 1,
+        "why": "To <b>consolidate</b> things is to combine them into one, more effective whole (បង្រួបបង្រួម); <i>into a single course</i> confirms this. <i>Expand</i> means to make bigger, <i>evaluate</i> means to judge the quality of something, and <i>cancel</i> means to stop something from happening. None of them means joining two things into one."
+      },
+      {
+        "id": "s-04-v15",
+        "tag": "advocate",
+        "q": "As a provincial health officer, she has long ______ for better access to clean water in rural areas.",
+        "options": [
+          "supported",
+          "promoted",
+          "endorsed",
+          "advocated"
+        ],
+        "answer": 3,
+        "why": "<b>Advocate for</b> something means to speak or work publicly in favour of it (តស៊ូមតិ); it is the only option that can be followed by <i>for</i>. <i>Supported</i>, <i>promoted</i> and <i>endorsed</i> are close in meaning, but they take a direct object (<i>supported better access</i>), so <i>supported for</i>, <i>promoted for</i> and <i>endorsed for</i> are wrong here."
+      }
+    ],
+    "reading": [
+      {
+        "id": "s-04-r1",
+        "title": "Why Sleep Is Part of Studying",
+        "skill": "Inference",
+        "passage": "<h3>Why Sleep Is Part of Studying</h3><p><span class=\"pn\">[1]</span> For generations, students preparing for important examinations have treated sleep as a luxury that can be sacrificed when time is short. The all-night study session is almost a tradition in many universities. Yet research in neuroscience over the past few decades suggests that this habit may be self-defeating. Sleep, it turns out, is not simply a period of rest for the brain; it is an active phase during which newly learned information is processed, organised and stored.</p><p><span class=\"pn\">[2]</span> To understand why, it helps to distinguish between two stages of memory. When we first encounter new information, such as a list of vocabulary or the steps of a mathematical proof, it is held in a fragile form, largely dependent on a structure deep in the brain called the hippocampus. For this information to last, it must be gradually transferred to the cortex, the outer layer of the brain, where long-term knowledge is kept. Scientists call this process consolidation, and a growing body of evidence indicates that much of it takes place while we sleep.</p><p><span class=\"pn\">[3]</span> Different stages of sleep appear to play different roles. During deep, slow-wave sleep, which dominates the early part of the night, the brain seems to \"replay\" patterns of activity recorded during the day, strengthening the connections that represent facts and events. Rapid eye movement (REM) sleep, which becomes longer towards morning, has been linked to the integration of new information with what we already know and to the kind of flexible thinking needed to solve problems creatively. Because REM periods are concentrated in the final hours of sleep, a person who wakes two hours early may lose a disproportionate share of this stage.</p><p><span class=\"pn\">[4]</span> Experiments illustrate the practical consequences. In one common design, volunteers learn a set of word pairs in the evening and are tested the next morning; half are allowed to sleep normally, while the others stay awake. Those who sleep typically recall noticeably more. Other studies have found that people who are deprived of sleep before learning have greater difficulty absorbing new material in the first place, as if the brain's capacity to take in information had been reduced. Sleep, in other words, matters both before and after study.</p><p><span class=\"pn\">[5]</span> None of this means that sleep can replace effort. Information that was never properly studied cannot be consolidated, however long one sleeps. Nor is the relationship fully understood; researchers still debate exactly how replay works and why individuals differ so much in their need for sleep. What the evidence does suggest is that students who protect their sleep are not wasting time but completing a stage of learning that waking study alone cannot achieve. For a candidate facing a demanding test, an early night may be the most productive revision of all.</p>",
+        "questions": [
+          {
+            "q": "Which of the following best states the main idea of the passage?",
+            "options": [
+              "Students should never study late at night before an examination.",
+              "Sleep plays an active part in forming lasting memories, so giving it up can harm learning.",
+              "REM sleep is more important for learning than deep, slow-wave sleep.",
+              "Scientists now fully understand how the brain stores information during sleep."
+            ],
+            "answer": 1,
+            "why": "The whole passage argues that sleep is an active stage of learning ([1]), explains how memories are consolidated during sleep ([2]–[3]), gives evidence ([4]) and concludes that protecting sleep helps learning ([5]). <i>Never study late</i> is too strong; the writer only questions all-night sessions. The passage never ranks REM above slow-wave sleep; it says they play different roles ([3]). <i>Fully understand</i> is contradicted in [5]: the relationship is not fully understood."
+          },
+          {
+            "q": "The word <u>self-defeating</u> in paragraph 1 is closest in meaning to",
+            "options": [
+              "working against its own purpose",
+              "physically exhausting",
+              "unpopular with teachers",
+              "old-fashioned"
+            ],
+            "answer": 0,
+            "why": "A habit that is <b>self-defeating</b> prevents you from achieving the very thing it aims at: students stay up to learn more, but losing sleep makes them learn less ([1], explained in the rest of the passage). All-night study may be <i>exhausting</i>, but that is not the meaning of the word. Nothing is said about teachers' opinions, and the passage calls the habit a <i>tradition</i> but does not say it is <i>old-fashioned</i>."
+          },
+          {
+            "q": "According to paragraph 2, what happens during consolidation?",
+            "options": [
+              "Information stored in the cortex is sent back to the hippocampus.",
+              "Fragile memories are deleted so that the brain has space for new ones.",
+              "New information is gradually moved from the hippocampus to the cortex for long-term storage.",
+              "The hippocampus becomes the main store of long-term knowledge."
+            ],
+            "answer": 2,
+            "why": "Paragraph 2 says new information is first held in the hippocampus and must be <i>gradually transferred to the cortex … where long-term knowledge is kept</i>; this process is called consolidation. The first option reverses the direction. Deleting memories is never mentioned. The last option is wrong because the cortex, not the hippocampus, keeps long-term knowledge."
+          },
+          {
+            "q": "The phrase <u>this stage</u> in paragraph 3 refers to",
+            "options": [
+              "deep, slow-wave sleep",
+              "consolidation",
+              "waking study",
+              "REM sleep"
+            ],
+            "answer": 3,
+            "why": "The sentence says REM periods are concentrated in the final hours of sleep, so someone who wakes early loses a large share of <b>this stage</b>, that is, of <b>REM sleep</b> ([3]). Slow-wave sleep is mentioned earlier in the paragraph but dominates the <i>early</i> part of the night, so waking early would not cost much of it. Consolidation is a process, not a stage of sleep, and waking study is not part of sleep at all."
+          },
+          {
+            "q": "What can be inferred from paragraph 5 about what researchers currently know about sleep and memory?",
+            "options": [
+              "They have shown that everyone needs the same amount of sleep.",
+              "Some important questions about how sleep supports memory are still unanswered.",
+              "They no longer believe that the brain replays information during sleep.",
+              "They agree that sleep is more important for learning than study."
+            ],
+            "answer": 1,
+            "why": "Paragraph 5 says the relationship is <i>not fully understood</i> and that researchers <i>still debate exactly how replay works and why individuals differ</i>, so some key questions remain open. The first option is contradicted: individuals <i>differ so much in their need for sleep</i>. The third goes too far: researchers debate <i>how</i> replay works, not whether it happens. The fourth goes against the paragraph's first point, that <i>sleep cannot replace effort</i>."
+          },
+          {
+            "q": "According to paragraph 4, what is the effect of losing sleep BEFORE learning?",
+            "options": [
+              "It makes it harder to take in new material at all.",
+              "It has no effect, provided the person sleeps well afterwards.",
+              "It improves the recall of word pairs the next morning.",
+              "It affects only creative problem solving."
+            ],
+            "answer": 0,
+            "why": "Paragraph 4 says people deprived of sleep before learning <i>have greater difficulty absorbing new material in the first place</i>. The second option contradicts the conclusion that sleep matters <i>both before and after</i> study. Better recall of word pairs is linked to sleeping <i>after</i> learning, not to losing sleep. Creative problem solving is discussed in [3] in connection with REM sleep, not with sleep loss before learning."
+          },
+          {
+            "q": "Why does the writer describe the word-pair experiment in paragraph 4?",
+            "options": [
+              "To show that vocabulary is harder to learn than other subjects",
+              "To criticise the way most sleep experiments are designed",
+              "To explain how the hippocampus stores information",
+              "To give evidence that sleep after learning improves memory"
+            ],
+            "answer": 3,
+            "why": "Paragraph 4 opens with <i>Experiments illustrate the practical consequences</i>: the experiment is evidence that people who sleep after learning recall more. Word pairs are just the test material; the writer makes no claim that vocabulary is especially hard. The design is called <i>common</i>, not criticised. The hippocampus is explained in [2], and the experiment says nothing about how it works."
+          },
+          {
+            "q": "All of the following are stated in the passage EXCEPT that",
+            "options": [
+              "slow-wave sleep dominates the early part of the night",
+              "REM periods become longer towards morning",
+              "enough sleep can consolidate information even if it was never properly studied",
+              "all-night study sessions are common in many universities"
+            ],
+            "answer": 2,
+            "why": "Paragraph 5 says the opposite: <i>Information that was never properly studied cannot be consolidated, however long one sleeps.</i> The other three are stated: slow-wave sleep dominates the early night and REM becomes longer towards morning ([3]); the all-night session is <i>almost a tradition in many universities</i> ([1])."
+          },
+          {
+            "q": "Which of the following best expresses the meaning of the last sentence of the passage?",
+            "options": [
+              "Going to bed early before a test may help a candidate more than extra late-night study.",
+              "Candidates should stop revising several days before a difficult test.",
+              "Early nights are useful only for candidates who face very difficult tests.",
+              "Revision is unproductive unless it is done early in the morning."
+            ],
+            "answer": 0,
+            "why": "The last sentence says an early night <i>may be the most productive revision of all</i>, meaning sleep can do more for a candidate than staying up to study. Nothing suggests stopping revision several days early. <i>Only for very difficult tests</i> is too narrow: <i>a demanding test</i> is the example, not a limit. Morning revision is never mentioned; <i>early</i> refers to going to bed."
+          },
+          {
+            "q": "The writer's attitude towards all-night study sessions can best be described as",
+            "options": [
+              "approving",
+              "sceptical",
+              "indifferent",
+              "nostalgic"
+            ],
+            "answer": 1,
+            "why": "The writer doubts the value of all-night study: research suggests the habit <i>may be self-defeating</i> ([1]), and protecting sleep is presented as the better choice ([5]). That is a <b>sceptical</b> attitude. The writer is clearly not <i>approving</i>, and the careful argument against the habit shows the writer is not <i>indifferent</i>. Calling it a <i>tradition</i> does not express any longing for the past, so <i>nostalgic</i> is wrong."
+          }
+        ]
+      },
+      {
+        "id": "s-04-r2",
+        "title": "Paying for the Sun: Renewable Energy in Developing Economies",
+        "skill": "Writer's purpose",
+        "passage": "<h3>Paying for the Sun: Renewable Energy in Developing Economies</h3><p><span class=\"pn\">[1]</span> Not long ago, renewable energy was widely regarded as a luxury that only wealthy nations could afford. Solar panels and wind turbines were expensive, and governments in lower-income countries, under pressure to provide electricity quickly and cheaply, tended to choose coal, diesel generators or large hydropower dams. That calculation has changed dramatically. The price of solar panels has fallen so steeply over the past fifteen years that, in sunny regions, a new solar farm can now often produce electricity more cheaply than a new fossil-fuel plant.</p><p><span class=\"pn\">[2]</span> Falling prices, however, tell only part of the story. The economics of renewable energy differ from those of conventional power in one crucial respect: almost all of the cost is paid at the beginning. A coal plant requires a continuous supply of fuel, so its expenses are spread over its working life. A solar farm, by contrast, needs no fuel at all, but the panels, land and grid connections must be paid for before a single unit of electricity is sold. This makes the cost of borrowing money decisive. Where interest rates are high, as they often are in developing economies because lenders perceive greater risk, a project that would be highly profitable in a wealthy country can become barely viable.</p><p><span class=\"pn\">[3]</span> Investors' perception of risk has several sources. Some worry that a state-owned utility, often the only buyer of the electricity, may pay its bills late. Others fear that the local currency will lose value, reducing the worth of revenues earned in that currency when they are converted to repay foreign loans. Uncertainty about future government policy, such as sudden changes to electricity tariffs, adds a further premium. Each of these concerns raises the return that lenders demand, and therefore the final price of clean power.</p><p><span class=\"pn\">[4]</span> Governments and international institutions have experimented with ways of reducing these risks. One approach is the competitive auction, in which developers bid to supply electricity at the lowest price under a long-term contract; a number of countries have obtained remarkably low prices this way. Development banks can also offer guarantees that protect investors if a utility fails to pay, or provide loans at lower interest rates than commercial lenders. Such measures cost relatively little public money, yet they can significantly reduce the price that consumers eventually pay.</p><p><span class=\"pn\">[5]</span> Beyond large power plants, renewable technology has opened a different route to electrification. In remote villages far from the national grid, small solar home systems and local \"mini-grids\" can supply light, phone charging and power for small businesses at a fraction of the cost of extending transmission lines. Many households pay for these systems in small instalments using mobile money, an arrangement that turns a large upfront cost into something resembling a monthly bill.</p><p><span class=\"pn\">[6]</span> The lesson for policymakers is that the technology itself is no longer the main obstacle. The challenge lies in finance: lowering the cost of capital, building trust between investors and public utilities, and designing payment models that suit low-income customers. Countries that solve these problems stand to gain cheaper electricity, greater energy security and less dependence on imported fuel.</p>",
+        "questions": [
+          {
+            "q": "Which of the following best states the main idea of the passage?",
+            "options": [
+              "Renewable energy is still too expensive for most developing countries.",
+              "Although renewable technology is now cheap, the cost and risk of finance largely decide whether it is affordable in developing countries.",
+              "Small solar home systems are a better investment than large solar farms.",
+              "International development banks should pay the full cost of renewable projects."
+            ],
+            "answer": 1,
+            "why": "The passage says prices have fallen ([1]) but that finance — borrowing costs, risk and payment models — is now the main challenge ([2]–[4], [6]). The first option is contradicted by [1]. Solar home systems ([5]) are one route among others; the writer never says they are better than large farms. Development banks offer guarantees and cheaper loans ([4]), not the full cost."
+          },
+          {
+            "q": "Why does the writer describe how renewable energy was viewed in the past in paragraph 1?",
+            "options": [
+              "To contrast it with the present, when solar power in sunny regions is often cheaper than new fossil-fuel plants",
+              "To criticise governments that chose coal and diesel generators",
+              "To argue that large hydropower dams are the best source of electricity",
+              "To explain how solar panels convert sunlight into electricity"
+            ],
+            "answer": 0,
+            "why": "Paragraph 1 describes the old view and then says <i>That calculation has changed dramatically</i>: the past is a contrast with today, when solar can be cheaper than new fossil-fuel plants. The writer explains governments' choices (they were <i>under pressure to provide electricity quickly and cheaply</i>) rather than criticising them. Hydropower is only one past choice, not recommended. The passage never explains how solar panels work."
+          },
+          {
+            "q": "According to paragraph 2, why is the cost of borrowing especially important for solar farms?",
+            "options": [
+              "Because they need a continuous supply of fuel throughout their working life",
+              "Because their panels must be replaced every few years",
+              "Because almost all of their costs must be paid before they earn any money",
+              "Because they can sell electricity only to wealthy countries"
+            ],
+            "answer": 2,
+            "why": "Paragraph 2 explains that for a solar farm <i>almost all of the cost is paid at the beginning</i>, before any electricity is sold, so the developer must borrow and <i>the cost of borrowing money</i> becomes decisive. A continuous fuel supply describes a coal plant, not a solar farm. Replacing panels is never mentioned. Wealthy countries appear only as a comparison for profitability, not as buyers."
+          },
+          {
+            "q": "The word <u>viable</u> in paragraph 2 is closest in meaning to",
+            "options": [
+              "easy to build",
+              "legally permitted",
+              "widely popular",
+              "able to succeed financially"
+            ],
+            "answer": 3,
+            "why": "The sentence compares profitability: a project that would be <i>highly profitable</i> elsewhere becomes <i>barely viable</i>, meaning it can only just succeed financially. Ease of building, legal permission and popularity have nothing to do with the effect of high interest rates described in [2]."
+          },
+          {
+            "q": "Which of the following is NOT mentioned in paragraph 3 as a reason why investors see risk?",
+            "options": [
+              "The buyer of the electricity might pay late.",
+              "The local currency might lose value.",
+              "Electricity tariffs might be changed suddenly.",
+              "There might not be enough skilled engineers to run the plant."
+            ],
+            "answer": 3,
+            "why": "Paragraph 3 lists three sources of risk: late payment by a state-owned utility, a fall in the value of the local currency, and sudden policy changes such as new tariffs. A shortage of skilled engineers is not mentioned anywhere in the passage."
+          },
+          {
+            "q": "The word <u>premium</u> in paragraph 3 is closest in meaning to",
+            "options": [
+              "a reward for good performance",
+              "an extra amount added to the cost",
+              "a product of the highest quality",
+              "a payment made by the government"
+            ],
+            "answer": 1,
+            "why": "Policy uncertainty <i>adds a further premium</i>: it increases the cost, because, as the next sentence says, each concern <i>raises the return that lenders demand</i>. So a premium here is an extra amount added. It is not a reward, and the word is used as a noun about cost, not to describe a high-quality product. Nothing in [3] suggests the government pays it; it raises the final price of clean power."
+          },
+          {
+            "q": "The phrase <u>this way</u> in paragraph 4 refers to",
+            "options": [
+              "holding competitive auctions for long-term supply contracts",
+              "obtaining guarantees from development banks",
+              "borrowing from commercial lenders",
+              "building mini-grids in remote villages"
+            ],
+            "answer": 0,
+            "why": "<i>This way</i> comes at the end of the sentence describing the competitive auction, in which developers bid for a long-term contract; countries obtained low prices <b>through these auctions</b> ([4]). Guarantees from development banks are introduced only in the next sentence. Commercial lenders are mentioned only as a comparison for interest rates. Mini-grids appear in [5]."
+          },
+          {
+            "q": "What can be inferred from paragraphs 3 and 4 about guarantees from development banks?",
+            "options": [
+              "They require governments to spend large amounts of public money.",
+              "They make competitive auctions unnecessary.",
+              "By reducing the risk of non-payment, they can lower the return that investors demand.",
+              "They are used mainly for solar systems in remote villages."
+            ],
+            "answer": 2,
+            "why": "Paragraph 3 says each risk, including late payment by the utility, <i>raises the return that lenders demand</i>; paragraph 4 says guarantees protect investors if a utility fails to pay and can reduce the final price. So guarantees lower the risk and therefore the return investors require. The first option is contradicted: such measures <i>cost relatively little public money</i>. The passage presents guarantees as an addition to auctions (<i>also</i>), not a replacement. Village systems are discussed in [5] and are paid for by households."
+          },
+          {
+            "q": "According to paragraph 5, how does mobile money help rural households?",
+            "options": [
+              "It allows villages to connect to the national grid.",
+              "It spreads the cost of a system over small, regular payments.",
+              "It lets households sell their extra electricity to the utility.",
+              "It removes the cost of solar home systems completely."
+            ],
+            "answer": 1,
+            "why": "Paragraph 5 says households pay <i>in small instalments using mobile money</i>, which turns a large upfront cost into something like a monthly bill. These systems are for villages <i>far from the national grid</i>, so they do not connect villages to it. Selling electricity is never mentioned. The cost is spread out, not removed."
+          },
+          {
+            "q": "Which of the following best summarises paragraph 6?",
+            "options": [
+              "Renewable technology must improve further before it can spread widely.",
+              "Imported fuel will remain cheaper than renewable energy for many years.",
+              "Finance, not technology, is now the main challenge, and solving it brings several benefits.",
+              "Only international institutions can solve the problems of renewable energy."
+            ],
+            "answer": 2,
+            "why": "Paragraph 6 says <i>the technology itself is no longer the main obstacle</i>, that the challenge lies in finance, and that countries which solve it gain cheaper electricity, energy security and less dependence on imported fuel. The first option contradicts this. The second contradicts the whole passage, which says renewables can now be cheaper. Paragraph 6 speaks of policymakers and countries; it never says only international institutions can help."
+          }
+        ]
+      }
+    ]
+  }
+]

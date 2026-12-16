@@ -1,0 +1,1662 @@
+[
+  {
+    "topic": "Education and study",
+    "topicKm": "ការអប់រំ និងការសិក្សា",
+    "words": [
+      {
+        "word": "library",
+        "pos": "n.",
+        "meaning": "a place where books are kept for people to read or borrow",
+        "km": "បណ្ណាល័យ",
+        "collocation": "borrow a book from the library; a public library",
+        "example": "The university library stays open until ten o'clock at night during the exam period."
+      },
+      {
+        "word": "notebook",
+        "pos": "n.",
+        "meaning": "a small book with empty pages for writing notes",
+        "km": "សៀវភៅកត់ត្រា",
+        "collocation": "write in a notebook; keep a notebook",
+        "example": "A good notebook helps students to organise what they learn in each class."
+      },
+      {
+        "word": "homework",
+        "pos": "n.",
+        "meaning": "school work that a student does at home",
+        "km": "កិច្ចការផ្ទះ",
+        "collocation": "do homework; set / give homework",
+        "example": "Teachers who set too much homework may leave children with little time to rest."
+      },
+      {
+        "word": "classmate",
+        "pos": "n.",
+        "meaning": "a person who is in the same class as you",
+        "km": "មិត្តរួមថ្នាក់",
+        "collocation": "a close classmate; help a classmate",
+        "example": "She asked a classmate to explain the lesson that she missed last week."
+      },
+      {
+        "word": "exam",
+        "pos": "n.",
+        "meaning": "an important formal test, usually at the end of a course or school year",
+        "km": "ការប្រឡង",
+        "collocation": "take / pass / fail an exam; exam results",
+        "example": "Candidates must arrive thirty minutes before the exam begins."
+      },
+      {
+        "word": "test",
+        "pos": "n.",
+        "meaning": "a short check of what a student knows or can do",
+        "km": "ការធ្វើតេស្ត",
+        "collocation": "a vocabulary test; take a test",
+        "example": "The teacher gave a short test every Friday to check what pupils remembered."
+      },
+      {
+        "word": "lesson",
+        "pos": "n.",
+        "meaning": "a period of time in which a teacher teaches a class",
+        "km": "មេរៀន",
+        "collocation": "a grammar lesson; attend a lesson",
+        "example": "The first lesson of the day starts at seven o'clock in most schools."
+      },
+      {
+        "word": "dormitory",
+        "pos": "n.",
+        "meaning": "a large building where students live and sleep at a school or university",
+        "km": "អន្តេវាសិកដ្ឋាន",
+        "collocation": "live in a dormitory; a student dormitory",
+        "example": "The university built a new dormitory so that more students from the provinces could study in the city."
+      },
+      {
+        "word": "essay",
+        "pos": "n.",
+        "meaning": "a short piece of writing on one subject, written by a student",
+        "km": "អត្ថបទតែងសេចក្តី",
+        "collocation": "write an essay; an essay on / about sth",
+        "example": "In the exam, candidates have forty minutes to write an essay on the advantages of online learning."
+      },
+      {
+        "word": "mark",
+        "pos": "n.",
+        "meaning": "a number or letter that a teacher gives for a student's work",
+        "km": "ពិន្ទុ",
+        "collocation": "get a high mark; full marks",
+        "example": "He received full marks for his essay because it was well organised and clear."
+      },
+      {
+        "word": "project",
+        "pos": "n.",
+        "meaning": "a piece of work that students plan and do over a longer time",
+        "km": "គម្រោងសិក្សា",
+        "collocation": "a group project; work on a project",
+        "example": "Each group chose a topic for the science project and presented it to the class."
+      },
+      {
+        "word": "uniform",
+        "pos": "n.",
+        "meaning": "special clothes that all students or workers wear",
+        "km": "ឯកសណ្ឋាន",
+        "collocation": "wear a uniform; a school uniform",
+        "example": "In many countries, pupils must wear a uniform to school every day."
+      },
+      {
+        "word": "headmaster",
+        "pos": "n.",
+        "meaning": "the man in charge of a school",
+        "km": "នាយកសាលា",
+        "collocation": "the headmaster of a school; meet the headmaster",
+        "example": "The headmaster welcomed the new students and explained the school rules."
+      },
+      {
+        "word": "kindergarten",
+        "pos": "n.",
+        "meaning": "a school for very young children, usually aged three to five",
+        "km": "សាលាមត្តេយ្យ",
+        "collocation": "go to kindergarten; a kindergarten teacher",
+        "example": "Children in kindergarten learn through songs, drawing and simple games."
+      },
+      {
+        "word": "dictionary",
+        "pos": "n.",
+        "meaning": "a book that gives the meanings of words in alphabetical order",
+        "km": "វចនានុក្រម",
+        "collocation": "look up a word in a dictionary; an English dictionary",
+        "example": "If you do not know a word, look it up in a dictionary before you guess."
+      },
+      {
+        "word": "absent",
+        "pos": "adj.",
+        "meaning": "not present at school or work",
+        "km": "អវត្តមាន",
+        "collocation": "absent from school / work; be absent",
+        "example": "The report shows that pupils who are often absent from school tend to get lower grades."
+      },
+      {
+        "word": "memorise",
+        "pos": "v.",
+        "meaning": "to learn something so well that you can remember it exactly",
+        "km": "ទន្ទេញចាំ",
+        "collocation": "memorise a list / poem; memorise facts",
+        "example": "It is easier to memorise new words if you use them in sentences."
+      },
+      {
+        "word": "pencil",
+        "pos": "n.",
+        "meaning": "a thin wooden tool with a soft centre, used for writing or drawing",
+        "km": "ខ្មៅដៃ",
+        "collocation": "write in pencil; sharpen a pencil",
+        "example": "Candidates may use a pencil to fill in the answer sheet in the exam."
+      },
+      {
+        "word": "blackboard",
+        "pos": "n.",
+        "meaning": "a dark board on a classroom wall that a teacher writes on",
+        "km": "ក្តារខៀន",
+        "collocation": "write on the blackboard; clean the blackboard",
+        "example": "The teacher wrote the main points on the blackboard so that everyone could copy them."
+      },
+      {
+        "word": "pupil",
+        "pos": "n.",
+        "meaning": "a child who goes to school",
+        "km": "សិស្ស",
+        "collocation": "a primary school pupil; teach pupils",
+        "example": "Each pupil in the class received a free textbook from the local education office."
+      }
+    ]
+  },
+  {
+    "topic": "Work and careers",
+    "topicKm": "ការងារ និងអាជីព",
+    "words": [
+      {
+        "word": "manager",
+        "pos": "n.",
+        "meaning": "a person who is in charge of a team, shop or department",
+        "km": "អ្នកគ្រប់គ្រង",
+        "collocation": "a project / sales manager; the manager of sth",
+        "example": "The manager holds a short meeting every Monday to plan the week."
+      },
+      {
+        "word": "co-worker",
+        "pos": "n.",
+        "meaning": "a person who works in the same place as you",
+        "km": "មិត្តរួមការងារ",
+        "collocation": "a friendly co-worker; get on well with co-workers",
+        "example": "When she was ill, a co-worker kindly finished her report for her."
+      },
+      {
+        "word": "intern",
+        "pos": "n.",
+        "meaning": "a young person who works for a short time to gain experience",
+        "km": "និស្សិតកម្មសិក្សា",
+        "collocation": "work as an intern; a summer intern",
+        "example": "The ministry accepts ten interns each summer to help with office tasks."
+      },
+      {
+        "word": "workplace",
+        "pos": "n.",
+        "meaning": "the general word for any place where people work, such as a shop, a school or a hospital",
+        "km": "កន្លែងធ្វើការ",
+        "collocation": "a safe workplace; in the workplace",
+        "example": "A friendly workplace helps staff to feel happy and to work better."
+      },
+      {
+        "word": "office",
+        "pos": "n.",
+        "meaning": "a room or building where people do clerical or administrative work",
+        "km": "ការិយាល័យ",
+        "collocation": "work in an office; an office worker",
+        "example": "Most civil servants work in an office from eight in the morning until five."
+      },
+      {
+        "word": "job",
+        "pos": "n.",
+        "meaning": "work that you do regularly to earn money",
+        "km": "ការងារ",
+        "collocation": "get / find / lose a job; a part-time job",
+        "example": "It is not easy to find a good job without a university degree."
+      },
+      {
+        "word": "applicant",
+        "pos": "n.",
+        "meaning": "a person who asks formally for a job or a place on a course",
+        "km": "បេក្ខជន",
+        "collocation": "a successful applicant; an applicant for a job",
+        "example": "Only one applicant out of fifty had enough experience to manage the whole team."
+      },
+      {
+        "word": "experience",
+        "pos": "n.",
+        "meaning": "knowledge and skill gained from doing something for a long time",
+        "km": "បទពិសោធន៍",
+        "collocation": "work experience; have experience in sth",
+        "example": "The advertisement asks for at least two years of experience in office management."
+      },
+      {
+        "word": "résumé",
+        "pos": "n.",
+        "meaning": "a short document that lists your education, skills and work experience",
+        "km": "ប្រវត្តិរូបសង្ខេប",
+        "collocation": "write / send a résumé; update your résumé",
+        "example": "A clear résumé should be no longer than two pages and should list recent jobs first."
+      },
+      {
+        "word": "leader",
+        "pos": "n.",
+        "meaning": "a person who guides or controls a group",
+        "km": "អ្នកដឹកនាំ",
+        "collocation": "a team leader; a strong leader",
+        "example": "A good leader listens to the team before making a final decision."
+      },
+      {
+        "word": "cashier",
+        "pos": "n.",
+        "meaning": "a person who takes payments from customers in a shop or bank",
+        "km": "អ្នកគិតលុយ",
+        "collocation": "work as a cashier; a supermarket cashier",
+        "example": "The cashier counted the money twice before giving the customer the change."
+      },
+      {
+        "word": "clerk",
+        "pos": "n.",
+        "meaning": "a person who does office work such as filing or typing",
+        "km": "ស្មៀន",
+        "collocation": "a bank clerk; an office clerk",
+        "example": "The clerk checked each form carefully before stamping it."
+      },
+      {
+        "word": "engineer",
+        "pos": "n.",
+        "meaning": "a person who designs or builds machines, roads or bridges",
+        "km": "វិស្វករ",
+        "collocation": "a civil engineer; an engineer designs sth",
+        "example": "The engineer explained how the new bridge would carry heavy trucks safely."
+      },
+      {
+        "word": "customer",
+        "pos": "n.",
+        "meaning": "a person who buys goods or services from a shop or company",
+        "km": "អតិថិជន",
+        "collocation": "a regular customer; customer service",
+        "example": "The shop gave every customer a small gift during the opening week."
+      },
+      {
+        "word": "meeting",
+        "pos": "n.",
+        "meaning": "an event where people come together to discuss something",
+        "km": "កិច្ចប្រជុំ",
+        "collocation": "hold / attend a meeting; a staff meeting",
+        "example": "The weekly meeting lasts one hour, and each team reports on its progress."
+      },
+      {
+        "word": "profession",
+        "pos": "n.",
+        "meaning": "a job that needs special training, such as law or medicine",
+        "km": "វិជ្ជាជីវៈ",
+        "collocation": "choose a profession; the teaching profession",
+        "example": "Nursing is a respected profession that requires both practical skills and patience."
+      },
+      {
+        "word": "career",
+        "pos": "n.",
+        "meaning": "the series of jobs a person has during their working life",
+        "km": "អាជីព",
+        "collocation": "start / pursue a career; a career in sth",
+        "example": "She began her career as a clerk and later became a senior adviser."
+      },
+      {
+        "word": "factory",
+        "pos": "n.",
+        "meaning": "a large building where goods are made by machines",
+        "km": "រោងចក្រ",
+        "collocation": "work in a factory; a clothing factory",
+        "example": "Thousands of young women work in a garment factory near the capital."
+      },
+      {
+        "word": "farmer",
+        "pos": "n.",
+        "meaning": "a person who grows crops or keeps animals for a living",
+        "km": "កសិករ",
+        "collocation": "a rice farmer; farmers grow sth",
+        "example": "Farmers in the region usually plant rice at the start of the rainy season."
+      },
+      {
+        "word": "tailor",
+        "pos": "n.",
+        "meaning": "a person who makes clothes that fit one customer exactly",
+        "km": "ជាងកាត់ដេរ",
+        "collocation": "a skilled tailor; have a suit made by a tailor",
+        "example": "The tailor measured my arms and shoulders before he cut the cloth."
+      }
+    ]
+  },
+  {
+    "topic": "Health and fitness",
+    "topicKm": "សុខភាព និងកាយសម្បទា",
+    "words": [
+      {
+        "word": "headache",
+        "pos": "n.",
+        "meaning": "a pain in the head",
+        "km": "ឈឺក្បាល",
+        "collocation": "have a headache; a severe headache",
+        "example": "A headache can be caused by stress, tiredness or not drinking enough water."
+      },
+      {
+        "word": "cough",
+        "pos": "n.",
+        "meaning": "the sudden noise you make when air is forced out of your throat",
+        "km": "ក្អក",
+        "collocation": "a dry cough; have a bad cough",
+        "example": "The patient had a dry cough and a slight fever for three days."
+      },
+      {
+        "word": "medicine",
+        "pos": "n.",
+        "meaning": "a substance, usually a tablet or liquid, that treats an illness",
+        "km": "ថ្នាំ",
+        "collocation": "take medicine; a medicine for sth",
+        "example": "The nurse reminded him to take the medicine twice a day after meals."
+      },
+      {
+        "word": "wound",
+        "pos": "n.",
+        "meaning": "an injury in which the skin is cut or broken",
+        "km": "របួសរហែក",
+        "collocation": "clean a wound; a deep wound",
+        "example": "You should wash a wound with clean water to prevent infection."
+      },
+      {
+        "word": "bandage",
+        "pos": "n.",
+        "meaning": "a long piece of cloth put round an injured part of the body",
+        "km": "បង់រុំរបួស",
+        "collocation": "put on a bandage; wrap a bandage round sth",
+        "example": "The nurse wrapped a clean bandage round his injured arm."
+      },
+      {
+        "word": "muscle",
+        "pos": "n.",
+        "meaning": "a part of the body that produces movement and strength",
+        "km": "សាច់ដុំ",
+        "collocation": "build muscle; pull a muscle",
+        "example": "Regular exercise makes your muscles stronger and helps you to feel less tired."
+      },
+      {
+        "word": "sleep",
+        "pos": "n.",
+        "meaning": "the natural rest of the body when your eyes are closed",
+        "km": "ដំណេក",
+        "collocation": "get enough sleep; a good night's sleep",
+        "example": "Adults need about seven or eight hours of sleep to stay healthy."
+      },
+      {
+        "word": "hospital",
+        "pos": "n.",
+        "meaning": "a place where sick or injured people are treated by doctors and nurses",
+        "km": "មន្ទីរពេទ្យ",
+        "collocation": "go into hospital; a public hospital",
+        "example": "The new provincial hospital has more than two hundred beds."
+      },
+      {
+        "word": "exercise",
+        "pos": "n.",
+        "meaning": "physical activity done to stay healthy and strong",
+        "km": "លំហាត់ប្រាណ",
+        "collocation": "take regular exercise; do exercise",
+        "example": "Thirty minutes of exercise a day can improve both physical and mental health."
+      },
+      {
+        "word": "balanced",
+        "pos": "adj.",
+        "meaning": "having the right amounts of different things",
+        "km": "មានតុល្យភាព",
+        "collocation": "a balanced diet; a balanced lifestyle",
+        "example": "Doctors advise eating a balanced diet with plenty of vegetables, fruit and protein."
+      },
+      {
+        "word": "dentist",
+        "pos": "n.",
+        "meaning": "a doctor who looks after people's teeth",
+        "km": "ទន្តបណ្ឌិត",
+        "collocation": "go to the dentist; a dentist's appointment",
+        "example": "You should visit the dentist at least once a year to check your teeth."
+      },
+      {
+        "word": "allergy",
+        "pos": "n.",
+        "meaning": "a medical condition in which the body reacts badly to a certain substance",
+        "km": "ជំងឺអាឡែហ្ស៊ី",
+        "collocation": "an allergy to sth; a food allergy",
+        "example": "She has an allergy to peanuts, so she reads every food label carefully."
+      },
+      {
+        "word": "pain",
+        "pos": "n.",
+        "meaning": "the unpleasant feeling you have when part of your body is hurt",
+        "km": "ការឈឺចាប់",
+        "collocation": "feel pain; a sharp pain",
+        "example": "He felt a sharp pain in his back after lifting the heavy box."
+      },
+      {
+        "word": "germ",
+        "pos": "n.",
+        "meaning": "a very small living thing that can cause disease",
+        "km": "មេរោគ",
+        "collocation": "spread germs; kill germs",
+        "example": "Soap and clean water kill germs and protect children from many diseases."
+      },
+      {
+        "word": "fatigue",
+        "pos": "n.",
+        "meaning": "a feeling of being extremely tired",
+        "km": "ភាពអស់កម្លាំង",
+        "collocation": "suffer from fatigue; chronic fatigue",
+        "example": "Long working hours without breaks can lead to fatigue and mistakes."
+      },
+      {
+        "word": "habit",
+        "pos": "n.",
+        "meaning": "something that you do regularly, often without thinking",
+        "km": "ទម្លាប់",
+        "collocation": "a healthy / bad habit; get into the habit of sth",
+        "example": "Brushing your teeth twice a day is a simple habit that prevents many problems."
+      },
+      {
+        "word": "bruise",
+        "pos": "n.",
+        "meaning": "a dark mark on the skin where the body has been hit",
+        "km": "ស្នាមជាំ",
+        "collocation": "a bad bruise; get a bruise",
+        "example": "She fell off her bicycle and got a large bruise on her leg."
+      },
+      {
+        "word": "mental",
+        "pos": "adj.",
+        "meaning": "relating to the mind and the way a person thinks and feels",
+        "km": "ផ្លូវចិត្ត",
+        "collocation": "mental health; mental illness",
+        "example": "The government has begun to pay more attention to mental health services in schools."
+      },
+      {
+        "word": "thermometer",
+        "pos": "n.",
+        "meaning": "an instrument that measures body or air temperature",
+        "km": "ទែម៉ូម៉ែត្រ",
+        "collocation": "use a thermometer; take your temperature with a thermometer",
+        "example": "The nurse placed a thermometer under the child's arm to check for fever."
+      },
+      {
+        "word": "fitness",
+        "pos": "n.",
+        "meaning": "the state of being strong and healthy, especially from exercise",
+        "km": "កាយសម្បទា",
+        "collocation": "physical fitness; improve your fitness",
+        "example": "Swimming is a good way to improve your fitness without hurting your knees."
+      }
+    ]
+  },
+  {
+    "topic": "The natural world",
+    "topicKm": "ពិភពធម្មជាតិ",
+    "words": [
+      {
+        "word": "environment",
+        "pos": "n.",
+        "meaning": "the air, water, land and living things around us",
+        "km": "បរិស្ថាន",
+        "collocation": "protect the environment; harm the environment",
+        "example": "Plastic waste causes serious harm to the environment, especially in rivers and the sea."
+      },
+      {
+        "word": "jungle",
+        "pos": "n.",
+        "meaning": "a thick tropical forest with many plants and animals",
+        "km": "ព្រៃស្រោង",
+        "collocation": "a dense jungle; deep in the jungle",
+        "example": "The explorers spent a week walking through the jungle to reach the remote village."
+      },
+      {
+        "word": "climate",
+        "pos": "n.",
+        "meaning": "the usual weather conditions of a region over a long time",
+        "km": "អាកាសធាតុ",
+        "collocation": "a tropical climate; climate change",
+        "example": "Cambodia has a tropical climate with a rainy season and a dry season."
+      },
+      {
+        "word": "mountain",
+        "pos": "n.",
+        "meaning": "a very high hill",
+        "km": "ភ្នំ",
+        "collocation": "climb a mountain; a mountain range",
+        "example": "Snow covers the top of the mountain for most of the year."
+      },
+      {
+        "word": "extinct",
+        "pos": "adj.",
+        "meaning": "no longer existing anywhere in the world",
+        "km": "ផុតពូជ",
+        "collocation": "become / go extinct; an extinct animal",
+        "example": "Scientists fear that the tiger could become extinct in the wild within a few decades."
+      },
+      {
+        "word": "river",
+        "pos": "n.",
+        "meaning": "a large natural flow of water that moves to the sea",
+        "km": "ទន្លេ",
+        "collocation": "cross a river; the Mekong River",
+        "example": "The Mekong River provides fish and water for millions of people in Southeast Asia."
+      },
+      {
+        "word": "forest",
+        "pos": "n.",
+        "meaning": "a large area covered with trees",
+        "km": "ព្រៃឈើ",
+        "collocation": "a tropical forest; clear / protect a forest",
+        "example": "Forest covers a large part of the north of the country, and it is home to rare animals."
+      },
+      {
+        "word": "lake",
+        "pos": "n.",
+        "meaning": "a large area of water surrounded by land",
+        "km": "បឹង បឹងធំ",
+        "collocation": "fish in a lake; a freshwater lake",
+        "example": "Tonle Sap is the largest freshwater lake in Southeast Asia."
+      },
+      {
+        "word": "flood",
+        "pos": "n.",
+        "meaning": "a large amount of water covering land that is usually dry",
+        "km": "ទឹកជំនន់",
+        "collocation": "a flood warning; flood damage",
+        "example": "Heavy rain in September caused a flood that forced hundreds of families to leave their homes."
+      },
+      {
+        "word": "earthquake",
+        "pos": "n.",
+        "meaning": "a sudden strong shaking of the ground",
+        "km": "រញ្ជួយដី",
+        "collocation": "a strong earthquake; an earthquake struck",
+        "example": "The earthquake destroyed many old buildings, but modern ones with strong frames survived."
+      },
+      {
+        "word": "energy",
+        "pos": "n.",
+        "meaning": "power from sources such as electricity, coal or the sun",
+        "km": "ថាមពល",
+        "collocation": "solar / renewable energy; save energy",
+        "example": "Solar energy is becoming cheaper, so more villages now use it for lighting."
+      },
+      {
+        "word": "resource",
+        "pos": "n.",
+        "meaning": "something useful that a country or person has, such as water or oil",
+        "km": "ធនធាន",
+        "collocation": "natural resources; limited resources",
+        "example": "Water is a precious resource that must be shared fairly between farms and cities."
+      },
+      {
+        "word": "island",
+        "pos": "n.",
+        "meaning": "a piece of land that has water all around it",
+        "km": "កោះ",
+        "collocation": "a small / tropical island; live on an island",
+        "example": "The island can only be reached by boat, and the trip takes about an hour."
+      },
+      {
+        "word": "coast",
+        "pos": "n.",
+        "meaning": "the land next to the sea",
+        "km": "ឆ្នេរសមុទ្រ",
+        "collocation": "along the coast; the east coast",
+        "example": "Fishing is the main source of income for villages along the coast."
+      },
+      {
+        "word": "valley",
+        "pos": "n.",
+        "meaning": "a low area of land between hills or mountains",
+        "km": "ជ្រលងភ្នំ",
+        "collocation": "a fertile valley; a river valley",
+        "example": "Farmers grow rice and vegetables in the fertile valley below the mountains."
+      },
+      {
+        "word": "ocean",
+        "pos": "n.",
+        "meaning": "one of the very large areas of salt water on the Earth",
+        "km": "មហាសមុទ្រ",
+        "collocation": "the Pacific Ocean; ocean pollution",
+        "example": "Scientists say that the ocean absorbs a large part of the heat produced by human activity."
+      },
+      {
+        "word": "temperature",
+        "pos": "n.",
+        "meaning": "how hot or cold a place or thing is",
+        "km": "សីតុណ្ហភាព",
+        "collocation": "a high / low temperature; the temperature rises",
+        "example": "The graph shows that the average temperature rose steadily over the last fifty years."
+      },
+      {
+        "word": "desert",
+        "pos": "n.",
+        "meaning": "a large dry area where few plants can grow",
+        "km": "វាលខ្សាច់",
+        "collocation": "cross a desert; the Sahara Desert",
+        "example": "Very little rain falls in the desert, so only special plants and animals can live there."
+      },
+      {
+        "word": "volcano",
+        "pos": "n.",
+        "meaning": "a mountain with an opening through which hot rock can burst out",
+        "km": "ភ្នំភ្លើង",
+        "collocation": "an active volcano; a volcano erupts",
+        "example": "The volcano erupted last year, and ash covered several nearby towns."
+      },
+      {
+        "word": "storm",
+        "pos": "n.",
+        "meaning": "very bad weather with strong wind and heavy rain",
+        "km": "ព្យុះ",
+        "collocation": "a violent storm; a storm hits sth",
+        "example": "A powerful storm hit the coast on Tuesday and cut off electricity to many villages."
+      }
+    ]
+  },
+  {
+    "topic": "Technology in daily life",
+    "topicKm": "បច្ចេកវិទ្យាក្នុងជីវិតប្រចាំថ្ងៃ",
+    "words": [
+      {
+        "word": "laptop",
+        "pos": "n.",
+        "meaning": "a small computer with a keyboard and a screen that folds shut, which you can carry",
+        "km": "កុំព្យូទ័រយួរដៃ",
+        "collocation": "use a laptop; a laptop computer",
+        "example": "She carries her laptop to the library so that she can write her essay there."
+      },
+      {
+        "word": "keyboard",
+        "pos": "n.",
+        "meaning": "the set of keys that you press to type on a computer",
+        "km": "ក្តារចុច",
+        "collocation": "type on a keyboard; a wireless keyboard",
+        "example": "Learning to type quickly on the keyboard saves time at work."
+      },
+      {
+        "word": "printer",
+        "pos": "n.",
+        "meaning": "a machine that prints words or pictures on paper",
+        "km": "ម៉ាស៊ីនបោះពុម្ព",
+        "collocation": "a colour printer; connect to a printer",
+        "example": "The office printer ran out of paper just before the meeting started."
+      },
+      {
+        "word": "email",
+        "pos": "n.",
+        "meaning": "a message sent and received on a computer",
+        "km": "សារអ៊ីមែល",
+        "collocation": "send / receive an email; an email address",
+        "example": "Please send me an email with the details of the course before Friday."
+      },
+      {
+        "word": "website",
+        "pos": "n.",
+        "meaning": "a place on the internet with pages of information about a subject",
+        "km": "គេហទំព័រ",
+        "collocation": "visit a website; a government website",
+        "example": "The ministry's website lists all the forms that citizens may need."
+      },
+      {
+        "word": "app",
+        "pos": "n.",
+        "meaning": "a program that you use on a phone or tablet",
+        "km": "កម្មវិធីទូរស័ព្ទ",
+        "collocation": "download an app; a mobile app",
+        "example": "This free app helps learners to practise English words every day."
+      },
+      {
+        "word": "screen",
+        "pos": "n.",
+        "meaning": "the flat surface of a phone, TV or computer where images appear",
+        "km": "អេក្រង់",
+        "collocation": "a touch screen; on the screen",
+        "example": "Looking at a screen for many hours can make your eyes tired."
+      },
+      {
+        "word": "battery",
+        "pos": "n.",
+        "meaning": "a small object that stores electricity to power a device",
+        "km": "ថ្ម",
+        "collocation": "a flat battery; charge a battery",
+        "example": "The new phone has a battery that lasts for two days without charging."
+      },
+      {
+        "word": "wireless",
+        "pos": "adj.",
+        "meaning": "working without wires, usually by radio signals",
+        "km": "គ្មានខ្សែ",
+        "collocation": "wireless internet; a wireless connection",
+        "example": "Many cafés offer free wireless internet to attract students and tourists."
+      },
+      {
+        "word": "robot",
+        "pos": "n.",
+        "meaning": "a machine that can do tasks by itself, using a computer",
+        "km": "មនុស្សយន្ត",
+        "collocation": "an industrial robot; build a robot",
+        "example": "In this factory, a robot lifts and moves heavy boxes all day."
+      },
+      {
+        "word": "search",
+        "pos": "n.",
+        "meaning": "an attempt to find information using a computer",
+        "km": "ការស្វែងរក",
+        "collocation": "a search engine; an online search",
+        "example": "An online search can give hundreds of results, but not all of them are reliable."
+      },
+      {
+        "word": "online",
+        "pos": "adj.",
+        "meaning": "connected to or done using the internet",
+        "km": "តាមអ៊ីនធឺណិត",
+        "collocation": "an online course; online shopping",
+        "example": "Online shopping has grown rapidly because it is convenient and often cheaper."
+      },
+      {
+        "word": "camera",
+        "pos": "n.",
+        "meaning": "a piece of equipment for taking photographs or films",
+        "km": "កាមេរ៉ា",
+        "collocation": "take a photo with a camera; a digital camera",
+        "example": "Cameras in the street help the police to find people who break the law."
+      },
+      {
+        "word": "invent",
+        "pos": "v.",
+        "meaning": "to design or create something that did not exist before",
+        "km": "បង្កើតថ្មី",
+        "collocation": "invent a machine / device; invent a way to do sth",
+        "example": "Who invented the telephone, and how did it change the way people communicate?"
+      },
+      {
+        "word": "charger",
+        "pos": "n.",
+        "meaning": "a device used to put electricity into a battery",
+        "km": "ឆ្នាំងសាកថ្ម",
+        "collocation": "a phone charger; plug in a charger",
+        "example": "He forgot to bring his charger, so his phone died during the trip."
+      },
+      {
+        "word": "automatic",
+        "pos": "adj.",
+        "meaning": "working by itself without a person controlling it",
+        "km": "ស្វ័យប្រវត្តិ",
+        "collocation": "an automatic door / system; automatic payment",
+        "example": "Many banks now offer automatic payment, so customers never forget to pay their bills."
+      },
+      {
+        "word": "tablet",
+        "pos": "n.",
+        "meaning": "a flat computer with a touch screen that is bigger than a phone",
+        "km": "កុំព្យូទ័របន្ទះ (ថេប្លេត)",
+        "collocation": "read on a tablet; use a tablet",
+        "example": "Many pupils now read their textbooks on a tablet instead of carrying heavy books."
+      },
+      {
+        "word": "replace",
+        "pos": "v.",
+        "meaning": "to take the place of something or put something new in its place",
+        "km": "ជំនួស",
+        "collocation": "replace sth with / by sth; replace workers",
+        "example": "In some factories, machines have begun to replace workers who do repeated tasks."
+      },
+      {
+        "word": "connection",
+        "pos": "n.",
+        "meaning": "a link between your device and the internet or another system",
+        "km": "ការតភ្ជាប់",
+        "collocation": "an internet connection; a slow connection",
+        "example": "A weak internet connection makes it difficult to join video lessons in rural areas."
+      },
+      {
+        "word": "navigate",
+        "pos": "v.",
+        "meaning": "to find your way, or to move around a website or place",
+        "km": "រុករកផ្លូវ",
+        "collocation": "navigate a website; navigate using a map",
+        "example": "Older users sometimes find it hard to navigate government websites without help."
+      }
+    ]
+  },
+  {
+    "topic": "Travel and tourism",
+    "topicKm": "ការធ្វើដំណើរ និងទេសចរណ៍",
+    "words": [
+      {
+        "word": "airport",
+        "pos": "n.",
+        "meaning": "a place where planes arrive and leave and passengers wait",
+        "km": "អាកាសយានដ្ឋាន",
+        "collocation": "arrive at the airport; an international airport",
+        "example": "The new international airport can welcome millions of passengers every year."
+      },
+      {
+        "word": "tourist",
+        "pos": "n.",
+        "meaning": "a person who travels to a place for pleasure",
+        "km": "ភ្ញៀវទេសចរ",
+        "collocation": "attract tourists; a foreign tourist",
+        "example": "The number of tourist arrivals increased sharply after the airport reopened."
+      },
+      {
+        "word": "passport",
+        "pos": "n.",
+        "meaning": "an official document that you show when you travel to another country",
+        "km": "លិខិតឆ្លងដែន",
+        "collocation": "apply for a passport; a valid passport",
+        "example": "Travellers must keep their passport safe and check the date when it expires."
+      },
+      {
+        "word": "ticket",
+        "pos": "n.",
+        "meaning": "a piece of paper or an electronic record that lets you travel or enter somewhere",
+        "km": "សំបុត្រ",
+        "collocation": "buy / book a ticket; a return ticket",
+        "example": "You can buy a train ticket online and show it on your phone."
+      },
+      {
+        "word": "journey",
+        "pos": "n.",
+        "meaning": "the act of travelling from one place to another",
+        "km": "ដំណើរ",
+        "collocation": "a long journey; make a journey",
+        "example": "The journey from the capital to the coast takes about four hours by bus."
+      },
+      {
+        "word": "hotel",
+        "pos": "n.",
+        "meaning": "a building where travellers pay to stay and eat",
+        "km": "សណ្ឋាគារ",
+        "collocation": "stay at a hotel; book a hotel",
+        "example": "The hotel is only five minutes from the main bus station."
+      },
+      {
+        "word": "hostel",
+        "pos": "n.",
+        "meaning": "a cheap place where travellers can sleep, often sharing a room",
+        "km": "ផ្ទះសំណាក់តម្លៃថោក (បន្ទប់រួម)",
+        "collocation": "stay in a hostel; a youth hostel",
+        "example": "Young backpackers often choose a hostel because it is cheap and friendly."
+      },
+      {
+        "word": "resort",
+        "pos": "n.",
+        "meaning": "a place where people go on holiday, often by the sea",
+        "km": "រមណីយដ្ឋាន",
+        "collocation": "a beach resort; a holiday resort",
+        "example": "The coastal resort is popular with families who want a quiet holiday by the sea."
+      },
+      {
+        "word": "beach",
+        "pos": "n.",
+        "meaning": "an area of sand or small stones next to the sea",
+        "km": "ឆ្នេរ",
+        "collocation": "a sandy beach; relax on the beach",
+        "example": "Thousands of tourists visit the beach during the long weekend."
+      },
+      {
+        "word": "departure",
+        "pos": "n.",
+        "meaning": "the act of leaving a place, especially at the start of a journey",
+        "km": "ការចាកចេញ",
+        "collocation": "departure time; the departure lounge",
+        "example": "Passengers should arrive two hours before departure to complete all the checks."
+      },
+      {
+        "word": "guide",
+        "pos": "n.",
+        "meaning": "a person who shows tourists around a place and gives information",
+        "km": "មគ្គុទ្ទេសក៍",
+        "collocation": "a tour guide; hire a guide",
+        "example": "The guide told us the history of the temple while we walked around it."
+      },
+      {
+        "word": "suitcase",
+        "pos": "n.",
+        "meaning": "a large flat case for carrying clothes when you travel",
+        "km": "វ៉ាលី",
+        "collocation": "pack a suitcase; carry a suitcase",
+        "example": "She packed a small suitcase with clothes for a three-day business trip."
+      },
+      {
+        "word": "souvenir",
+        "pos": "n.",
+        "meaning": "something that you buy to remind you of a place you visited",
+        "km": "វត្ថុអនុស្សាវរីយ៍",
+        "collocation": "buy a souvenir; a souvenir shop",
+        "example": "Visitors often buy a small souvenir, such as a silk scarf, to take home."
+      },
+      {
+        "word": "sightseeing",
+        "pos": "n.",
+        "meaning": "the activity of visiting famous places as a tourist",
+        "km": "ការទស្សនាកន្លែងល្បីៗ",
+        "collocation": "go sightseeing; a sightseeing tour",
+        "example": "We spent the first day sightseeing in the old town and visiting the museum."
+      },
+      {
+        "word": "culture",
+        "pos": "n.",
+        "meaning": "the customs, arts and way of life of a group of people",
+        "km": "វប្បធម៌",
+        "collocation": "local / traditional culture; experience a culture",
+        "example": "Many travellers want to learn about the local culture rather than just relax on a beach."
+      },
+      {
+        "word": "backpack",
+        "pos": "n.",
+        "meaning": "a bag that you carry on your back, often used for travelling",
+        "km": "កាបូបស្ពាយ",
+        "collocation": "carry a backpack; a heavy backpack",
+        "example": "He travelled around Asia for six months with only a backpack."
+      },
+      {
+        "word": "abroad",
+        "pos": "adv.",
+        "meaning": "in or to a foreign country",
+        "km": "នៅបរទេស",
+        "collocation": "travel / study abroad; go abroad",
+        "example": "More young people now choose to study abroad before starting their careers at home."
+      },
+      {
+        "word": "transport",
+        "pos": "n.",
+        "meaning": "vehicles and systems used to move people or goods",
+        "km": "ការដឹកជញ្ជូន",
+        "collocation": "public transport; a means of transport",
+        "example": "Good public transport makes it easier for tourists to visit places outside the main city."
+      },
+      {
+        "word": "explore",
+        "pos": "v.",
+        "meaning": "to travel around a place to learn about it",
+        "km": "ដើរទស្សនា រុករក",
+        "collocation": "explore a city / region; explore on foot",
+        "example": "The best way to explore the old quarter is to walk through its narrow streets."
+      },
+      {
+        "word": "scenery",
+        "pos": "n.",
+        "meaning": "the natural features of a place, such as hills and rivers",
+        "km": "ទេសភាព",
+        "collocation": "stunning scenery; enjoy the scenery",
+        "example": "The train passes through beautiful mountain scenery that most tourists find unforgettable."
+      }
+    ]
+  },
+  {
+    "topic": "Cities and housing",
+    "topicKm": "ទីក្រុង និងលំនៅដ្ឋាន",
+    "words": [
+      {
+        "word": "flat",
+        "pos": "n.",
+        "meaning": "a set of rooms for living in, on one level of a building",
+        "km": "អាផាតមិន បន្ទប់ល្វែងសម្រាប់រស់នៅ",
+        "collocation": "rent a flat; a block of flats",
+        "example": "Their flat is on the fifth floor and has a view of the river."
+      },
+      {
+        "word": "furniture",
+        "pos": "n.",
+        "meaning": "movable things such as tables, chairs and beds in a home",
+        "km": "គ្រឿងសង្ហារិម",
+        "collocation": "a piece of furniture; buy new furniture",
+        "example": "The apartment comes with basic furniture, including a bed and a wardrobe."
+      },
+      {
+        "word": "balcony",
+        "pos": "n.",
+        "meaning": "a small platform with a wall that sticks out from the side of a building",
+        "km": "យ៉រ",
+        "collocation": "stand on the balcony; a small balcony",
+        "example": "Many city residents grow herbs and flowers on their small balcony."
+      },
+      {
+        "word": "roof",
+        "pos": "n.",
+        "meaning": "the top outside part of a building",
+        "km": "ដំបូល",
+        "collocation": "a tiled roof; repair the roof",
+        "example": "The roof of the old house leaks badly during the rainy season."
+      },
+      {
+        "word": "traffic",
+        "pos": "n.",
+        "meaning": "the cars, buses and motorbikes moving along a road",
+        "km": "ចរាចរណ៍",
+        "collocation": "heavy traffic; a traffic jam",
+        "example": "Heavy traffic during rush hour makes the journey to work slow and tiring."
+      },
+      {
+        "word": "pavement",
+        "pos": "n.",
+        "meaning": "the path at the side of a road where people walk",
+        "km": "ចិញ្ចើមថ្នល់",
+        "collocation": "walk on the pavement; a wide pavement",
+        "example": "In some streets, shops and parked motorbikes block the pavement, so pedestrians must walk on the road."
+      },
+      {
+        "word": "kitchen",
+        "pos": "n.",
+        "meaning": "a room where food is prepared and cooked",
+        "km": "ផ្ទះបាយ",
+        "collocation": "cook in the kitchen; a kitchen table",
+        "example": "The kitchen in the new flat is small but has everything a family needs."
+      },
+      {
+        "word": "bedroom",
+        "pos": "n.",
+        "meaning": "a room in a house used for sleeping",
+        "km": "បន្ទប់គេង",
+        "collocation": "a two-bedroom flat; share a bedroom",
+        "example": "Each of the children has a separate bedroom with a desk for homework."
+      },
+      {
+        "word": "lift",
+        "pos": "n.",
+        "meaning": "a machine that carries people up and down between the floors of a building",
+        "km": "ជណ្តើរយន្ត",
+        "collocation": "take the lift; the lift is out of order",
+        "example": "The lift in our building was out of order, so we had to walk up to the ninth floor."
+      },
+      {
+        "word": "tenant",
+        "pos": "n.",
+        "meaning": "a person who pays rent to live in or use a building",
+        "km": "អ្នកជួល",
+        "collocation": "a tenant and a landlord; a new tenant",
+        "example": "The tenant must pay the rent on the first day of every month."
+      },
+      {
+        "word": "landlord",
+        "pos": "n.",
+        "meaning": "a person who owns a house and rents it to other people",
+        "km": "ម្ចាស់ផ្ទះជួល",
+        "collocation": "pay the landlord; a landlord raises the rent",
+        "example": "The landlord agreed to repair the roof before the new tenants moved in."
+      },
+      {
+        "word": "rent",
+        "pos": "n.",
+        "meaning": "money you pay regularly to use a house or room that belongs to another person",
+        "km": "ថ្លៃជួល",
+        "collocation": "pay the rent; a high / low rent",
+        "example": "The rent for a one-room flat in the city centre has risen by ten per cent."
+      },
+      {
+        "word": "facility",
+        "pos": "n.",
+        "meaning": "a place, building or service provided for a particular purpose",
+        "km": "កន្លែងបម្រើសេវា",
+        "collocation": "sports / medical facilities; public facilities",
+        "example": "The new town has a good sports facility, including a swimming pool and a running track."
+      },
+      {
+        "word": "architect",
+        "pos": "n.",
+        "meaning": "a person who designs buildings",
+        "km": "ស្ថាបត្យករ",
+        "collocation": "a famous architect; the architect designs sth",
+        "example": "The architect designed a school that uses natural light and fresh air."
+      },
+      {
+        "word": "construction",
+        "pos": "n.",
+        "meaning": "the work of building houses, roads and other structures",
+        "km": "ការសាងសង់",
+        "collocation": "under construction; the construction industry",
+        "example": "The construction of the new hospital will take about three years."
+      },
+      {
+        "word": "bridge",
+        "pos": "n.",
+        "meaning": "a structure built over a river or road so people can cross it",
+        "km": "ស្ពាន",
+        "collocation": "cross a bridge; build a bridge",
+        "example": "A new bridge over the river will shorten the journey to the city by an hour."
+      },
+      {
+        "word": "playground",
+        "pos": "n.",
+        "meaning": "an outdoor area where children can play",
+        "km": "ទីលានកម្សាន្តកុមារ",
+        "collocation": "play in a playground; a school playground",
+        "example": "The community built a playground so that children have a safe place to play."
+      },
+      {
+        "word": "skyscraper",
+        "pos": "n.",
+        "meaning": "a very tall building in a city",
+        "km": "អគារខ្ពស់ស្កឹមស្កៃ",
+        "collocation": "build a skyscraper; a glass skyscraper",
+        "example": "A new skyscraper in the city centre will include offices, shops and apartments."
+      },
+      {
+        "word": "noise",
+        "pos": "n.",
+        "meaning": "a loud or unpleasant sound",
+        "km": "សំឡេងរំខាន",
+        "collocation": "make a noise; traffic noise",
+        "example": "Noise from traffic and building sites is a common complaint of city residents."
+      },
+      {
+        "word": "junction",
+        "pos": "n.",
+        "meaning": "a place where two or more roads meet",
+        "km": "ផ្លូវប្រសព្វ",
+        "collocation": "at a junction; a busy junction",
+        "example": "Accidents often happen at this junction because drivers do not slow down."
+      }
+    ]
+  },
+  {
+    "topic": "Food and nutrition",
+    "topicKm": "អាហារ និងអាហារូបត្ថម្ភ",
+    "words": [
+      {
+        "word": "vegetarian",
+        "pos": "n.",
+        "meaning": "a person who does not eat meat or fish",
+        "km": "អ្នកតមសាច់ (អ្នកបួស)",
+        "collocation": "a strict vegetarian; become a vegetarian",
+        "example": "As a vegetarian, she eats rice, beans, eggs and plenty of vegetables."
+      },
+      {
+        "word": "vitamin",
+        "pos": "n.",
+        "meaning": "a natural substance in food that the body needs to stay healthy",
+        "km": "វីតាមីន",
+        "collocation": "vitamin C; rich in vitamins",
+        "example": "Oranges and papayas are rich in vitamin C, which helps the body fight illness."
+      },
+      {
+        "word": "protein",
+        "pos": "n.",
+        "meaning": "a substance in meat, fish and beans that helps the body grow",
+        "km": "ប្រូតេអ៊ីន",
+        "collocation": "rich in protein; a source of protein",
+        "example": "Fish and eggs are an affordable source of protein for many families."
+      },
+      {
+        "word": "ingredient",
+        "pos": "n.",
+        "meaning": "one of the foods that you use to make a dish",
+        "km": "គ្រឿងផ្សំ",
+        "collocation": "a main / key ingredient; fresh ingredients",
+        "example": "Fresh lemongrass is a key ingredient in many traditional soups of the region."
+      },
+      {
+        "word": "recipe",
+        "pos": "n.",
+        "meaning": "a set of instructions for cooking a particular dish",
+        "km": "រូបមន្តធ្វើម្ហូប",
+        "collocation": "follow a recipe; a recipe for sth",
+        "example": "The recipe is simple, and the dish can be ready in about twenty minutes."
+      },
+      {
+        "word": "snack",
+        "pos": "n.",
+        "meaning": "a small amount of food eaten between meals",
+        "km": "អាហារសម្រន់",
+        "collocation": "have a snack; a healthy snack",
+        "example": "Fruit is a healthy snack that gives you energy and vitamins."
+      },
+      {
+        "word": "calorie",
+        "pos": "n.",
+        "meaning": "a unit that measures the energy in food",
+        "km": "កាឡូរី",
+        "collocation": "count calories; high in calories",
+        "example": "Sugary drinks are high in calories but contain very few useful nutrients."
+      },
+      {
+        "word": "fibre",
+        "pos": "n.",
+        "meaning": "a substance in plant foods that helps the body to digest food",
+        "km": "ជាតិសរសៃ",
+        "collocation": "rich in fibre; dietary fibre",
+        "example": "Brown rice contains more fibre than white rice, which is good for digestion."
+      },
+      {
+        "word": "grain",
+        "pos": "n.",
+        "meaning": "the small hard seeds of crops such as rice and wheat",
+        "km": "គ្រាប់ធញ្ញជាតិ",
+        "collocation": "grain crops; whole grains",
+        "example": "Rice is the most important grain for people in Southeast Asia."
+      },
+      {
+        "word": "dairy",
+        "pos": "adj.",
+        "meaning": "made from milk, such as cheese and butter",
+        "km": "ធ្វើពីទឹកដោះគោ",
+        "collocation": "dairy products; a dairy farm",
+        "example": "Dairy products supply calcium, which strengthens bones and teeth."
+      },
+      {
+        "word": "fresh",
+        "pos": "adj.",
+        "meaning": "recently made or picked, not stored for a long time",
+        "km": "ស្រស់",
+        "collocation": "fresh fruit / fish; fresh air",
+        "example": "Shoppers prefer to buy fresh vegetables from the market because they taste better."
+      },
+      {
+        "word": "spicy",
+        "pos": "adj.",
+        "meaning": "having a strong, hot taste because of spices",
+        "km": "ហឹរ",
+        "collocation": "spicy food; a spicy sauce",
+        "example": "Some visitors find the local curry too spicy and ask for a milder version."
+      },
+      {
+        "word": "sour",
+        "pos": "adj.",
+        "meaning": "having a sharp taste like a lemon",
+        "km": "ជូរ",
+        "collocation": "taste sour; sour fruit",
+        "example": "The mango was still green and tasted sour, so we added a little sugar."
+      },
+      {
+        "word": "bitter",
+        "pos": "adj.",
+        "meaning": "having a strong taste that is not sweet, like black coffee",
+        "km": "ល្វីង",
+        "collocation": "taste bitter; a bitter flavour",
+        "example": "Some children dislike vegetables because they have a slightly bitter taste."
+      },
+      {
+        "word": "seafood",
+        "pos": "n.",
+        "meaning": "fish and shellfish that people eat",
+        "km": "អាហារសមុទ្រ",
+        "collocation": "fresh seafood; a seafood restaurant",
+        "example": "The coastal town is famous for its fresh seafood, especially crab and shrimp."
+      },
+      {
+        "word": "cuisine",
+        "pos": "n.",
+        "meaning": "a style of cooking that belongs to a country or region",
+        "km": "ម្ហូបអាហារជាតិ",
+        "collocation": "Khmer / Asian cuisine; traditional cuisine",
+        "example": "Khmer cuisine uses fresh herbs, fish and rice to create light but tasty dishes."
+      },
+      {
+        "word": "appetite",
+        "pos": "n.",
+        "meaning": "the feeling that you want to eat food",
+        "km": "ចំណង់អាហារ",
+        "collocation": "lose your appetite; a good appetite",
+        "example": "The patient lost his appetite for several days but slowly began to eat again."
+      },
+      {
+        "word": "famine",
+        "pos": "n.",
+        "meaning": "a situation in which many people have too little food for a long time",
+        "km": "ទុរ្ភិក្ស",
+        "collocation": "suffer from famine; famine relief",
+        "example": "A long drought can lead to famine if governments and aid groups do not act quickly."
+      },
+      {
+        "word": "processed",
+        "pos": "adj.",
+        "meaning": "changed in a factory to make it last longer or taste different",
+        "km": "កែច្នៃរួច",
+        "collocation": "processed food; processed meat",
+        "example": "Eating too much processed food is linked to a higher risk of heart disease."
+      },
+      {
+        "word": "portion",
+        "pos": "n.",
+        "meaning": "the amount of food served to one person",
+        "km": "ចំណែកអាហារ",
+        "collocation": "a large / small portion; a portion of rice",
+        "example": "The restaurant is popular because it serves a generous portion at a low price."
+      }
+    ]
+  },
+  {
+    "topic": "Media and communication",
+    "topicKm": "ប្រព័ន្ធផ្សព្វផ្សាយ និងទំនាក់ទំនង",
+    "words": [
+      {
+        "word": "newspaper",
+        "pos": "n.",
+        "meaning": "large printed sheets with news, sold every day or week",
+        "km": "កាសែត",
+        "collocation": "read a newspaper; a daily newspaper",
+        "example": "Fewer people buy a printed newspaper today because they read the news on their phones."
+      },
+      {
+        "word": "magazine",
+        "pos": "n.",
+        "meaning": "a thin book with articles and pictures, published every week or month",
+        "km": "ទស្សនាវដ្តី",
+        "collocation": "a fashion magazine; subscribe to a magazine",
+        "example": "The magazine publishes interviews with business leaders every month."
+      },
+      {
+        "word": "television",
+        "pos": "n.",
+        "meaning": "a machine with a screen that shows programmes, or the programmes themselves",
+        "km": "ទូរទស្សន៍",
+        "collocation": "watch television; a television programme",
+        "example": "Children who watch too much television may spend less time reading and playing outside."
+      },
+      {
+        "word": "radio",
+        "pos": "n.",
+        "meaning": "a way of sending sound programmes through the air, or the machine that receives them",
+        "km": "វិទ្យុ",
+        "collocation": "listen to the radio; a radio station",
+        "example": "In remote villages, the radio is still the main source of news."
+      },
+      {
+        "word": "advertisement",
+        "pos": "n.",
+        "meaning": "a notice or short film that tries to persuade people to buy something",
+        "km": "ការផ្សាយពាណិជ្ជកម្ម",
+        "collocation": "a TV advertisement; place an advertisement",
+        "example": "A short advertisement on social media can reach thousands of customers within hours."
+      },
+      {
+        "word": "channel",
+        "pos": "n.",
+        "meaning": "a television or radio station",
+        "km": "ប៉ុស្តិ៍ (ទូរទស្សន៍ ឬវិទ្យុ)",
+        "collocation": "change the channel; a news channel",
+        "example": "The new channel broadcasts educational programmes for young learners every afternoon."
+      },
+      {
+        "word": "article",
+        "pos": "n.",
+        "meaning": "a piece of writing in a newspaper, magazine or website",
+        "km": "អត្ថបទ",
+        "collocation": "a newspaper article; write / read an article",
+        "example": "In the article, the writer argues that schools should teach media skills."
+      },
+      {
+        "word": "opinion",
+        "pos": "n.",
+        "meaning": "what you think or believe about something",
+        "km": "មតិ",
+        "collocation": "in my opinion; public opinion",
+        "example": "In my opinion, newspapers will survive because readers still want reliable news."
+      },
+      {
+        "word": "influence",
+        "pos": "n.",
+        "meaning": "the power to change the way people think or act",
+        "km": "ឥទ្ធិពល",
+        "collocation": "a strong influence on sb; a good / bad influence",
+        "example": "Television has a strong influence on the way young people dress and speak."
+      },
+      {
+        "word": "documentary",
+        "pos": "n.",
+        "meaning": "a film that gives facts about real events or people",
+        "km": "ភាពយន្តឯកសារ",
+        "collocation": "watch a documentary; a documentary about sth",
+        "example": "The documentary shows how fishermen on the lake live and work."
+      },
+      {
+        "word": "censor",
+        "pos": "v.",
+        "meaning": "to remove parts of a book, film or news that are thought harmful",
+        "km": "ចាប់ពិរុទ្ធ",
+        "collocation": "censor a film / news; censor information",
+        "example": "Some countries censor websites that they think are harmful to young people."
+      },
+      {
+        "word": "celebrity",
+        "pos": "n.",
+        "meaning": "a famous person, especially in entertainment or sport",
+        "km": "តារាល្បី",
+        "collocation": "a famous celebrity; celebrity news",
+        "example": "Some companies pay a celebrity to appear in their advertisements."
+      },
+      {
+        "word": "reporter",
+        "pos": "n.",
+        "meaning": "a person who collects and tells news for a newspaper, TV or radio",
+        "km": "អ្នកយកព័ត៌មាន",
+        "collocation": "a TV reporter; a reporter asks sb",
+        "example": "The reporter asked the mayor several difficult questions about the budget."
+      },
+      {
+        "word": "editor",
+        "pos": "n.",
+        "meaning": "a person who decides what is printed in a newspaper or magazine",
+        "km": "អ្នកកែសម្រួល",
+        "collocation": "the editor of a newspaper; an editor-in-chief",
+        "example": "The editor checked every fact in the story before it was printed."
+      },
+      {
+        "word": "translate",
+        "pos": "v.",
+        "meaning": "to change words from one language into another",
+        "km": "បកប្រែ",
+        "collocation": "translate into / from Khmer; translate a text",
+        "example": "She helped to translate the instructions from English into Khmer for local farmers."
+      },
+      {
+        "word": "announce",
+        "pos": "v.",
+        "meaning": "to tell people something publicly or officially",
+        "km": "ប្រកាស",
+        "collocation": "announce a plan / decision; officially announce",
+        "example": "The government announced a new plan to expand internet access to every district."
+      },
+      {
+        "word": "poster",
+        "pos": "n.",
+        "meaning": "a large printed notice or picture put on a wall",
+        "km": "ផ្ទាំងរូបភាព ផ្ទាំងផ្សព្វផ្សាយ",
+        "collocation": "put up a poster; an advertising poster",
+        "example": "The health ministry put up a poster in every clinic to explain how to wash hands."
+      },
+      {
+        "word": "subscribe",
+        "pos": "v.",
+        "meaning": "to pay regularly to receive a newspaper, magazine or online service",
+        "km": "ជាវ",
+        "collocation": "subscribe to a magazine / channel; subscribe online",
+        "example": "Many readers now subscribe to online newspapers instead of buying printed copies."
+      },
+      {
+        "word": "leaflet",
+        "pos": "n.",
+        "meaning": "a small printed paper that gives information or advertises something",
+        "km": "ខិត្តប័ណ្ណ",
+        "collocation": "hand out leaflets; an information leaflet",
+        "example": "Volunteers handed out a leaflet explaining how to stop the spread of the disease."
+      },
+      {
+        "word": "mislead",
+        "pos": "v.",
+        "meaning": "to make someone believe something that is not true",
+        "km": "ធ្វើឲ្យយល់ច្រឡំ",
+        "collocation": "mislead the public; a misleading headline",
+        "example": "Some advertisements mislead customers by hiding the real price in very small print."
+      }
+    ]
+  },
+  {
+    "topic": "Family and society",
+    "topicKm": "គ្រួសារ និងសង្គម",
+    "words": [
+      {
+        "word": "relative",
+        "pos": "n.",
+        "meaning": "the general word for any person in your family, such as an aunt, a niece or a grandmother",
+        "km": "ញាតិសន្តាន",
+        "collocation": "a close / distant relative; visit relatives",
+        "example": "During the New Year holiday, many families travel to visit their relatives in the provinces."
+      },
+      {
+        "word": "uncle",
+        "pos": "n.",
+        "meaning": "the brother of your mother or father, or the husband of your aunt",
+        "km": "ពូ ឬមា",
+        "collocation": "my uncle; visit an uncle",
+        "example": "My uncle lives in the countryside and grows rice and vegetables."
+      },
+      {
+        "word": "marriage",
+        "pos": "n.",
+        "meaning": "the legal relationship between a husband and a wife",
+        "km": "អាពាហ៍ពិពាហ៍",
+        "collocation": "a happy marriage; marriage and divorce",
+        "example": "The average age of marriage has risen as more young people continue their studies."
+      },
+      {
+        "word": "divorce",
+        "pos": "n.",
+        "meaning": "the legal ending of a marriage",
+        "km": "ការលែងលះ",
+        "collocation": "get a divorce; the divorce rate",
+        "example": "The divorce rate has risen in recent decades in many countries."
+      },
+      {
+        "word": "childhood",
+        "pos": "n.",
+        "meaning": "the time of your life when you are a child",
+        "km": "កុមារភាព",
+        "collocation": "a happy childhood; in early childhood",
+        "example": "Experiences in early childhood can strongly affect a person's attitudes as an adult."
+      },
+      {
+        "word": "raise",
+        "pos": "v.",
+        "meaning": "to look after a child until they are grown up",
+        "km": "ចិញ្ចឹមបីបាច់",
+        "collocation": "raise a child / family; raise children alone",
+        "example": "Many parents work abroad, so grandparents often raise the children at home."
+      },
+      {
+        "word": "cousin",
+        "pos": "n.",
+        "meaning": "a child of your uncle or aunt",
+        "km": "បងប្អូនជីដូនមួយ",
+        "collocation": "a distant cousin; visit a cousin",
+        "example": "I spent the school holidays with my cousins in the village."
+      },
+      {
+        "word": "sibling",
+        "pos": "n.",
+        "meaning": "a brother or a sister",
+        "km": "បងប្អូនបង្កើត",
+        "collocation": "an elder sibling; share with a sibling",
+        "example": "Children with many siblings often learn to share and cooperate early."
+      },
+      {
+        "word": "twin",
+        "pos": "n.",
+        "meaning": "one of two children born to the same mother at the same time",
+        "km": "កូនភ្លោះ",
+        "collocation": "identical twins; a twin brother",
+        "example": "The twins look so similar that even their teachers cannot tell them apart."
+      },
+      {
+        "word": "respect",
+        "pos": "n.",
+        "meaning": "a feeling of admiration and polite behaviour towards someone",
+        "km": "ការគោរព",
+        "collocation": "show respect for sb; earn respect",
+        "example": "In many Asian societies, children are taught to show respect for their elders."
+      },
+      {
+        "word": "bride",
+        "pos": "n.",
+        "meaning": "a woman on her wedding day",
+        "km": "កូនក្រមុំ",
+        "collocation": "the bride and groom; a young bride",
+        "example": "The bride wore a traditional silk dress and gold jewellery."
+      },
+      {
+        "word": "society",
+        "pos": "n.",
+        "meaning": "a large group of people who live together under the same laws",
+        "km": "សង្គម",
+        "collocation": "modern society; a member of society",
+        "example": "Modern society depends on honest public servants who treat citizens equally."
+      },
+      {
+        "word": "celebrate",
+        "pos": "v.",
+        "meaning": "to do something enjoyable to show that a day or event is special",
+        "km": "អបអរសាទរ",
+        "collocation": "celebrate a birthday / festival; celebrate with sb",
+        "example": "Families celebrate the New Year by cleaning their houses and visiting relatives."
+      },
+      {
+        "word": "household",
+        "pos": "n.",
+        "meaning": "all the people who live together in one home",
+        "km": "គ្រួសារ",
+        "collocation": "a poor household; household chores",
+        "example": "The survey asked each household how much it spends on food every month."
+      },
+      {
+        "word": "teenager",
+        "pos": "n.",
+        "meaning": "a person between thirteen and nineteen years old",
+        "km": "ក្មេងជំទង់",
+        "collocation": "a typical teenager; teenagers and sth",
+        "example": "Many teenagers spend more time with friends than with their parents."
+      },
+      {
+        "word": "adult",
+        "pos": "n.",
+        "meaning": "a person who is fully grown and legally responsible",
+        "km": "មនុស្សពេញវ័យ",
+        "collocation": "an adult learner; a young adult",
+        "example": "An adult can vote, work full time and sign a legal contract."
+      },
+      {
+        "word": "grandparent",
+        "pos": "n.",
+        "meaning": "the mother or father of your mother or father",
+        "km": "ជីដូនជីតា",
+        "collocation": "live with grandparents; visit grandparents",
+        "example": "Many grandparents in the countryside look after their grandchildren while the parents work in the city."
+      },
+      {
+        "word": "immigrant",
+        "pos": "n.",
+        "meaning": "a person who comes to live permanently in a foreign country",
+        "km": "ជនអន្តោប្រវេសន៍",
+        "collocation": "an illegal immigrant; immigrants from sth",
+        "example": "Immigrants often take jobs that local workers do not want to do."
+      },
+      {
+        "word": "neighbour",
+        "pos": "n.",
+        "meaning": "a person who lives next to you or near you",
+        "km": "អ្នកជិតខាង",
+        "collocation": "a friendly neighbour; get on with neighbours",
+        "example": "In the village, neighbours usually help each other during harvest and weddings."
+      },
+      {
+        "word": "gathering",
+        "pos": "n.",
+        "meaning": "a meeting of people for a social or special purpose",
+        "km": "ការជួបជុំ",
+        "collocation": "a family gathering; hold a gathering",
+        "example": "The whole family comes together for a big gathering during the Pchum Ben festival."
+      }
+    ]
+  }
+]

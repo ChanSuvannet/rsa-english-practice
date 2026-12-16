@@ -66,3 +66,4 @@
 
 .folderIco { width: 28px; height: 28px; border-radius: 8px; display: inline-grid; place-items: center; margin-right: 8px; color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); vertical-align: middle; }
 .folderReal .folderIco { color: var(--gold); background: color-mix(in srgb, var(--gold) 14%, transparent); }
+.folderSch { border-left: 4px solid var(--sun, var(--gold)); }

@@ -3,6 +3,7 @@ export const vocabKey = (slug: string, set: number | string) => `rsa-${slug}-voc
 export const grammarKey = (slug: string, topicId: string) => `rsa-${slug}-grammar-${topicId}`;
 export const readingKey = (slug: string, passageId: string) => `rsa-${slug}-reading-${passageId}`;
 export const examKey = (slug: string) => `rsa-${slug}-exam`;
+export const testKey = (slug: string, set: number | string) => `rsa-${slug}-toefl-${set}`;
 
 /** Saved state of one practice unit (vocabulary set quiz, grammar topic, reading passage). */
 export type UnitRecord = {

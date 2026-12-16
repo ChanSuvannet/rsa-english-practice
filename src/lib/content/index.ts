@@ -1,11 +1,12 @@
 // Content repository: the only code pages use to get course content.
 // Today the content is the JSON files in data/ (see ./files.ts). If the content ever moves to a
 // database or an API, only this module changes – pages keep calling the same functions.
-import type { ExamBank, LevelInfo, LevelSlug, Passage, Topic, Word } from "@/types/content";
-import { levels, banks } from "./files";
+import type { ExamBank, LevelInfo, LevelSlug, Passage, ScholarshipTest, Topic, Word } from "@/types/content";
+import { levels, banks, scholarship } from "./files";
 
 export const SET_SIZE = 20;
 export type WordSet = { n: number; words: Word[]; complete: boolean };
+export type TestSet = { n: number; topic: string; topicKm: string; words: Word[] };
 
 const bankOf = async (slug: string) => (slug in banks ? banks[slug as LevelSlug] : null);
 
@@ -48,4 +49,20 @@ export async function getPassage(slug: string, id: string): Promise<Passage | nu
 }
 export async function getExamBank(slug: string): Promise<ExamBank | null> {
   return (await bankOf(slug))?.exam ?? null;
+}
+
+/** The level's TOEFL & IELTS word sets, numbered from 1 in file order. */
+export async function getTestSets(slug: string): Promise<TestSet[]> {
+  return ((await bankOf(slug))?.testWords ?? []).map((s, i) => ({ n: i + 1, topic: s.topic, topicKm: s.topicKm, words: s.words }));
+}
+export async function getTestSet(slug: string, n: number): Promise<TestSet | null> {
+  return (await getTestSets(slug)).find((s) => s.n === n) ?? null;
+}
+
+/** The scholarship practice tests, in file order. */
+export async function getScholarshipTests(): Promise<ScholarshipTest[]> {
+  return scholarship;
+}
+export async function getScholarshipTest(id: string): Promise<ScholarshipTest | null> {
+  return scholarship.find((t) => t.id === id) ?? null;
 }

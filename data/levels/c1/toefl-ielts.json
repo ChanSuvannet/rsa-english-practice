@@ -1,0 +1,1662 @@
+[
+  {
+    "topic": "Research methods and data",
+    "topicKm": "វិធីសាស្ត្រស្រាវជ្រាវ និងទិន្នន័យ",
+    "words": [
+      {
+        "word": "outlier",
+        "pos": "n.",
+        "meaning": "a value that is very different from the others in a set of data",
+        "km": "តម្លៃខុសប្រក្រតី",
+        "collocation": "a statistical outlier; remove an outlier",
+        "example": "One extreme outlier in the survey pushed the average income much higher than most families actually earn."
+      },
+      {
+        "word": "causation",
+        "pos": "n.",
+        "meaning": "the relationship in which one thing makes another happen",
+        "km": "ទំនាក់ទំនងមូលហេតុ",
+        "collocation": "prove / establish causation; correlation and causation",
+        "example": "Correlation does not prove causation, so a further experiment was needed to find the real cause."
+      },
+      {
+        "word": "correlation",
+        "pos": "n.",
+        "meaning": "a link between two things that change together",
+        "km": "ទំនាក់ទំនងសហសម្ព័ន្ធ",
+        "collocation": "a strong correlation between A and B; a positive correlation",
+        "example": "The study found a strong correlation between hours of reading and test scores among teenagers."
+      },
+      {
+        "word": "methodology",
+        "pos": "n.",
+        "meaning": "the system of methods used in a piece of research",
+        "km": "វិធីសាស្ត្រស្រាវជ្រាវ",
+        "collocation": "research methodology; a sound methodology",
+        "example": "Critics argued that the methodology of the survey was too weak to support its conclusions."
+      },
+      {
+        "word": "empirical",
+        "pos": "adj.",
+        "meaning": "based on observation or experiment, not just theory",
+        "km": "ផ្អែកលើការសង្កេត ឬការពិសោធន៍",
+        "collocation": "empirical evidence; an empirical study",
+        "example": "The lecturer insisted that every claim in science needs empirical evidence rather than opinion."
+      },
+      {
+        "word": "peer review",
+        "pos": "phr.",
+        "meaning": "checking of a research paper by other experts before it is published",
+        "km": "ការត្រួតពិនិត្យដោយអ្នកជំនាញ",
+        "collocation": "pass peer review; a peer review process",
+        "example": "Peer review helps to ensure that weak studies are rejected before they appear in journals."
+      },
+      {
+        "word": "quantitative",
+        "pos": "adj.",
+        "meaning": "dealing with numbers and amounts that can be measured",
+        "km": "ផ្នែកបរិមាណ",
+        "collocation": "quantitative data / analysis / research",
+        "example": "The team collected quantitative data from two thousand households to measure changes in income."
+      },
+      {
+        "word": "qualitative",
+        "pos": "adj.",
+        "meaning": "dealing with opinions and experiences, not numbers",
+        "km": "ផ្នែកគុណភាព",
+        "collocation": "qualitative research / data; qualitative interviews",
+        "example": "Qualitative interviews with farmers revealed reasons for the decline that the figures alone could not show."
+      },
+      {
+        "word": "control group",
+        "pos": "phr.",
+        "meaning": "a group in an experiment that gets no treatment, used for comparison",
+        "km": "ក្រុមប្រៀបធៀប (ក្រុមដែលមិនទទួលការព្យាបាល)",
+        "collocation": "a control group and a treatment group; compare with a control group",
+        "example": "Patients in the control group received no new medicine, so the researchers could compare their recovery with that of the others."
+      },
+      {
+        "word": "anecdotal",
+        "pos": "adj.",
+        "meaning": "based on personal stories, not on careful study",
+        "km": "ផ្អែកលើរឿងរ៉ាវផ្ទាល់ខ្លួន",
+        "collocation": "anecdotal evidence; anecdotal reports",
+        "example": "The claim rests on anecdotal evidence from a few farmers rather than on a proper survey."
+      },
+      {
+        "word": "extrapolate",
+        "pos": "v.",
+        "meaning": "to use known facts to guess what will happen beyond them",
+        "km": "ទស្សន៍ទាយបន្ត",
+        "collocation": "extrapolate from the data; extrapolate a trend",
+        "example": "It is risky to extrapolate from a small sample to the whole population of a country."
+      },
+      {
+        "word": "validity",
+        "pos": "n.",
+        "meaning": "the quality of being correct and based on good evidence",
+        "km": "សុពលភាព",
+        "collocation": "the validity of the results; question the validity",
+        "example": "The small size of the sample raises doubts about the validity of the survey's findings."
+      },
+      {
+        "word": "scrutiny",
+        "pos": "n.",
+        "meaning": "careful and detailed examination",
+        "km": "ការត្រួតពិនិត្យយ៉ាងហ្មត់ចត់",
+        "collocation": "close scrutiny; under scrutiny; subject to scrutiny",
+        "example": "Scientific papers are published only after they have passed the scrutiny of independent experts."
+      },
+      {
+        "word": "rigorous",
+        "pos": "adj.",
+        "meaning": "done very carefully and thoroughly",
+        "km": "ហ្មត់ចត់",
+        "collocation": "rigorous testing / analysis; a rigorous study",
+        "example": "Before approval, the drug went through rigorous testing in three separate trials."
+      },
+      {
+        "word": "longitudinal",
+        "pos": "adj.",
+        "meaning": "studying the same subjects over a long period",
+        "km": "រយៈពេលវែង",
+        "collocation": "a longitudinal study / survey",
+        "example": "A longitudinal study of the same families over twenty years showed how habits change with age."
+      },
+      {
+        "word": "respondent",
+        "pos": "n.",
+        "meaning": "a person who answers the questions in a survey",
+        "km": "អ្នកឆ្លើយសំណួរ",
+        "collocation": "survey respondents; the majority of respondents",
+        "example": "Over sixty per cent of respondents said that they would support a longer school day."
+      },
+      {
+        "word": "margin of error",
+        "pos": "phr.",
+        "meaning": "the amount by which a survey result may be wrong",
+        "km": "កម្រិតកំហុសឆ្គង",
+        "collocation": "a small margin of error; within the margin of error",
+        "example": "The gap between the two candidates was within the margin of error, so the result was too close to call."
+      },
+      {
+        "word": "corroborate",
+        "pos": "v.",
+        "meaning": "to give support to a claim with more evidence",
+        "km": "បញ្ជាក់បន្ថែម (ដោយភស្តុតាងថ្មី)",
+        "collocation": "corroborate a claim / evidence; corroborated by",
+        "example": "The historian's account was corroborated by documents found in two separate archives."
+      },
+      {
+        "word": "raw data",
+        "pos": "phr.",
+        "meaning": "information that has been collected but not yet analysed",
+        "km": "ទិន្នន័យដើម",
+        "collocation": "collect / analyse raw data; raw data from the survey",
+        "example": "The raw data had to be cleaned and organised before the analysis could begin."
+      },
+      {
+        "word": "statistically significant",
+        "pos": "phr.",
+        "meaning": "unlikely to have happened by chance alone",
+        "km": "មានសារៈសំខាន់ផ្នែកស្ថិតិ",
+        "collocation": "a statistically significant difference / result",
+        "example": "The difference between the two groups was small but statistically significant, according to the authors."
+      }
+    ]
+  },
+  {
+    "topic": "Evaluating arguments",
+    "topicKm": "ការវាយតម្លៃអំណះអំណាង",
+    "words": [
+      {
+        "word": "premise",
+        "pos": "n.",
+        "meaning": "a statement that an argument is based on",
+        "km": "មូលដ្ឋាននៃអំណះអំណាង",
+        "collocation": "a false premise; the basic premise of the argument",
+        "example": "The whole essay collapses because its central premise, that wealth brings happiness, is not supported."
+      },
+      {
+        "word": "assertion",
+        "pos": "n.",
+        "meaning": "a strong statement that something is true, often without proof",
+        "km": "ការអះអាង",
+        "collocation": "make an assertion; a bold assertion; an unsupported assertion",
+        "example": "The writer's assertion that cities are always cleaner than villages is not backed by any evidence."
+      },
+      {
+        "word": "rebut",
+        "pos": "v.",
+        "meaning": "to argue that a claim is false and give reasons",
+        "km": "ច្រានចោលដោយហេតុផល",
+        "collocation": "rebut a claim / an argument / an accusation",
+        "example": "In the final paragraph, the author tries to rebut the criticism that the plan would be too costly."
+      },
+      {
+        "word": "credible",
+        "pos": "adj.",
+        "meaning": "able to be trusted, especially of a person or source of information",
+        "km": "គួរឱ្យជឿជាក់",
+        "collocation": "a credible source / witness; highly credible",
+        "example": "A credible source, such as a peer-reviewed journal, is better than an anonymous post online."
+      },
+      {
+        "word": "flawed",
+        "pos": "adj.",
+        "meaning": "having a mistake or weakness that spoils it",
+        "km": "មានចំណុចខ្សោយ",
+        "collocation": "a flawed argument / design / logic; deeply flawed",
+        "example": "The conclusion is flawed because the study ignored the effect of age on the results."
+      },
+      {
+        "word": "plausible",
+        "pos": "adj.",
+        "meaning": "seeming likely to be true or reasonable",
+        "km": "ទំនងជាពិត សមហេតុផល",
+        "collocation": "a plausible explanation / theory; seem plausible",
+        "example": "Climate change is a plausible explanation for the earlier flowering of many plants in the region."
+      },
+      {
+        "word": "substantiate",
+        "pos": "v.",
+        "meaning": "to prove that something is true by giving evidence",
+        "km": "បញ្ជាក់ដោយភស្តុតាង",
+        "collocation": "substantiate a claim / an allegation",
+        "example": "The author fails to substantiate her claim that online learning is less effective than classroom teaching."
+      },
+      {
+        "word": "inference",
+        "pos": "n.",
+        "meaning": "a conclusion reached from evidence and reasoning",
+        "km": "ការសន្និដ្ឋាន",
+        "collocation": "draw an inference; a logical inference",
+        "example": "From the passage, the reader can draw the inference that the writer opposes the new law."
+      },
+      {
+        "word": "caveat",
+        "pos": "n.",
+        "meaning": "a warning that a statement is true only under certain conditions",
+        "km": "ការព្រមានលក្ខខណ្ឌ",
+        "collocation": "with one caveat; a caveat to the findings",
+        "example": "The author adds one important caveat: the results apply only to adults living in cities."
+      },
+      {
+        "word": "bolster",
+        "pos": "v.",
+        "meaning": "to make something stronger or more convincing",
+        "km": "ពង្រឹង",
+        "collocation": "bolster an argument / confidence / support",
+        "example": "New data from three countries helped to bolster the case for a shorter working week."
+      },
+      {
+        "word": "tenable",
+        "pos": "adj.",
+        "meaning": "able to be defended against criticism",
+        "km": "អាចការពារបានដោយហេតុផល",
+        "collocation": "a tenable position / theory; no longer tenable",
+        "example": "In light of the new evidence, the view that the lake is shrinking naturally is no longer tenable."
+      },
+      {
+        "word": "sceptical",
+        "pos": "adj.",
+        "meaning": "doubting that something is true or useful",
+        "km": "សង្ស័យ",
+        "collocation": "be sceptical about / of sth; a sceptical view",
+        "example": "Scientists remained sceptical about the claim until other teams had repeated the experiment."
+      },
+      {
+        "word": "postulate",
+        "pos": "v.",
+        "meaning": "to suggest that something is true as the basis for an argument",
+        "km": "សន្មត់ថាពិត (ជាមូលដ្ឋាននៃទ្រឹស្តី)",
+        "collocation": "postulate a theory / that...",
+        "example": "Early astronomers postulated that the planets moved in perfect circles, and this idea lasted for centuries."
+      },
+      {
+        "word": "cogent",
+        "pos": "adj.",
+        "meaning": "clear, logical and convincing",
+        "km": "មានអំណះអំណាងរឹងមាំ",
+        "collocation": "a cogent argument / case / explanation",
+        "example": "The professor presented a cogent argument for protecting the wetlands, and few listeners disagreed."
+      },
+      {
+        "word": "fallacy",
+        "pos": "n.",
+        "meaning": "a false belief or an error in reasoning",
+        "km": "ការវែកញែកខុស",
+        "collocation": "a common fallacy; a logical fallacy",
+        "example": "It is a fallacy to assume that because two events happen together, one must cause the other."
+      },
+      {
+        "word": "qualify",
+        "pos": "v.",
+        "meaning": "to make a statement less strong by adding limits to it",
+        "km": "កំណត់លក្ខខណ្ឌ",
+        "collocation": "qualify a claim / statement / remark; give qualified support",
+        "example": "The writer should qualify her claim, because the evidence supports it in only some situations."
+      },
+      {
+        "word": "rationale",
+        "pos": "n.",
+        "meaning": "the reasons behind a decision or belief",
+        "km": "ហេតុផលគ្រឹះ",
+        "collocation": "the rationale for / behind sth; a clear rationale",
+        "example": "The rationale for the new tax was explained clearly in the government's policy paper."
+      },
+      {
+        "word": "biased",
+        "pos": "adj.",
+        "meaning": "unfairly supporting one side",
+        "km": "លំអៀង",
+        "collocation": "a biased report / opinion; biased against / towards",
+        "example": "A newspaper owned by the company may give a biased view of its environmental record."
+      },
+      {
+        "word": "spurious",
+        "pos": "adj.",
+        "meaning": "seeming real but actually false or not connected",
+        "km": "ហាក់ដូចពិត តែតាមពិតមិនពិត",
+        "collocation": "a spurious claim / correlation / argument",
+        "example": "The apparent link between ice-cream sales and drowning is spurious, since both rise in hot weather."
+      },
+      {
+        "word": "oversimplify",
+        "pos": "v.",
+        "meaning": "to make something seem simpler than it really is",
+        "km": "ធ្វើឱ្យសាមញ្ញពេក",
+        "collocation": "oversimplify the issue / problem; an oversimplified view",
+        "example": "To say that poverty is caused only by laziness is to oversimplify a very complex problem."
+      }
+    ]
+  },
+  {
+    "topic": "Biology and life sciences",
+    "topicKm": "ជីវវិទ្យា និងវិទ្យាសាស្ត្រជីវិត",
+    "words": [
+      {
+        "word": "microbe",
+        "pos": "n.",
+        "meaning": "a tiny living thing that can be seen only with a microscope",
+        "km": "មីក្រុប",
+        "collocation": "a harmful microbe; microbes in the soil",
+        "example": "Microbes in the soil break down dead plants and help to keep the land fertile."
+      },
+      {
+        "word": "mutation",
+        "pos": "n.",
+        "meaning": "a change in the genes of a living thing",
+        "km": "ការផ្លាស់ប្តូរហ្សែន",
+        "collocation": "a genetic mutation; a mutation in a gene",
+        "example": "A single mutation in one gene allowed the bacteria to survive the treatment."
+      },
+      {
+        "word": "parasite",
+        "pos": "n.",
+        "meaning": "a living thing that lives on or inside another and feeds on it",
+        "km": "ប៉ារ៉ាស៊ីត",
+        "collocation": "a parasite lives on its host; infected with a parasite",
+        "example": "The parasite lives inside the fish and weakens it, making it easier for birds to catch."
+      },
+      {
+        "word": "prey",
+        "pos": "n.",
+        "meaning": "an animal that is hunted and eaten by another",
+        "km": "សត្វដែលត្រូវសត្វផ្សេងចាប់ស៊ី (ចំណី)",
+        "collocation": "easy prey; fall prey to; birds of prey",
+        "example": "Fish are the main prey of the river dolphin, so a drop in fish numbers threatens its survival."
+      },
+      {
+        "word": "photosynthesis",
+        "pos": "n.",
+        "meaning": "the process by which plants use sunlight to make food",
+        "km": "រស្មីសំយោគ",
+        "collocation": "carry out photosynthesis; rates of photosynthesis",
+        "example": "During photosynthesis, plants take in carbon dioxide and release the oxygen that animals need."
+      },
+      {
+        "word": "chromosome",
+        "pos": "n.",
+        "meaning": "a thread-like part of a cell that carries the genes",
+        "km": "ក្រូម៉ូសូម",
+        "collocation": "human chromosomes; a pair of chromosomes",
+        "example": "Each human cell normally contains forty-six chromosomes, which carry the instructions for the body."
+      },
+      {
+        "word": "nutrient",
+        "pos": "n.",
+        "meaning": "a substance that living things need in order to grow",
+        "km": "សារធាតុចិញ្ចឹម",
+        "collocation": "essential nutrients; nutrients in the soil",
+        "example": "Rice fields in the delta receive rich nutrients from the river when it floods each year."
+      },
+      {
+        "word": "decompose",
+        "pos": "v.",
+        "meaning": "to be slowly broken down by natural processes after dying",
+        "km": "រលួយ",
+        "collocation": "decompose slowly; decomposing leaves",
+        "example": "Fallen leaves decompose on the forest floor and return nutrients to the soil."
+      },
+      {
+        "word": "carnivore",
+        "pos": "n.",
+        "meaning": "an animal that eats mainly meat",
+        "km": "សត្វស៊ីសាច់",
+        "collocation": "a large carnivore; carnivores and herbivores",
+        "example": "A carnivore such as the tiger needs a large territory with enough prey to hunt."
+      },
+      {
+        "word": "offspring",
+        "pos": "n.",
+        "meaning": "the young of an animal or a plant",
+        "km": "កូនចៅ",
+        "collocation": "produce offspring; the offspring of two species",
+        "example": "Female turtles lay hundreds of eggs, but only a few of their offspring survive to adulthood."
+      },
+      {
+        "word": "symbiotic",
+        "pos": "adj.",
+        "meaning": "describing two living things that help each other",
+        "km": "ពឹងអាស្រ័យគ្នាទៅវិញទៅមក",
+        "collocation": "a symbiotic relationship",
+        "example": "Bees and flowering plants have a symbiotic relationship, since each depends on the other."
+      },
+      {
+        "word": "hibernate",
+        "pos": "v.",
+        "meaning": "to spend the winter in a deep sleep",
+        "km": "ដេកសម្រាកក្នុងរដូវរងា",
+        "collocation": "bears hibernate; hibernate through the winter",
+        "example": "Many mammals in cold regions hibernate for months, living on fat stored in their bodies."
+      },
+      {
+        "word": "pollinate",
+        "pos": "v.",
+        "meaning": "to carry pollen so that plants can make seeds",
+        "km": "ផ្សំលំអង (នាំលំអងពីផ្កាមួយទៅផ្កាមួយ)",
+        "collocation": "pollinate flowers / crops; pollinated by insects",
+        "example": "Insects pollinate a large share of the fruit and vegetables that people eat every day."
+      },
+      {
+        "word": "vertebrate",
+        "pos": "n.",
+        "meaning": "an animal that has a backbone",
+        "km": "សត្វមានឆ្អឹងខ្នង",
+        "collocation": "a vertebrate species; vertebrates and invertebrates",
+        "example": "Fish, birds and mammals are all vertebrates, while insects and worms are not."
+      },
+      {
+        "word": "invasive",
+        "pos": "adj.",
+        "meaning": "spreading quickly into a place where it causes harm",
+        "km": "ដែលរាតត្បាត",
+        "collocation": "an invasive species / plant",
+        "example": "The invasive water plant spread across the lake and blocked light from reaching native species."
+      },
+      {
+        "word": "dormant",
+        "pos": "adj.",
+        "meaning": "alive but not growing or active for a time",
+        "km": "ក្នុងស្ថានភាពដេកស្ងៀម",
+        "collocation": "lie dormant; a dormant seed / virus",
+        "example": "The seeds can remain dormant in dry soil for years until the first heavy rains arrive."
+      },
+      {
+        "word": "metabolism",
+        "pos": "n.",
+        "meaning": "the chemical processes that change food into energy in the body",
+        "km": "ការរំលាយអាហារក្នុងកោសិកា",
+        "collocation": "a fast / slow metabolism; the body's metabolism",
+        "example": "Small animals usually have a faster metabolism than large ones, so they need to eat more often."
+      },
+      {
+        "word": "germinate",
+        "pos": "v.",
+        "meaning": "to begin to grow from a seed",
+        "km": "ដុះពន្លក",
+        "collocation": "seeds germinate; germinate in spring",
+        "example": "The seeds will only germinate if the soil is warm enough and receives enough water."
+      },
+      {
+        "word": "herbivore",
+        "pos": "n.",
+        "meaning": "an animal that eats only plants",
+        "km": "សត្វស៊ីស្មៅ",
+        "collocation": "a large herbivore; herbivores feed on grass",
+        "example": "Each herbivore in the grassland, from rabbits to elephants, depends on plants for all of its energy."
+      },
+      {
+        "word": "nocturnal",
+        "pos": "adj.",
+        "meaning": "active at night rather than during the day",
+        "km": "ដែលសកម្មពេលយប់",
+        "collocation": "nocturnal animals / habits",
+        "example": "Bats are nocturnal and use sound to find insects in the dark."
+      }
+    ]
+  },
+  {
+    "topic": "Earth science and geology",
+    "topicKm": "វិទ្យាសាស្ត្រផែនដី និងភូគព្ភសាស្ត្រ",
+    "words": [
+      {
+        "word": "magnitude",
+        "pos": "n.",
+        "meaning": "great size or importance; the strength of an earthquake",
+        "km": "កម្រិតកម្លាំង",
+        "collocation": "an earthquake of high magnitude; the magnitude of the problem",
+        "example": "An earthquake of high magnitude can damage buildings hundreds of kilometres from its centre."
+      },
+      {
+        "word": "epicentre",
+        "pos": "n.",
+        "meaning": "the point on the ground directly above where an earthquake starts",
+        "km": "ផ្ចិតរញ្ជួយដី",
+        "collocation": "near / far from the epicentre",
+        "example": "Buildings close to the epicentre suffered the worst damage, while those far away were unharmed."
+      },
+      {
+        "word": "tectonic",
+        "pos": "adj.",
+        "meaning": "relating to the movement of the large plates of the Earth's crust",
+        "km": "ទាក់ទងនឹងចលនាបន្ទះផែនដី",
+        "collocation": "tectonic plates / activity / movement",
+        "example": "Earthquakes often occur where two tectonic plates meet and push against each other."
+      },
+      {
+        "word": "volcanic",
+        "pos": "adj.",
+        "meaning": "relating to or produced by a volcano",
+        "km": "ទាក់ទងនឹងភ្នំភ្លើង",
+        "collocation": "volcanic ash / eruption / activity",
+        "example": "Volcanic ash can travel thousands of kilometres and disrupt air travel across a whole region."
+      },
+      {
+        "word": "basalt",
+        "pos": "n.",
+        "meaning": "a hard, dark rock formed from cooled lava",
+        "km": "ថ្មបាសាល់",
+        "collocation": "basalt rock / columns",
+        "example": "The plateau is covered with basalt, a dark rock formed when lava cooled long ago."
+      },
+      {
+        "word": "strata",
+        "pos": "n.",
+        "meaning": "layers of rock lying one above another",
+        "km": "ស្រទាប់ថ្ម",
+        "collocation": "rock strata; geological strata; layers of strata",
+        "example": "Geologists read the strata in a cliff like pages of a book to learn about the Earth's past."
+      },
+      {
+        "word": "magma",
+        "pos": "n.",
+        "meaning": "hot liquid rock beneath the surface of the Earth",
+        "km": "ថ្មរលាយក្តៅ",
+        "collocation": "molten magma; magma chamber",
+        "example": "When magma reaches the surface through a volcano, it is called lava."
+      },
+      {
+        "word": "seismic",
+        "pos": "adj.",
+        "meaning": "relating to earthquakes or the vibrations of the ground",
+        "km": "ទាក់ទងនឹងរញ្ជួយដី",
+        "collocation": "seismic activity / waves / zone",
+        "example": "Instruments placed around the volcano record seismic activity and warn scientists of a possible eruption."
+      },
+      {
+        "word": "mineral",
+        "pos": "n.",
+        "meaning": "a natural solid substance found in the ground",
+        "km": "រ៉ែ",
+        "collocation": "mineral deposits / resources; rich in minerals",
+        "example": "The mountains in the north are rich in minerals, including copper and gold."
+      },
+      {
+        "word": "crust",
+        "pos": "n.",
+        "meaning": "the hard outer layer of the Earth",
+        "km": "សំបកផែនដី",
+        "collocation": "the Earth's crust; continental crust",
+        "example": "The Earth's crust is thinner under the oceans than under the continents."
+      },
+      {
+        "word": "topography",
+        "pos": "n.",
+        "meaning": "the shape and physical features of an area of land, such as hills and valleys",
+        "km": "សណ្ឋានដី",
+        "collocation": "the local topography; flat / hilly / rugged topography",
+        "example": "The flat topography of the delta means that floodwater spreads slowly across a very wide area."
+      },
+      {
+        "word": "fault",
+        "pos": "n.",
+        "meaning": "a long crack in the Earth's crust where rocks can move",
+        "km": "ស្នាមប្រេះផែនដី",
+        "collocation": "an earthquake fault; a fault line",
+        "example": "The city lies close to a major fault, so buildings there must be designed to resist earthquakes."
+      },
+      {
+        "word": "tsunami",
+        "pos": "n.",
+        "meaning": "a huge sea wave caused by an earthquake under the sea",
+        "km": "រលកស៊ូណាមិ",
+        "collocation": "a tsunami warning; a tsunami hits the coast",
+        "example": "A tsunami warning system gives coastal villages precious time to move to higher ground."
+      },
+      {
+        "word": "basin",
+        "pos": "n.",
+        "meaning": "a large area of land drained by a river system",
+        "km": "អាងទន្លេ",
+        "collocation": "a river basin; the Mekong basin",
+        "example": "Millions of people in the Mekong basin depend on the river for water, fish and farming."
+      },
+      {
+        "word": "delta",
+        "pos": "n.",
+        "meaning": "a flat area where a river splits before reaching the sea",
+        "km": "ដីសណ្តទន្លេ",
+        "collocation": "a river delta; the Mekong Delta",
+        "example": "The delta is formed by sediment that the river drops as it slows down near the sea."
+      },
+      {
+        "word": "permafrost",
+        "pos": "n.",
+        "meaning": "ground that stays frozen all year round",
+        "km": "ដីកកអចិន្ត្រៃយ៍",
+        "collocation": "melting permafrost; Arctic permafrost",
+        "example": "As the permafrost thaws, large amounts of trapped gas are released into the atmosphere."
+      },
+      {
+        "word": "weathering",
+        "pos": "n.",
+        "meaning": "the breaking down of rock by rain, wind, ice and heat",
+        "km": "ការកំទេចថ្មដោយធាតុអាកាស",
+        "collocation": "chemical / physical weathering",
+        "example": "Weathering slowly breaks large rocks into smaller pieces that eventually become soil."
+      },
+      {
+        "word": "mantle",
+        "pos": "n.",
+        "meaning": "the thick layer of hot rock between the crust and the core of the Earth",
+        "km": "ស្រទាប់ក្រោមសំបកផែនដី",
+        "collocation": "the Earth's mantle; the upper mantle",
+        "example": "Heat from the mantle slowly moves the plates of the crust above it."
+      },
+      {
+        "word": "bedrock",
+        "pos": "n.",
+        "meaning": "solid rock under the soil",
+        "km": "ថ្មរឹងក្រោមដី",
+        "collocation": "dig down to the bedrock; solid bedrock",
+        "example": "Tall buildings in the city are built on bedrock to keep them stable during earthquakes."
+      },
+      {
+        "word": "aquifer",
+        "pos": "n.",
+        "meaning": "a layer of rock underground that holds water",
+        "km": "ស្រទាប់ទឹកក្រោមដី",
+        "collocation": "an underground aquifer; drain an aquifer",
+        "example": "Pumping too much water from the aquifer can cause the ground above it to sink."
+      }
+    ]
+  },
+  {
+    "topic": "History and archaeology",
+    "topicKm": "ប្រវត្តិសាស្ត្រ និងបុរាណវិទ្យា",
+    "words": [
+      {
+        "word": "tomb",
+        "pos": "n.",
+        "meaning": "a place, often of stone, where a dead person is buried",
+        "km": "ផ្នូរ",
+        "collocation": "an ancient tomb; the tomb of a king",
+        "example": "The tomb of the king contained gold jewellery, weapons and pottery for use in the next life."
+      },
+      {
+        "word": "excavate",
+        "pos": "v.",
+        "meaning": "to dig in the ground carefully to find old objects",
+        "km": "ជីករកវត្ថុបុរាណ",
+        "collocation": "excavate a site / tomb; excavated remains",
+        "example": "Teams of archaeologists excavate the temple grounds each dry season to uncover the old walls."
+      },
+      {
+        "word": "monarchy",
+        "pos": "n.",
+        "meaning": "a system of government headed by a king or queen",
+        "km": "របបរាជាធិបតេយ្យ",
+        "collocation": "an absolute / constitutional monarchy",
+        "example": "Cambodia is a constitutional monarchy, in which the king has a mostly ceremonial role."
+      },
+      {
+        "word": "citadel",
+        "pos": "n.",
+        "meaning": "a strong fortress built to protect a city",
+        "km": "បន្ទាយ",
+        "collocation": "a hilltop citadel; the citadel walls",
+        "example": "The citadel on the hill gave the ruler a clear view of any army that approached the city."
+      },
+      {
+        "word": "relic",
+        "pos": "n.",
+        "meaning": "an old object or custom that survives from the past",
+        "km": "កេរដំណែលពីអតីតកាល (វត្ថុ ឬទំនៀមចាស់)",
+        "collocation": "a relic of the past; a religious relic",
+        "example": "The old stone bridge is a relic of the period when the town was an important trading centre."
+      },
+      {
+        "word": "conquest",
+        "pos": "n.",
+        "meaning": "the taking of a place or people by force",
+        "km": "ការវាយដណ្តើមយក",
+        "collocation": "the conquest of a country; military conquest",
+        "example": "After the conquest of the northern kingdom, the empire doubled in size within a single generation."
+      },
+      {
+        "word": "scribe",
+        "pos": "n.",
+        "meaning": "a person whose job was to copy documents by hand",
+        "km": "អ្នកចម្លងសរសេរ",
+        "collocation": "a medieval scribe; a royal scribe",
+        "example": "Before printing was invented, a scribe had to copy every book by hand, which took months."
+      },
+      {
+        "word": "chronicle",
+        "pos": "n.",
+        "meaning": "a written record of events in the order they happened",
+        "km": "កំណត់ហេតុប្រវត្តិសាស្ត្រ",
+        "collocation": "a royal chronicle; a chronicle of events",
+        "example": "The royal chronicle records the wars, the harvests and the building projects of each king."
+      },
+      {
+        "word": "shrine",
+        "pos": "n.",
+        "meaning": "a holy place connected with a god or a holy person",
+        "km": "ទីសក្ការៈ",
+        "collocation": "visit / build a shrine; a Buddhist shrine",
+        "example": "Pilgrims travel long distances to visit the shrine and make offerings at its altar."
+      },
+      {
+        "word": "colonial",
+        "pos": "adj.",
+        "meaning": "relating to a country that rules another country",
+        "km": "ទាក់ទងនឹងអាណានិគម",
+        "collocation": "colonial rule / period / administration",
+        "example": "During the colonial period, many railways and ports were built mainly to carry raw materials abroad."
+      },
+      {
+        "word": "feudal",
+        "pos": "adj.",
+        "meaning": "relating to a system in which lords gave land in return for service",
+        "km": "សក្តិភូមិ",
+        "collocation": "a feudal system / society / lord",
+        "example": "Under the feudal system, peasants worked the land and gave a share of the harvest to their lord."
+      },
+      {
+        "word": "mural",
+        "pos": "n.",
+        "meaning": "a painting made directly on a wall",
+        "km": "គំនូរជញ្ជាំង",
+        "collocation": "paint a mural; ancient wall murals",
+        "example": "A faded mural on the temple wall shows scenes from the daily life of the people."
+      },
+      {
+        "word": "burial",
+        "pos": "n.",
+        "meaning": "the act of putting a dead body in the ground",
+        "km": "ការបញ្ចុះសព",
+        "collocation": "a burial site / ground / mound; ancient burial",
+        "example": "Jewellery placed in the grave at the time of burial suggests that the person was a leader of the community."
+      },
+      {
+        "word": "nomadic",
+        "pos": "adj.",
+        "meaning": "moving from place to place instead of living in one home",
+        "km": "ដែលរស់នៅពនេចរ",
+        "collocation": "a nomadic people / lifestyle / tribe",
+        "example": "The nomadic herders travelled with their animals across the grasslands in search of fresh grass."
+      },
+      {
+        "word": "pottery",
+        "pos": "n.",
+        "meaning": "pots and other objects made from baked clay",
+        "km": "គ្រឿងស្មូន",
+        "collocation": "fragments of pottery; ancient pottery",
+        "example": "Fragments of pottery are useful to archaeologists because styles of decoration changed over time."
+      },
+      {
+        "word": "predecessor",
+        "pos": "n.",
+        "meaning": "a person or thing that came before another in a role",
+        "km": "អ្នកកាន់តំណែងមុន",
+        "collocation": "a predecessor of / to; his predecessor as king",
+        "example": "The new king continued the building projects that his predecessor had begun."
+      },
+      {
+        "word": "uprising",
+        "pos": "n.",
+        "meaning": "a time when many people rise up against those in power",
+        "km": "ការបះបោរ",
+        "collocation": "a peasant uprising; crush an uprising",
+        "example": "A peasant uprising broke out after the king raised taxes for the third year in a row."
+      },
+      {
+        "word": "decipher",
+        "pos": "v.",
+        "meaning": "to work out the meaning of old or unclear writing",
+        "km": "បកស្រាយអក្សរបុរាណ",
+        "collocation": "decipher a code / inscription / handwriting",
+        "example": "Scholars took years to decipher the ancient script carved on the stone."
+      },
+      {
+        "word": "epoch",
+        "pos": "n.",
+        "meaning": "a long period of history marked by important events or changes",
+        "km": "សម័យកាលប្រវត្តិសាស្ត្រ",
+        "collocation": "mark the start of an epoch; a new epoch",
+        "example": "The arrival of metal tools marked the start of a new epoch in the history of the region."
+      },
+      {
+        "word": "millennium",
+        "pos": "n.",
+        "meaning": "a period of one thousand years",
+        "km": "សហស្សវត្សរ៍",
+        "collocation": "the first millennium BC; the third millennium",
+        "example": "The Angkor period is traditionally dated from the year 802, near the end of the first millennium AD."
+      }
+    ]
+  },
+  {
+    "topic": "Language and communication",
+    "topicKm": "ភាសា និងការប្រាស្រ័យទាក់ទង",
+    "words": [
+      {
+        "word": "lingua franca",
+        "pos": "phr.",
+        "meaning": "a shared language used by people whose first languages are different",
+        "km": "ភាសាកណ្តាលសម្រាប់ទំនាក់ទំនង",
+        "collocation": "serve as a lingua franca; a global lingua franca",
+        "example": "English serves as the lingua franca of ASEAN, allowing officials from different member states to work together."
+      },
+      {
+        "word": "euphemism",
+        "pos": "n.",
+        "meaning": "a mild word used instead of one that seems rude or sad",
+        "km": "ពាក្យនិយាយស្លូតបូត",
+        "collocation": "use a euphemism for sth; a polite euphemism",
+        "example": "\"Passed away\" is a common euphemism for \"died\" in formal English."
+      },
+      {
+        "word": "syntax",
+        "pos": "n.",
+        "meaning": "the rules for how words are put in order in sentences",
+        "km": "វាក្យសម្ព័ន្ធ",
+        "collocation": "English syntax; the syntax of a sentence",
+        "example": "Khmer and English differ greatly in syntax, so learners must practise the order of words in a sentence."
+      },
+      {
+        "word": "idiom",
+        "pos": "n.",
+        "meaning": "a fixed expression whose meaning is not clear from its words",
+        "km": "សំនួនវោហារ (ពាក្យទំនៀម)",
+        "collocation": "a common idiom; an English idiom; use an idiom",
+        "example": "The idiom \"break the ice\" means to help people feel relaxed when they first meet."
+      },
+      {
+        "word": "linguistic",
+        "pos": "adj.",
+        "meaning": "relating to language or the study of language",
+        "km": "ទាក់ទងនឹងភាសាសាស្ត្រ",
+        "collocation": "linguistic diversity / skills / research",
+        "example": "The region has great linguistic diversity, with more than a hundred languages spoken by its people."
+      },
+      {
+        "word": "vernacular",
+        "pos": "n.",
+        "meaning": "the everyday language of ordinary people in a place",
+        "km": "ភាសាប្រចាំតំបន់",
+        "collocation": "in the vernacular; the local vernacular",
+        "example": "Medieval writers began to use the vernacular instead of Latin so that ordinary people could read their work."
+      },
+      {
+        "word": "connotation",
+        "pos": "n.",
+        "meaning": "a feeling or idea that a word suggests besides its meaning",
+        "km": "អត្ថន័យបង្កប់",
+        "collocation": "a positive / negative connotation; carry connotations",
+        "example": "The word \"cheap\" has a negative connotation in English, while \"inexpensive\" sounds more neutral."
+      },
+      {
+        "word": "jargon",
+        "pos": "n.",
+        "meaning": "special words used by a profession that others find hard",
+        "km": "ពាក្យបច្ចេកទេសវិជ្ជាជីវៈ",
+        "collocation": "legal / medical jargon; avoid jargon",
+        "example": "Official documents should avoid jargon so that ordinary citizens can understand their rights."
+      },
+      {
+        "word": "slang",
+        "pos": "n.",
+        "meaning": "very informal words used mostly in speech by certain groups",
+        "km": "ពាក្យក្រៅផ្លូវការ (ភាសាផ្សារ)",
+        "collocation": "teenage slang; a slang term / expression",
+        "example": "Slang changes quickly, and a word popular among students one year may sound old-fashioned the next."
+      },
+      {
+        "word": "articulate",
+        "pos": "adj.",
+        "meaning": "able to express ideas clearly and effectively",
+        "km": "ដែលនិយាយបានច្បាស់លាស់",
+        "collocation": "an articulate speaker; highly articulate",
+        "example": "An articulate speaker can explain a difficult idea so that everyone in the room understands it."
+      },
+      {
+        "word": "proverb",
+        "pos": "n.",
+        "meaning": "a short, well-known saying that gives advice",
+        "km": "សុភាសិត",
+        "collocation": "an old / popular proverb; as the proverb says",
+        "example": "The proverb \"practice makes perfect\" is often quoted by teachers of language."
+      },
+      {
+        "word": "implicit",
+        "pos": "adj.",
+        "meaning": "suggested but not stated directly",
+        "km": "ដែលបង្កប់ន័យ",
+        "collocation": "an implicit message / criticism; implicit in sth",
+        "example": "There was an implicit warning in the speaker's tone, even though she said nothing directly."
+      },
+      {
+        "word": "ambiguous",
+        "pos": "adj.",
+        "meaning": "having more than one possible meaning",
+        "km": "មានអត្ថន័យច្រើនន័យ",
+        "collocation": "an ambiguous statement / answer / phrase",
+        "example": "The headline was ambiguous, and readers disagreed about whether the minister had resigned or been dismissed."
+      },
+      {
+        "word": "lexical",
+        "pos": "adj.",
+        "meaning": "relating to the words of a language",
+        "km": "ទាក់ទងនឹងវាក្យសព្ទ",
+        "collocation": "lexical resource / range; a lexical item",
+        "example": "Examiners give higher marks to candidates who show a wide lexical range in their essays."
+      },
+      {
+        "word": "fluency",
+        "pos": "n.",
+        "meaning": "the ability to speak or write smoothly and easily",
+        "km": "ភាពស្ទាត់ក្នុងការនិយាយ ឬសរសេរ",
+        "collocation": "fluency and accuracy; achieve fluency in a language",
+        "example": "In the speaking test, fluency matters as much as grammar, so speak without long pauses."
+      },
+      {
+        "word": "intonation",
+        "pos": "n.",
+        "meaning": "the rise and fall of the voice when speaking",
+        "km": "សំនៀង",
+        "collocation": "rising / falling intonation; the intonation of a question",
+        "example": "In English, a rising intonation at the end of a sentence often shows that it is a question."
+      },
+      {
+        "word": "colloquial",
+        "pos": "adj.",
+        "meaning": "suitable for ordinary, informal conversation",
+        "km": "ក្នុងភាសានិយាយប្រចាំថ្ងៃ",
+        "collocation": "colloquial English / language / expression",
+        "example": "Colloquial expressions are fine with friends but should be avoided in a formal academic essay."
+      },
+      {
+        "word": "eloquent",
+        "pos": "adj.",
+        "meaning": "using beautiful, powerful language that moves people",
+        "km": "មានវោហារ ពូកែថ្លែង",
+        "collocation": "an eloquent speech / speaker",
+        "example": "The minister gave an eloquent speech that moved many members of the audience."
+      },
+      {
+        "word": "subtitle",
+        "pos": "n.",
+        "meaning": "words shown at the bottom of a film that give what is said",
+        "km": "អក្សររត់ក្រោមវីដេអូ",
+        "collocation": "English subtitles; watch with subtitles",
+        "example": "Watching films with English subtitles is a good way to improve listening and reading together."
+      },
+      {
+        "word": "verbal",
+        "pos": "adj.",
+        "meaning": "using spoken words, rather than writing, actions or gestures",
+        "km": "ដោយពាក្យសម្ដី",
+        "collocation": "verbal communication / skills / instructions",
+        "example": "Verbal communication is only part of a message, because gestures and facial expressions add meaning."
+      }
+    ]
+  },
+  {
+    "topic": "Economics and development",
+    "topicKm": "សេដ្ឋសាស្ត្រ និងការអភិវឌ្ឍ",
+    "words": [
+      {
+        "word": "privatise",
+        "pos": "v.",
+        "meaning": "to sell a state-owned company to private owners",
+        "km": "ធ្វើឯកជនភាវូបនីយកម្ម",
+        "collocation": "privatise an industry / a service",
+        "example": "The government decided to privatise the national airline in order to reduce its debts."
+      },
+      {
+        "word": "devalue",
+        "pos": "v.",
+        "meaning": "to reduce the value of a currency against others",
+        "km": "បន្ថយតម្លៃរូបិយប័ណ្ណ",
+        "collocation": "devalue the currency",
+        "example": "The country chose to devalue its currency to make its exports cheaper for foreign buyers."
+      },
+      {
+        "word": "stagnation",
+        "pos": "n.",
+        "meaning": "a long period with no growth or progress",
+        "km": "ភាពទ្រឹងទ្រង់",
+        "collocation": "economic stagnation; a period of stagnation",
+        "example": "Years of stagnation left wages almost unchanged, while the cost of living continued to climb."
+      },
+      {
+        "word": "microcredit",
+        "pos": "n.",
+        "meaning": "very small loans given to poor people to start a business",
+        "km": "ឥណទានខ្នាតតូច",
+        "collocation": "microcredit schemes / programmes",
+        "example": "Microcredit has allowed many village women to buy equipment and start small businesses."
+      },
+      {
+        "word": "remunerate",
+        "pos": "v.",
+        "meaning": "to pay someone for work or a service",
+        "km": "ផ្តល់ថ្លៃឈ្នួល",
+        "collocation": "be well remunerated; remunerate staff",
+        "example": "Employees who work long hours should be fairly remunerated for their extra effort."
+      },
+      {
+        "word": "impoverished",
+        "pos": "adj.",
+        "meaning": "very poor",
+        "km": "ក្រីក្រខ្លាំង",
+        "collocation": "impoverished families / regions",
+        "example": "Aid was directed to the most impoverished districts, where many families lacked clean water."
+      },
+      {
+        "word": "sluggish",
+        "pos": "adj.",
+        "meaning": "slow and weak, with little activity",
+        "km": "យឺតយ៉ាវ",
+        "collocation": "sluggish growth / demand / economy",
+        "example": "Sluggish growth in exports slowed the recovery of the economy after the crisis."
+      },
+      {
+        "word": "exorbitant",
+        "pos": "adj.",
+        "meaning": "much too high, used of a price or cost",
+        "km": "ថ្លៃហួសហេតុ",
+        "collocation": "exorbitant prices / fees / rents",
+        "example": "Exorbitant rents in the capital force many low-paid workers to live far from their jobs."
+      },
+      {
+        "word": "usury",
+        "pos": "n.",
+        "meaning": "the practice of lending money at a very high rate of interest",
+        "km": "ការឱ្យខ្ចីការប្រាក់ខ្ពស់",
+        "collocation": "ban / prohibit usury; charge usury",
+        "example": "Laws against usury protect poor borrowers from lenders who demand unfair rates of interest."
+      },
+      {
+        "word": "bailout",
+        "pos": "n.",
+        "meaning": "financial help given to a failing company or country",
+        "km": "ជំនួយសង្គ្រោះហិរញ្ញវត្ថុ",
+        "collocation": "a government bailout; seek a bailout",
+        "example": "Several banks needed a bailout from the government to avoid collapse during the financial crisis."
+      },
+      {
+        "word": "prosperity",
+        "pos": "n.",
+        "meaning": "a state of being successful and having plenty of money",
+        "km": "វិបុលភាព",
+        "collocation": "economic prosperity; peace and prosperity",
+        "example": "The trade routes brought prosperity to the port city and made its merchants very wealthy."
+      },
+      {
+        "word": "stimulate",
+        "pos": "v.",
+        "meaning": "to make something grow or become more active",
+        "km": "ជំរុញ",
+        "collocation": "stimulate growth / the economy / demand",
+        "example": "Lower taxes on small businesses are intended to stimulate the economy and create new jobs."
+      },
+      {
+        "word": "disparity",
+        "pos": "n.",
+        "meaning": "a big and often unfair difference between things",
+        "km": "ភាពខុសគ្នាធំ",
+        "collocation": "a disparity between A and B; income disparity",
+        "example": "There is a wide disparity in income between people living in cities and those in remote villages."
+      },
+      {
+        "word": "per capita",
+        "pos": "phr.",
+        "meaning": "for each person in a country or group",
+        "km": "ក្នុងមនុស្សម្នាក់",
+        "collocation": "income per capita; per capita consumption",
+        "example": "Income per capita rose steadily over the decade, although the rise was uneven across regions."
+      },
+      {
+        "word": "arable",
+        "pos": "adj.",
+        "meaning": "suitable for growing crops",
+        "km": "សមស្របដាំដុះ",
+        "collocation": "arable land / farming",
+        "example": "Only a small share of the country is arable, so farmers must use their land very carefully."
+      },
+      {
+        "word": "volatile",
+        "pos": "adj.",
+        "meaning": "likely to change suddenly and by a large amount",
+        "km": "មិនស្ថិរភាព",
+        "collocation": "volatile prices / markets; a volatile situation",
+        "example": "Oil prices are volatile, and a sudden fall can damage the budgets of exporting countries."
+      },
+      {
+        "word": "macroeconomic",
+        "pos": "adj.",
+        "meaning": "relating to a country's whole economy",
+        "km": "ម៉ាក្រូសេដ្ឋកិច្ច",
+        "collocation": "macroeconomic policy / stability",
+        "example": "Stable prices and low debt are the main goals of macroeconomic policy."
+      },
+      {
+        "word": "incentive",
+        "pos": "n.",
+        "meaning": "something that encourages people to do something",
+        "km": "ការលើកទឹកចិត្ត",
+        "collocation": "offer / provide an incentive; a tax incentive",
+        "example": "Tax incentives encourage companies to invest in factories in the poorer provinces."
+      },
+      {
+        "word": "affluent",
+        "pos": "adj.",
+        "meaning": "having a lot of money and a comfortable way of life",
+        "km": "មានទ្រព្យសម្បត្តិច្រើន",
+        "collocation": "an affluent society / neighbourhood",
+        "example": "In affluent societies, people spend a smaller share of their income on food than in poorer ones."
+      },
+      {
+        "word": "gross domestic product",
+        "pos": "phr.",
+        "meaning": "the total value of goods and services a country produces in a year",
+        "km": "ផលិតផលក្នុងស្រុកសរុប",
+        "collocation": "GDP growth; gross domestic product per head",
+        "example": "Gross domestic product grew steadily during the decade, led by tourism and construction."
+      }
+    ]
+  },
+  {
+    "topic": "Sociology and population",
+    "topicKm": "សង្គមវិទ្យា និងប្រជាជន",
+    "words": [
+      {
+        "word": "demographic",
+        "pos": "adj.",
+        "meaning": "relating to the make-up of a population, such as age and sex",
+        "km": "ទាក់ទងនឹងប្រជាសាស្ត្រ",
+        "collocation": "demographic change / data / trends",
+        "example": "Demographic change, such as a fall in the birth rate, will shape the labour market in coming decades."
+      },
+      {
+        "word": "patriarchal",
+        "pos": "adj.",
+        "meaning": "controlled by men, with men holding most power",
+        "km": "បិតាធិបតេយ្យ",
+        "collocation": "a patriarchal society / system",
+        "example": "In a patriarchal society, men usually hold most of the positions of power in politics and business."
+      },
+      {
+        "word": "ageing",
+        "pos": "adj.",
+        "meaning": "becoming older, used of a population or group",
+        "km": "ដែលកំពុងចាស់",
+        "collocation": "an ageing population / society",
+        "example": "An ageing population means fewer workers must support a growing number of retired people."
+      },
+      {
+        "word": "egalitarian",
+        "pos": "adj.",
+        "meaning": "believing in or based on equal rights and chances for all people",
+        "km": "សមភាពនិយម",
+        "collocation": "an egalitarian society / system",
+        "example": "The Nordic countries are often described as egalitarian because income differences there are small."
+      },
+      {
+        "word": "xenophobia",
+        "pos": "n.",
+        "meaning": "fear or dislike of people from other countries",
+        "km": "ការស្អប់ខ្លាចជនបរទេស",
+        "collocation": "xenophobia and racism; rising xenophobia",
+        "example": "Leaders must speak out against xenophobia, which can divide communities and lead to violence."
+      },
+      {
+        "word": "marginalise",
+        "pos": "v.",
+        "meaning": "to treat a group as unimportant and push it to the edge of society",
+        "km": "ធ្វើឱ្យនៅគែមសង្គម",
+        "collocation": "marginalise minorities; feel marginalised",
+        "example": "Poor transport can marginalise people in remote villages, cutting them off from schools and jobs."
+      },
+      {
+        "word": "ethnicity",
+        "pos": "n.",
+        "meaning": "belonging to a particular national or cultural group",
+        "km": "ជាតិពន្ធុ",
+        "collocation": "of mixed ethnicity; ethnicity and religion",
+        "example": "The census asks every household about its language, religion and ethnicity."
+      },
+      {
+        "word": "conformity",
+        "pos": "n.",
+        "meaning": "behaviour that follows the usual rules or ideas of a group",
+        "km": "ការធ្វើតាមបទដ្ឋាន",
+        "collocation": "social conformity; pressure towards conformity",
+        "example": "Teenagers often feel strong pressure towards conformity and fear being different from their friends."
+      },
+      {
+        "word": "exodus",
+        "pos": "n.",
+        "meaning": "a large number of people leaving a place at the same time",
+        "km": "ការចាកចេញជាបណ្តុំធំក្នុងពេលតែមួយ",
+        "collocation": "a mass exodus; the exodus from rural areas",
+        "example": "After the factory closed, there was a mass exodus of young people from the town in search of work."
+      },
+      {
+        "word": "deviance",
+        "pos": "n.",
+        "meaning": "behaviour that is different from what society accepts",
+        "km": "ឥរិយាបថខុសបទដ្ឋាន",
+        "collocation": "social deviance; deviance from the norm",
+        "example": "Sociologists study deviance to understand how societies decide which behaviour is acceptable."
+      },
+      {
+        "word": "birth rate",
+        "pos": "phr.",
+        "meaning": "the number of babies born each year per thousand people",
+        "km": "អត្រាកំណើត",
+        "collocation": "a falling / high birth rate",
+        "example": "As women gained access to education, the birth rate fell in most countries in the region."
+      },
+      {
+        "word": "socialise",
+        "pos": "v.",
+        "meaning": "to mix with other people in a friendly way",
+        "km": "ជួបជុំសេពគប់",
+        "collocation": "socialise with friends / colleagues",
+        "example": "Children learn to socialise with others at school, where they must share, wait and cooperate."
+      },
+      {
+        "word": "nuclear family",
+        "pos": "phr.",
+        "meaning": "a family of two parents and their children only",
+        "km": "គ្រួសារតូច",
+        "collocation": "the traditional nuclear family",
+        "example": "In some countries, the nuclear family is becoming more common than the extended family living together."
+      },
+      {
+        "word": "homelessness",
+        "pos": "n.",
+        "meaning": "the condition of having no home",
+        "km": "ភាពគ្មានទីជម្រក",
+        "collocation": "youth homelessness; tackle homelessness",
+        "example": "Rising rents in the capital have contributed to a growth in homelessness among low-paid workers."
+      },
+      {
+        "word": "cohabit",
+        "pos": "v.",
+        "meaning": "to live together as partners without being married",
+        "km": "រស់នៅជាមួយគ្នាមិនទាន់រៀបការ",
+        "collocation": "cohabit with a partner; a cohabiting couple",
+        "example": "Surveys show that more couples now cohabit before marriage than in their parents' generation."
+      },
+      {
+        "word": "displace",
+        "pos": "v.",
+        "meaning": "to force people to leave their home",
+        "km": "ធ្វើឱ្យចាកចេញពីទីលំនៅ",
+        "collocation": "displace families / people; displaced persons",
+        "example": "The construction of the dam displaced thousands of families who had lived beside the river for generations."
+      },
+      {
+        "word": "settler",
+        "pos": "n.",
+        "meaning": "a person who goes to live in a new place, often with others",
+        "km": "អ្នកតាំងលំនៅថ្មី",
+        "collocation": "early settlers; a European settler",
+        "example": "The first settlers in the highlands cleared the forest to plant crops and build villages."
+      },
+      {
+        "word": "dependency",
+        "pos": "n.",
+        "meaning": "the state of needing someone or something for support",
+        "km": "ការពឹងផ្អែក",
+        "collocation": "the old-age dependency ratio; aid dependency",
+        "example": "The dependency ratio compares the number of children and elderly with the number of working adults."
+      },
+      {
+        "word": "fertility",
+        "pos": "n.",
+        "meaning": "the ability to have children; the average number of children a woman has",
+        "km": "កម្រិតបង្កើតកូន",
+        "collocation": "a fertility rate; declining fertility",
+        "example": "The fertility rate has fallen below the level needed to keep the population stable."
+      },
+      {
+        "word": "gender gap",
+        "pos": "phr.",
+        "meaning": "a difference between men and women in access, pay or results",
+        "km": "គម្លាតយេនឌ័រ",
+        "collocation": "close / narrow the gender gap; the gender pay gap",
+        "example": "Free school meals helped to narrow the gender gap in school attendance in rural provinces."
+      }
+    ]
+  },
+  {
+    "topic": "Medicine and public health",
+    "topicKm": "វេជ្ជសាស្ត្រ និងសុខភាពសាធារណៈ",
+    "words": [
+      {
+        "word": "epidemiology",
+        "pos": "n.",
+        "meaning": "the study of how diseases spread and how to control them",
+        "km": "រោគរាតត្បាតវិទ្យា",
+        "collocation": "an epidemiology expert; field epidemiology",
+        "example": "Epidemiology helps health officials to trace how a disease moves from one village to the next."
+      },
+      {
+        "word": "incubation",
+        "pos": "n.",
+        "meaning": "the time between catching a disease and showing signs of it",
+        "km": "រយៈពេលភ្ញាស់មេរោគ",
+        "collocation": "an incubation period",
+        "example": "The incubation period for the virus is about five days, so people may spread it without knowing."
+      },
+      {
+        "word": "lethal",
+        "pos": "adj.",
+        "meaning": "able to cause death",
+        "km": "អាចបណ្តាលឱ្យស្លាប់",
+        "collocation": "a lethal dose / virus / weapon",
+        "example": "Even a small amount of the poison can be lethal if a child swallows it."
+      },
+      {
+        "word": "malignant",
+        "pos": "adj.",
+        "meaning": "harmful and likely to spread, as a cancer is",
+        "km": "សាហាវ",
+        "collocation": "a malignant tumour / growth",
+        "example": "A test showed that the growth was malignant, so the patient started treatment immediately."
+      },
+      {
+        "word": "tumour",
+        "pos": "n.",
+        "meaning": "a mass of cells growing in the body where it should not",
+        "km": "ដុំសាច់",
+        "collocation": "a brain tumour; remove a tumour",
+        "example": "Scans showed a small tumour, which surgeons were able to remove completely."
+      },
+      {
+        "word": "dementia",
+        "pos": "n.",
+        "meaning": "an illness, usually of old age, that harms memory and thinking",
+        "km": "ជំងឺភ្លេចភ្លាំង",
+        "collocation": "suffer from dementia; early-onset dementia",
+        "example": "As the population ages, more families must care for relatives who suffer from dementia."
+      },
+      {
+        "word": "pathogen",
+        "pos": "n.",
+        "meaning": "a tiny living thing, such as a germ, that causes disease",
+        "km": "មេរោគបង្កជំងឺ",
+        "collocation": "a harmful pathogen; a bacterial pathogen",
+        "example": "Boiling water kills most pathogens and helps to prevent illnesses such as diarrhoea."
+      },
+      {
+        "word": "immunise",
+        "pos": "v.",
+        "meaning": "to protect a person against a disease, usually by an injection",
+        "km": "ចាក់ថ្នាំបង្ការ",
+        "collocation": "immunise children against measles",
+        "example": "Health workers travelled to remote villages to immunise children against measles and polio."
+      },
+      {
+        "word": "dosage",
+        "pos": "n.",
+        "meaning": "the amount of a medicine that should be taken",
+        "km": "កម្រិតថ្នាំ",
+        "collocation": "the recommended dosage; a high / low dosage",
+        "example": "Patients should never exceed the recommended dosage, because too much of the drug can be harmful."
+      },
+      {
+        "word": "prescribe",
+        "pos": "v.",
+        "meaning": "to officially tell a patient to use a certain medicine",
+        "km": "សរសេរវេជ្ជបញ្ជា",
+        "collocation": "prescribe medication / antibiotics",
+        "example": "Doctors should prescribe antibiotics only when they are really needed, to avoid drug resistance."
+      },
+      {
+        "word": "benign",
+        "pos": "adj.",
+        "meaning": "not harmful; not cancerous, used of a growth",
+        "km": "មិនមែនមហារីក",
+        "collocation": "a benign tumour / growth; benign cells",
+        "example": "The doctor was relieved to report that the lump was benign and needed no further treatment."
+      },
+      {
+        "word": "syndrome",
+        "pos": "n.",
+        "meaning": "a group of signs that together show a medical condition",
+        "km": "ស៊ីនត្រូម",
+        "collocation": "a rare syndrome; a syndrome of symptoms",
+        "example": "The doctor explained that the syndrome causes tiredness, joint pain and poor sleep, and needs long-term care."
+      },
+      {
+        "word": "carcinogen",
+        "pos": "n.",
+        "meaning": "a substance that can cause cancer",
+        "km": "សារធាតុបង្កមហារីក",
+        "collocation": "a known carcinogen; exposure to carcinogens",
+        "example": "Tobacco smoke contains many carcinogens, which is why smoking greatly raises the risk of cancer."
+      },
+      {
+        "word": "remedy",
+        "pos": "n.",
+        "meaning": "a medicine or treatment that cures or eases an illness",
+        "km": "ថ្នាំព្យាបាល",
+        "collocation": "a traditional / herbal remedy; a remedy for",
+        "example": "Many people in rural areas still use a traditional herbal remedy for minor illnesses."
+      },
+      {
+        "word": "placebo",
+        "pos": "n.",
+        "meaning": "a harmless pill with no medicine in it, used in tests",
+        "km": "ថ្នាំបន្លំ",
+        "collocation": "a placebo effect; a placebo group",
+        "example": "In the trial, half the patients received the real drug, and the others received a placebo."
+      },
+      {
+        "word": "remission",
+        "pos": "n.",
+        "meaning": "a period when a serious illness becomes less severe",
+        "km": "ការធូរស្រាលនៃជំងឺ",
+        "collocation": "in remission; go into remission",
+        "example": "After a year of treatment, the patient's cancer went into remission, and she returned to work."
+      },
+      {
+        "word": "pathology",
+        "pos": "n.",
+        "meaning": "the study of diseases and their causes",
+        "km": "រោគវិទ្យា",
+        "collocation": "clinical pathology; a pathology report",
+        "example": "A pathology laboratory examines samples from patients to find the cause of their illness."
+      },
+      {
+        "word": "clinical",
+        "pos": "adj.",
+        "meaning": "relating to the treatment of patients or testing on patients",
+        "km": "ទាក់ទងនឹងគ្លីនិក",
+        "collocation": "a clinical trial / study; clinical practice",
+        "example": "The new drug must pass several clinical trials before it can be sold to the public."
+      },
+      {
+        "word": "preventive",
+        "pos": "adj.",
+        "meaning": "intended to stop something bad, such as illness, before it happens",
+        "km": "ដែលការពារ",
+        "collocation": "preventive medicine / care / measures",
+        "example": "Preventive care, such as regular check-ups, is cheaper than treating serious illness later."
+      },
+      {
+        "word": "transmit",
+        "pos": "v.",
+        "meaning": "to pass a disease or signal from one place or person to another",
+        "km": "ចម្លង (រោគ) / បញ្ជូន",
+        "collocation": "transmit a disease / virus; transmitted by mosquitoes",
+        "example": "Malaria is transmitted by mosquitoes, so bed nets and removing standing water reduce the risk of infection."
+      }
+    ]
+  },
+  {
+    "topic": "Ethics and technology",
+    "topicKm": "ក្រមសីលធម៌ និងបច្ចេកវិទ្យា",
+    "words": [
+      {
+        "word": "anonymity",
+        "pos": "n.",
+        "meaning": "the state of not being named or identified",
+        "km": "អនាមិកភាព",
+        "collocation": "guarantee / protect anonymity; in anonymity",
+        "example": "Participants were promised anonymity, so their names do not appear in the published report."
+      },
+      {
+        "word": "copyright",
+        "pos": "n.",
+        "meaning": "the legal right to control the copying of a book, song or film",
+        "km": "សិទ្ធិអ្នកនិពន្ធ",
+        "collocation": "protected by copyright; infringe copyright",
+        "example": "Copying a whole book without permission may break copyright law, even when it is for study."
+      },
+      {
+        "word": "piracy",
+        "pos": "n.",
+        "meaning": "illegal copying and selling of films, music or software",
+        "km": "ការលួចចម្លងខុសច្បាប់",
+        "collocation": "software piracy; combat piracy",
+        "example": "Software piracy costs developers large sums every year and discourages them from creating new products."
+      },
+      {
+        "word": "bioethics",
+        "pos": "n.",
+        "meaning": "the study of moral questions in medicine and biology",
+        "km": "ក្រមសីលធម៌ជីវសាស្ត្រ",
+        "collocation": "a bioethics committee; medical bioethics",
+        "example": "Questions about gene editing and organ transplants are central topics in bioethics."
+      },
+      {
+        "word": "consent",
+        "pos": "n.",
+        "meaning": "permission that a person freely gives for something",
+        "km": "ការយល់ព្រម",
+        "collocation": "informed consent; give / withdraw consent",
+        "example": "Researchers must obtain informed consent from all participants before collecting their personal information."
+      },
+      {
+        "word": "euthanasia",
+        "pos": "n.",
+        "meaning": "ending the life of a very ill person at their own request",
+        "km": "ការសម្លាប់ដោយក្តីមេត្តា",
+        "collocation": "legalise euthanasia; voluntary euthanasia",
+        "example": "Euthanasia is legal in a few countries, but many others ban it for moral and religious reasons."
+      },
+      {
+        "word": "regulate",
+        "pos": "v.",
+        "meaning": "to control an activity by rules or laws",
+        "km": "គ្រប់គ្រងតាមច្បាប់",
+        "collocation": "regulate an industry / the internet / prices",
+        "example": "Governments are debating how best to regulate companies that collect large amounts of personal data."
+      },
+      {
+        "word": "dilemma",
+        "pos": "n.",
+        "meaning": "a difficult choice between two things that are both bad",
+        "km": "ភាពលំបាកក្នុងការជ្រើសរើស",
+        "collocation": "face / be in a dilemma; a moral dilemma",
+        "example": "Doctors face a dilemma when a patient refuses a treatment that could save his life."
+      },
+      {
+        "word": "humane",
+        "pos": "adj.",
+        "meaning": "showing kindness and care towards people or animals",
+        "km": "មានមនុស្សធម៌",
+        "collocation": "humane treatment; a humane way",
+        "example": "Laws require that farm animals be kept and killed in a humane way."
+      },
+      {
+        "word": "cloning",
+        "pos": "n.",
+        "meaning": "the process of making an exact copy of a living thing",
+        "km": "ការចម្លងសារពាង្គកាយ",
+        "collocation": "human / animal cloning; therapeutic cloning",
+        "example": "Cloning of animals is possible today, but many people think that cloning humans would be wrong."
+      },
+      {
+        "word": "encrypt",
+        "pos": "v.",
+        "meaning": "to change data into a secret code so others cannot read it",
+        "km": "អ៊ិនគ្រីប",
+        "collocation": "encrypt data / messages / files",
+        "example": "Banks encrypt customers' details so that criminals cannot read them if they steal the files."
+      },
+      {
+        "word": "biotechnology",
+        "pos": "n.",
+        "meaning": "the use of living things to make products or improve processes",
+        "km": "ជីវបច្ចេកវិទ្យា",
+        "collocation": "agricultural biotechnology; a biotechnology firm",
+        "example": "Advances in biotechnology have produced rice varieties that tolerate floods and grow in salty soil."
+      },
+      {
+        "word": "misuse",
+        "pos": "n.",
+        "meaning": "the wrong or harmful use of something",
+        "km": "ការប្រើប្រាស់ខុស",
+        "collocation": "misuse of data / power / funds",
+        "example": "The misuse of personal data by large companies has led to calls for stricter laws."
+      },
+      {
+        "word": "intrusive",
+        "pos": "adj.",
+        "meaning": "entering someone's private life without being wanted",
+        "km": "ដែលជ្រៀតជ្រែក",
+        "collocation": "an intrusive question / advertisement",
+        "example": "Many users find constant tracking by apps intrusive, even when it is legal."
+      },
+      {
+        "word": "exploit",
+        "pos": "v.",
+        "meaning": "to use a person or situation unfairly for your own gain",
+        "km": "កេងប្រវ័ញ្ច",
+        "collocation": "exploit workers / a weakness / resources",
+        "example": "Some companies exploit workers by paying them low wages for long hours of dangerous work."
+      },
+      {
+        "word": "genetic engineering",
+        "pos": "phr.",
+        "meaning": "changing the genes of a plant or animal on purpose",
+        "km": "វិស្វកម្មហ្សែន",
+        "collocation": "genetic engineering of crops; research in genetic engineering",
+        "example": "Genetic engineering has produced crops that resist insects and need fewer chemicals."
+      },
+      {
+        "word": "deploy",
+        "pos": "v.",
+        "meaning": "to put something into use, often on a large scale",
+        "km": "ដាក់ឱ្យប្រើប្រាស់",
+        "collocation": "deploy technology / troops / software",
+        "example": "The city plans to deploy new sensors to monitor traffic and air quality in real time."
+      },
+      {
+        "word": "cyberattack",
+        "pos": "n.",
+        "meaning": "an attempt to damage or steal information from computer systems",
+        "km": "ការវាយប្រហារតាមអ៊ីនធឺណិត",
+        "collocation": "launch / suffer a cyberattack",
+        "example": "A cyberattack on the hospital's computers delayed operations and put patients' records at risk."
+      },
+      {
+        "word": "intellectual property",
+        "pos": "phr.",
+        "meaning": "ideas and creations that the law says belong to their creator",
+        "km": "ទ្រព្យសម្បត្តិបញ្ញា",
+        "collocation": "protect intellectual property; intellectual property rights",
+        "example": "Laws on intellectual property protect writers, musicians and inventors from having their work copied."
+      },
+      {
+        "word": "dehumanise",
+        "pos": "v.",
+        "meaning": "to treat people as if they had no human feelings or value",
+        "km": "ធ្វើឱ្យអស់តម្លៃមនុស្ស",
+        "collocation": "dehumanise workers / victims; a dehumanising process",
+        "example": "Critics warn that treating workers as mere numbers in a system may dehumanise the workplace."
+      }
+    ]
+  }
+]

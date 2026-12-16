@@ -1,6 +1,6 @@
 // Content rules from the design (§15). Every level's banks must pass these before a push.
 import { describe, it, expect } from "vitest";
-import { levels, banks } from "@/lib/content/files";
+import { levels, banks, scholarship } from "@/lib/content/files";
 import type { Question } from "@/types/content";
 
 const MIN = { grammar: 120, vocabulary: 90, reading: 10 };
@@ -105,10 +105,53 @@ describe("across all levels", () => {
   it("no word appears twice (case-insensitive)", () => {
     const seen = new Map<string, string>();
     const dup: string[] = [];
-    for (const l of levels) for (const w of banks[l.slug].words) {
+    for (const l of levels) for (const w of [...banks[l.slug].words, ...banks[l.slug].testWords.flatMap((s) => s.words)]) {
       const k = w.word.toLowerCase();
       if (seen.has(k)) dup.push(`${w.word} (${seen.get(k)} and ${l.id})`); else seen.set(k, l.id);
     }
     expect(dup).toEqual([]);
+  });
+
+  it("TOEFL & IELTS word sets have a topic, 20 complete words, phrases, and an example with the word", () => {
+    const errors: string[] = [];
+    for (const l of levels) banks[l.slug].testWords.forEach((s, i) => {
+      const at = `${l.id} TOEFL & IELTS set ${i + 1}`;
+      if (!s.topic?.trim() || !/[\u1780-\u17FF]/.test(s.topicKm ?? "")) errors.push(`${at}: needs a topic and a Khmer topic`);
+      if (s.words.length !== 20) errors.push(`${at}: needs 20 words (has ${s.words.length})`);
+      const meanings = new Set<string>();
+      s.words.forEach((w) => {
+        for (const k of ["word", "pos", "meaning", "km", "example", "collocation"] as const) if (!w[k]?.trim()) errors.push(`${at} ${w.word}: missing ${k}`);
+        if (w.example && !text(w.example).includes(w.word.toLowerCase())) errors.push(`${at} ${w.word}: example does not contain the word`);
+        if (meanings.has(w.meaning)) errors.push(`${at} ${w.word}: same meaning as another word (the quiz needs distinct options)`);
+        meanings.add(w.meaning);
+      });
+    });
+    expect(errors).toEqual([]);
+  });
+});
+
+describe("scholarship tests", () => {
+  it("have unique ids and 15 grammar (5 B1, 5 B2, 5 C1), 15 vocabulary and 2 passages × 10 good questions", () => {
+    const errors: string[] = [];
+    const ids = new Set<string>();
+    scholarship.forEach((t) => {
+      if (ids.has(t.id)) errors.push(`${t.id}: duplicate test id`);
+      ids.add(t.id);
+      const itemIds = [...t.grammar, ...t.vocabulary].map((x) => x.id).concat(t.reading.map((p) => p.id));
+      if (new Set(itemIds).size !== itemIds.length) errors.push(`${t.id}: duplicate item ids`);
+      if (t.grammar.length !== 15) errors.push(`${t.id}: needs 15 grammar items`);
+      for (const L of ["B1", "B2", "C1"]) if (t.grammar.filter((x) => x.level === L).length !== 5) errors.push(`${t.id}: needs 5 ${L} grammar items`);
+      if (t.vocabulary.length !== 15) errors.push(`${t.id}: needs 15 vocabulary items`);
+      if (t.reading.length !== 2) errors.push(`${t.id}: needs 2 passages`);
+      [...t.grammar, ...t.vocabulary].forEach((x) => { if (!x.tag?.trim()) errors.push(`${x.id}: no tag`); });
+      checkQuestions(`${t.id} grammar`, t.grammar, errors);
+      checkQuestions(`${t.id} vocabulary`, t.vocabulary, errors);
+      t.reading.forEach((p) => {
+        if (p.questions.length !== 10) errors.push(`${p.id}: needs 10 questions`);
+        if (!p.passage.includes('<span class="pn">[1]</span>')) errors.push(`${p.id}: paragraphs must be numbered`);
+        checkQuestions(p.id, p.questions, errors);
+      });
+    });
+    expect(errors).toEqual([]);
   });
 });

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getLevels } from "@/lib/content";
+import { getLevels, getTestSets } from "@/lib/content";
 import { levelSummary } from "@/lib/summary";
 import { ReviewMistakes } from "./_components/ReviewMistakes";
 
@@ -7,7 +7,8 @@ export const metadata: Metadata = { title: "Review my mistakes" };
 
 export default async function ReviewPage() {
   const levels = await Promise.all((await getLevels()).map(levelSummary));
-  const withLessons = levels.filter((l) => l.units.length).map((l) => ({ slug: l.info.slug, id: l.info.id, name: l.info.name }));
+  const tests = await Promise.all(levels.map((l) => getTestSets(l.info.slug)));
+  const withLessons = levels.filter((l, i) => l.units.length || tests[i].length).map((l) => ({ slug: l.info.slug, id: l.info.id, name: l.info.name }));
   return (
     <main className="wrap">
       <h1>Review my mistakes</h1>
