@@ -49,7 +49,7 @@ describe.each(levels)("$id content", (level) => {
   it("grammar lessons have every teaching part, in the right sizes", () => {
     const errors: string[] = [];
     bank.topics.forEach((t) => {
-      if (level.slug === "b1" || level.slug === "b2") { if (!t.lesson) errors.push(`${t.id}: no teacher's lesson`); }
+      if (!t.lesson) errors.push(`${t.id}: no teacher’s lesson`);
       const l = t.lesson;
       if (!l) return;
       if (!l.idea?.trim()) errors.push(`${t.id}: lesson has no big idea`);

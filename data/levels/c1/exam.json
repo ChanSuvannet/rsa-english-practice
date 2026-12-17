@@ -1,5 +1,2637 @@
 {
-  "grammar": [],
+  "grammar": [
+    {
+      "id": "g-001",
+      "tag": "mixed-conditionals",
+      "q": "If the council had approved the new zoning plan in 2019, the site of the old market ______ a modern bus station today.",
+      "options": [
+        "would be",
+        "would have been",
+        "will be",
+        "had been"
+      ],
+      "answer": 0,
+      "why": "Past condition (<i>in 2019</i>) → present result (<i>today</i>) → <b>would be</b>. <i>would have been</i> is a past result and clashes with <i>today</i>; <i>will be</i> is real; <i>had been</i> is not a result form."
+    },
+    {
+      "id": "g-002",
+      "tag": "mixed-conditionals",
+      "q": "If the ministry ______ so short of qualified accountants, the annual accounts would have been published last March.",
+      "options": [
+        "would not be",
+        "is not",
+        "were not",
+        "has not been"
+      ],
+      "answer": 2,
+      "why": "The shortage is a present, lasting problem → unreal present <b>were not</b>; the result (<i>last March</i>) is past. <i>would</i> cannot go in the if-clause; <i>is not</i> and <i>has not been</i> are real forms."
+    },
+    {
+      "id": "g-003",
+      "tag": "mixed-conditionals",
+      "q": "If the data-sharing agreement had been signed at the summit, ASEAN members ______ health information more freely at present.",
+      "options": [
+        "would have shared",
+        "would share",
+        "will share",
+        "had shared"
+      ],
+      "answer": 1,
+      "why": "Past condition (<i>at the summit</i>) → present result (<i>at present</i>) → <b>would share</b>. <i>would have shared</i> is a past result; <i>will share</i> is real; <i>had shared</i> is not a result form."
+    },
+    {
+      "id": "g-004",
+      "tag": "mixed-conditionals",
+      "q": "If the ministry <u>had hire</u> more inspectors last year, the backlog of complaints <u>would not be</u> so <u>large</u> <u>now</u>. Which underlined part is wrong?",
+      "options": [
+        "had hire",
+        "would not be",
+        "large",
+        "now"
+      ],
+      "answer": 0,
+      "why": "The past perfect needs the past participle: <b>had hired</b>. <i>would not be … now</i> is the correct present result of a past condition."
+    },
+    {
+      "id": "g-005",
+      "tag": "mixed-conditionals",
+      "q": "If Mr Pisey ______ the senior official he is, nobody would have listened to his objections at yesterday’s meeting.",
+      "options": [
+        "had not",
+        "is not",
+        "were not",
+        "would not be"
+      ],
+      "answer": 2,
+      "why": "He is still a senior official, so the unreal present takes <b>were not</b>; the result (<i>yesterday</i>) is past. <i>had not</i> lacks a verb; <i>is not</i> is real; <i>would</i> cannot go in the if-clause."
+    },
+    {
+      "id": "g-006",
+      "tag": "mixed-conditionals",
+      "q": "The new law would have passed in the last session if more members of parliament ______ its aims, but most of them still do not.",
+      "options": [
+        "would understand",
+        "have understood",
+        "understand",
+        "understood"
+      ],
+      "answer": 3,
+      "why": "<i>most of them still do not</i> shows a present situation → unreal present <b>understood</b>, with a past result (<i>would have passed</i>). <i>would understand</i> cannot follow <i>if</i>; <i>have understood</i> and <i>understand</i> are real forms."
+    },
+    {
+      "id": "g-007",
+      "tag": "mixed-conditionals",
+      "q": "If the factory had followed the national safety code, dozens of its workers ______ in hospital now.",
+      "options": [
+        "would not have been",
+        "would not be",
+        "will not be",
+        "were not"
+      ],
+      "answer": 1,
+      "why": "Past condition → present result (<i>now</i>) → <b>would not be</b>. <i>would not have been</i> is a past result; <i>will not be</i> is real; <i>were not</i> is not a result form."
+    },
+    {
+      "id": "g-008",
+      "tag": "mixed-conditionals",
+      "q": "If the rail link from Kampong Speu had opened on schedule, commuters ______ it for more than a year by now.",
+      "options": [
+        "would be using",
+        "will have used",
+        "would use",
+        "would have been using"
+      ],
+      "answer": 3,
+      "why": "<i>for more than a year by now</i> describes a period up to the present, so the unreal result needs a perfect form: <b>would have been using</b>. <i>would be using</i> and <i>would use</i> cannot take <i>for … by now</i>; <i>will have used</i> is a real future perfect."
+    },
+    {
+      "id": "g-009",
+      "tag": "inverted-conditionals",
+      "q": "______ the auditors not spotted the error, the ministry would have paid the supplier twice.",
+      "options": [
+        "Should",
+        "Were",
+        "Had",
+        "If"
+      ],
+      "answer": 2,
+      "why": "<b>Had</b> + subject + not + V3 = If the auditors had not spotted. <i>Should</i> and <i>Were</i> cannot take a past participle here; <i>If the auditors not spotted</i> has no auxiliary."
+    },
+    {
+      "id": "g-010",
+      "tag": "inverted-conditionals",
+      "q": "______ you wish to appeal against the decision, you must do so in writing within thirty days.",
+      "options": [
+        "Had",
+        "Were",
+        "Unless",
+        "Should"
+      ],
+      "answer": 3,
+      "why": "<b>Should</b> you wish = If you wish (a possible future). <i>Had you wish</i> and <i>Were you wish</i> are wrong forms; <i>Unless</i> makes the sentence illogical."
+    },
+    {
+      "id": "g-011",
+      "tag": "inverted-conditionals",
+      "q": "______ the financial support of Japan, the new port terminal would not have been completed so quickly.",
+      "options": [
+        "Unless",
+        "Provided",
+        "Otherwise",
+        "Without"
+      ],
+      "answer": 3,
+      "why": "<b>Without</b> + noun = if there had not been. <i>Unless</i> and <i>Provided</i> need a clause; <i>Otherwise</i> cannot be followed by a noun phrase like this."
+    },
+    {
+      "id": "g-012",
+      "tag": "inverted-conditionals",
+      "q": "Were the two ministries ______ their databases, citizens would no longer have to submit the same documents twice.",
+      "options": [
+        "linked",
+        "to link",
+        "linking",
+        "have linked"
+      ],
+      "answer": 1,
+      "why": "<i>Were</i> + subject + <b>to + base verb</b> → <b>to link</b>. The other forms do not fit the pattern."
+    },
+    {
+      "id": "g-013",
+      "tag": "inverted-conditionals",
+      "q": "The grant will not be renewed ______ the organisation submits its financial report on time.",
+      "options": [
+        "provided that",
+        "unless",
+        "otherwise",
+        "but for"
+      ],
+      "answer": 1,
+      "why": "Renewal is refused only if the report is late → <b>unless</b> (= if … not). <i>provided that</i> makes the sentence illogical (the grant would be refused because the report is on time); <i>otherwise</i> must follow a complete idea; <i>but for</i> needs a noun, not a clause."
+    },
+    {
+      "id": "g-014",
+      "tag": "inverted-conditionals",
+      "q": "<u>Were</u> it not <u>for</u> the tourism sector, the province’s economy <u>will</u> be <u>far</u> weaker. Which underlined part is wrong?",
+      "options": [
+        "Were",
+        "for",
+        "will",
+        "far"
+      ],
+      "answer": 2,
+      "why": "<i>Were it not for</i> is an unreal present condition, so the result needs <b>would</b>, not <i>will</i>. <i>far weaker</i> is correct."
+    },
+    {
+      "id": "g-015",
+      "tag": "inverted-conditionals",
+      "q": "The reservoir wall must be repaired before the rainy season; ______, the rice fields below it could be flooded.",
+      "options": [
+        "otherwise",
+        "unless",
+        "provided",
+        "but for"
+      ],
+      "answer": 0,
+      "why": "<b>otherwise</b> = if it is not repaired; it follows the first idea. <i>unless</i> and <i>provided</i> need a clause after them; <i>but for</i> needs a noun."
+    },
+    {
+      "id": "g-016",
+      "tag": "inverted-conditionals",
+      "q": "______ it not been for the mediation of ASEAN, the border dispute might have escalated into open conflict.",
+      "options": [
+        "Had",
+        "Were",
+        "Should",
+        "If"
+      ],
+      "answer": 0,
+      "why": "<b>Had it not been for</b> + noun = if there had not been (past). <i>Were it not been</i> and <i>Should it not been</i> are wrong forms; <i>If it not been</i> has no auxiliary."
+    },
+    {
+      "id": "g-017",
+      "tag": "inversion-negative-adverbials",
+      "q": "Seldom ______ a minister resign over a policy failure in this region.",
+      "options": [
+        "has",
+        "is",
+        "does",
+        "do"
+      ],
+      "answer": 2,
+      "why": "<i>Seldom</i> at the front + base verb <i>resign</i> → <b>does</b> (present simple, singular subject). <i>has</i> would need a V3; <i>is</i> cannot take a base verb; <i>do</i> does not agree with <i>a minister</i>."
+    },
+    {
+      "id": "g-018",
+      "tag": "inversion-negative-adverbials",
+      "q": "No sooner ______ the new tariff than imports from the neighbouring country fell sharply.",
+      "options": [
+        "the government had introduced",
+        "did the government introduced",
+        "has the government introduced",
+        "had the government introduced"
+      ],
+      "answer": 3,
+      "why": "<i>No sooner</i> + <b>had + subject + V3</b> + than. <i>the government had introduced</i> is not inverted; <i>did … introduced</i> uses a past form after did; <i>has</i> does not fit the past result <i>fell</i>."
+    },
+    {
+      "id": "g-019",
+      "tag": "inversion-negative-adverbials",
+      "q": "Only when the floodwaters receded ______ the full extent of the damage to the roads.",
+      "options": [
+        "engineers could assess",
+        "could assess engineers",
+        "could engineers assess",
+        "engineers assess could"
+      ],
+      "answer": 2,
+      "why": "<i>Only when</i> + clause → invert the main clause: <b>could engineers assess</b>. The other options keep normal order or put words in an impossible order."
+    },
+    {
+      "id": "g-020",
+      "tag": "inversion-negative-adverbials",
+      "q": "Under no circumstances ______ accept gifts from companies bidding for government contracts.",
+      "options": [
+        "officials should",
+        "should officials",
+        "do officials should",
+        "officials do"
+      ],
+      "answer": 1,
+      "why": "<i>Under no circumstances</i> at the front → modal + subject: <b>should officials</b> accept. <i>officials should</i> is not inverted; <i>do … should</i> uses two auxiliaries; <i>officials do accept</i> is not inverted."
+    },
+    {
+      "id": "g-021",
+      "tag": "inversion-negative-adverbials",
+      "q": "Not only <u>did</u> the new law <u>simplified</u> business registration, <u>but</u> it also <u>reduced</u> the fees. Which underlined part is wrong?",
+      "options": [
+        "did",
+        "simplified",
+        "but",
+        "reduced"
+      ],
+      "answer": 1,
+      "why": "After <i>did</i>, use the base verb: <b>simplify</b>. The second half, <i>but it also reduced</i>, correctly keeps normal order."
+    },
+    {
+      "id": "g-022",
+      "tag": "inversion-negative-adverbials",
+      "q": "______ the strength of the opposition that the bill was withdrawn before the vote.",
+      "options": [
+        "Such was",
+        "So was",
+        "Such did",
+        "So much did"
+      ],
+      "answer": 0,
+      "why": "<b>Such was</b> + noun + <i>that</i> = the opposition was so strong that. <i>So</i> needs an adjective after it; <i>Such did</i> and <i>So much did</i> have no verb that fits."
+    },
+    {
+      "id": "g-023",
+      "tag": "inversion-negative-adverbials",
+      "q": "Little ______ that a minor error in the census would delay the entire budget cycle.",
+      "options": [
+        "the statisticians suspected",
+        "suspected the statisticians",
+        "the statisticians did suspect",
+        "did the statisticians suspect"
+      ],
+      "answer": 3,
+      "why": "<i>Little</i> (= not at all) at the front → <b>did the statisticians suspect</b>. The other options keep normal order or have no auxiliary."
+    },
+    {
+      "id": "g-024",
+      "tag": "inversion-negative-adverbials",
+      "q": "Hardly had the delegates taken their seats ______ the fire alarm went off.",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "as soon"
+      ],
+      "answer": 0,
+      "why": "The partner of <i>Hardly</i> is <b>when</b>. <i>than</i> goes with <i>No sooner</i>; <i>then</i> and <i>as soon</i> do not complete this pattern."
+    },
+    {
+      "id": "g-025",
+      "tag": "cleft-sentences",
+      "q": "It was the auditor-general’s report ______ first revealed the scale of the problem.",
+      "options": [
+        "what",
+        "that",
+        "where",
+        "it"
+      ],
+      "answer": 1,
+      "why": "It-cleft: focus + <b>that</b> + rest. <i>what</i> cannot follow a noun; <i>where</i> is for places; <i>it</i> adds an extra subject."
+    },
+    {
+      "id": "g-026",
+      "tag": "cleft-sentences",
+      "q": "______ we need now is a clear timetable for implementing the reform.",
+      "options": [
+        "That",
+        "Which",
+        "It",
+        "What"
+      ],
+      "answer": 3,
+      "why": "What-cleft: <b>What</b> we need now <i>is</i> … . <i>That</i> and <i>Which</i> cannot start this clause; <i>It</i> would need <i>that</i> after a focus."
+    },
+    {
+      "id": "g-027",
+      "tag": "cleft-sentences",
+      "q": "It is the inspectors, not the director, who ______ the final decision on safety.",
+      "options": [
+        "make",
+        "makes",
+        "making",
+        "has made"
+      ],
+      "answer": 0,
+      "why": "The verb after <i>who</i> agrees with the focus <i>the inspectors</i> (plural) → <b>make</b>. <i>makes</i> and <i>has made</i> are singular; <i>making</i> is not a finite verb."
+    },
+    {
+      "id": "g-028",
+      "tag": "cleft-sentences",
+      "q": "All the citizens asked for ______ a fair hearing.",
+      "options": [
+        "were",
+        "was",
+        "did",
+        "it was"
+      ],
+      "answer": 1,
+      "why": "All-cleft, past, singular focus (<i>a fair hearing</i>) → <b>was</b>. <i>were</i> does not agree; <i>did</i> is not a linking verb; <i>it was</i> adds an extra subject."
+    },
+    {
+      "id": "g-029",
+      "tag": "cleft-sentences",
+      "q": "The reason ______ the treaty has not been ratified is that two members still object to it.",
+      "options": [
+        "because",
+        "for",
+        "what",
+        "why"
+      ],
+      "answer": 3,
+      "why": "<i>The reason <b>why</b> … is that …</i>. <i>The reason because / for / what</i> + clause is ungrammatical."
+    },
+    {
+      "id": "g-030",
+      "tag": "cleft-sentences",
+      "q": "It <u>was</u> not until the new system <u>was installed</u> <u>when</u> staff could process applications <u>online</u>. Which underlined part is wrong?",
+      "options": [
+        "was",
+        "was installed",
+        "when",
+        "online"
+      ],
+      "answer": 2,
+      "why": "The fixed pattern is <i>It was not until … <b>that</b> …</i>, so <i>when</i> is wrong. The other parts are correct."
+    },
+    {
+      "id": "g-031",
+      "tag": "cleft-sentences",
+      "q": "What the committee decided ______ postpone the vote until the next session.",
+      "options": [
+        "is that",
+        "was what",
+        "was to",
+        "did"
+      ],
+      "answer": 2,
+      "why": "<i>What the committee decided <b>was to</b> postpone …</i> (decide + to-infinitive, past tense). <i>is that postpone</i> has no subject; <i>was what</i> and <i>did</i> do not fit the pattern."
+    },
+    {
+      "id": "g-032",
+      "tag": "cleft-sentences",
+      "q": "It was in 2015 ______ the ASEAN Economic Community was formally established.",
+      "options": [
+        "that",
+        "which",
+        "where",
+        "since"
+      ],
+      "answer": 0,
+      "why": "After a focused time phrase in an It-cleft, use <b>that</b>. <i>which</i> needs a noun before it; <i>where</i> is for places; <i>since</i> does not fit the cleft."
+    },
+    {
+      "id": "g-033",
+      "tag": "subjunctive-formal",
+      "q": "The ombudsman recommended that the agency ______ a formal apology to the families affected.",
+      "options": [
+        "issuing",
+        "to issue",
+        "will issue",
+        "issue"
+      ],
+      "answer": 3,
+      "why": "<i>recommend that</i> + subject + base verb → <b>issue</b>. <i>issuing</i> and <i>to issue</i> are not finite; <i>will</i> is not used after <i>recommend that</i>."
+    },
+    {
+      "id": "g-034",
+      "tag": "subjunctive-formal",
+      "q": "It is imperative that the vaccine ______ at the correct temperature at all times.",
+      "options": [
+        "be stored",
+        "being stored",
+        "to be stored",
+        "will store"
+      ],
+      "answer": 0,
+      "why": "<i>It is imperative that</i> + subject + <b>be + V3</b> → <b>be stored</b>. <i>being stored</i> and <i>to be stored</i> are not finite; <i>will store</i> is active and makes the vaccine do the storing."
+    },
+    {
+      "id": "g-035",
+      "tag": "subjunctive-formal",
+      "q": "It’s high time we ______ a serious national debate on road safety.",
+      "options": [
+        "have had",
+        "will have",
+        "had",
+        "having"
+      ],
+      "answer": 2,
+      "why": "<i>It’s high time</i> + subject + <b>past simple</b> → <b>had</b>. Present perfect, future and -ing forms are not used in this pattern."
+    },
+    {
+      "id": "g-036",
+      "tag": "subjunctive-formal",
+      "q": "The minister would rather the audit report ______ until after the election.",
+      "options": [
+        "not to be published",
+        "will not be published",
+        "were not published",
+        "has not been published"
+      ],
+      "answer": 2,
+      "why": "<i>would rather</i> + another subject + <b>past simple</b> for a future preference → <b>were not published</b>. <i>not to be published</i> needs no subject; <i>will</i> and <i>has been</i> are not used after <i>would rather</i>."
+    },
+    {
+      "id": "g-037",
+      "tag": "subjunctive-formal",
+      "q": "The committee <u>insisted</u> that the contract <u>is cancelled</u> <u>immediately</u> and that the funds <u>be returned</u>. Which underlined part is wrong?",
+      "options": [
+        "insisted",
+        "is cancelled",
+        "immediately",
+        "be returned"
+      ],
+      "answer": 1,
+      "why": "<i>insist</i> here is a demand, so both that-clauses need the base verb: <b>be cancelled</b>, like <i>be returned</i>. <i>is cancelled</i> is wrong."
+    },
+    {
+      "id": "g-038",
+      "tag": "subjunctive-formal",
+      "q": "The latest figures suggest that the new school-meals policy ______ the number of children leaving school early.",
+      "options": [
+        "has reduced",
+        "reduce",
+        "be reduced",
+        "to reduce"
+      ],
+      "answer": 0,
+      "why": "Here <i>suggest</i> means <i>show</i>, so the clause takes a normal tense: <b>has reduced</b>. The base verb <i>reduce</i> is only for demands; <i>be reduced</i> is passive and has no sense with an object; <i>to reduce</i> is not finite."
+    },
+    {
+      "id": "g-039",
+      "tag": "subjunctive-formal",
+      "q": "She described the meeting as though she ______ present, yet she had been in Siem Reap all week.",
+      "options": [
+        "has been",
+        "is",
+        "would be",
+        "had been"
+      ],
+      "answer": 3,
+      "why": "An unreal past situation (she was not there) → <i>as though</i> + <b>past perfect</b>: <b>had been</b>. <i>has been</i> and <i>is</i> present it as real now; <i>would be</i> refers to the future."
+    },
+    {
+      "id": "g-040",
+      "tag": "subjunctive-formal",
+      "q": "It is essential that no member of staff ______ the building during the inspection.",
+      "options": [
+        "leaving",
+        "leave",
+        "to leave",
+        "will leave"
+      ],
+      "answer": 1,
+      "why": "<i>It is essential that</i> + subject + base verb → <b>leave</b>. <i>leaving</i> and <i>to leave</i> are not finite; <i>will</i> is not used after <i>It is essential that</i>."
+    },
+    {
+      "id": "g-041",
+      "tag": "passive-reporting",
+      "q": "The planned light-rail line ______ about 100,000 passengers a day once it is completed.",
+      "options": [
+        "is projected to carry",
+        "is projected carrying",
+        "projects to carry",
+        "is projected to have carried"
+      ],
+      "answer": 0,
+      "why": "A future action after a reporting passive → <b>is projected to carry</b>. <i>carrying</i> is the wrong form; <i>projects</i> is active; <i>to have carried</i> points to an earlier time, which does not fit <i>once it is completed</i>."
+    },
+    {
+      "id": "g-042",
+      "tag": "passive-reporting",
+      "q": "______ that more than a third of rural households now own a smartphone.",
+      "options": [
+        "They are estimated",
+        "It is estimated",
+        "There is estimated",
+        "It estimates"
+      ],
+      "answer": 1,
+      "why": "A that-clause after a reporting passive needs the empty subject <b>It</b>: <b>It is estimated</b> that … <i>They are estimated that</i> and <i>There is estimated that</i> mix patterns; <i>It estimates</i> is active with no real subject."
+    },
+    {
+      "id": "g-043",
+      "tag": "passive-reporting",
+      "q": "The missing funds ______ into private accounts over a period of several years.",
+      "options": [
+        "are alleged to have channelled",
+        "are alleged to channel",
+        "are alleged to have been channelled",
+        "allege to have been channelled"
+      ],
+      "answer": 2,
+      "why": "Funds receive the action, and it happened earlier → <b>are alleged to have been channelled</b>. <i>to have channelled</i> makes the funds the doers; <i>to channel</i> has the wrong time; <i>allege</i> is active."
+    },
+    {
+      "id": "g-044",
+      "tag": "passive-reporting",
+      "q": "The government ______ a new minimum wage for garment workers, and an announcement could come as early as next week.",
+      "options": [
+        "is believed to have been considered",
+        "is believed to consider",
+        "believes to be considering",
+        "is believed to be considering"
+      ],
+      "answer": 3,
+      "why": "The decision is in progress now → <b>is believed to be considering</b>. <i>to have been considered</i> would mean the government itself was considered; <i>to consider</i> does not show an activity in progress; <i>believes</i> is active."
+    },
+    {
+      "id": "g-045",
+      "tag": "passive-reporting",
+      "q": "There ______ serious disagreements within the committee before the final vote was taken.",
+      "options": [
+        "are said to have been",
+        "are said to be",
+        "is said to have been",
+        "are saying to have been"
+      ],
+      "answer": 0,
+      "why": "The disagreements came before the vote, so the time is earlier → <b>are said to have been</b>, with <i>are</i> agreeing with plural <i>disagreements</i>. <i>to be</i> has the wrong time; <i>is</i> does not agree; <i>are saying</i> is active."
+    },
+    {
+      "id": "g-046",
+      "tag": "passive-reporting",
+      "q": "The bronze statue, <u>discovered</u> in a rice field in 2019, <u>is believed</u> <u>to have made</u> <u>during</u> the Angkorian period. Which underlined part is wrong?",
+      "options": [
+        "discovered",
+        "is believed",
+        "to have made",
+        "during"
+      ],
+      "answer": 2,
+      "why": "A statue is made by people, so the infinitive must be passive: <b>to have been made</b>; <b>to have made</b> is wrong. <i>discovered</i> correctly shortens <i>which was discovered</i>, and <i>during</i> fits a period."
+    },
+    {
+      "id": "g-047",
+      "tag": "passive-reporting",
+      "q": "By the time the peace agreement was signed, the conflict ______ more than a million lives.",
+      "options": [
+        "was estimated to claim",
+        "was estimated to have claimed",
+        "estimated to have claimed",
+        "was estimating to have claimed"
+      ],
+      "answer": 1,
+      "why": "<i>By the time</i> shows the deaths came before the moment of estimating → <b>was estimated to have claimed</b>. <i>to claim</i> has the wrong time; without <i>was</i> there is no passive verb; <i>was estimating</i> is active."
+    },
+    {
+      "id": "g-048",
+      "tag": "passive-reporting",
+      "q": "The flood barriers ______ strong enough to withstand any storm, but two of them collapsed within hours.",
+      "options": [
+        "had been assumed being",
+        "were assumed that they were",
+        "assumed to be",
+        "were assumed to be"
+      ],
+      "answer": 3,
+      "why": "Past reporting passive + simple infinitive → <b>were assumed to be</b>. <i>assumed being</i> is the wrong form; <i>were assumed that</i> mixes patterns; <i>assumed to be</i> without <i>were</i> leaves the first clause with no main verb."
+    },
+    {
+      "id": "g-049",
+      "tag": "participle-clauses-advanced",
+      "q": "______ the proposal in detail over two sessions, the committee voted to reject it.",
+      "options": [
+        "Having discussed",
+        "Having been discussed",
+        "Discussed",
+        "To discuss"
+      ],
+      "answer": 0,
+      "why": "The committee discussed the proposal first, then voted → <b>Having discussed</b>. <i>Having been discussed</i> and <i>Discussed</i> are passive, but the committee did the discussing; <i>To discuss</i> expresses purpose."
+    },
+    {
+      "id": "g-050",
+      "tag": "participle-clauses-advanced",
+      "q": "______ in the 1960s, the National Sports Complex in Phnom Penh remains one of the city’s best-known landmarks.",
+      "options": [
+        "Designing",
+        "Designed",
+        "Having designed",
+        "It was designed"
+      ],
+      "answer": 1,
+      "why": "The complex was designed by someone → passive participle <b>Designed</b>. <i>Designing</i> and <i>Having designed</i> are active; <i>It was designed</i> joins two full clauses with only a comma."
+    },
+    {
+      "id": "g-051",
+      "tag": "participle-clauses-advanced",
+      "q": "With inflation ______ to rise, the central bank is expected to raise interest rates next month.",
+      "options": [
+        "continues",
+        "continued",
+        "continuing",
+        "to continue"
+      ],
+      "answer": 2,
+      "why": "<i>With</i> + object + present participle for an ongoing situation → <b>continuing</b>. <i>continues</i> is a finite verb; <i>continued</i> would be passive; <i>to continue</i> does not fit the <i>with</i> pattern here."
+    },
+    {
+      "id": "g-052",
+      "tag": "participle-clauses-advanced",
+      "q": "Built at a cost of forty million dollars, ______.",
+      "options": [
+        "the ministry expects the new hospital to serve three provinces",
+        "three provinces will be served by the new hospital",
+        "there will be a new hospital serving three provinces",
+        "the new hospital will serve three provinces"
+      ],
+      "answer": 3,
+      "why": "Only the hospital was built, so it must be the subject of the main clause → <b>the new hospital will serve three provinces</b>. With <i>the ministry</i>, <i>three provinces</i> or <i>there</i> as the subject, the participle dangles."
+    },
+    {
+      "id": "g-053",
+      "tag": "participle-clauses-advanced",
+      "q": "The typhoon struck the coast at night, ______ power lines and damaging hundreds of homes.",
+      "options": [
+        "bringing down",
+        "brought down",
+        "to bring down",
+        "and brought down"
+      ],
+      "answer": 0,
+      "why": "Two result clauses joined by <i>and</i> must be parallel: <b>bringing down</b> … and <i>damaging</i>. <i>brought down</i> and <i>and brought down</i> break the parallel with <i>damaging</i>; <i>to bring down</i> expresses purpose."
+    },
+    {
+      "id": "g-054",
+      "tag": "participle-clauses-advanced",
+      "q": "Unless ______ otherwise, all staff must attend the annual training on data protection.",
+      "options": [
+        "instructing",
+        "instructed",
+        "they instructed",
+        "having instructed"
+      ],
+      "answer": 1,
+      "why": "Staff receive the instruction: <i>unless they are instructed otherwise</i> → <b>instructed</b>. <i>instructing</i> and <i>having instructed</i> are active; <i>they instructed</i> has the wrong tense and meaning."
+    },
+    {
+      "id": "g-055",
+      "tag": "participle-clauses-advanced",
+      "q": "<u>Faced</u> with a shortage of teachers, the ministry <u>has</u> recruited hundreds of graduates, <u>offered</u> them two-year contracts <u>in</u> rural schools. Which underlined part is wrong?",
+      "options": [
+        "Faced",
+        "has",
+        "offered",
+        "in"
+      ],
+      "answer": 2,
+      "why": "The second action is added with a participle clause after the comma: <b>offering</b> them two-year contracts, so <b>offered</b> is wrong. <i>Faced with</i> correctly gives the reason, and <i>has recruited</i> is correct."
+    },
+    {
+      "id": "g-056",
+      "tag": "participle-clauses-advanced",
+      "q": "______ by a team of legal experts over two years, the guidelines are expected to be adopted by all provinces.",
+      "options": [
+        "Drafting",
+        "Having drafted",
+        "To be drafted",
+        "Having been drafted"
+      ],
+      "answer": 3,
+      "why": "The guidelines were drafted (passive) before the expected adoption → <b>Having been drafted</b>. <i>Drafting</i> and <i>Having drafted</i> are active; <i>To be drafted</i> points to the future and contradicts <i>over two years</i>."
+    },
+    {
+      "id": "g-057",
+      "tag": "noun-clauses",
+      "q": "The auditors could not establish ______ the missing equipment from the store.",
+      "options": [
+        "who had removed",
+        "had who removed",
+        "whom had removed",
+        "who had it removed"
+      ],
+      "answer": 0,
+      "why": "Statement order with <i>who</i> as the subject: <b>who had removed</b>. <i>had who removed</i> is wrong order; <i>whom</i> cannot be a subject; <i>who had it removed</i> adds an extra object before <i>the missing equipment</i>."
+    },
+    {
+      "id": "g-058",
+      "tag": "noun-clauses",
+      "q": "______ the government will meet its 2030 renewable energy target depends largely on private investment.",
+      "options": [
+        "If",
+        "Whether",
+        "What",
+        "It"
+      ],
+      "answer": 1,
+      "why": "A yes-no clause as the subject must start with <b>Whether</b>. <i>If</i> cannot begin a subject clause; <i>What</i> needs a gap, but the clause is complete; <i>It</i> makes two verbs with no link."
+    },
+    {
+      "id": "g-059",
+      "tag": "noun-clauses",
+      "q": "It remains unclear ______ the new regulations will apply to small family businesses.",
+      "options": [
+        "about that",
+        "what",
+        "whether",
+        "which"
+      ],
+      "answer": 2,
+      "why": "<i>unclear</i> introduces an open yes-no question → <b>whether</b>. A preposition cannot be followed by <i>that</i>; <i>what</i> and <i>which</i> need a gap, but the clause is complete."
+    },
+    {
+      "id": "g-060",
+      "tag": "noun-clauses",
+      "q": "Please indicate on the form ______.",
+      "options": [
+        "how long have you lived at this address",
+        "how long you have been lived at this address",
+        "have you lived how long at this address",
+        "how long you have lived at this address"
+      ],
+      "answer": 3,
+      "why": "An embedded question keeps statement order: <b>how long you have lived</b>. The first option uses question order; <i>have been lived</i> is a wrong passive; the third puts <i>how long</i> in the wrong place."
+    },
+    {
+      "id": "g-061",
+      "tag": "noun-clauses",
+      "q": "______ the reforms were introduced too quickly is now accepted even by their strongest supporters.",
+      "options": [
+        "That",
+        "What",
+        "Whether",
+        "If"
+      ],
+      "answer": 0,
+      "why": "People accept a fact, so the subject is a that-clause: <b>That</b>. <i>Whether</i> and <i>If</i> introduce questions, which cannot be <i>accepted</i>; <i>What</i> needs a gap in the clause."
+    },
+    {
+      "id": "g-062",
+      "tag": "noun-clauses",
+      "q": "The final decision will be made by ______ is appointed as the new director.",
+      "options": [
+        "whomever",
+        "whoever",
+        "who that",
+        "anyone"
+      ],
+      "answer": 1,
+      "why": "Inside the clause the word is the subject of <i>is appointed</i>, so it is <b>whoever</b>, even after <i>by</i>. <i>whomever</i> is an object form; <i>who that</i> is not English; <i>anyone is appointed</i> needs <i>who</i>."
+    },
+    {
+      "id": "g-063",
+      "tag": "noun-clauses",
+      "q": "The minister <u>refused</u> to comment on <u>whether</u> the delegation <u>would they</u> attend <u>the summit</u>. Which underlined part is wrong?",
+      "options": [
+        "refused",
+        "whether",
+        "would they",
+        "the summit"
+      ],
+      "answer": 2,
+      "why": "After <i>whether</i>, the clause already has its subject <i>the delegation</i>; <b>would they</b> adds a second subject in question order. Correct: <i>whether the delegation <b>would</b> attend</i>."
+    },
+    {
+      "id": "g-064",
+      "tag": "noun-clauses",
+      "q": "<u>That</u> the two agencies <u>had been sharing</u> confidential data <u>without permission</u> <u>were</u> revealed in an audit. Which underlined part is wrong?",
+      "options": [
+        "That",
+        "had been sharing",
+        "without permission",
+        "were"
+      ],
+      "answer": 3,
+      "why": "The subject is one that-clause, which takes a singular verb: <b>was</b> revealed. <b>were</b> is wrong, even though <i>agencies</i> is plural. <i>That</i> and <i>had been sharing</i> are correct."
+    },
+    {
+      "id": "g-065",
+      "tag": "modals-advanced",
+      "q": "The rain stopped just before the ceremony, so we ______ the tents after all; they stayed folded in the truck.",
+      "options": [
+        "didn’t need to put up",
+        "needn’t have put up",
+        "mustn’t have put up",
+        "couldn’t have put up"
+      ],
+      "answer": 0,
+      "why": "The tents stayed folded, so the action did not happen → <b>didn’t need to put up</b>. <i>needn’t have put up</i> would mean we put them up for nothing; the other two do not express lack of necessity."
+    },
+    {
+      "id": "g-066",
+      "tag": "modals-advanced",
+      "q": "I ______ so early; the office did not open until nine, and I waited outside for an hour.",
+      "options": [
+        "didn’t need arriving",
+        "needn’t have arrived",
+        "mustn’t arrive",
+        "needn’t arrive"
+      ],
+      "answer": 1,
+      "why": "I did arrive early, and it was unnecessary → <b>needn’t have arrived</b>. <i>needn’t arrive</i> and <i>mustn’t arrive</i> refer to now or the future; <i>didn’t need arriving</i> is a wrong form."
+    },
+    {
+      "id": "g-067",
+      "tag": "modals-advanced",
+      "q": "According to the official programme, the two leaders ______ a joint press conference after the talks.",
+      "options": [
+        "are to holding",
+        "are being to hold",
+        "are to be hold",
+        "are to hold"
+      ],
+      "answer": 3,
+      "why": "An official plan → <i>be to</i> + base verb: <b>are to hold</b>. <i>are to holding</i> uses -ing; <i>are being to hold</i> and <i>are to be hold</i> are wrong forms."
+    },
+    {
+      "id": "g-068",
+      "tag": "modals-advanced",
+      "q": "The road ______ completed before last year’s rainy season, but the contractor ran out of money.",
+      "options": [
+        "is to be",
+        "will have been",
+        "was to have",
+        "was to have been"
+      ],
+      "answer": 3,
+      "why": "A failed plan, and the road receives the action → <b>was to have been completed</b>. <i>was to have completed</i> is active (a road cannot complete anything); <i>is to be</i> and <i>will have been</i> do not fit <i>last year’s</i> rainy season."
+    },
+    {
+      "id": "g-069",
+      "tag": "modals-advanced",
+      "q": "Considering how unpopular the measure is, the vote ______ be close.",
+      "options": [
+        "is bound to",
+        "is bound",
+        "binds to",
+        "is binding"
+      ],
+      "answer": 0,
+      "why": "Certainty → <b>is bound to</b> + base verb. <i>is bound</i> lacks <i>to</i>; <i>binds to</i> and <i>is binding</i> are different verbs."
+    },
+    {
+      "id": "g-070",
+      "tag": "modals-advanced",
+      "q": "Despite the court order, the company ______ release the workers’ unpaid wages for another six months.",
+      "options": [
+        "used not to",
+        "would not",
+        "should not have",
+        "needn’t"
+      ],
+      "answer": 1,
+      "why": "A past refusal → <b>would not</b> release. <i>used not to</i> describes a past habit, which does not fit a refusal despite an order; <i>should not have release</i> is a wrong form; <i>needn’t</i> is present and means unnecessary."
+    },
+    {
+      "id": "g-071",
+      "tag": "modals-advanced",
+      "q": "The minister <u>is</u> <u>to visit</u> Mondulkiri next week, where she <u>is to opening</u> a new health centre <u>in</u> Sen Monorom. Which underlined part is wrong?",
+      "options": [
+        "is",
+        "to visit",
+        "is to opening",
+        "in"
+      ],
+      "answer": 2,
+      "why": "<i>be to</i> is followed by the base verb: <b>is to open</b>. So <b>is to opening</b> is wrong; <i>is to visit</i> is correct."
+    },
+    {
+      "id": "g-072",
+      "tag": "modals-advanced",
+      "q": "The last train had already left, <u>so</u> the delegates <u>decided</u> that they <u>might as well</u> <u>to stay</u> in Battambang for another night. Which underlined part is wrong?",
+      "options": [
+        "so",
+        "decided",
+        "might as well",
+        "to stay"
+      ],
+      "answer": 3,
+      "why": "<i>might as well</i> is followed by the base verb: might as well <b>stay</b>. So <b>to stay</b> is wrong."
+    },
+    {
+      "id": "g-073",
+      "tag": "future-in-the-past",
+      "q": "In her first speech as minister in 2013, she promised that every district ______ a public library by 2020.",
+      "options": [
+        "would have",
+        "will have",
+        "would had",
+        "has had"
+      ],
+      "answer": 0,
+      "why": "A promise made in the past about a time that is now past → <b>would have</b>. <i>will have</i> ignores the past viewpoint; <i>would had</i> is a wrong form; <i>has had</i> does not express the future."
+    },
+    {
+      "id": "g-074",
+      "tag": "future-in-the-past",
+      "q": "The finance team ______ the draft budget to parliament when a major error was discovered in the figures.",
+      "options": [
+        "was about submitting",
+        "was about to submit",
+        "is about to submit",
+        "was on the point to submit"
+      ],
+      "answer": 1,
+      "why": "Very near future in the past, interrupted by <i>when</i> → <b>was about to submit</b>. <i>about submitting</i> lacks <i>to</i>; <i>is about to</i> is present; <i>on the point</i> needs <i>of submitting</i>."
+    },
+    {
+      "id": "g-075",
+      "tag": "future-in-the-past",
+      "q": "The new national museum ______ its doors in 2020, but the pandemic kept it closed until 2022.",
+      "options": [
+        "is to open",
+        "will have opened",
+        "was to have opened",
+        "is to have opened"
+      ],
+      "answer": 2,
+      "why": "A formal plan that did not happen → <b>was to have opened</b>. <i>is to open</i>, <i>will have opened</i> and <i>is to have opened</i> are present or future forms and clash with the past events."
+    },
+    {
+      "id": "g-076",
+      "tag": "future-in-the-past",
+      "q": "Few people at the time realised that the modest trade agreement ______ the foundation of a regional economic community.",
+      "options": [
+        "will become",
+        "is to become",
+        "would have become",
+        "was to become"
+      ],
+      "answer": 3,
+      "why": "Destiny: what really happened later, seen from the past → <b>was to become</b>. <i>will become</i> and <i>is to become</i> are present-based; <i>would have become</i> is an unreal conditional."
+    },
+    {
+      "id": "g-077",
+      "tag": "future-in-the-past",
+      "q": "The company announced last January that it ______ 500 new staff over the following year.",
+      "options": [
+        "would recruit",
+        "will recruit",
+        "would be recruited",
+        "recruits"
+      ],
+      "answer": 0,
+      "why": "A past announcement about <i>the following year</i> → <b>would recruit</b>. <i>will recruit</i> and <i>recruits</i> ignore the past viewpoint; <i>would be recruited</i> is passive, but the company does the recruiting."
+    },
+    {
+      "id": "g-078",
+      "tag": "future-in-the-past",
+      "q": "The two ministers ______ in Hanoi the next morning, so their advisers worked through the night.",
+      "options": [
+        "have met",
+        "were meeting",
+        "meet",
+        "had met"
+      ],
+      "answer": 1,
+      "why": "A fixed arrangement seen from the past (<i>the next morning</i>) → <b>were meeting</b>. <i>have met</i> and <i>meet</i> are present forms; <i>had met</i> refers to an earlier time, which contradicts <i>the next morning</i>."
+    },
+    {
+      "id": "g-079",
+      "tag": "future-in-the-past",
+      "q": "The delegation <u>was</u> <u>on the point</u> <u>of leave</u> the conference hall <u>when</u> the minister arrived. Which underlined part is wrong?",
+      "options": [
+        "was",
+        "on the point",
+        "of leave",
+        "when"
+      ],
+      "answer": 2,
+      "why": "<i>on the point of</i> is followed by the -ing form: <b>of leaving</b>. So <b>of leave</b> is wrong; <i>when</i> correctly introduces the interruption."
+    },
+    {
+      "id": "g-080",
+      "tag": "future-in-the-past",
+      "q": "In 2015, few <u>people</u> <u>expected</u> that the new airport <u>would</u> <u>being built</u> so quickly. Which underlined part is wrong?",
+      "options": [
+        "people",
+        "expected",
+        "would",
+        "being built"
+      ],
+      "answer": 3,
+      "why": "After <i>would</i> we need the base form: would <b>be built</b>. So <b>being built</b> is wrong; <i>would</i> correctly expresses the future seen from 2015."
+    },
+    {
+      "id": "g-081",
+      "tag": "perfect-passive-infinitives",
+      "q": "All newly recruited officials are required ______ by a senior colleague during their first six months.",
+      "options": [
+        "to supervise",
+        "to be supervised",
+        "supervising",
+        "being supervised"
+      ],
+      "answer": 1,
+      "why": "<i>be required</i> takes an infinitive, and the <i>by</i>-phrase shows the officials receive the action → <b>to be supervised</b>. <i>to supervise</i> is active; <i>required supervising / being supervised</i> is ungrammatical."
+    },
+    {
+      "id": "g-082",
+      "tag": "perfect-passive-infinitives",
+      "q": "The former governor strongly denies ______ any payment from the logging company.",
+      "options": [
+        "having accepted",
+        "to have accepted",
+        "having been accepted",
+        "to accept"
+      ],
+      "answer": 0,
+      "why": "<i>deny</i> takes a gerund, and the governor would have done the accepting earlier → <b>having accepted</b>. <i>deny</i> never takes an infinitive; <i>having been accepted</i> is passive, but <i>any payment</i> is the object."
+    },
+    {
+      "id": "g-083",
+      "tag": "perfect-passive-infinitives",
+      "q": "The earthquake-damaged temple appears ______ several times since the twelfth century.",
+      "options": [
+        "to be restored",
+        "to have restored",
+        "having been restored",
+        "to have been restored"
+      ],
+      "answer": 3,
+      "why": "The restoring happened before now (<i>since the twelfth century</i>) and the temple receives the action → <b>to have been restored</b>. <i>to be restored</i> has the wrong time; <i>to have restored</i> is active; <i>appear having</i> is ungrammatical."
+    },
+    {
+      "id": "g-084",
+      "tag": "perfect-passive-infinitives",
+      "q": "Despite ______ three times by the court, the witness refused to sign the statement.",
+      "options": [
+        "having asked",
+        "to be asked",
+        "being asked",
+        "asked"
+      ],
+      "answer": 2,
+      "why": "After the preposition <i>despite</i> we need a gerund, and <i>by the court</i> shows passive → <b>being asked</b>. <i>having asked</i> is active; <i>despite to be</i> and <i>despite asked</i> are ungrammatical."
+    },
+    {
+      "id": "g-085",
+      "tag": "perfect-passive-infinitives",
+      "q": "The opposition strongly objected to ______ the inquiry, arguing that a judge should lead it instead.",
+      "options": [
+        "the minister’s chairing",
+        "the minister to chair",
+        "the minister chairs",
+        "the minister’s chaired"
+      ],
+      "answer": 0,
+      "why": "<i>object to</i> + gerund, and a possessive can show who does the action → <b>the minister’s chairing</b>. <i>to chair</i> and the finite verb <i>chairs</i> cannot follow the preposition <i>to</i>; <i>chaired</i> is not a gerund."
+    },
+    {
+      "id": "g-086",
+      "tag": "perfect-passive-infinitives",
+      "q": "The two officials <u>admitted</u> <u>to have falsified</u> the attendance records <u>in order to</u> claim <u>extra</u> allowances. Which underlined part is wrong?",
+      "options": [
+        "admitted",
+        "to have falsified",
+        "in order to",
+        "extra"
+      ],
+      "answer": 1,
+      "why": "<i>admit</i> takes a gerund (or <i>admit to</i> + gerund) → <b>admitted (to) having falsified</b>, not <i>to have falsified</i>. <i>in order to claim</i> and <i>extra allowances</i> are correct."
+    },
+    {
+      "id": "g-087",
+      "tag": "perfect-passive-infinitives",
+      "q": "The suspect managed to leave the building without ______ by any of the security guards.",
+      "options": [
+        "noticing",
+        "to be noticed",
+        "having noticed",
+        "being noticed"
+      ],
+      "answer": 3,
+      "why": "After <i>without</i> we need a gerund, and <i>by any of the security guards</i> shows passive → <b>being noticed</b>. <i>noticing</i> and <i>having noticed</i> are active; <i>without to be</i> is ungrammatical."
+    },
+    {
+      "id": "g-088",
+      "tag": "perfect-passive-infinitives",
+      "q": "The committee members were annoyed at ______ about the budget cuts until the day before the meeting.",
+      "options": [
+        "not having informed",
+        "not to have informed",
+        "not having been informed",
+        "having not informed"
+      ],
+      "answer": 2,
+      "why": "After <i>at</i> we need a gerund; the members received the information earlier → negative perfect passive <b>not having been informed</b>. The other options are active (they would have informed someone), and <i>at … to have</i> is ungrammatical."
+    },
+    {
+      "id": "g-089",
+      "tag": "ellipsis-substitution",
+      "q": "Has the funding for the school-meals programme been renewed? – I believe ______; the minister announced next year’s budget for it yesterday.",
+      "options": [
+        "so",
+        "it",
+        "not",
+        "that"
+      ],
+      "answer": 0,
+      "why": "The budget has been announced, so the answer is positive: <b>so</b> replaces <i>that it has been renewed</i>. <i>not</i> contradicts the second clause; <i>it</i> and <i>that</i> cannot replace the clause after <i>believe</i>."
+    },
+    {
+      "id": "g-090",
+      "tag": "ellipsis-substitution",
+      "q": "The climate of Mondulkiri is noticeably cooler than ______ Phnom Penh.",
+      "options": [
+        "those of",
+        "that of",
+        "it of",
+        "Phnom Penh’s that"
+      ],
+      "answer": 1,
+      "why": "We compare one climate with another: <b>that of</b> = the climate of (singular). <i>those of</i> is plural; <i>it of</i> and <i>Phnom Penh’s that</i> are not English."
+    },
+    {
+      "id": "g-091",
+      "tag": "ellipsis-substitution",
+      "q": "The finance ministry was told to cut spending by five per cent, and it ______ without closing a single programme.",
+      "options": [
+        "made so",
+        "so did",
+        "did so",
+        "did such"
+      ],
+      "answer": 2,
+      "why": "<b>did so</b> = cut spending by five per cent. <i>so did</i> means ‘also did’ and needs a new subject after it; <i>made so</i> and <i>did such</i> are not substitute forms."
+    },
+    {
+      "id": "g-092",
+      "tag": "ellipsis-substitution",
+      "q": "Cambodia did not vote for the resolution, and ______ Laos.",
+      "options": [
+        "so did",
+        "either did",
+        "neither was",
+        "neither did"
+      ],
+      "answer": 3,
+      "why": "A negative addition in the past simple → <b>neither did</b>. <i>so did</i> is positive; <i>either</i> goes at the end (<i>Laos didn’t either</i>); <i>neither was</i> uses the wrong auxiliary for <i>vote</i>."
+    },
+    {
+      "id": "g-093",
+      "tag": "ellipsis-substitution",
+      "q": "The new identity cards are far more secure than the old ______.",
+      "options": [
+        "ones",
+        "one",
+        "those",
+        "them"
+      ],
+      "answer": 0,
+      "why": "<b>ones</b> replaces the plural countable noun <i>cards</i> after the adjective <i>old</i>. <i>one</i> is singular; <i>those</i> and <i>them</i> cannot follow an adjective."
+    },
+    {
+      "id": "g-094",
+      "tag": "ellipsis-substitution",
+      "q": "The committee <u>asked</u> the governor to resign, but he refused <u>to do</u>, <u>insisting</u> that he had <u>done</u> nothing wrong. Which underlined part is wrong?",
+      "options": [
+        "asked",
+        "to do",
+        "insisting",
+        "done"
+      ],
+      "answer": 1,
+      "why": "<i>do</i> alone cannot replace <i>resign</i>; we need <b>to do so</b> or just <i>to</i>. <i>asked</i>, <i>insisting</i> and <i>had done nothing wrong</i> are correct."
+    },
+    {
+      "id": "g-095",
+      "tag": "ellipsis-substitution",
+      "q": "Will the ASEAN summit be postponed? – I don’t think ______; the venue has already been prepared and the delegations have arrived.",
+      "options": [
+        "it",
+        "not",
+        "so",
+        "that"
+      ],
+      "answer": 2,
+      "why": "With a negative verb (<i>don’t think</i>) we use <b>so</b> to replace the clause. <i>I don’t think not</i> is a double negative; <i>it</i> and <i>that</i> cannot replace the clause."
+    },
+    {
+      "id": "g-096",
+      "tag": "ellipsis-substitution",
+      "q": "Ministries that have already introduced e-filing report fewer errors than ______ that still rely on paper forms.",
+      "options": [
+        "that",
+        "them",
+        "ones of",
+        "those"
+      ],
+      "answer": 3,
+      "why": "<b>those</b> (that …) replaces the plural noun <i>ministries</i> before a relative clause. <i>that</i> is singular; <i>them</i> cannot be followed by a relative clause in formal English; <i>ones of</i> is not English."
+    },
+    {
+      "id": "g-097",
+      "tag": "concession-advanced",
+      "q": "The committee accepted the proposal, ______ with several amendments.",
+      "options": [
+        "although it",
+        "albeit",
+        "despite",
+        "nevertheless"
+      ],
+      "answer": 1,
+      "why": "Only a short phrase follows (<i>with several amendments</i>), with no verb → <b>albeit</b>. <i>although it with</i> has no verb; <i>despite with</i> is not English; <i>nevertheless</i> is a sentence adverb and cannot introduce a short phrase."
+    },
+    {
+      "id": "g-098",
+      "tag": "concession-advanced",
+      "q": "______ the economic benefits of the dam, environmental groups argue that the damage to fisheries would be irreversible.",
+      "options": [
+        "Although",
+        "Albeit",
+        "Much as",
+        "Despite"
+      ],
+      "answer": 3,
+      "why": "A noun phrase follows (<i>the economic benefits of the dam</i>) → the preposition <b>Despite</b>. <i>Although</i> and <i>Much as</i> need subject + verb; <i>Albeit</i> cannot open a sentence with a noun phrase."
+    },
+    {
+      "id": "g-099",
+      "tag": "concession-advanced",
+      "q": "______ as the decision was, it was the only option that the law allowed.",
+      "options": [
+        "Painful",
+        "So painful",
+        "How painful",
+        "Although painful"
+      ],
+      "answer": 0,
+      "why": "Adjective + <b>as</b> + subject + verb: <b>Painful</b> as the decision was = although it was very painful. <i>So</i> and <i>How</i> are not used in this pattern; <i>Although painful as</i> is not English."
+    },
+    {
+      "id": "g-100",
+      "tag": "concession-advanced",
+      "q": "______ much funding the programme receives, it cannot succeed without well-trained staff.",
+      "options": [
+        "Whatever",
+        "No matter",
+        "However",
+        "Much as"
+      ],
+      "answer": 2,
+      "why": "<b>However</b> + <i>much</i> + noun + subject + verb = no matter how much. <i>No matter</i> needs <i>how</i>; <i>Whatever much</i> and <i>Much as much</i> are not English."
+    },
+    {
+      "id": "g-101",
+      "tag": "concession-advanced",
+      "q": "Free school meals <u>were</u> introduced <u>in</u> 2022; <u>albeit</u>, attendance in some remote areas <u>has remained</u> low. Which underlined part is wrong?",
+      "options": [
+        "were",
+        "in",
+        "albeit",
+        "has remained"
+      ],
+      "answer": 2,
+      "why": "<i>albeit</i> cannot start a clause after a semicolon; we need a sentence adverb such as <b>nevertheless</b> or <i>nonetheless</i>. <i>were</i>, <i>in 2022</i> and <i>has remained</i> are correct."
+    },
+    {
+      "id": "g-102",
+      "tag": "concession-advanced",
+      "q": "The two ministries share the same goal; they differ, ______, on how it should be funded.",
+      "options": [
+        "however",
+        "whereas",
+        "although",
+        "despite"
+      ],
+      "answer": 0,
+      "why": "A sentence adverb can stand between commas inside the second clause → <b>however</b> (= but). <i>whereas</i> and <i>although</i> need a following clause; <i>despite</i> needs a noun."
+    },
+    {
+      "id": "g-103",
+      "tag": "concession-advanced",
+      "q": "______ we sympathise with the farmers’ situation, we cannot lower the land tax for one province only.",
+      "options": [
+        "Nevertheless",
+        "Despite",
+        "Albeit",
+        "Much as"
+      ],
+      "answer": 3,
+      "why": "A full clause follows, meaning ‘although we sympathise very much’ → <b>Much as</b>. <i>Nevertheless</i> cannot join a clause to the main clause; <i>Despite</i> needs a noun; <i>Albeit</i> does not introduce a full clause."
+    },
+    {
+      "id": "g-104",
+      "tag": "concession-advanced",
+      "q": "The talks will go ahead ______ one of the delegations decides to withdraw at the last minute.",
+      "options": [
+        "whereas",
+        "even if",
+        "albeit",
+        "despite"
+      ],
+      "answer": 1,
+      "why": "A possible future situation that will not stop the talks → <b>even if</b>. <i>whereas</i> contrasts two facts and makes no sense here; <i>albeit</i> and <i>despite</i> cannot be followed by subject + verb."
+    },
+    {
+      "id": "g-105",
+      "tag": "parallel-structure",
+      "q": "The new curriculum emphasises critical thinking, problem solving and ______.",
+      "options": [
+        "to communicate effectively",
+        "communicates effectively",
+        "effective communication",
+        "communicating effective"
+      ],
+      "answer": 2,
+      "why": "The list is noun phrases: <i>critical thinking, problem solving</i> and <b>effective communication</b>. A to-infinitive and a finite verb break the pattern; <i>communicating effective</i> needs an adverb (<i>effectively</i>)."
+    },
+    {
+      "id": "g-106",
+      "tag": "parallel-structure",
+      "q": "The scholarship covers both tuition fees ______.",
+      "options": [
+        "and living costs",
+        "as well as living costs",
+        "or living costs",
+        "but also living costs"
+      ],
+      "answer": 0,
+      "why": "<i>both</i> pairs only with <b>and</b>: both tuition fees and living costs. <i>as well as</i>, <i>or</i> and <i>but also</i> are not partners of <i>both</i>."
+    },
+    {
+      "id": "g-107",
+      "tag": "parallel-structure",
+      "q": "Officials who fail to declare their assets may be fined, suspended or ______.",
+      "options": [
+        "dismissing",
+        "they dismiss",
+        "dismissal",
+        "dismissed"
+      ],
+      "answer": 3,
+      "why": "The list is past participles after <i>may be</i>: <i>fined, suspended</i> or <b>dismissed</b>. <i>dismissing</i>, <i>they dismiss</i> and the noun <i>dismissal</i> break the pattern."
+    },
+    {
+      "id": "g-108",
+      "tag": "parallel-structure",
+      "q": "The new agency will be <u>responsible</u> for issuing licences, <u>to inspect</u> factories, and <u>handling</u> complaints <u>from</u> the public. Which underlined part is wrong?",
+      "options": [
+        "responsible",
+        "to inspect",
+        "handling",
+        "from"
+      ],
+      "answer": 1,
+      "why": "After <i>for</i> the list is -ing forms: <i>issuing …, <b>inspecting</b> …, and handling</i>. <i>to inspect</i> breaks the pattern; the other parts are correct."
+    },
+    {
+      "id": "g-109",
+      "tag": "parallel-structure",
+      "q": "The government must decide not only how much to spend ______.",
+      "options": [
+        "but also where to spend it",
+        "but also where it spends",
+        "and where spending",
+        "but also spending where"
+      ],
+      "answer": 0,
+      "why": "<i>not only</i> pairs with <i>but also</i>, and both parts are wh-word + to-infinitive: <i>how much to spend</i> / <b>where to spend it</b>. The other options break the pattern or use the wrong partner."
+    },
+    {
+      "id": "g-110",
+      "tag": "parallel-structure",
+      "q": "Many experts believe that more money should be spent on preventing disease than on ______ it.",
+      "options": [
+        "to cure",
+        "cure",
+        "curing",
+        "the cure of"
+      ],
+      "answer": 2,
+      "why": "The two parts of the comparison are parallel, and both follow the preposition <i>on</i>: on <i>preventing</i> … than on <b>curing</b>. A preposition cannot be followed by <i>to cure</i> or the base form <i>cure</i>; <i>the cure of it</i> is not English."
+    },
+    {
+      "id": "g-111",
+      "tag": "parallel-structure",
+      "q": "The minister said that the reform would continue and ______.",
+      "options": [
+        "the budget increasing",
+        "that the budget would be increased",
+        "increasing the budget",
+        "the budget to be increased"
+      ],
+      "answer": 1,
+      "why": "Two reported statements, each a that-clause: <i>that the reform would continue</i> and <b>that the budget would be increased</b>. The other options are not clauses and break the pattern."
+    },
+    {
+      "id": "g-112",
+      "tag": "parallel-structure",
+      "q": "The survey asked respondents <u>whether</u> they <u>trusted</u> local officials and <u>how often</u> <u>do they</u> use public services. Which underlined part is wrong?",
+      "options": [
+        "whether",
+        "trusted",
+        "how often",
+        "do they"
+      ],
+      "answer": 3,
+      "why": "Both parts are indirect questions, so both need normal word order and the same tense: <i>whether they trusted …</i> and how often <b>they used</b> public services. <i>do they</i> is question order."
+    },
+    {
+      "id": "g-113",
+      "tag": "agreement-advanced",
+      "q": "The list of candidates who passed the written examination ______ posted on the ministry’s website yesterday.",
+      "options": [
+        "were",
+        "have been",
+        "are",
+        "was"
+      ],
+      "answer": 3,
+      "why": "The head noun is <i>The list</i> (singular), and <i>yesterday</i> needs the past → <b>was</b> posted. <i>were</i> and <i>are</i> agree wrongly with <i>candidates</i>; <i>have been</i> is plural and cannot be used with <i>yesterday</i>."
+    },
+    {
+      "id": "g-114",
+      "tag": "agreement-advanced",
+      "q": "Either the provincial governor or his two deputies ______ to attend the opening ceremony.",
+      "options": [
+        "is expected",
+        "are expected",
+        "expects",
+        "has been expected"
+      ],
+      "answer": 1,
+      "why": "With <i>either … or</i> the verb agrees with the nearer subject, <i>his two deputies</i> (plural) → <b>are expected</b>. <i>is expected</i>, <i>expects</i> and <i>has been expected</i> are singular."
+    },
+    {
+      "id": "g-115",
+      "tag": "agreement-advanced",
+      "q": "Half of the new teachers ______ been posted to remote schools in the north-east.",
+      "options": [
+        "has",
+        "have",
+        "is",
+        "was"
+      ],
+      "answer": 1,
+      "why": "With <i>half of</i>, the verb agrees with the noun after <i>of</i>: <i>teachers</i> (plural) → <b>have</b> been posted. <i>has, is</i> and <i>was</i> are singular."
+    },
+    {
+      "id": "g-116",
+      "tag": "agreement-advanced",
+      "q": "The news from the border talks ______ more encouraging than many analysts had expected.",
+      "options": [
+        "was",
+        "were",
+        "are",
+        "have been"
+      ],
+      "answer": 0,
+      "why": "<i>news</i> is uncountable and always singular → <b>was</b>. <i>were, are</i> and <i>have been</i> are plural."
+    },
+    {
+      "id": "g-117",
+      "tag": "agreement-advanced",
+      "q": "The total cost of the three new bridges, which <u>were</u> financed <u>by</u> a Japanese loan, <u>have</u> risen by 15 per cent <u>since</u> 2023. Which underlined part is wrong?",
+      "options": [
+        "were",
+        "by",
+        "have",
+        "since"
+      ],
+      "answer": 2,
+      "why": "The subject is <i>The total cost</i> (singular), so the verb must be <b>has</b> risen. <i>were</i> is correct because <i>which</i> refers to <i>bridges</i>; <i>by</i> and <i>since</i> are correct."
+    },
+    {
+      "id": "g-118",
+      "tag": "agreement-advanced",
+      "q": "A large number of complaints ______ received since the new hotline was launched.",
+      "options": [
+        "has been",
+        "is",
+        "was",
+        "have been"
+      ],
+      "answer": 3,
+      "why": "<i>A number of</i> = many, so the subject is plural, and <i>since</i> needs the present perfect → <b>have been</b> received. <i>has been</i>, <i>is</i> and <i>was</i> are singular."
+    },
+    {
+      "id": "g-119",
+      "tag": "agreement-advanced",
+      "q": "Statistics ______ taught as a separate subject in the second year of the economics degree.",
+      "options": [
+        "is",
+        "are",
+        "have been",
+        "were"
+      ],
+      "answer": 0,
+      "why": "Here <i>Statistics</i> is the name of a subject of study (<i>a separate subject</i>), so it is singular → <b>is</b> taught. <i>are, have been</i> and <i>were</i> are plural."
+    },
+    {
+      "id": "g-120",
+      "tag": "agreement-advanced",
+      "q": "There ______ several unresolved issues in the draft agreement, including the question of fishing rights.",
+      "options": [
+        "is",
+        "has",
+        "are",
+        "was"
+      ],
+      "answer": 2,
+      "why": "After <i>there</i>, the verb agrees with the noun that follows: <i>several unresolved issues</i> (plural) → <b>are</b>. <i>is</i> and <i>was</i> are singular; <i>there has</i> is not used this way."
+    }
+  ],
   "vocabulary": [],
-  "reading": []
+  "reading": [
+    {
+      "id": "r-01",
+      "title": "Putting a Price on Carbon",
+      "skill": "Main idea",
+      "passage": "<h3>Putting a Price on Carbon</h3>\n<p><span class=\"pn\">[1]</span> Economists have long argued that the most efficient way to reduce greenhouse gas emissions is to make polluters pay for them. Burning coal, oil and gas imposes costs on society – heatwaves, floods, damaged harvests – that do not appear in the price of electricity or fuel. Because these costs are borne by others, including future generations, producers and consumers have little reason to take them into account. A carbon price, whether in the form of a tax or a system of tradable permits, is designed to correct this distortion by attaching a cost to each tonne of carbon dioxide released.</p>\n<p><span class=\"pn\">[2]</span> The appeal of the approach lies in its flexibility. Rather than prescribing which technologies firms must adopt, a carbon price allows each firm to decide how best to cut its emissions, whether by improving efficiency, switching fuels or simply paying the price where reductions would be prohibitively expensive. In theory, emissions are therefore reduced wherever it is cheapest to reduce them. Carbon pricing also generates revenue, which governments can use to cut other taxes, support vulnerable households or fund clean energy.</p>\n<p><span class=\"pn\">[3]</span> In practice, carbon pricing has proved politically fraught. Higher fuel and electricity prices are felt immediately and visibly, while the benefits are diffuse and long-term. Proposals have provoked public protests in several countries, particularly where people depend on cars or where energy already takes a large share of household budgets. Industries exposed to international competition warn that they will lose business to rivals in countries without such a price, a concern known as carbon leakage.</p>\n<p><span class=\"pn\">[4]</span> Designers of recent schemes have attempted to address these objections. Some return part or all of the revenue directly to citizens, so that most low-income households receive more than they pay in higher prices. Others begin with a modest price that rises on a published schedule, giving businesses time to adjust. To counter leakage, a few economies have introduced or proposed charges on the carbon content of certain imports, a measure that has, in turn, raised concerns among exporting countries in the developing world.</p>\n<p><span class=\"pn\">[5]</span> For lower-income economies, including many in Southeast Asia, the calculation is particularly delicate. Governments must weigh the long-term benefits of steering investment towards clean energy against the short-term risk of raising costs for poor households and emerging industries. Many have therefore preferred to start with narrow measures – pricing emissions in the power sector, for example, or gradually removing fossil-fuel subsidies – rather than economy-wide schemes. Carbon pricing, it seems, is less a single policy than a family of tools whose success depends heavily on how carefully it is designed and explained.</p>",
+      "questions": [
+        {
+          "q": "What is the main idea of the whole passage?",
+          "options": [
+            "Carbon taxes have failed in every country that has introduced them.",
+            "Carbon pricing is efficient in theory but politically difficult, so its success depends on careful design suited to each economy.",
+            "Developing countries should introduce economy-wide carbon taxes immediately.",
+            "Carbon leakage is the main reason why governments avoid carbon pricing."
+          ],
+          "answer": 1,
+          "why": "The passage explains the theory (1–2), the political problems (3), design responses (4) and the cautious approach of lower-income economies (5), ending with “success depends heavily on how carefully it is designed” → <b>B</b>. No general failure is claimed; paragraph 5 says many prefer narrow measures; leakage is only one of the problems."
+        },
+        {
+          "q": "Which sentence best expresses the main idea of paragraph 1?",
+          "options": [
+            "Burning fossil fuels causes costs that market prices ignore, and a carbon price aims to correct this.",
+            "Future generations will have to pay higher electricity bills.",
+            "Tradable permits are more effective than carbon taxes.",
+            "Heatwaves and floods are caused mainly by burning coal."
+          ],
+          "answer": 0,
+          "why": "Paragraph 1 says pollution costs “do not appear in the price of electricity or fuel” and that a carbon price is “designed to correct this distortion” → <b>A</b>. Bills, a comparison of taxes and permits, and the main cause of floods are not discussed."
+        },
+        {
+          "q": "In paragraph 1, the word <u>distortion</u> refers to",
+          "options": [
+            "a change in the physical shape of an object",
+            "a false statement made by polluters",
+            "a sudden rise in pollution",
+            "the failure of prices to reflect the true costs of pollution"
+          ],
+          "answer": 3,
+          "why": "The “distortion” is the situation just described: the costs of burning fuel “do not appear in the price”, so people ignore them → <b>D</b>. The first is a literal meaning that does not fit; no false statements or sudden rise are mentioned."
+        },
+        {
+          "q": "According to paragraph 2, a carbon price is described as flexible because it",
+          "options": [
+            "tells each firm which technology it must use",
+            "applies only to the largest firms",
+            "lets each firm decide how to reduce its own emissions",
+            "can be changed by the government every month"
+          ],
+          "answer": 2,
+          "why": "“Rather than prescribing which technologies firms must adopt, a carbon price allows each firm to decide how best to cut its emissions” → <b>C</b>. The first option is exactly what it does <i>not</i> do; the other two are not stated."
+        },
+        {
+          "q": "Which sentence best summarises paragraph 3?",
+          "options": [
+            "Visible short-term costs and fears about foreign competition make carbon pricing hard to adopt politically.",
+            "Public protests have stopped carbon pricing in every country.",
+            "Car owners pay most of the cost of carbon pricing.",
+            "Industries facing foreign competition welcome carbon pricing."
+          ],
+          "answer": 0,
+          "why": "Paragraph 3 describes immediate price rises, protests and industries’ fear of losing business – reasons why the policy is “politically fraught” → <b>A</b>. Protests occurred “in several countries”, not everywhere; car owners are one affected group, not shown to pay most; industries warn against it rather than welcome it."
+        },
+        {
+          "q": "In paragraph 3, “carbon leakage” refers to the concern that",
+          "options": [
+            "carbon dioxide escapes from damaged pipelines",
+            "revenue from carbon pricing is lost to corruption",
+            "emissions fall faster than governments expected",
+            "industries will lose business to rivals in countries that have no carbon price"
+          ],
+          "answer": 3,
+          "why": "The phrase names the warning in the same sentence: industries “will lose business to rivals in countries without such a price” → <b>D</b>. The others are not mentioned."
+        },
+        {
+          "q": "What can be inferred about schemes that return revenue directly to citizens (paragraph 4)?",
+          "options": [
+            "They make every household richer than before.",
+            "They are intended to make carbon pricing more acceptable, especially to low-income households.",
+            "They remove any reason for firms to reduce emissions.",
+            "They are required by international agreements."
+          ],
+          "answer": 1,
+          "why": "They are one way of addressing “these objections” about higher prices, and most low-income households “receive more than they pay” → <b>B</b>. The text says “most low-income households”, not every household; the other two options are not supported."
+        },
+        {
+          "q": "Why does the writer add that charges on imports have “in turn, raised concerns among exporting countries” (paragraph 4)?",
+          "options": [
+            "to argue that developing countries should also impose import charges",
+            "to prove that carbon leakage does not really exist",
+            "to show that a solution to one problem can create another",
+            "to praise exporting countries for their environmental policies"
+          ],
+          "answer": 2,
+          "why": "“In turn” shows that the measure meant to solve leakage has caused a new difficulty → <b>C</b>. The writer neither recommends such charges nor denies leakage, and exporting countries are not praised."
+        },
+        {
+          "q": "Which sentence best expresses the main idea of paragraph 5?",
+          "options": [
+            "Southeast Asian countries have rejected all forms of carbon pricing.",
+            "Lower-income economies often begin with limited measures because they must balance long-term gains against short-term costs for the poor.",
+            "Fossil-fuel subsidies should be increased to protect emerging industries.",
+            "Economy-wide schemes are always the best choice for developing countries."
+          ],
+          "answer": 1,
+          "why": "Governments “must weigh” long-term benefits against short-term risks and “have therefore preferred to start with narrow measures” → <b>B</b>. Narrow measures are still carbon pricing, so “rejected all forms” is wrong; subsidies are being removed, not increased; economy-wide schemes are what many avoid."
+        }
+      ]
+    },
+    {
+      "id": "r-02",
+      "title": "Does Aid Work? Rethinking Development Assistance",
+      "skill": "Finding details",
+      "passage": "<h3>Does Aid Work? Rethinking Development Assistance</h3>\n<p><span class=\"pn\">[1]</span> For more than half a century, wealthy countries and multilateral institutions have transferred resources to poorer countries in the form of development assistance. Few areas of public policy have provoked such persistent disagreement about results. Enthusiasts point to dramatic gains in child survival, vaccination and school enrolment that aid helped to finance; sceptics observe that some of the largest recipients over long periods have grown slowly, and that aid can weaken the link between governments and the citizens whose taxes would otherwise sustain them.</p>\n<p><span class=\"pn\">[2]</span> Part of the difficulty lies in measurement. Aid is rarely the only factor influencing a country’s development, and it tends to flow towards countries that are already in difficulty, after a war, a disaster or an economic collapse. A simple comparison between aid received and growth achieved may therefore suggest that aid causes poor performance, when in reality poor performance attracted the aid. Researchers who use more careful methods generally find modest positive effects on average, with wide variation between countries and sectors.</p>\n<p><span class=\"pn\">[3]</span> Over the past two decades, donors and recipients have tried to agree on principles for making aid more effective. Among the most frequently cited are country ownership, meaning that recipient governments should set their own priorities; alignment, whereby donors channel funds through national budgets and systems rather than creating parallel structures; and harmonisation, which asks donors to coordinate their activities so that a single ministry is not burdened with dozens of separate reporting requirements. A further principle, mutual accountability, holds that donors as well as recipients should answer for results.</p>\n<p><span class=\"pn\">[4]</span> Implementation has been uneven. Donors frequently prefer to fund visible projects that can be attributed to them, and their own parliaments may insist on detailed controls that make channelling money through recipient systems difficult. Recipient governments, for their part, sometimes accept fragmented projects because each one brings vehicles, salaries and allowances, even when the overall effect is to scatter official attention across too many initiatives.</p>\n<p><span class=\"pn\">[5]</span> The landscape is also changing. New lenders from emerging economies now offer finance for infrastructure, often on terms and conditions that differ from those of traditional donors, and in many countries the remittances sent home by migrant workers exceed official aid. For a country like Cambodia, whose reliance on grants has declined as its economy has grown, the question is increasingly not whether to accept assistance but how to combine various sources of external finance with domestic revenue in a coherent national strategy.</p>",
+      "questions": [
+        {
+          "q": "According to paragraph 1, sceptics argue that aid can",
+          "options": [
+            "increase the number of children who die young",
+            "force recipient governments to raise taxes",
+            "weaken the link between governments and the citizens whose taxes would otherwise support them",
+            "pay for vaccination and school enrolment"
+          ],
+          "answer": 2,
+          "why": "Sceptics observe that “aid can <b>weaken the link between governments and the citizens whose taxes would otherwise sustain them</b>”. Gains in vaccination and schooling are the enthusiasts’ argument, and the other two options are not stated."
+        },
+        {
+          "q": "According to paragraph 2, why may a simple comparison between aid received and growth achieved be misleading?",
+          "options": [
+            "Aid tends to go to countries already in difficulty, so poor performance may attract aid rather than result from it.",
+            "Growth figures in poor countries are usually unreliable.",
+            "Donors refuse to publish how much aid they give.",
+            "Aid always arrives too late to influence growth."
+          ],
+          "answer": 0,
+          "why": "Aid “tends to flow towards countries that are <b>already in difficulty</b>”, so a comparison “may suggest that aid causes poor performance, when in reality <b>poor performance attracted the aid</b>”. The other reasons are not given."
+        },
+        {
+          "q": "According to paragraph 2, researchers who use more careful methods generally find that aid has",
+          "options": [
+            "large positive effects in every country",
+            "a harmful effect on growth on average",
+            "no measurable effect at all",
+            "modest positive effects on average, with wide variation between countries and sectors"
+          ],
+          "answer": 3,
+          "why": "They “generally find <b>modest positive effects on average, with wide variation</b>”. “Large … in every country” is too strong, and the findings are positive, not harmful or zero."
+        },
+        {
+          "q": "In paragraph 3, the principle of <u>alignment</u> means that",
+          "options": [
+            "recipient governments set their own priorities",
+            "donors channel their funds through national budgets and systems",
+            "donors coordinate their activities with one another",
+            "donors and recipients both answer for results"
+          ],
+          "answer": 1,
+          "why": "Alignment is defined as the principle “whereby <b>donors channel funds through national budgets and systems</b> rather than creating parallel structures”. The other options define country ownership, harmonisation and mutual accountability."
+        },
+        {
+          "q": "Which of the following is NOT described in paragraph 3 as a principle of aid effectiveness?",
+          "options": [
+            "country ownership",
+            "harmonisation",
+            "mutual accountability",
+            "attaching strict policy conditions to each payment"
+          ],
+          "answer": 3,
+          "why": "Paragraph 3 describes country ownership, alignment, harmonisation and mutual accountability. <b>Attaching policy conditions to payments</b> is not mentioned."
+        },
+        {
+          "q": "According to paragraph 4, donors frequently prefer to fund separate projects because such projects",
+          "options": [
+            "are visible and can be credited to the donor",
+            "are requested by recipient governments in their national strategies",
+            "always cost less than money given through national budgets",
+            "are the only form of aid that their parliaments allow"
+          ],
+          "answer": 0,
+          "why": "Donors “prefer to fund <b>visible projects that can be attributed to them</b>”. Their parliaments make budget support “difficult”, not forbidden, and cost and national strategies are not mentioned."
+        },
+        {
+          "q": "It can be inferred from paragraph 4 that the writer regards a large number of separate, fragmented projects as",
+          "options": [
+            "the best way to raise officials’ salaries",
+            "a sign that harmonisation has succeeded",
+            "harmful overall, because they spread officials’ attention too thinly",
+            "necessary to keep donors interested in a country"
+          ],
+          "answer": 2,
+          "why": "The writer says “the overall effect is to <b>scatter official attention across too many initiatives</b>” – a clear criticism. Harmonisation aims to <i>reduce</i> fragmentation, so fragmentation shows it has not succeeded; the other views are not the writer’s."
+        },
+        {
+          "q": "In paragraph 5, “on terms and conditions that differ from <u>those</u> of traditional donors” – <u>those</u> refers to",
+          "options": [
+            "new lenders",
+            "terms and conditions",
+            "remittances",
+            "emerging economies"
+          ],
+          "answer": 1,
+          "why": "The sentence compares two sets of <b>terms and conditions</b>: those of the new lenders and those of traditional donors. Lenders, remittances and economies do not fit “those of traditional donors”."
+        },
+        {
+          "q": "Which statement best expresses the main idea of the passage?",
+          "options": [
+            "The effects of aid are hard to measure and depend on how it is delivered, and countries such as Cambodia must now combine different sources of finance coherently.",
+            "Aid has clearly failed and should be replaced by remittances from migrant workers.",
+            "Donors have now fully put the principles of aid effectiveness into practice.",
+            "New lenders from emerging economies are more generous than traditional donors."
+          ],
+          "answer": 0,
+          "why": "The passage covers the debate and measurement (1–2), principles for effective aid and their uneven use (3–4), and the changing landscape (5). Paragraph 2 reports modest positive effects, paragraph 4 says implementation “has been uneven”, and the generosity of new lenders is never compared."
+        }
+      ]
+    },
+    {
+      "id": "r-03",
+      "title": "Merit on Paper: A Short History of Civil Service Examinations",
+      "skill": "Words from context",
+      "passage": "<h3>Merit on Paper: A Short History of Civil Service Examinations</h3>\n<p><span class=\"pn\">[1]</span> The notion that public officials should be selected by examination rather than by birth or personal connection is far older than the modern state. In imperial China, a system of competitive examinations developed over many centuries into an elaborate apparatus for recruiting officials, and it endured, in various forms, until the early twentieth century. Candidates spent years memorising classical texts and composing essays in rigidly prescribed styles, and success could raise a family of modest means to prominence within a generation.</p>\n<p><span class=\"pn\">[2]</span> The system was emulated across East Asia: Korea and Vietnam both adopted examinations modelled on the Chinese pattern, adapting them to their own institutions. Centuries later, European observers, impressed by accounts of a bureaucracy staffed through open competition, cited the Chinese example in debates about reforming their own administrations, which were then riddled with nepotism: posts were routinely handed to the relatives and political allies of those in power.</p>\n<p><span class=\"pn\">[3]</span> Admirers, however, often idealised what they described. In practice the examinations were far from egalitarian. Preparation demanded years of study that only families with land or savings could finance, so the poor were largely excluded long before they reached the examination hall. Critics within China itself complained that the curriculum rewarded rote learning and stylistic polish at the expense of practical knowledge, producing officials who could recite the classics yet were ill-equipped to manage floods, finances or foreign relations.</p>\n<p><span class=\"pn\">[4]</span> Modern merit systems have inherited both the virtues and the vices of their predecessors. The principle that appointments should be based on demonstrated ability remains a bulwark against favouritism, and it underpins the entrance examinations used by many governments today, including those for schools of public administration. Yet the old criticisms have not lost their relevance. An examination that tests only what can easily be measured, such as memorised facts, may screen out candidates with judgement, integrity or the capacity to work with others, qualities that are harder to assess but no less important.</p>\n<p><span class=\"pn\">[5]</span> For this reason, many administrations now supplement written tests with interviews, case studies and probationary periods, during which new recruits must prove themselves in the work itself before their appointment is confirmed. The aim is not to abandon examinations, which remain the fairest tool yet devised for recruiting at scale, but to ensure that they measure what the work genuinely requires.</p>",
+      "questions": [
+        {
+          "q": "In paragraph 2, the word <u>emulated</u> is closest in meaning to:",
+          "options": [
+            "rejected",
+            "criticised",
+            "imitated",
+            "abolished"
+          ],
+          "answer": 2,
+          "why": "The colon explains the word: Korea and Vietnam “adopted examinations modelled on the Chinese pattern” → copied (<b>C</b>). Adopting a model is the opposite of rejecting or abolishing it, and no criticism is mentioned here."
+        },
+        {
+          "q": "In paragraph 2, <u>nepotism</u> means:",
+          "options": [
+            "giving jobs to relatives and allies instead of the best candidates",
+            "selecting officials through open competition",
+            "the study of classical texts",
+            "the movement of officials between countries"
+          ],
+          "answer": 0,
+          "why": "The writer defines it after the colon: “posts were routinely handed to the relatives and political allies of those in power” → <b>A</b>. Open competition is the Chinese model presented as the remedy, the opposite of nepotism."
+        },
+        {
+          "q": "In paragraph 3, “the examinations were far from <u>egalitarian</u>”. <u>Egalitarian</u> means:",
+          "options": [
+            "difficult",
+            "well organised",
+            "held in public",
+            "giving everyone an equal chance"
+          ],
+          "answer": 3,
+          "why": "The next sentence explains why the exams were not egalitarian: only families with land or savings could pay for preparation, so the poor were excluded → the word means fair and equal for all (<b>D</b>). Difficulty and organisation are not what the evidence about the poor shows."
+        },
+        {
+          "q": "In paragraph 3, <u>rote learning</u> refers to:",
+          "options": [
+            "learning through practical experience",
+            "learning by memorising and repeating without deep understanding",
+            "learning several foreign languages",
+            "learning by working in groups"
+          ],
+          "answer": 1,
+          "why": "The phrase is set against “practical knowledge”, and officials “could recite the classics” after years of “memorising classical texts” (paragraph 1) → <b>B</b>. Practical experience is the opposite; languages and group work are not mentioned."
+        },
+        {
+          "q": "In paragraph 4, the merit principle “remains a <u>bulwark</u> against favouritism”. A <u>bulwark</u> is:",
+          "options": [
+            "a cause of something",
+            "a strong defence or protection",
+            "a symbol of something old",
+            "a substitute for something"
+          ],
+          "answer": 1,
+          "why": "<i>A bulwark against favouritism</i> must be something that holds favouritism back, since appointments are based on “demonstrated ability” → <b>B</b>. The merit principle does not cause favouritism (A), and it is still in use, not merely an old symbol (C)."
+        },
+        {
+          "q": "In paragraph 4, an examination “may <u>screen out</u> candidates with judgement”. <u>Screen out</u> means:",
+          "options": [
+            "show on a screen",
+            "train",
+            "promote quickly",
+            "exclude"
+          ],
+          "answer": 3,
+          "why": "The writer warns that a test measuring only memorised facts may fail to select people with qualities that are “no less important”, i.e. it removes them from the process → <b>D</b>. “Show on a screen” is a literal meaning that does not fit; training and promotion are the opposite of the worry."
+        },
+        {
+          "q": "What is the main idea of the passage?",
+          "options": [
+            "Examinations have long been used to select officials on merit, but their limits lead modern systems to combine them with other methods.",
+            "Civil service examinations should be abolished because they favour the rich.",
+            "The Chinese examination system was copied unchanged by every country in Europe.",
+            "Modern examinations test only practical skills and never memorised facts."
+          ],
+          "answer": 0,
+          "why": "The passage traces the history of examinations, their critics and their legacy, and ends by saying they remain “the fairest tool yet devised” but are now supplemented → <b>A</b>. The writer rejects abolition; Europeans “cited” the example rather than copying it unchanged; D contradicts paragraph 4."
+        },
+        {
+          "q": "According to paragraph 3, why were poor families largely excluded from the examinations?",
+          "options": [
+            "They were forbidden by law to take part.",
+            "The examination halls were too far from their villages.",
+            "Preparing for the examinations required years of costly study.",
+            "They preferred careers in trade."
+          ],
+          "answer": 2,
+          "why": "“Preparation demanded years of study that only families with land or savings could finance” → <b>C</b>. No legal ban, distance or career preference is mentioned."
+        },
+        {
+          "q": "Which statement would the writer most probably agree with?",
+          "options": [
+            "Interviews should completely replace written examinations.",
+            "Written examinations remain useful but should be combined with other forms of assessment.",
+            "Qualities such as integrity are less important than memorised knowledge.",
+            "Probationary periods make examinations unnecessary."
+          ],
+          "answer": 1,
+          "why": "The writer says the aim “is not to abandon examinations” but to “supplement” them so that they measure what the work requires → <b>B</b>. A and D abandon examinations; C contradicts “no less important”."
+        }
+      ]
+    },
+    {
+      "id": "r-04",
+      "title": "The Plastic Tide",
+      "skill": "Reference words",
+      "passage": "<h3>The Plastic Tide</h3>\n<p><span class=\"pn\">[1]</span> Plastic was once celebrated as a symbol of modern convenience: cheap, light and almost indestructible. It is the last of these qualities that has turned it into one of the most persistent environmental problems of the century. Millions of tonnes of plastic enter the oceans every year, and because most of it does not biodegrade, it merely breaks into ever smaller fragments. These microplastics have been found in deep-sea sediments, in Arctic ice and in the stomachs of fish sold in local markets.</p>\n<p><span class=\"pn\">[2]</span> Much of this waste reaches the sea through rivers. Studies suggest that a relatively small number of large rivers, many of them in Asia, carry a substantial share of the plastic that flows from land to ocean. This does not mean that the countries through which they pass are solely to blame. For years, wealthier economies exported large quantities of plastic scrap to Southeast Asia for recycling, much of which was never processed and ended up in open dumps or waterways. Several governments in the region have since restricted such imports, a decision that forced exporting countries to confront waste they had previously sent elsewhere.</p>\n<p><span class=\"pn\">[3]</span> Responses at the national level have focused on the most visible items. Bans or charges on single-use plastic bags have been introduced in many countries, including Cambodia, where large retailers have been required to charge customers for them. Such measures reduce litter, but critics argue that they address only a small fraction of the problem. Packaging for food and household goods, fishing gear and synthetic textiles make up a far larger proportion of marine plastic, and these are much harder to replace.</p>\n<p><span class=\"pn\">[4]</span> For this reason, attention has shifted towards producers. Under extended producer responsibility schemes, the companies that place packaging on the market are required to finance its collection and recycling. Advocates believe that this gives manufacturers an incentive to design packaging that is easier to reuse, whereas the current system leaves municipalities to bear the cost. Negotiations on a global treaty to end plastic pollution have also begun, though governments remain divided over whether it should limit production or concentrate on managing waste.</p>\n<p><span class=\"pn\">[5]</span> None of these approaches will succeed without functioning waste systems. In many rural areas of the region, households have no regular collection service and burn or bury their rubbish, or throw it into the nearest canal. Investment in collection is unglamorous compared with high-profile bans, but it is arguably the foundation on which every other measure rests. The plastic tide, in short, will be turned back not by a single policy but by many, each of them dependent on the others.</p>",
+      "questions": [
+        {
+          "q": "In paragraph 1, “It is <u>the last of these qualities</u> that has turned it into one of the most persistent environmental problems” – <u>the last of these qualities</u> refers to plastic being",
+          "options": [
+            "cheap",
+            "light",
+            "almost indestructible",
+            "a symbol of modern convenience"
+          ],
+          "answer": 2,
+          "why": "The list is “cheap, light and almost indestructible”; the last item is <b>almost indestructible</b>. This fits the next sentence: plastic does not biodegrade, so it persists. Being a symbol of convenience is not one of the listed qualities."
+        },
+        {
+          "q": "In paragraph 2, “<u>This</u> does not mean that the countries through which they pass are solely to blame.” <u>This</u> refers to",
+          "options": [
+            "the finding that a few large rivers carry much of the plastic that reaches the ocean",
+            "the export of plastic scrap to Southeast Asia",
+            "the restriction of plastic imports",
+            "the processing of recycled plastic"
+          ],
+          "answer": 0,
+          "why": "<b>This</b> sums up the sentence just before it: studies suggest that a small number of large rivers, many in Asia, carry a large share of ocean plastic. The writer warns against blaming those countries alone. Scrap exports and import restrictions come <i>after</i> this sentence."
+        },
+        {
+          "q": "In paragraph 2, <u>much of which</u> refers to",
+          "options": [
+            "wealthier economies",
+            "the large rivers of Asia",
+            "open dumps and waterways",
+            "the plastic scrap exported to Southeast Asia"
+          ],
+          "answer": 3,
+          "why": "What “was never processed and ended up in open dumps or waterways” was the <b>plastic scrap</b> sent to Southeast Asia for recycling. Economies and rivers are not processed, and dumps and waterways are where the scrap ended up."
+        },
+        {
+          "q": "In paragraph 2, “<u>a decision</u> that forced exporting countries to confront waste they had previously sent elsewhere” – <u>a decision</u> refers to",
+          "options": [
+            "the decision of wealthier economies to export plastic scrap",
+            "the restriction of plastic scrap imports by several governments in the region",
+            "the decision to dump scrap in open waterways",
+            "the choice of rivers as routes for waste"
+          ],
+          "answer": 1,
+          "why": "The phrase renames the main clause: “Several governments in the region have since restricted such imports, <b>a decision</b> that …”. It was this restriction that forced exporters to deal with their own waste. Exporting scrap was what they did <i>before</i>; dumping and rivers were not decisions."
+        },
+        {
+          "q": "In paragraph 4, “the companies that place packaging on the market are required to finance <u>its</u> collection and recycling” – <u>its</u> refers to",
+          "options": [
+            "the packaging",
+            "the market",
+            "the companies",
+            "the scheme"
+          ],
+          "answer": 0,
+          "why": "What is collected and recycled is the <b>packaging</b>. “The companies” is plural and would need <i>their</i>; a market is not collected or recycled; and the schemes are mentioned in the plural at the start of the sentence."
+        },
+        {
+          "q": "What is the main idea of the passage?",
+          "options": [
+            "Bans on plastic bags have largely solved the problem of plastic in the ocean.",
+            "The countries along Asia’s large rivers are solely responsible for ocean plastic.",
+            "Plastic pollution requires a combination of measures, from producer responsibility to basic waste collection, because no single policy is enough.",
+            "A global treaty limiting plastic production has already been agreed."
+          ],
+          "answer": 2,
+          "why": "The passage describes the problem, the shared responsibility for it, bag bans, producer responsibility and a possible treaty, and concludes that the tide will be turned “not by a single policy but by many”. Bag bans address “only a small fraction”, the writer rejects blaming river countries “solely”, and treaty negotiations have only “begun”."
+        },
+        {
+          "q": "According to paragraph 3, why do critics regard bans on plastic bags as insufficient?",
+          "options": [
+            "Retailers refuse to charge customers for bags.",
+            "Bags are only a small part of the problem compared with packaging, fishing gear and textiles.",
+            "Bans have increased the amount of litter.",
+            "Bags are harder to replace than other kinds of plastic."
+          ],
+          "answer": 1,
+          "why": "Critics say bag measures “address only a small fraction of the problem”, since packaging, fishing gear and synthetic textiles “make up a far larger proportion”. The measures <i>reduce</i> litter, retailers have been required to charge, and it is the other items, not bags, that are “much harder to replace”."
+        },
+        {
+          "q": "In paragraph 5, investment in collection is described as <u>unglamorous</u>. This means that it",
+          "options": [
+            "costs more than other measures",
+            "has been shown to be ineffective",
+            "is forbidden in rural areas",
+            "attracts less attention and praise than high-profile bans"
+          ],
+          "answer": 3,
+          "why": "<b>Unglamorous</b> means not exciting or attractive; it is contrasted with “high-profile bans”, which draw public attention. The writer calls collection “the foundation on which every other measure rests”, so it is not ineffective, and cost and legal bans are not mentioned."
+        },
+        {
+          "q": "It can be inferred from paragraph 2 that, before the import restrictions, some exporting countries",
+          "options": [
+            "recycled all of their plastic waste at home",
+            "were the main source of plastic in Asian rivers",
+            "had avoided dealing fully with part of their own plastic waste",
+            "had banned the use of plastic bags"
+          ],
+          "answer": 2,
+          "why": "The restrictions “forced exporting countries to confront waste they had previously sent elsewhere”, so before that they had not fully dealt with this waste themselves. They did not recycle everything at home – they exported scrap; the text does not call them the main source of river plastic; and bag bans are discussed only in paragraph 3."
+        }
+      ]
+    },
+    {
+      "id": "r-05",
+      "title": "Growing Old Before Growing Rich",
+      "skill": "Writer's purpose",
+      "passage": "<h3>Growing Old Before Growing Rich</h3>\n<p><span class=\"pn\">[1]</span> Across much of Southeast Asia, populations are ageing at a pace that has few historical precedents. Several European countries took the better part of a century to move from a society in which seven per cent of people were over 65 to one in which fourteen per cent were; some Asian economies are making the same transition in roughly two decades. The phrase most often used to describe their predicament is stark: they risk growing old before they grow rich.</p>\n<p><span class=\"pn\">[2]</span> The difficulty is not ageing itself, which reflects longer lives and smaller families – achievements by most measures. It lies in the institutions that are meant to support people in old age. In many lower-middle-income countries, formal pensions cover mainly civil servants, members of the armed forces and employees of large firms. The majority of workers, who earn their living in agriculture, small trade or casual labour, have no pension at all and rely on savings, continued work and, above all, their children.</p>\n<p><span class=\"pn\">[3]</span> That last support is weakening. Young adults migrate to cities and abroad, fertility has fallen, and the extended household in which three generations shared a roof is becoming less common. It would be a mistake to romanticise the old arrangement, which often placed a heavy and unequal burden on daughters. But its decline leaves a gap that no existing institution yet fills.</p>\n<p><span class=\"pn\">[4]</span> Governments have responded in different ways. Some have introduced modest social pensions – small, tax-financed payments to all older people above a certain age, regardless of their work history. Others have tried to extend contributory schemes to informal workers through voluntary enrolment, sometimes with matching contributions from the state. Each approach has drawbacks. Universal social pensions are simple and reach the poorest, but they strain budgets as the number of beneficiaries grows; voluntary schemes are cheaper, but they have so far attracted relatively few members among those with irregular incomes.</p>\n<p><span class=\"pn\">[5]</span> The lesson I draw is not that one model is superior, but that delay is the most expensive option of all. Pension systems take decades to mature, and the demographic window during which a country has many workers for every retiree will not remain open indefinitely. Decisions about coverage, financing and retirement ages are politically painful whenever they are made; they are considerably more painful when made in a hurry, after the window has closed.</p>",
+      "questions": [
+        {
+          "q": "What is the writer’s main purpose in the passage?",
+          "options": [
+            "to describe how European countries built their pension systems",
+            "to recommend universal social pensions as the best model for every country",
+            "to argue that ageing countries should act early on old-age support, because family support is weakening and delay raises the cost",
+            "to warn that population ageing is a disaster that governments must reverse"
+          ],
+          "answer": 2,
+          "why": "The writer explains the problem, the weakening of family support and two policy models, then concludes that “<b>delay is the most expensive option</b>”. Europe is only a comparison, the writer says no model is “superior”, and ageing itself is called an achievement, not a disaster."
+        },
+        {
+          "q": "Why does the writer compare European countries with some Asian economies in paragraph 1?",
+          "options": [
+            "to emphasise how unusually fast populations in parts of Asia are ageing",
+            "to suggest that Asian countries should copy European pension laws",
+            "to show that Asian economies are now richer than European ones",
+            "to criticise European countries for ageing too slowly"
+          ],
+          "answer": 0,
+          "why": "Europe took “the better part of a century”; some Asian economies are taking “roughly two decades”. The comparison shows the <b>speed</b> of change, which has “few historical precedents”. Nothing is said about copying laws, relative wealth or criticising Europe."
+        },
+        {
+          "q": "Why does the writer describe longer lives and smaller families as “achievements by most measures” in paragraph 2?",
+          "options": [
+            "to argue that governments should encourage larger families",
+            "to show that pension problems have already been solved",
+            "to give evidence that most workers now have pensions",
+            "to make clear that the problem lies in institutions, not in ageing itself"
+          ],
+          "answer": 3,
+          "why": "The sentence sits between “The difficulty is not ageing itself” and “It lies in the <b>institutions</b>”. Calling ageing an achievement separates it from the real problem. The writer does not call for larger families, and most workers “have no pension at all”."
+        },
+        {
+          "q": "According to paragraph 2, who are mainly covered by formal pensions in many lower-middle-income countries?",
+          "options": [
+            "farmers and small traders",
+            "civil servants, members of the armed forces and employees of large firms",
+            "all citizens over the age of 65",
+            "casual labourers who have saved regularly"
+          ],
+          "answer": 1,
+          "why": "Formal pensions “cover mainly <b>civil servants, members of the armed forces and employees of large firms</b>”. Farmers, small traders and casual labourers belong to the majority who “have no pension at all”."
+        },
+        {
+          "q": "What is the purpose of the sentence “It would be a mistake to romanticise the old arrangement” in paragraph 3?",
+          "options": [
+            "to argue that the extended household should be restored by law",
+            "to deny that support from children is weakening",
+            "to acknowledge that the traditional family system had serious flaws, while still treating its decline as a problem",
+            "to blame daughters for the decline of the extended household"
+          ],
+          "answer": 2,
+          "why": "The writer <b>concedes</b> that the old system “placed a heavy and unequal burden on daughters”, then returns to the main point with “But its decline leaves a gap”. The writer does not want it restored by law, does not deny the decline, and does not blame daughters – they carried the burden."
+        },
+        {
+          "q": "The word <u>strain</u> in paragraph 4 is closest in meaning to",
+          "options": [
+            "put heavy pressure on",
+            "separate liquid from",
+            "injure slightly",
+            "keep in balance"
+          ],
+          "answer": 0,
+          "why": "Universal pensions “strain budgets as the number of beneficiaries grows”: rising costs put budgets <b>under pressure</b>. The other options are different meanings of <i>strain</i> (a filter, a muscle injury) or the opposite idea (balance)."
+        },
+        {
+          "q": "Which statement about voluntary contributory schemes is supported by paragraph 4?",
+          "options": [
+            "They cost the state more than universal social pensions.",
+            "They have been abolished in most countries of the region.",
+            "They are compulsory for workers in the informal sector.",
+            "So far, relatively few people with irregular incomes have joined them."
+          ],
+          "answer": 3,
+          "why": "Voluntary schemes “have so far attracted <b>relatively few members among those with irregular incomes</b>”. They are described as <i>cheaper</i>, they are <i>voluntary</i>, and nothing is said about abolishing them."
+        },
+        {
+          "q": "What is the main purpose of the last paragraph?",
+          "options": [
+            "to recommend a specific retirement age for the region",
+            "to state the writer’s own conclusion that acting late is the costliest choice",
+            "to summarise other people’s views without giving an opinion",
+            "to suggest that pensions will no longer be needed in the future"
+          ],
+          "answer": 1,
+          "why": "“<b>The lesson I draw</b>” introduces the writer’s own conclusion: “delay is the most expensive option of all”. No retirement age is proposed, the writer clearly gives an opinion, and nothing suggests pensions will become unnecessary."
+        },
+        {
+          "q": "What does the writer imply by saying the “demographic window … will not remain open indefinitely”?",
+          "options": [
+            "Governments will soon close their borders to migrant workers.",
+            "The number of workers for each retiree will fall as the population ages.",
+            "Pension systems will be completed within a few years.",
+            "Retirement ages will automatically rise in the future."
+          ],
+          "answer": 1,
+          "why": "The window is the period when “a country has <b>many workers for every retiree</b>”; if it will not stay open, that ratio will fall as people age. Borders, a quick completion of pensions (which “take decades to mature”) and automatic changes to retirement ages are not suggested."
+        }
+      ]
+    },
+    {
+      "id": "r-06",
+      "title": "The Office Without Walls? Remote Work in Government",
+      "skill": "True or not stated",
+      "passage": "<h3>The Office Without Walls? Remote Work in Government</h3>\n<p><span class=\"pn\">[1]</span> Before 2020, working from home was a rarity in most civil services in Asia, permitted, if at all, as a special arrangement for individual employees. The pandemic changed that almost overnight. Within weeks, ministries that had relied on paper files and face-to-face meetings were obliged to hold discussions by video call, circulate documents electronically and approve decisions with digital signatures. Many administrators later admitted that changes they had expected to take a decade were accomplished in a few months, though unevenly and sometimes chaotically.</p>\n<p><span class=\"pn\">[2]</span> As restrictions eased, governments faced a choice: return to former practices or retain some of what had been learned. Several have opted for hybrid arrangements, under which eligible staff divide their week between the office and home. Advocates point to a range of potential advantages. Remote work can reduce commuting time and traffic congestion in crowded capitals, lower the cost of office space, and widen recruitment by allowing ministries to employ specialists who live outside the capital. Some surveys of public employees also report higher job satisfaction among those offered flexibility, although such surveys usually rely on staff’s own assessments rather than on independent measures of output.</p>\n<p><span class=\"pn\">[3]</span> Sceptics raise equally serious concerns. Not every public function can be performed remotely: a border inspector, a nurse or a teacher must be physically present, and offering flexibility only to office-based staff may create resentment between groups. Managers accustomed to judging effort by visible presence often find it difficult to supervise employees they rarely see, and some worry that junior officials, in particular, lose the informal learning that comes from working alongside experienced colleagues. There are also questions of security, since confidential documents accessed on home networks may be more exposed than those kept within ministry systems.</p>\n<p><span class=\"pn\">[4]</span> The evidence on productivity remains inconclusive. Studies in the private sector have produced conflicting results, and comparable research on government agencies is scarce, partly because public-sector output is notoriously hard to quantify. What does seem clear is that outcomes depend heavily on how arrangements are designed. Clear objectives, regular contact between managers and teams, reliable internet connections and explicit rules on data protection appear to matter more than the precise number of days spent at home.</p>\n<p><span class=\"pn\">[5]</span> For governments in the region, then, the question is less whether remote work is good or bad than for whom, for which tasks and under what conditions it serves the public. Answering it requires the kind of careful evaluation that the hurried changes of the pandemic years did not permit. Until such evidence is gathered, cautious experimentation, with results honestly reported, seems wiser than either a full return to the office or an enthusiastic embrace of working from home.</p>",
+      "questions": [
+        {
+          "q": "“Before 2020, working from home was common in Asian civil services.” According to paragraph 1, this statement is",
+          "options": [
+            "true – ministries already held discussions by video call",
+            "false – it was a rarity, allowed at most as a special arrangement",
+            "not stated – paragraph 1 does not describe the period before 2020",
+            "true – it was permitted for individual employees"
+          ],
+          "answer": 1,
+          "why": "Paragraph 1 says working from home “was <b>a rarity</b> … permitted, if at all, as a special arrangement”, so the statement is <b>false</b>. Video calls began with the pandemic, and permission for a few individuals does not make it common."
+        },
+        {
+          "q": "Which statement is TRUE according to paragraph 2?",
+          "options": [
+            "Some governments allow eligible staff to divide their working week between the office and home.",
+            "All governments have returned to their former working practices.",
+            "Surveys have independently measured the output of staff who work from home.",
+            "Hybrid arrangements have ended traffic congestion in Asian capitals."
+          ],
+          "answer": 0,
+          "why": "“Several have opted for <b>hybrid arrangements</b>, under which eligible staff divide their week between the office and home.” Governments chose differently; the surveys rely on staff’s <i>own</i> assessments; remote work only “can reduce” congestion."
+        },
+        {
+          "q": "The passage does NOT state that remote work can",
+          "options": [
+            "reduce commuting time",
+            "lower the cost of office space",
+            "help ministries recruit specialists who live outside the capital",
+            "reduce the number of days staff take as sick leave"
+          ],
+          "answer": 3,
+          "why": "Paragraph 2 lists commuting time, office costs and wider recruitment as possible advantages. <b>Sick leave</b> is never mentioned, so it is not stated."
+        },
+        {
+          "q": "“Surveys have proved that remote work increases the output of public employees.” According to the passage, this statement is",
+          "options": [
+            "true – surveys report higher job satisfaction among staff",
+            "not stated – the passage does not mention any surveys",
+            "false – the surveys report staff’s own views, and the evidence on productivity is inconclusive",
+            "true – but only for staff in the private sector"
+          ],
+          "answer": 2,
+          "why": "The surveys measure <b>satisfaction</b> based on “staff’s own assessments rather than … independent measures of output”, and paragraph 4 says “the evidence on productivity remains <b>inconclusive</b>” – so the claim of proof is <b>false</b>. Satisfaction is not output, surveys are mentioned, and private-sector studies “produced conflicting results”."
+        },
+        {
+          "q": "According to paragraph 3, why might junior officials be at a particular disadvantage when working remotely?",
+          "options": [
+            "They may miss the informal learning that comes from working beside experienced colleagues.",
+            "They are usually paid less than senior officials.",
+            "They are more often employed as border inspectors.",
+            "They are less likely to have an internet connection at home."
+          ],
+          "answer": 0,
+          "why": "Some worry that junior officials “<b>lose the informal learning</b> that comes from working alongside experienced colleagues”. Pay, border work and home internet are not linked to junior officials in the text."
+        },
+        {
+          "q": "In paragraph 4, the word <u>notoriously</u> in “notoriously hard to quantify” is closest in meaning to",
+          "options": [
+            "only occasionally",
+            "according to official rules",
+            "surprisingly easily",
+            "in a way that is widely known, usually as a problem"
+          ],
+          "answer": 3,
+          "why": "<b>Notoriously</b> means well known for something bad: it is widely recognised that public-sector output is <b>hard to measure</b>, which is why research is “scarce”. “Surprisingly easily” contradicts “hard”, and the other options do not fit the reason being given."
+        },
+        {
+          "q": "Which statement is TRUE according to paragraph 4?",
+          "options": [
+            "There is a large body of research on remote work in government agencies.",
+            "Private-sector studies agree that remote work raises productivity.",
+            "How remote work is organised appears to matter more than the exact number of days spent at home.",
+            "Staff should spend at least three days a week working from home."
+          ],
+          "answer": 2,
+          "why": "Clear objectives, regular contact, reliable internet and data rules “appear to <b>matter more than the precise number of days</b> spent at home”. Government research is “scarce”, private studies are “conflicting”, and no number of days is recommended."
+        },
+        {
+          "q": "What can be inferred from paragraph 5 about the changes made during the pandemic?",
+          "options": [
+            "They were carefully tested before they were introduced.",
+            "They were made too quickly to be evaluated properly.",
+            "They should now be completely reversed.",
+            "They benefited every group of public employees equally."
+          ],
+          "answer": 1,
+          "why": "The writer says careful evaluation is needed, of a kind “that the <b>hurried changes</b> of the pandemic years <b>did not permit</b>”. The changes were therefore not carefully tested; the writer rejects a “full return to the office”; and paragraph 3 shows that not all groups benefit."
+        },
+        {
+          "q": "Which statement best expresses the main idea of the passage?",
+          "options": [
+            "Remote work in government offers possible benefits and raises real concerns, so its use should depend on careful design and evaluation.",
+            "Remote work should be offered to every public servant as soon as possible.",
+            "The pandemic proved that public employees are more productive at home.",
+            "Remote work has no advantages for government ministries."
+          ],
+          "answer": 0,
+          "why": "The passage weighs advantages (paragraph 2) against concerns (paragraph 3), finds the evidence inconclusive (paragraph 4) and recommends “<b>cautious experimentation</b>” (paragraph 5). The writer rejects an “enthusiastic embrace”, nothing was proved, and several advantages are listed."
+        }
+      ]
+    },
+    {
+      "id": "r-07",
+      "title": "Vaccines and Influence",
+      "skill": "Order of events",
+      "passage": "<h3>Vaccines and Influence</h3>\n<p><span class=\"pn\">[1]</span> Long before the COVID-19 pandemic, vaccines had occasionally served as instruments of foreign policy. During the Cold War, scientists from rival blocs cooperated on testing an oral polio vaccine even while their governments competed elsewhere, and the global campaign against smallpox depended on collaboration that transcended ideological divisions. Yet it was the pandemic that brought the phrase “vaccine diplomacy” into everyday use, as governments discovered that doses could be exchanged not only for gratitude but for influence.</p>\n<p><span class=\"pn\">[2]</span> In the first months after vaccines were approved, wealthy countries secured advance contracts for far more doses than their populations needed, and many poorer states found themselves at the back of the queue. An international sharing mechanism had been established even before the first vaccine was authorised, with the aim of distributing doses equitably, but it struggled to obtain supplies while manufacturers were fulfilling the earlier orders of richer buyers. It was into this gap that several producing countries stepped, donating or selling doses bilaterally to states that had been unable to obtain them elsewhere.</p>\n<p><span class=\"pn\">[3]</span> In Southeast Asia, the first shipments to arrive in several countries came through such bilateral arrangements, frequently accompanied by ceremonies at airports attended by ambassadors and ministers. Only later, once production had expanded and the hoarding of the early months had eased, did larger volumes begin to flow through multilateral channels. By the time the sharing mechanism reached its stride, many governments had already completed the initial phase of their vaccination campaigns with doses obtained by other means.</p>\n<p><span class=\"pn\">[4]</span> Assessing what this diplomacy achieved is difficult. Donor governments certainly gained favourable publicity, and recipient governments, for their part, were able to protect their populations sooner than they otherwise could have. However, surveys conducted after the emergency suggest that public gratitude was often short-lived and depended heavily on whether the donated vaccines were perceived as effective. Where doubts arose about a vaccine’s performance, the expected goodwill sometimes turned into resentment.</p>\n<p><span class=\"pn\">[5]</span> The episode has prompted a broader reassessment. Many countries in the region concluded that dependence on external suppliers, however generous, is a strategic vulnerability, and several have since begun to invest in regional manufacturing capacity and joint procurement so that they will be less exposed in a future emergency. Whether these plans will be completed before the next pandemic remains uncertain, but the lesson that health security and foreign policy are intertwined seems unlikely to be forgotten.</p>",
+      "questions": [
+        {
+          "q": "Which of the following happened first?",
+          "options": [
+            "Scientists from rival blocs cooperated on testing an oral polio vaccine.",
+            "An international sharing mechanism was established.",
+            "Wealthy countries secured advance contracts for vaccine doses.",
+            "Ambassadors attended ceremonies at airports in Southeast Asia."
+          ],
+          "answer": 0,
+          "why": "The polio cooperation took place “<b>during the Cold War</b>”, long before the pandemic. The sharing mechanism, the advance contracts and the airport ceremonies all belong to the pandemic period described in paragraphs 2 and 3."
+        },
+        {
+          "q": "According to paragraph 2, the international sharing mechanism was established",
+          "options": [
+            "after the wealthy countries’ orders had been fulfilled",
+            "before the first vaccine was authorised",
+            "at the same time as producing countries began bilateral donations",
+            "after the first shipments had reached Southeast Asia"
+          ],
+          "answer": 1,
+          "why": "The mechanism “had been established <b>even before the first vaccine was authorised</b>”. The past perfect places it before the approvals, the contracts and the bilateral donations."
+        },
+        {
+          "q": "Producing countries began donating or selling doses bilaterally",
+          "options": [
+            "before any vaccine had been approved",
+            "after multilateral channels had delivered large volumes",
+            "while the sharing mechanism was struggling to obtain supplies",
+            "only after the region had built its own manufacturing capacity"
+          ],
+          "answer": 2,
+          "why": "They “stepped into this gap” – the gap left when the mechanism “<b>struggled to obtain supplies</b>” while richer buyers’ orders were being filled. Large multilateral volumes came “only later”, and regional manufacturing is a plan for the future."
+        },
+        {
+          "q": "According to paragraph 3, when did larger volumes begin to flow through multilateral channels?",
+          "options": [
+            "in the first months after vaccines were approved",
+            "before the first bilateral shipments arrived",
+            "before the ceremonies at airports",
+            "after production had expanded and early hoarding had eased"
+          ],
+          "answer": 3,
+          "why": "“Only later, <b>once production had expanded and the hoarding of the early months had eased</b>, did larger volumes begin to flow.” The first shipments in the region came through bilateral deals, so the other options reverse the order."
+        },
+        {
+          "q": "By the time the sharing mechanism reached its stride, many governments in the region had",
+          "options": [
+            "not yet received any vaccine doses",
+            "already completed the first phase of vaccination using doses from other sources",
+            "stopped accepting bilateral donations",
+            "built their own vaccine factories"
+          ],
+          "answer": 1,
+          "why": "Paragraph 3: “many governments had <b>already completed the initial phase</b> of their vaccination campaigns with doses obtained by other means”. They had received doses, so the first option is false; the other two are not stated for that time."
+        },
+        {
+          "q": "According to paragraph 4, public gratitude for donated vaccines depended heavily on",
+          "options": [
+            "whether the vaccines were seen as effective",
+            "the size of the ceremony at the airport",
+            "how many ambassadors attended the ceremony",
+            "whether the vaccines were sold or donated"
+          ],
+          "answer": 0,
+          "why": "Surveys suggest gratitude “depended heavily on <b>whether the donated vaccines were perceived as effective</b>”; doubts could turn goodwill into resentment. Ceremonies and the sale-or-donation question are not linked to gratitude in the text."
+        },
+        {
+          "q": "Which statement about regional vaccine manufacturing is supported by paragraph 5?",
+          "options": [
+            "It was completed before the COVID-19 pandemic began.",
+            "It was abandoned after the emergency ended.",
+            "It has already made the region independent of external suppliers.",
+            "Investment in it has begun, but it is uncertain whether it will be completed before the next pandemic."
+          ],
+          "answer": 3,
+          "why": "Several countries “have since <b>begun to invest</b>” in it, and “whether these plans will be completed before the next pandemic <b>remains uncertain</b>”. So it was not built before the pandemic, not abandoned, and not yet complete."
+        },
+        {
+          "q": "In paragraph 1, the word <u>transcended</u> is closest in meaning to",
+          "options": [
+            "deepened",
+            "ignored the rules of",
+            "went beyond",
+            "was caused by"
+          ],
+          "answer": 2,
+          "why": "Collaboration that <b>transcended</b> ideological divisions <b>went beyond</b> them: rivals worked together despite their differences. “Deepened” and “was caused by” reverse the sense, and no rules are mentioned."
+        },
+        {
+          "q": "Which statement best expresses the main idea of the passage?",
+          "options": [
+            "Vaccine diplomacy was invented during the COVID-19 pandemic.",
+            "During the pandemic, producing countries used vaccine supplies to gain influence by filling a gap in supply; the results were mixed and led countries to rethink their dependence on outside suppliers.",
+            "International sharing mechanisms delivered most of the region’s first vaccine doses.",
+            "Donor governments gained lasting gratitude from every country they helped."
+          ],
+          "answer": 1,
+          "why": "The passage traces how bilateral donations <b>filled a supply gap</b>, why their benefits were <b>mixed</b>, and how the episode prompted a <b>reassessment</b> of dependence. Paragraph 1 says vaccines served foreign policy “long before” the pandemic, the first doses came bilaterally, and gratitude was “often short-lived”."
+        }
+      ]
+    },
+    {
+      "id": "r-08",
+      "title": "Justice Within Reach: Legal Aid for the Poor",
+      "skill": "Summary matching",
+      "passage": "<h3>Justice Within Reach: Legal Aid for the Poor</h3>\n<p><span class=\"pn\">[1]</span> Equality before the law is enshrined in almost every modern constitution, yet for many citizens it remains more an aspiration than a reality. A farmer whose land is claimed by a powerful neighbour, a factory worker dismissed without pay or a woman seeking protection from a violent husband may have the law on their side and still be unable to use it. Court fees, lawyers’ charges, travel costs and unfamiliar procedures place formal justice beyond the reach of those who need it most.</p>\n<p><span class=\"pn\">[2]</span> Legal aid – free or subsidised legal advice and representation – is intended to close this gap. Its most familiar form is the provision of a lawyer for defendants who face serious criminal charges and cannot afford one, a guarantee recognised in international human rights instruments. Many countries have extended assistance to civil matters such as land, family and labour disputes, which, although less dramatic than criminal trials, often have a more direct bearing on a poor household’s livelihood.</p>\n<p><span class=\"pn\">[3]</span> Providing such services is expensive, and demand almost always exceeds supply. In many lower-income countries, qualified lawyers are concentrated in the capital, and the few who work in legal aid carry caseloads far too heavy to allow careful preparation. Bar associations and non-governmental organisations have filled part of the gap, frequently with support from international donors, but such funding can be short-term and unevenly distributed across regions.</p>\n<p><span class=\"pn\">[4]</span> Faced with these constraints, reformers have looked beyond the courtroom. Community paralegals – local people trained in basic law who help residents understand their rights, draft documents and negotiate with officials – have proved effective in a range of settings, at a fraction of the cost of a lawyer. Mediation and other forms of alternative dispute resolution can settle many disagreements without a trial. Critics caution, however, that informal mechanisms may pressure weaker parties, particularly women, into accepting unfair settlements, and that they should complement rather than replace access to the courts.</p>\n<p><span class=\"pn\">[5]</span> What emerges is a picture of legal aid as a system rather than a single service. A sound system combines lawyers for cases that demand them, paralegals and mediators for those that do not, and public information so that people know where to turn. Above all, it requires stable public funding: a state that promises equal justice but leaves its delivery entirely to charity has, in effect, made a promise it does not intend to keep.</p>",
+      "questions": [
+        {
+          "q": "Which sentence best summarises paragraph 1?",
+          "options": [
+            "Most modern constitutions do not mention equality before the law.",
+            "Powerful landowners usually win their disputes in court.",
+            "Many poor citizens cannot use the rights the law gives them because formal justice is costly and hard to navigate.",
+            "Factory workers are dismissed more often than farmers lose their land."
+          ],
+          "answer": 2,
+          "why": "Paragraph 1: people “may have the law on their side and still be unable to use it” because of fees, charges, travel and unfamiliar procedures → <b>C</b>. Equality is “enshrined in almost every modern constitution”, so the first option is false; the other two are not stated."
+        },
+        {
+          "q": "Which sentence best summarises paragraph 2?",
+          "options": [
+            "Legal aid is available only to people accused of serious crimes.",
+            "Legal aid aims to close the justice gap, starting with criminal defence and, in many countries, extending to civil disputes that affect livelihoods.",
+            "Civil disputes are more dramatic than criminal trials.",
+            "International law requires a free lawyer for every kind of dispute."
+          ],
+          "answer": 1,
+          "why": "Paragraph 2 defines legal aid, gives its “most familiar form” (criminal defence) and notes its extension to land, family and labour disputes → <b>B</b>. The first option ignores that extension; the third reverses “less dramatic”; the guarantee mentioned covers serious criminal charges, not every dispute."
+        },
+        {
+          "q": "Which sentence best summarises paragraph 3?",
+          "options": [
+            "High demand, a shortage of lawyers outside the capital and unreliable funding limit what legal aid can provide.",
+            "International donors have solved the shortage of legal aid lawyers.",
+            "Lawyers in lower-income countries refuse to work in legal aid.",
+            "Bar associations now provide all the legal aid that is needed."
+          ],
+          "answer": 0,
+          "why": "Paragraph 3 describes cost, demand exceeding supply, lawyers concentrated in the capital, heavy caseloads and short-term, uneven funding → <b>A</b>. Donors and bar associations have filled only “part of the gap”, and no refusal to work is mentioned."
+        },
+        {
+          "q": "Which sentence best summarises paragraph 4?",
+          "options": [
+            "Informal mechanisms should replace the courts in most disputes.",
+            "Community paralegals cost as much as lawyers but achieve better results.",
+            "Mediation always protects the rights of women.",
+            "Cheaper alternatives such as paralegals and mediation can widen access, though critics warn they should supplement the courts, not replace them."
+          ],
+          "answer": 3,
+          "why": "Paragraph 4 presents paralegals and mediation as effective and low-cost, then reports critics’ warning that they “should complement rather than replace access to the courts” → <b>D</b>. The first option contradicts that warning; paralegals cost “a fraction” of a lawyer; critics say mediation may pressure women, the opposite of “always protects”."
+        },
+        {
+          "q": "Which sentence best summarises paragraph 5?",
+          "options": [
+            "Effective legal aid combines different services with public information and depends on stable state funding.",
+            "Charities should take full responsibility for legal aid.",
+            "Lawyers are no longer needed now that paralegals exist.",
+            "Most states have no intention of providing equal justice."
+          ],
+          "answer": 0,
+          "why": "Paragraph 5 describes a “system” of lawyers, paralegals, mediators and information that “above all … requires stable public funding” → <b>A</b>. Leaving delivery “entirely to charity” is criticised; lawyers are still needed “for cases that demand them”; the last sentence describes only states that rely entirely on charity, not most states."
+        },
+        {
+          "q": "Which sentence best summarises the whole passage?",
+          "options": [
+            "Legal aid is a luxury that lower-income countries cannot afford.",
+            "Making equal justice real for the poor requires a well-funded mix of lawyers, paralegals, mediation and public information.",
+            "Courts should be replaced by mediation in order to save money.",
+            "International donors are the most reliable source of funding for legal aid."
+          ],
+          "answer": 1,
+          "why": "The passage moves from the justice gap, through legal aid and its limits, to alternatives and the need for a funded “system” → <b>B</b>. The writer never calls legal aid a luxury; replacing courts is the risk critics warn against; donor funding is described as “short-term and unevenly distributed”."
+        },
+        {
+          "q": "In paragraph 1, the word <u>enshrined</u> is closest in meaning to",
+          "options": [
+            "ignored",
+            "debated",
+            "formally written into and protected by",
+            "recently removed from"
+          ],
+          "answer": 2,
+          "why": "Equality is part of “almost every modern constitution”, i.e. formally included and protected there → <b>C</b>. The contrast with “yet … remains more an aspiration than a reality” shows it is officially stated, not ignored, debated or removed."
+        },
+        {
+          "q": "In the last sentence of the passage, the writer implies that a state which leaves legal aid entirely to charity",
+          "options": [
+            "provides better services than a state that funds legal aid itself",
+            "should raise court fees to pay for legal aid",
+            "has already achieved equal justice for its citizens",
+            "is not seriously committed to the equal justice it promises"
+          ],
+          "answer": 3,
+          "why": "Such a state has “made a promise it does not intend to keep” → <b>D</b>. The writer argues for “stable public funding”, so the first option is the opposite; higher fees would widen the gap described in paragraph 1; the third contradicts the whole passage."
+        },
+        {
+          "q": "Which paragraph is best summarised by this sentence? <i>“Low-cost alternatives are proposed, together with a warning about their limits.”</i>",
+          "options": [
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4",
+            "Paragraph 5"
+          ],
+          "answer": 2,
+          "why": "Paragraph 4 introduces paralegals and mediation, which cost “a fraction” of a lawyer, and then gives the critics’ warning → <b>C</b>. Paragraph 5 mentions paralegals and mediators again but adds no warning about them; paragraphs 2 and 3 do not discuss alternatives."
+        }
+      ]
+    },
+    {
+      "id": "r-09",
+      "title": "Switching On: Electric Motorbikes in Asian Cities",
+      "skill": "Best ending",
+      "passage": "<h3>Switching On: Electric Motorbikes in Asian Cities</h3>\n<p><span class=\"pn\">[1]</span> In the streets of Phnom Penh, Hanoi, Jakarta and Bangkok, the motorbike is not a leisure vehicle but the backbone of everyday mobility. Enormous numbers of journeys are made each day on two wheels, carrying commuters, schoolchildren, goods and sometimes entire families. Because most of these machines burn petrol in small, often poorly maintained engines, they contribute significantly to urban air pollution and to the noise that characterises the region’s cities. It is hardly surprising, therefore, that governments have begun to look to electric motorbikes as a means of cleaning the air while reducing their dependence on imported fuel.</p>\n<p><span class=\"pn\">[2]</span> The case for electrification rests on several advantages. An electric motorbike produces no exhaust at street level, so even where electricity is generated from fossil fuels, pollution is shifted away from crowded streets to power stations, where it can be controlled more easily. Running costs are generally lower, since electricity per kilometre is cheaper than petrol and electric motors have fewer moving parts to maintain. For delivery riders, who may travel well over a hundred kilometres a day, such savings can be substantial.</p>\n<p><span class=\"pn\">[3]</span> Yet the transition has been slower than enthusiasts predicted. The purchase price of a reliable electric model remains higher than that of a comparable petrol bike, and many buyers, who pay in cash or through small loans, are reluctant to pay more at the outset for savings that will arrive only gradually. Range is another concern: riders worry about running out of power far from a charging point, particularly in cities where most people live in apartments or shophouses without a private place to charge.</p>\n<p><span class=\"pn\">[4]</span> Several approaches are being tried to overcome these obstacles. Some companies offer battery swapping, in which riders exchange a depleted battery for a fully charged one at a network of stations within a few minutes, paying a subscription rather than buying the battery itself. This lowers the purchase price, since the battery is often the most expensive component, and it removes the need for home charging. Governments, meanwhile, have experimented with lower import duties, registration discounts and the conversion of public fleets, such as postal and police motorbikes, to electric models.</p>\n<p><span class=\"pn\">[5]</span> Questions remain about the environmental cost of producing and eventually disposing of batteries, and about whether electricity grids can meet the additional demand at peak hours. Analysts therefore caution that electrification will deliver its full benefits only if it is accompanied by cleaner power generation and proper systems for recycling batteries. Electric motorbikes, in short, are not a complete solution in themselves, but they may become one important part of a broader strategy for healthier and more liveable cities.</p>",
+      "questions": [
+        {
+          "q": "Governments have begun to look to electric motorbikes because they hope to",
+          "options": [
+            "ban all motorbikes from city centres",
+            "clean the air and reduce their dependence on imported fuel",
+            "increase their imports of petrol",
+            "replace buses and trains"
+          ],
+          "answer": 1,
+          "why": "Paragraph 1: governments see electric motorbikes “as a means of <b>cleaning the air while reducing their dependence on imported fuel</b>”. A ban, more petrol imports and replacing public transport are not mentioned."
+        },
+        {
+          "q": "Even where electricity is generated from fossil fuels, electric motorbikes can help because",
+          "options": [
+            "power stations that burn fossil fuels produce no pollution",
+            "riders charge their batteries only at night",
+            "electricity is always imported from neighbouring countries",
+            "pollution is moved away from crowded streets to power stations, where it is easier to control"
+          ],
+          "answer": 3,
+          "why": "“Pollution is <b>shifted away from crowded streets to power stations, where it can be controlled more easily</b>.” Power stations do pollute (the pollution is moved, not removed), and the other options are not stated."
+        },
+        {
+          "q": "Delivery riders may gain particularly from electric models because",
+          "options": [
+            "they travel long distances every day, so lower running costs add up",
+            "companies give them electric motorbikes free of charge",
+            "they work mainly in quiet residential streets",
+            "they can always charge their batteries at home"
+          ],
+          "answer": 0,
+          "why": "Delivery riders “may travel <b>well over a hundred kilometres a day</b>”, so lower running costs make “such savings … substantial”. Free bikes and quiet streets are not mentioned, and paragraph 3 says many people have nowhere private to charge."
+        },
+        {
+          "q": "Many buyers hesitate to choose an electric motorbike because",
+          "options": [
+            "electric models cost more to run than petrol bikes",
+            "petrol prices have recently fallen",
+            "they would have to pay more at the start for savings that arrive only gradually",
+            "electric motorbikes are not allowed on main roads"
+          ],
+          "answer": 2,
+          "why": "Buyers “are reluctant to <b>pay more at the outset for savings that will arrive only gradually</b>”. Paragraph 2 says running costs are <i>lower</i>, so the first option is the opposite; the others are not stated."
+        },
+        {
+          "q": "In paragraph 4, a <u>depleted</u> battery is one that",
+          "options": [
+            "has been used up and needs charging",
+            "has been damaged in an accident",
+            "costs more than a new battery",
+            "belongs to another rider"
+          ],
+          "answer": 0,
+          "why": "Riders exchange a depleted battery “for a <b>fully charged</b> one”, so <b>depleted</b> means empty or used up. Nothing suggests damage, a higher price or another owner."
+        },
+        {
+          "q": "Battery swapping lowers the purchase price of an electric motorbike because",
+          "options": [
+            "swapping stations sell batteries below cost",
+            "the government pays for every battery",
+            "batteries are now made in every ASEAN country",
+            "the rider does not buy the battery, which is often the most expensive part"
+          ],
+          "answer": 3,
+          "why": "Riders pay “a subscription <b>rather than buying the battery itself</b>”, and “the battery is often <b>the most expensive component</b>”. The other reasons are not in the text."
+        },
+        {
+          "q": "Which of the following is NOT mentioned in paragraph 4 as a measure that governments have tried?",
+          "options": [
+            "lower import duties",
+            "free public charging stations",
+            "registration discounts",
+            "converting public fleets to electric models"
+          ],
+          "answer": 1,
+          "why": "Governments “have experimented with lower import duties, registration discounts and the conversion of public fleets”. <b>Free public charging stations</b> are not mentioned."
+        },
+        {
+          "q": "According to analysts, electrification will deliver its full benefits only if",
+          "options": [
+            "every petrol motorbike is banned",
+            "batteries become cheaper than petrol",
+            "it is accompanied by cleaner power generation and proper systems for recycling batteries",
+            "all riders switch to battery swapping"
+          ],
+          "answer": 2,
+          "why": "Analysts say full benefits will come “only if it is <b>accompanied by cleaner power generation and proper systems for recycling batteries</b>”. Bans, cheaper batteries and universal swapping are not the conditions given."
+        },
+        {
+          "q": "The writer’s final view is that electric motorbikes",
+          "options": [
+            "could be an important part of a wider plan for healthier cities, but are not a complete solution on their own",
+            "will solve the problem of urban air pollution by themselves",
+            "should not be used until battery recycling is perfect",
+            "are less practical than petrol motorbikes for families"
+          ],
+          "answer": 0,
+          "why": "The last sentence: they “are <b>not a complete solution in themselves</b>, but they may become <b>one important part of a broader strategy</b>”. The second option is the opposite, the third is too extreme, and families are not compared."
+        }
+      ]
+    },
+    {
+      "id": "r-10",
+      "title": "How Many Visitors Is Too Many?",
+      "skill": "Simple inference",
+      "passage": "<h3>How Many Visitors Is Too Many?</h3>\n<p><span class=\"pn\">[1]</span> The concept of carrying capacity was borrowed from ecology, where it refers to the largest population of a species that an environment can sustain indefinitely. Applied to tourism, it poses a deceptively simple question: how many visitors can a place receive before the experience, the environment or the lives of residents begin to deteriorate? Islands, temple complexes and historic town centres across Asia have all confronted this question, some only after the damage had become difficult to reverse.</p>\n<p><span class=\"pn\">[2]</span> Early attempts to answer it sought a single number. Planners calculated how many people a beach or a trail could physically hold, or how much waste a local treatment plant could process, and proposed limits accordingly. Such figures appealed to officials because they appeared objective and easy to enforce. Yet a meaningful limit proved surprisingly elusive in practice. A coral reef may tolerate a thousand careful snorkellers but suffer badly from a hundred careless ones; a quiet street may absorb large crowds at noon yet become unbearable for residents when bars stay open until dawn.</p>\n<p><span class=\"pn\">[3]</span> Researchers have therefore shifted their emphasis from fixed limits to what is sometimes called “limits of acceptable change”. Rather than asking how many tourists a site can hold, this approach asks which conditions, such as water quality, noise, crowding at key viewpoints or local rents, a community regards as acceptable, and then monitors those indicators over time. When an indicator crosses an agreed threshold, managers respond, perhaps by introducing timed entry, raising fees during peak seasons or directing visitors to less frequented sites.</p>\n<p><span class=\"pn\">[4]</span> This approach has the merit of flexibility, but it also transfers difficult judgements to the political arena. What counts as acceptable is not a scientific fact but a value choice, and different groups rarely agree. Hotel owners and tour operators, whose livelihoods depend on volume, may tolerate crowding that long-term residents find intolerable, while conservationists may object to developments that local workers welcome as sources of employment. Some destinations that reopened after the pandemic took the opportunity to cap daily arrivals; others, anxious to recover lost revenue, did the opposite.</p>\n<p><span class=\"pn\">[5]</span> Ultimately, carrying capacity is less a figure to be calculated than a balance to be negotiated, and the negotiation is never finished. A destination that sets its limits once and then forgets them is likely to discover, too late, that both its visitors and its residents have changed.</p>",
+      "questions": [
+        {
+          "q": "What does paragraph 1 suggest about some tourist destinations in Asia?",
+          "options": [
+            "They have never received more visitors than they could sustain.",
+            "They began to deal with visitor pressure too late to avoid lasting harm.",
+            "They have rejected the idea of carrying capacity entirely.",
+            "They were the first places to develop the concept of carrying capacity."
+          ],
+          "answer": 1,
+          "why": "Some confronted the question “only after the damage had become difficult to reverse” → they acted late (<b>B</b>). A contradicts this; nothing suggests they rejected the idea; the concept was “borrowed from ecology”, not invented by these destinations."
+        },
+        {
+          "q": "What does the example of the coral reef in paragraph 2 imply?",
+          "options": [
+            "Snorkelling should be banned on all reefs.",
+            "A reef can tolerate any number of visitors.",
+            "Careful snorkellers cause more damage than careless ones.",
+            "How visitors behave can matter as much as how many there are."
+          ],
+          "answer": 3,
+          "why": "A reef may tolerate “a thousand careful snorkellers” but suffer from “a hundred careless ones”, so behaviour, not only number, determines the damage → <b>D</b>. No ban is proposed; B ignores the damage; C reverses the example."
+        },
+        {
+          "q": "According to paragraph 2, why did single-number limits appeal to officials?",
+          "options": [
+            "They seemed objective and easy to enforce.",
+            "They were supported by local residents.",
+            "They brought in more revenue.",
+            "They were recommended by ecologists."
+          ],
+          "answer": 0,
+          "why": "“Such figures appealed to officials because they appeared objective and easy to enforce” → <b>A</b>. Residents, revenue and ecologists are not given as reasons."
+        },
+        {
+          "q": "What does the example of the quiet street in paragraph 2 suggest?",
+          "options": [
+            "Bars should be closed in all historic towns.",
+            "Residents do not mind crowds at any time.",
+            "The impact of visitors can depend on when they come, not only on their number.",
+            "Streets can hold more people than beaches."
+          ],
+          "answer": 2,
+          "why": "The same street absorbs crowds “at noon” but becomes “unbearable for residents” when bars stay open “until dawn” → timing matters (<b>C</b>). No closure is proposed, B contradicts “unbearable”, and streets and beaches are not compared."
+        },
+        {
+          "q": "In paragraph 2, a meaningful limit proved “surprisingly <u>elusive</u>”. <u>Elusive</u> means:",
+          "options": [
+            "difficult to find or define",
+            "expensive to enforce",
+            "popular with residents",
+            "against the law"
+          ],
+          "answer": 0,
+          "why": "The examples that follow show why no single number works: the right limit depends on behaviour and time of day → hard to pin down (<b>A</b>). Cost, popularity and legality are not discussed."
+        },
+        {
+          "q": "Under the “limits of acceptable change” approach, which situation would most probably lead managers to act?",
+          "options": [
+            "A new hotel opens in the region.",
+            "Researchers publish a new definition of carrying capacity.",
+            "The number of visitors on one day is higher than the day before.",
+            "Noise in a residential area rises above a level the community has agreed."
+          ],
+          "answer": 3,
+          "why": "Managers respond “when an indicator crosses an agreed threshold”, and noise is one of the listed indicators → <b>D</b>. A higher count on one day is not in itself a crossed threshold; this approach deliberately moves away from counting heads. A new hotel or a new definition is not an indicator crossing a limit."
+        },
+        {
+          "q": "It can be inferred from paragraph 4 that hotel owners would most probably:",
+          "options": [
+            "support a strict cap on daily arrivals",
+            "oppose a strict cap on daily arrivals",
+            "have no opinion about visitor numbers",
+            "agree with conservationists on every issue"
+          ],
+          "answer": 1,
+          "why": "Their “livelihoods depend on volume” and they “may tolerate crowding that long-term residents find intolerable”, so a strict cap would threaten their income → <b>B</b>. A is the opposite; C ignores their interest in volume; the paragraph stresses that groups “rarely agree”."
+        },
+        {
+          "q": "What does the contrast between destinations after the pandemic (paragraph 4) suggest?",
+          "options": [
+            "All destinations now limit daily arrivals.",
+            "The pandemic had no effect on tourism.",
+            "Decisions about limits are shaped by economic pressures as well as by environmental concerns.",
+            "Capping arrivals always increases revenue."
+          ],
+          "answer": 2,
+          "why": "Some places capped arrivals while others, “anxious to recover lost revenue, did the opposite”, so money influenced the choice → <b>C</b>. A contradicts “others … did the opposite”; B contradicts “lost revenue”; D is not stated."
+        },
+        {
+          "q": "What does the writer imply in paragraph 5?",
+          "options": [
+            "Limits on visitors need to be reviewed regularly as conditions change.",
+            "Carrying capacity can be calculated precisely once and for all.",
+            "Residents never change their views about tourism.",
+            "Destinations should stop setting any limits on visitors."
+          ],
+          "answer": 0,
+          "why": "The negotiation “is never finished”, and a place that “sets its limits once and then forgets them” will find that visitors and residents “have changed” → limits must be revisited (<b>A</b>). B and C contradict the paragraph; the writer criticises forgetting limits, not setting them."
+        }
+      ]
+    }
+  ]
 }

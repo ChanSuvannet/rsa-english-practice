@@ -37,7 +37,15 @@
     "name": "Advanced",
     "order": 3,
     "passMark": 0.7,
-    "examReady": false
+    "examReady": false,
+    "outcomes": [
+      "Use mixed and inverted conditionals (Had I known …, Should you need …, Were it not for …) and the formal subjunctive (It is essential that she be informed).",
+      "Add emphasis and formality with inversion after negative adverbials, cleft sentences and noun clauses.",
+      "Report beliefs with the reporting passive (is said to have …), and use advanced participle clauses, modals and the future in the past.",
+      "Write precise, balanced sentences: perfect and passive infinitives, ellipsis and substitution, concession, parallel structure and advanced agreement.",
+      "Know 800 advanced words for policy, law, public finance, diplomacy and science, with their Khmer meanings.",
+      "Read demanding texts of 380–500 words on policy and society: follow the argument, judge the writer’s purpose and tell what is stated from what is only implied."
+    ]
   },
   {
     "id": "C2",
