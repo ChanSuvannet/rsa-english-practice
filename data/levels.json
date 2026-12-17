@@ -37,7 +37,7 @@
     "name": "Advanced",
     "order": 3,
     "passMark": 0.7,
-    "examReady": false,
+    "examReady": true,
     "outcomes": [
       "Use mixed and inverted conditionals (Had I known …, Should you need …, Were it not for …) and the formal subjunctive (It is essential that she be informed).",
       "Add emphasis and formality with inversion after negative adverbials, cleft sentences and noun clauses.",

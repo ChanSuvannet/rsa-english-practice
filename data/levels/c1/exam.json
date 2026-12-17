@@ -1561,7 +1561,1178 @@
       "why": "After <i>there</i>, the verb agrees with the noun that follows: <i>several unresolved issues</i> (plural) → <b>are</b>. <i>is</i> and <i>was</i> are singular; <i>there has</i> is not used this way."
     }
   ],
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "id": "v-001",
+      "tag": "attrition",
+      "q": "Rather than dismissing anyone, the ministry will shrink its workforce through <u>attrition</u>. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "not replacing staff who retire or resign",
+        "sudden dismissals of many workers at once",
+        "moving staff to provincial offices",
+        "cutting every employee’s salary"
+      ],
+      "answer": 0,
+      "why": "<b>attrition</b> = a gradual fall in staff numbers because people who leave are not replaced. Dismissals, transfers and pay cuts are different ways of saving money."
+    },
+    {
+      "id": "v-002",
+      "tag": "secondment",
+      "q": "During her eighteen-month ______ at the World Bank, she remained an employee of the ministry and then returned to her old post. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "appraisal",
+        "attrition",
+        "secondment",
+        "resignation"
+      ],
+      "answer": 2,
+      "why": "A <b>secondment</b> is a temporary posting to another organisation while you stay employed by your own. After a <i>resignation</i> she would no longer be an employee; an <i>appraisal</i> and <i>attrition</i> are not periods spent at another organisation."
+    },
+    {
+      "id": "v-003",
+      "tag": "cumbersome",
+      "q": "Investors described the old permit process as <u>cumbersome</u>, since it needed eleven signatures from four offices. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "cheap but unreliable",
+        "slow and over-complicated",
+        "secret and unfair",
+        "new and untested"
+      ],
+      "answer": 1,
+      "why": "<b>cumbersome</b> = slow and complicated because of too many steps. Eleven signatures from four offices show complication, not cheapness, secrecy or newness."
+    },
+    {
+      "id": "v-004",
+      "tag": "silo",
+      "q": "Because the land office and the tax office each work in a ______, neither knows when a property has been sold. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "synergy",
+        "silo",
+        "cadre",
+        "backlog"
+      ],
+      "answer": 1,
+      "why": "Working in a <b>silo</b> means working alone without sharing information, which is why neither office knows about the sale. <i>Synergy</i> means the opposite (useful cooperation); one does not ‘work in’ a <i>cadre</i> or a <i>backlog</i>."
+    },
+    {
+      "id": "v-005",
+      "tag": "entrenched",
+      "q": "Informal fees are so <u>entrenched</u> at some offices that new staff simply copy their older colleagues. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "rarely seen",
+        "recently introduced",
+        "officially approved",
+        "firmly established and hard to remove"
+      ],
+      "answer": 3,
+      "why": "<b>entrenched</b> = so firmly established that it is very hard to change. New staff copying the habit shows it is long-standing, not rare, new or official."
+    },
+    {
+      "id": "v-006",
+      "tag": "rubber-stamp",
+      "q": "Critics say the committee does not examine the proposals at all; it simply ______ whatever the minister has already decided. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "overhauls",
+        "redeploys",
+        "amalgamates",
+        "rubber-stamps"
+      ],
+      "answer": 3,
+      "why": "To <b>rubber-stamp</b> is to approve something without proper thought, which matches ‘does not examine the proposals’. One does not <i>overhaul</i>, <i>redeploy</i> or <i>amalgamate</i> a decision."
+    },
+    {
+      "id": "v-007",
+      "tag": "prerogative",
+      "q": "In Cambodia, granting a royal pardon is the <u>prerogative</u> of the King. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "special right that belongs to that office",
+        "duty shared equally with the courts",
+        "yearly public ceremony",
+        "personal opinion"
+      ],
+      "answer": 0,
+      "why": "A <b>prerogative</b> is a special right or power that belongs only to a particular person or office (បុព្វសិទ្ធិ). It is not shared, and it is not a ceremony or an opinion."
+    },
+    {
+      "id": "v-008",
+      "tag": "implementation gap",
+      "q": "The law promises free birth registration, yet many villagers are still asked to pay – a clear sign of the ______ in this policy. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "turf war",
+        "chain of command",
+        "implementation gap",
+        "institutional memory"
+      ],
+      "answer": 2,
+      "why": "An <b>implementation gap</b> is the difference between what a policy promises and what really happens. Nothing here describes a struggle between agencies (<i>turf war</i>), a line of authority (<i>chain of command</i>) or stored knowledge (<i>institutional memory</i>)."
+    },
+    {
+      "id": "v-009",
+      "tag": "apolitical",
+      "q": "Civil servants must remain <u>apolitical</u> and serve whichever party wins the election. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "well informed about politics",
+        "loyal to the ruling party",
+        "not linked to any political party",
+        "opposed to every government"
+      ],
+      "answer": 2,
+      "why": "<b>apolitical</b> = not connected with any political party. Serving <i>whichever</i> party wins rules out loyalty to one party or opposition to all governments."
+    },
+    {
+      "id": "v-010",
+      "tag": "promulgate",
+      "q": "Once the National Assembly and the Senate have passed it, a law must be ______ by the King before it takes effect. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "adjudicated",
+        "promulgated",
+        "impounded",
+        "forfeited"
+      ],
+      "answer": 1,
+      "why": "To <b>promulgate</b> a law is to announce it officially so that it can take effect. Courts <i>adjudicate</i> disputes, police <i>impound</i> vehicles and people <i>forfeit</i> rights – none of these is done to a newly passed law."
+    },
+    {
+      "id": "v-011",
+      "tag": "culpable",
+      "q": "The inquiry found no one <u>culpable</u> for the collapse of the bridge. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "injured in the accident",
+        "able to pay compensation",
+        "qualified to give evidence",
+        "deserving blame for it"
+      ],
+      "answer": 3,
+      "why": "<b>culpable</b> = deserving blame. The inquiry was deciding who was at fault, not who was hurt, who could pay or who could be a witness."
+    },
+    {
+      "id": "v-012",
+      "tag": "flout",
+      "q": "Some construction firms openly ______ the safety rules, knowing that inspectors rarely visit. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "codify",
+        "promulgate",
+        "flout",
+        "annul"
+      ],
+      "answer": 2,
+      "why": "To <b>flout</b> a rule is to break it openly. Private firms cannot <i>codify</i>, <i>promulgate</i> or <i>annul</i> government rules – only the state can – and ‘knowing inspectors rarely visit’ points to rule-breaking."
+    },
+    {
+      "id": "v-013",
+      "tag": "impunity",
+      "q": "Ending <u>impunity</u> for officials who take bribes is essential for public trust. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "long prison sentences",
+        "freedom from punishment",
+        "high salaries",
+        "secret meetings"
+      ],
+      "answer": 1,
+      "why": "<b>impunity</b> = freedom from punishment (និទណ្ឌភាព). Ending it means corrupt officials will be punished; it is the opposite of long sentences."
+    },
+    {
+      "id": "v-014",
+      "tag": "admissible",
+      "q": "Because the police searched the house without a warrant, the judge ruled that the documents found there were not ______ as evidence. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "retroactive",
+        "punitive",
+        "lax",
+        "admissible"
+      ],
+      "answer": 3,
+      "why": "<b>admissible</b> = allowed to be used as evidence in court. <i>Retroactive</i> describes laws, <i>punitive</i> describes punishments and <i>lax</i> describes checks or rules, so none fits ‘as evidence’."
+    },
+    {
+      "id": "v-015",
+      "tag": "stringent",
+      "q": "Exporters must meet <u>stringent</u> hygiene standards to sell seafood in Japan. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "very strict",
+        "optional",
+        "outdated",
+        "cheap to follow"
+      ],
+      "answer": 0,
+      "why": "<b>stringent</b> = very strict and demanding. Standards that exporters ‘must meet’ are not optional, and the word says nothing about age or cost."
+    },
+    {
+      "id": "v-016",
+      "tag": "due diligence",
+      "q": "Before signing the contract, the ministry carried out ______ on the company, checking its debts and its record on past projects. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "burden of proof",
+        "abuse of power",
+        "due diligence",
+        "statute of limitations"
+      ],
+      "answer": 2,
+      "why": "<b>due diligence</b> = careful checking of facts and risks before a decision. One cannot ‘carry out’ a <i>burden of proof</i> or a <i>statute of limitations</i> on a company, and checking a firm is not an <i>abuse of power</i>."
+    },
+    {
+      "id": "v-017",
+      "tag": "collusion",
+      "q": "Auditors suspected <u>collusion</u> between the bidders, since their prices differed by exactly one percent each time. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "honest competition",
+        "secret cooperation to cheat",
+        "a lack of experience",
+        "a simple typing error"
+      ],
+      "answer": 1,
+      "why": "<b>collusion</b> = secret cooperation to cheat others. Prices that always differ by exactly one percent suggest a hidden arrangement, not honest competition or a chance error."
+    },
+    {
+      "id": "v-018",
+      "tag": "contravene",
+      "q": "Advertising cigarettes near schools would ______ the tobacco control law. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "contravene",
+        "adjudicate",
+        "codify",
+        "exonerate"
+      ],
+      "answer": 0,
+      "why": "To <b>contravene</b> a law is to do something it forbids. Advertising cannot <i>adjudicate</i> (judge), <i>codify</i> (write into law) or <i>exonerate</i> (clear of blame) a law."
+    },
+    {
+      "id": "v-019",
+      "tag": "solvency",
+      "q": "After the floods, regulators checked the <u>solvency</u> of several small microfinance institutions. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "speed of their service",
+        "number of their branches",
+        "ability to pay their debts",
+        "level of honesty of their staff"
+      ],
+      "answer": 2,
+      "why": "<b>solvency</b> = the ability to pay all your debts. After floods, regulators worry that unpaid loans might leave lenders unable to pay what they owe."
+    },
+    {
+      "id": "v-020",
+      "tag": "earmark",
+      "q": "The provincial council voted to ______ half of the tourism tax for repairing roads to the temples. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "default",
+        "downgrade",
+        "overheat",
+        "earmark"
+      ],
+      "answer": 3,
+      "why": "To <b>earmark</b> money is to set it aside for one purpose, here road repairs. One does not <i>default</i>, <i>downgrade</i> or <i>overheat</i> a tax ‘for’ a purpose."
+    },
+    {
+      "id": "v-021",
+      "tag": "regressive",
+      "q": "Economists warned that a sales tax on rice and cooking oil would be <u>regressive</u>. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "taking a bigger share of income from poor households",
+        "collected only once a year",
+        "falling in value over time",
+        "paid only by large companies"
+      ],
+      "answer": 0,
+      "why": "A <b>regressive</b> tax takes a larger share of income from the poor, because they spend more of their income on basic food. It has nothing to do with timing or who files the tax."
+    },
+    {
+      "id": "v-022",
+      "tag": "capital flight",
+      "q": "Fearing that the currency would collapse, wealthy investors moved their savings abroad, and this ______ made the crisis even worse. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "financial inclusion",
+        "capital flight",
+        "economies of scale",
+        "value for money"
+      ],
+      "answer": 1,
+      "why": "<b>capital flight</b> = money moving rapidly out of a country because investors fear losses. The other phrases describe positive things (access to banking, lower unit costs, good use of money) and do not describe money leaving."
+    },
+    {
+      "id": "v-023",
+      "tag": "arrears",
+      "q": "The ministry has promised to clear its <u>arrears</u> to construction firms before the new year. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "future orders",
+        "tax refunds",
+        "legal disputes",
+        "payments that are already overdue"
+      ],
+      "answer": 3,
+      "why": "<b>arrears</b> = money owed that should already have been paid. To ‘clear’ them is to pay them off."
+    },
+    {
+      "id": "v-024",
+      "tag": "disburse",
+      "q": "The donor will ______ the second instalment of the grant only after the first stage of the school is finished. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "peg",
+        "overheat",
+        "disburse",
+        "downgrade"
+      ],
+      "answer": 2,
+      "why": "To <b>disburse</b> money is to pay it out from a fund. One <i>pegs</i> a currency, an economy <i>overheats</i> and an agency <i>downgrades</i> a rating – none of these is done to an instalment."
+    },
+    {
+      "id": "v-025",
+      "tag": "headwinds",
+      "q": "Weak demand in Europe and high shipping costs are major <u>headwinds</u> for exporters this year. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "new markets",
+        "difficulties that slow progress",
+        "tax benefits",
+        "seasonal workers"
+      ],
+      "answer": 1,
+      "why": "<b>headwinds</b> = conditions that make progress harder. Weak demand and high costs are problems, not markets, benefits or workers."
+    },
+    {
+      "id": "v-026",
+      "tag": "prudent",
+      "q": "With foreign reserves falling, the minister said it would be ______ to delay the expensive new stadium. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "prudent",
+        "regressive",
+        "nominal",
+        "concessional"
+      ],
+      "answer": 0,
+      "why": "<b>prudent</b> = careful and sensible with money, which fits delaying spending when reserves fall. <i>Regressive</i> describes taxes, <i>nominal</i> describes values and <i>concessional</i> describes loans."
+    },
+    {
+      "id": "v-027",
+      "tag": "externality",
+      "q": "Smoke from burning rice straw is an <u>externality</u> that harms people in nearby towns. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "a tax paid by farmers",
+        "a seasonal rise in prices",
+        "a cost suffered by people outside the activity",
+        "a type of fertiliser"
+      ],
+      "answer": 2,
+      "why": "An <b>externality</b> is a cost or benefit that falls on people not involved in an activity – here townspeople breathing the farmers’ smoke."
+    },
+    {
+      "id": "v-028",
+      "tag": "broker",
+      "q": "Malaysia helped to ______ a peace agreement between the Philippine government and a rebel group in Mindanao. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "sever",
+        "annex",
+        "expel",
+        "broker"
+      ],
+      "answer": 3,
+      "why": "To <b>broker</b> an agreement is to arrange it by talking to both sides. One cannot <i>sever</i>, <i>annex</i> or <i>expel</i> a peace agreement."
+    },
+    {
+      "id": "v-029",
+      "tag": "rapprochement",
+      "q": "The exchange of state visits marked a <u>rapprochement</u> after years of hostility between the two countries. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "the start of friendlier relations",
+        "a formal declaration of war",
+        "a ban on trade",
+        "a change of government"
+      ],
+      "answer": 0,
+      "why": "A <b>rapprochement</b> is the start of better relations between former rivals. State visits after hostility signal friendship, not war or a trade ban."
+    },
+    {
+      "id": "v-030",
+      "tag": "reciprocity",
+      "q": "On the basis of ______, each country agreed to give the other’s citizens the same 30-day visa exemption. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "hegemony",
+        "isolationism",
+        "reciprocity",
+        "statecraft"
+      ],
+      "answer": 2,
+      "why": "<b>reciprocity</b> = two countries giving each other the same rights, exactly what ‘the same 30-day exemption’ describes. <i>Hegemony</i> is dominance and <i>isolationism</i> avoids foreign ties; <i>statecraft</i> is a general skill, not the principle of equal exchange."
+    },
+    {
+      "id": "v-031",
+      "tag": "cordial",
+      "q": "Officials described the meeting as <u>cordial</u>, although no agreement was reached. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "angry",
+        "friendly and polite",
+        "secret",
+        "very short"
+      ],
+      "answer": 1,
+      "why": "<b>cordial</b> = friendly but polite and formal. ‘Although no agreement was reached’ contrasts with a pleasant atmosphere, so <i>angry</i> does not fit."
+    },
+    {
+      "id": "v-032",
+      "tag": "harmonise",
+      "q": "To make cross-border trade easier, ASEAN members are working to ______ their product safety standards. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "sever",
+        "harmonise",
+        "annex",
+        "snub"
+      ],
+      "answer": 1,
+      "why": "To <b>harmonise</b> standards is to make them similar so they work together. <i>Sever</i> (cut off), <i>annex</i> (take territory) and <i>snub</i> (insult) cannot be done to standards to ease trade."
+    },
+    {
+      "id": "v-033",
+      "tag": "clout",
+      "q": "As its economy grew, the country gained greater diplomatic <u>clout</u>. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "debt",
+        "territory",
+        "embassies abroad",
+        "power and influence"
+      ],
+      "answer": 3,
+      "why": "<b>clout</b> = power and influence. A growing economy gives a country more influence; it does not add territory, and ‘diplomatic debt’ makes no sense here."
+    },
+    {
+      "id": "v-034",
+      "tag": "persona non grata",
+      "q": "After he was caught spying, the attaché was declared ______ and ordered to leave the country within 72 hours. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "null and void",
+        "persona non grata",
+        "de facto",
+        "the letter of the law"
+      ],
+      "answer": 1,
+      "why": "A diplomat declared <b>persona non grata</b> is no longer welcome and must leave. <i>Null and void</i> describes contracts, not people, and <i>de facto</i> and <i>the letter of the law</i> cannot follow ‘was declared’ here."
+    },
+    {
+      "id": "v-035",
+      "tag": "flashpoint",
+      "q": "The narrow sea passage has become a <u>flashpoint</u> where naval ships from rival states often confront each other. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "a busy commercial port",
+        "a protected marine area",
+        "a place where conflict could easily break out",
+        "a regular venue for peace talks"
+      ],
+      "answer": 2,
+      "why": "A <b>flashpoint</b> is a place where conflict could easily start. Ships that ‘often confront each other’ show danger, not trade, protection or talks."
+    },
+    {
+      "id": "v-036",
+      "tag": "unilateral",
+      "q": "Without consulting its neighbours, the country made a ______ decision to build a dam on the shared river. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "unilateral",
+        "multilateral",
+        "bilateral",
+        "sub-regional"
+      ],
+      "answer": 0,
+      "why": "<b>unilateral</b> = done by one side alone, which matches ‘without consulting its neighbours’. <i>Multilateral</i>, <i>bilateral</i> and <i>sub-regional</i> decisions all involve other countries."
+    },
+    {
+      "id": "v-037",
+      "tag": "plight",
+      "q": "The documentary highlighted the <u>plight</u> of families evicted from the riverbank. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "legal rights",
+        "plans for the future",
+        "cultural traditions",
+        "very difficult situation"
+      ],
+      "answer": 3,
+      "why": "<b>plight</b> = a very bad, difficult situation. Evicted families are suffering; the word does not mean their rights, plans or traditions."
+    },
+    {
+      "id": "v-038",
+      "tag": "means-tested",
+      "q": "Because the grant is ______, families must prove that their income is below the poverty line. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "contributory",
+        "landless",
+        "means-tested",
+        "juvenile"
+      ],
+      "answer": 2,
+      "why": "A <b>means-tested</b> benefit is given only to people whose income is below a set level, so families must prove low income. A <i>contributory</i> grant depends on past payments; <i>landless</i> and <i>juvenile</i> describe people, not grants."
+    },
+    {
+      "id": "v-039",
+      "tag": "recidivism",
+      "q": "Job training in prison is meant to reduce <u>recidivism</u>. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "re-offending by former prisoners",
+        "overcrowding in cells",
+        "the cost of trials",
+        "violence by guards"
+      ],
+      "answer": 0,
+      "why": "<b>recidivism</b> = convicted criminals committing new crimes. Training gives former prisoners a job so they do not return to crime."
+    },
+    {
+      "id": "v-040",
+      "tag": "breadwinner",
+      "q": "When the family’s main ______ lost his job at the factory, the children had to leave school to earn money. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "underclass",
+        "breadwinner",
+        "philanthropy",
+        "squalor"
+      ],
+      "answer": 1,
+      "why": "The <b>breadwinner</b> is the family member whose earnings support the family. <i>Underclass</i>, <i>philanthropy</i> and <i>squalor</i> are not people who can lose a job."
+    },
+    {
+      "id": "v-041",
+      "tag": "alleviate",
+      "q": "Free school meals help to <u>alleviate</u> hunger among poor children. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "measure accurately",
+        "make less severe",
+        "hide from view",
+        "cause"
+      ],
+      "answer": 1,
+      "why": "To <b>alleviate</b> a problem is to make it less severe. Meals reduce hunger; they do not measure, hide or cause it."
+    },
+    {
+      "id": "v-042",
+      "tag": "leakage",
+      "q": "Paying benefits straight into recipients’ mobile accounts has reduced ______, because less money now ends up with people who are not eligible. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "empowerment",
+        "attainment",
+        "social capital",
+        "leakage"
+      ],
+      "answer": 3,
+      "why": "<b>leakage</b> = the loss of funds to people who should not receive them, which is exactly what the ‘because’ clause describes. Reducing <i>empowerment</i>, <i>attainment</i> or <i>social capital</i> would be harmful and is unrelated to ineligible people."
+    },
+    {
+      "id": "v-043",
+      "tag": "underrepresented",
+      "q": "Ethnic minorities are <u>underrepresented</u> among university lecturers. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "paid less than other staff",
+        "not allowed to apply for posts",
+        "present in smaller numbers than their share of the population",
+        "treated unfairly by students"
+      ],
+      "answer": 2,
+      "why": "<b>underrepresented</b> = present in too small a number compared with their share of the population. It says nothing about pay, rules or students’ behaviour."
+    },
+    {
+      "id": "v-044",
+      "tag": "distress sale",
+      "q": "After the harvest failed and their debts grew, the family made a ______ of their only rice field at half its real value. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "distress sale",
+        "land grab",
+        "poverty trap",
+        "living wage"
+      ],
+      "answer": 0,
+      "why": "A <b>distress sale</b> is selling property cheaply because you urgently need money. A <i>land grab</i> is done by powerful outsiders, not by owners selling their own land; one cannot ‘make a poverty trap or a living wage of’ a field."
+    },
+    {
+      "id": "v-045",
+      "tag": "equitable",
+      "q": "The ministry wants a more <u>equitable</u> distribution of doctors between the cities and the countryside. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "rapid",
+        "expensive",
+        "temporary",
+        "fair"
+      ],
+      "answer": 3,
+      "why": "<b>equitable</b> = fair and reasonable for everyone. The aim is to share doctors more fairly, not faster, at greater cost or for a short time."
+    },
+    {
+      "id": "v-046",
+      "tag": "exacerbate",
+      "q": "Clearing the forests on the hills is likely to ______ flooding in the valley below, because rain will run off the bare slopes much faster. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "replenish",
+        "exacerbate",
+        "regenerate",
+        "segregate"
+      ],
+      "answer": 1,
+      "why": "<b>exacerbate</b> = make a problem worse (ធ្វើឱ្យកាន់តែធ្ងន់ធ្ងរ): faster run-off makes flooding worse. You replenish a supply, regenerate land or forest, and segregate things into groups – none of these can be done to flooding."
+    },
+    {
+      "id": "v-047",
+      "tag": "finite",
+      "q": "Because the country’s supply of river sand is <u>finite</u>, the ministry has tightened the rules on sand exports. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "cheap and easy to collect",
+        "of poor quality",
+        "found only near the coast",
+        "limited and able to run out"
+      ],
+      "answer": 3,
+      "why": "<b>finite</b> = limited in amount, so it can be used up (មានកំណត់). That is why exports are being restricted. The other options say nothing about the amount."
+    },
+    {
+      "id": "v-048",
+      "tag": "pristine",
+      "q": "Divers described the coral reef around the remote island as <u>pristine</u>. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "still in its original, unspoiled state",
+        "badly damaged by storms",
+        "recently planted by scientists",
+        "closed to all visitors"
+      ],
+      "answer": 0,
+      "why": "<b>pristine</b> = in its original condition, not spoiled by people (នៅស្រស់ស្អាតដូចដើម). ‘Badly damaged’ is the opposite; ‘recently planted’ and ‘closed to visitors’ are different ideas."
+    },
+    {
+      "id": "v-049",
+      "tag": "replenish",
+      "q": "Officials hope the heavy monsoon rains will ______ the reservoir, which fell to a record low in April. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "upcycle",
+        "leach",
+        "replenish",
+        "decarbonise"
+      ],
+      "answer": 2,
+      "why": "<b>replenish</b> = fill up again (បំពេញឡើងវិញ): rain refills a low reservoir. You upcycle waste into new products and decarbonise an industry, not a reservoir, and <i>leach</i> describes chemicals seeping out of soil, not water filling a lake."
+    },
+    {
+      "id": "v-050",
+      "tag": "encroachment",
+      "q": "Satellite data showed steady <u>encroachment</u> on state forest land by private plantations. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "careful official protection",
+        "gradual unlawful occupation",
+        "sudden seasonal flooding",
+        "scientific measurement"
+      ],
+      "answer": 1,
+      "why": "<b>encroachment</b> = gradually taking land that belongs to someone else, usually unlawfully (ការទន្ទ្រានយកដី). Plantations spreading onto state land is not protection, flooding or measurement."
+    },
+    {
+      "id": "v-051",
+      "tag": "irreversible",
+      "q": "Once a species becomes extinct, the loss is ______: no amount of money or effort can bring it back. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "potable",
+        "transboundary",
+        "irreversible",
+        "extractive"
+      ],
+      "answer": 2,
+      "why": "<b>irreversible</b> = impossible to undo (មិនអាចត្រឡប់វិញបាន), as the second half of the sentence explains. <i>Potable</i> describes drinking water, <i>transboundary</i> means crossing borders, and <i>extractive</i> describes mining – none describes a loss that cannot be undone."
+    },
+    {
+      "id": "v-052",
+      "tag": "stewardship",
+      "q": "The ministry praised the villagers for their <u>stewardship</u> of the flooded forest around the lake. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "sale of timber for profit",
+        "scientific study",
+        "illegal clearing",
+        "responsible care and management"
+      ],
+      "answer": 3,
+      "why": "<b>stewardship</b> = taking responsible care of something placed in your care (ការថែរក្សាប្រកបដោយការទទួលខុសត្រូវ). The ministry would not praise illegal clearing or timber sales, and ‘study’ is not care."
+    },
+    {
+      "id": "v-053",
+      "tag": "carrying capacity",
+      "q": "With more than ten thousand visitors a day, the small island has far exceeded its ______, and its water supply and beaches are suffering. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "carbon sink",
+        "spawning ground",
+        "carrying capacity",
+        "natural capital"
+      ],
+      "answer": 2,
+      "why": "<b>carrying capacity</b> = the largest number of people an area can support without damage (សមត្ថភាពទ្រទ្រង់). An island cannot ‘exceed’ its carbon sink, spawning ground or natural capital with visitors – these are not limits on numbers."
+    },
+    {
+      "id": "v-054",
+      "tag": "anthropogenic",
+      "q": "The investigation concluded that almost all of the forest fires were <u>anthropogenic</u>. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "caused by human activity",
+        "started by lightning",
+        "impossible to control",
+        "limited to one season"
+      ],
+      "answer": 0,
+      "why": "<b>anthropogenic</b> = caused by people, not by nature (បណ្តាលមកពីសកម្មភាពមនុស្ស). ‘Started by lightning’ is a natural cause, the opposite; the other options do not describe the cause."
+    },
+    {
+      "id": "v-055",
+      "tag": "commercialise",
+      "q": "The research team has signed a deal with a private firm to ______ its low-cost water sensor and sell it to farmers across the region. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "reskill",
+        "leapfrog",
+        "commercialise",
+        "eradicate"
+      ],
+      "answer": 2,
+      "why": "<b>commercialise</b> = develop a product so that it can be sold (ធ្វើពាណិជ្ជូបនីយកម្ម), which matches ‘sell it to farmers’. You reskill workers, not sensors; you leapfrog a stage, not a product; and <i>eradicate</i> means destroy completely."
+    },
+    {
+      "id": "v-056",
+      "tag": "legacy system",
+      "q": "Much of the delay was caused by the department’s <u>legacy system</u>, which cannot connect to the new tax portal. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "a set of rules inherited from a former minister",
+        "a newly purchased network",
+        "a backup copy of the data",
+        "an outdated computer system still in use"
+      ],
+      "answer": 3,
+      "why": "A <b>legacy system</b> is an old computer system that is still being used (ប្រព័ន្ធចាស់ដែលនៅប្រើ) – which is why it cannot connect to the new portal. A new network would not cause the problem, and ‘legacy’ here has nothing to do with inherited rules or backups."
+    },
+    {
+      "id": "v-057",
+      "tag": "latency",
+      "q": "Engineers are working to reduce <u>latency</u> so that video consultations with rural clinics no longer freeze. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "the cost of mobile data",
+        "the delay before the system responds",
+        "the number of users online",
+        "the size of each file"
+      ],
+      "answer": 1,
+      "why": "<b>latency</b> = the delay between sending a signal and the system responding (ពេលពន្យារនៃការឆ្លើយតបរបស់បណ្តាញ); long delays make video freeze. Cost, number of users and file size are different measures."
+    },
+    {
+      "id": "v-058",
+      "tag": "uptake",
+      "q": "Despite heavy advertising, ______ of the new e-payment app has been slow among older market traders. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "uptake",
+        "latency",
+        "glitch",
+        "citation"
+      ],
+      "answer": 0,
+      "why": "<b>uptake</b> = the rate at which people start using something (កម្រិតនៃការទទួលយកមកប្រើ). Older traders adopting an app slowly is about uptake. Latency is a network delay, a glitch is a fault, and a citation is a reference – none is done ‘by traders’."
+    },
+    {
+      "id": "v-059",
+      "tag": "robust",
+      "q": "The election results website must be ______ enough to stay online when millions of people visit it at the same time. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "iterative",
+        "robust",
+        "immersive",
+        "generative"
+      ],
+      "answer": 1,
+      "why": "<b>robust</b> = strong enough to keep working under pressure (រឹងមាំ). <i>Iterative</i> describes a repeated way of working, <i>immersive</i> an experience that surrounds you, and <i>generative</i> AI that creates content – none means able to handle heavy traffic."
+    },
+    {
+      "id": "v-060",
+      "tag": "anomaly",
+      "q": "Auditors noticed an <u>anomaly</u> in the payroll: one officer had been paid twice in March. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "a regular monthly pattern",
+        "a planned salary increase",
+        "a missing signature",
+        "something unusual that does not fit the pattern"
+      ],
+      "answer": 3,
+      "why": "An <b>anomaly</b> is something different from what is normal (ភាពមិនប្រក្រតី) – here, a double payment. It is not regular or planned, and the problem described is a payment, not a signature."
+    },
+    {
+      "id": "v-061",
+      "tag": "leapfrog",
+      "q": "By going straight to mobile banking, many rural families were able to ______ traditional bank branches altogether. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "leapfrog",
+        "tamper with",
+        "calibrate",
+        "configure"
+      ],
+      "answer": 0,
+      "why": "<b>leapfrog</b> = skip an earlier stage of development (លោតរំលង): families jumped past bank branches to mobile banking. They did not tamper with (illegally change), calibrate or configure bank branches."
+    },
+    {
+      "id": "v-062",
+      "tag": "ingenuity",
+      "q": "The flood alarm, built entirely from old phone parts, is a fine example of local <u>ingenuity</u>. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "a lack of resources",
+        "government funding",
+        "cleverness in finding new solutions",
+        "obedience to rules"
+      ],
+      "answer": 2,
+      "why": "<b>ingenuity</b> = skill and cleverness in solving problems in new ways (ភាពប៉ិនប្រសប់ក្នុងការច្នៃប្រឌិត). Building an alarm from old parts shows cleverness, not funding or obedience; ‘lack of resources’ is the situation, not the quality being praised."
+    },
+    {
+      "id": "v-063",
+      "tag": "proof of concept",
+      "q": "The small trial in one district was meant only as a ______: if it worked, the system would be rolled out nationwide. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "patch",
+        "backup",
+        "proof of concept",
+        "source code"
+      ],
+      "answer": 2,
+      "why": "A <b>proof of concept</b> is a small test showing an idea can work (ការសាកល្បងបញ្ជាក់ថាគំនិតអាចដំណើរការ), exactly what a trial before a national roll-out is. A patch repairs software, a backup is a copy of data, and source code is program text – none is a trial."
+    },
+    {
+      "id": "v-064",
+      "tag": "prevalence",
+      "q": "The national survey measured the <u>prevalence</u> of anaemia among women of working age. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "the proportion of people who have it",
+        "the cost of treating it",
+        "the main cause of it",
+        "the speed of recovery from it"
+      ],
+      "answer": 0,
+      "why": "<b>prevalence</b> = how many people in a population have a condition at a given time (អត្រាប្រេវ៉ាឡង់). A survey of women measures how common anaemia is, not its cost, cause or recovery speed."
+    },
+    {
+      "id": "v-065",
+      "tag": "asymptomatic",
+      "q": "Because many infected people are ______, they spread the virus without realising that they are ill. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "neonatal",
+        "antenatal",
+        "generic",
+        "asymptomatic"
+      ],
+      "answer": 3,
+      "why": "<b>asymptomatic</b> = infected but showing no signs of illness (គ្មានរោគសញ្ញា), which explains why they do not realise they are ill. <i>Neonatal</i> refers to newborn babies, <i>antenatal</i> to care before birth, and <i>generic</i> to unbranded medicines."
+    },
+    {
+      "id": "v-066",
+      "tag": "triage",
+      "q": "Nurses began <u>triage</u> as soon as the injured passengers arrived at the hospital. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "cleaning every wound with alcohol",
+        "sorting patients by how urgently they need treatment",
+        "recording names for insurance",
+        "moving patients to another hospital"
+      ],
+      "answer": 1,
+      "why": "<b>triage</b> = deciding the order of treatment according to how serious each case is (ការចាត់ថ្នាក់អ្នកជំងឺតាមកម្រិតបន្ទាន់). It is not cleaning wounds, paperwork or transferring patients."
+    },
+    {
+      "id": "v-067",
+      "tag": "eradicate",
+      "q": "Thanks to decades of vaccination, the world managed to ______ smallpox completely. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "inoculate",
+        "eradicate",
+        "disinfect",
+        "mobilise"
+      ],
+      "answer": 1,
+      "why": "<b>eradicate</b> = destroy completely so it no longer exists (លុបបំបាត់ចោលទាំងស្រុង). You inoculate <i>people</i> against a disease, disinfect surfaces, and mobilise people or resources – you cannot do any of these to a disease ‘completely’."
+    },
+    {
+      "id": "v-068",
+      "tag": "aftermath",
+      "q": "In the <u>aftermath</u> of the storm, many families had no clean water for weeks. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "the early warning",
+        "the strongest point",
+        "the period that followed",
+        "the official report"
+      ],
+      "answer": 2,
+      "why": "<b>aftermath</b> = the period after a disaster and the effects it leaves (ពេលក្រោយហេតុការណ៍). ‘For weeks’ shows it is the time afterwards, not the warning, the peak or a report."
+    },
+    {
+      "id": "v-069",
+      "tag": "overstretched",
+      "q": "With only two doctors for forty thousand people, the district hospital is badly ______. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "overstretched",
+        "asymptomatic",
+        "out-of-pocket",
+        "zoonotic"
+      ],
+      "answer": 0,
+      "why": "<b>overstretched</b> = having too much work for its resources (លើសសមត្ថភាពទ្រាំទ្រ). <i>Asymptomatic</i> describes a patient, <i>out-of-pocket</i> describes costs, and <i>zoonotic</i> describes a disease – none can describe a hospital with too few doctors."
+    },
+    {
+      "id": "v-070",
+      "tag": "contingency plan",
+      "q": "Every school should have a ______ that sets out exactly what staff must do if the building has to be evacuated. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "death toll",
+        "contingency plan",
+        "cold chain",
+        "comorbidity"
+      ],
+      "answer": 1,
+      "why": "A <b>contingency plan</b> is prepared in advance for an emergency (ផែនការត្រៀមបម្រុង). A death toll is a number of deaths, a cold chain keeps vaccines cool, and a comorbidity is a second illness – none ‘sets out what staff must do’."
+    },
+    {
+      "id": "v-071",
+      "tag": "efficacy",
+      "q": "Large trials will test the <u>efficacy</u> of the new malaria drug in young children. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "price on the market",
+        "taste and colour",
+        "ability to produce the intended result",
+        "possible side effects"
+      ],
+      "answer": 2,
+      "why": "<b>efficacy</b> = how well a medicine produces the result it is meant to (ប្រសិទ្ធភាពព្យាបាល). Side effects are a different thing that trials also check, and price and taste are not tested in this way."
+    },
+    {
+      "id": "v-072",
+      "tag": "dispatch",
+      "q": "As soon as the landslide was reported, the province ______ two ambulances and a rescue team to the village. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "eradicated",
+        "inoculated",
+        "adjourned",
+        "dispatched"
+      ],
+      "answer": 3,
+      "why": "<b>dispatch</b> = send quickly for a purpose (បញ្ជូនទៅ): ambulances are sent ‘to the village’. You cannot eradicate, inoculate or adjourn ambulances ‘to’ a place."
+    },
+    {
+      "id": "v-073",
+      "tag": "unfounded",
+      "q": "The ministry insisted that the rumours of a rice shortage were <u>unfounded</u>. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "spread by foreign media",
+        "partly true",
+        "officially confirmed",
+        "not supported by any evidence"
+      ],
+      "answer": 3,
+      "why": "<b>unfounded</b> = not based on facts or evidence (គ្មានមូលដ្ឋាន). ‘Officially confirmed’ and ‘partly true’ contradict the ministry’s point, and who spread the rumours is a different matter."
+    },
+    {
+      "id": "v-074",
+      "tag": "debunk",
+      "q": "Within hours, fact-checkers had ______ the claim, publishing laboratory results which showed that the new coins were perfectly safe. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "debunked",
+        "insinuated",
+        "incited",
+        "misquoted"
+      ],
+      "answer": 0,
+      "why": "<b>debunk</b> = show that a claim is false (បង្ហាញថាមិនពិត), which the laboratory results did. You insinuate something unpleasant yourself, incite people to violence, and misquote a person’s words – none fits proving a claim wrong."
+    },
+    {
+      "id": "v-075",
+      "tag": "sway",
+      "q": "Both parties spent heavily on advertising in an attempt to <u>sway</u> undecided voters. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "count",
+        "register",
+        "influence",
+        "ignore"
+      ],
+      "answer": 2,
+      "why": "<b>sway</b> = influence someone to change their opinion (ទាញទំនោរ). Advertising aims to influence voters, not to count, register or ignore them."
+    },
+    {
+      "id": "v-076",
+      "tag": "cherry-pick",
+      "q": "The report ______ the two best months of data to claim that crime had fallen, ignoring the rest of the year. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "retracted",
+        "cherry-picked",
+        "debunked",
+        "insinuated"
+      ],
+      "answer": 1,
+      "why": "<b>cherry-pick</b> = choose only the facts that support you (រើសយកតែអ្វីដែលគាំទ្រខ្លួន), as ‘ignoring the rest of the year’ shows. Retracting or debunking the data would not support the claim, and you insinuate an idea, not months of data."
+    },
+    {
+      "id": "v-077",
+      "tag": "uncorroborated",
+      "q": "A responsible reporter does not publish <u>uncorroborated</u> claims made by a single anonymous caller. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "not confirmed by any other source",
+        "taken from official statistics",
+        "made in a signed statement",
+        "recorded on video"
+      ],
+      "answer": 0,
+      "why": "<b>uncorroborated</b> = not confirmed by any other evidence or independent source (មិនទាន់មានភស្តុតាងឬប្រភពផ្សេងបញ្ជាក់). One anonymous caller is a single source. Official statistics, signed statements and recordings describe where a claim comes from, not whether anyone else has confirmed it."
+    },
+    {
+      "id": "v-078",
+      "tag": "inflammatory",
+      "q": "The police asked users to stop sharing ______ posts that blamed migrant workers for the crime and called for revenge. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "newsworthy",
+        "investigative",
+        "state-owned",
+        "inflammatory"
+      ],
+      "answer": 3,
+      "why": "<b>inflammatory</b> = likely to make people angry or violent (បង្កកំហឹង), like posts calling for revenge. Police would not stop ‘newsworthy’ posts, ‘investigative’ describes careful journalism, and ‘state-owned’ describes media ownership."
+    },
+    {
+      "id": "v-079",
+      "tag": "framing",
+      "q": "Researchers compared the <u>framing</u> of the protests in three different newspapers. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "the number of photos printed",
+        "the way the story was presented",
+        "the legal status of the protests",
+        "the cost of reporting them"
+      ],
+      "answer": 1,
+      "why": "<b>framing</b> = how a story or issue is presented, which shapes how readers understand it (របៀបរៀបរាប់បង្ហាញបញ្ហា). It is not about photo numbers, legal status or costs."
+    },
+    {
+      "id": "v-080",
+      "tag": "self-censorship",
+      "q": "Fearing lawsuits, many local reporters practise ______ and simply avoid stories about powerful landowners. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "citizen journalism",
+        "agenda-setting",
+        "self-censorship",
+        "attribution"
+      ],
+      "answer": 2,
+      "why": "<b>self-censorship</b> = avoiding a subject because you fear the consequences (ការហាមខ្លួនឯងមិនហ៊ាននិយាយ ឬផ្សាយ). Citizen journalism is reporting by ordinary people, agenda-setting is choosing which issues seem important, and attribution is naming sources – none means avoiding stories out of fear."
+    },
+    {
+      "id": "v-081",
+      "tag": "retraction",
+      "q": "After the story proved to be false, the newspaper printed a full ______ and an apology on its front page. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "retraction",
+        "scoop",
+        "airtime",
+        "soundbite"
+      ],
+      "answer": 0,
+      "why": "A <b>retraction</b> is a public statement that something published was wrong (ការដកអត្ថបទវិញជាសាធារណៈ), which goes naturally with an apology. A scoop is an exclusive story, airtime is time given on radio or television, and a soundbite is a short broadcast quote – none corrects a false story."
+    },
+    {
+      "id": "v-082",
+      "tag": "downplay",
+      "q": "Officials were accused of trying to <u>downplay</u> the scale of the outbreak. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "measure accurately",
+        "report early",
+        "exaggerate",
+        "make seem less serious than it is"
+      ],
+      "answer": 3,
+      "why": "<b>downplay</b> = make something seem less important or serious (បន្ថយភាពសំខាន់). ‘Exaggerate’ is the opposite; measuring or reporting early would not be an accusation."
+    },
+    {
+      "id": "v-083",
+      "tag": "expedite",
+      "q": "Please <u>expedite</u> the transfer of the case files to the provincial office. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "cancel",
+        "speed up",
+        "check carefully",
+        "delay"
+      ],
+      "answer": 1,
+      "why": "<b>expedite</b> = make something happen faster (ពន្លឿន). ‘Delay’ is the opposite, and cancelling or checking are different actions."
+    },
+    {
+      "id": "v-084",
+      "tag": "in lieu of",
+      "q": "Because the hall was not available, the minister sent a recorded video message ______ a speech in person. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "in lieu of",
+        "by virtue of",
+        "subsequent to",
+        "at the discretion of"
+      ],
+      "answer": 0,
+      "why": "<b>in lieu of</b> = instead of (ជំនួសឱ្យ): the video replaced the speech. <i>By virtue of</i> means ‘because of’, <i>subsequent to</i> means ‘after’ (but there was no speech), and <i>at the discretion of</i> needs a person or body after it."
+    },
+    {
+      "id": "v-085",
+      "tag": "deem",
+      "q": "Projects that fail two inspections in a row are ______ high-risk and lose their funding. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "appended",
+        "solicited",
+        "deemed",
+        "enumerated"
+      ],
+      "answer": 2,
+      "why": "<b>deem</b> = officially consider something to be (ចាត់ទុកថា); ‘deemed high-risk’ is a fixed formal pattern. You cannot be ‘appended high-risk’, ‘solicited high-risk’ or ‘enumerated high-risk’."
+    },
+    {
+      "id": "v-086",
+      "tag": "preclude",
+      "q": "A lack of funds this year does not <u>preclude</u> the province from applying for a grant next year. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "encourage",
+        "require",
+        "allow",
+        "prevent"
+      ],
+      "answer": 3,
+      "why": "<b>preclude</b> someone from doing something = prevent them from doing it (ធ្វើឱ្យមិនអាចកើតមាន). The sentence says the province can still apply. ‘Allow’ is the opposite, and ‘encourage’ and ‘require’ change the meaning."
+    },
+    {
+      "id": "v-087",
+      "tag": "liaise",
+      "q": "The new desk officer will ______ with the embassy on all visa matters for visiting delegations. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "adjourn",
+        "liaise",
+        "commence",
+        "culminate"
+      ],
+      "answer": 1,
+      "why": "<b>liaise</b> with = work closely with and keep informed (សម្របសម្រួល និងទាក់ទងគ្នា). A meeting is adjourned, a process commences, and a process culminates in a result – none can be done ‘with the embassy on visa matters’."
+    },
+    {
+      "id": "v-088",
+      "tag": "underscore",
+      "q": "The ferry accident <u>underscores</u> the need for stricter safety checks on passenger boats. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "emphasises",
+        "reduces",
+        "hides",
+        "questions"
+      ],
+      "answer": 0,
+      "why": "<b>underscore</b> = show clearly that something is important (សង្កត់ធ្ងន់). An accident makes the need for checks clearer, so it does not reduce, hide or question that need."
+    },
+    {
+      "id": "v-089",
+      "tag": "curtail",
+      "q": "To save fuel, the ministry decided to ______ the use of official cars to essential trips only. Choose the word or phrase that best completes the sentence.",
+      "options": [
+        "expedite",
+        "commend",
+        "attest",
+        "curtail"
+      ],
+      "answer": 3,
+      "why": "<b>curtail</b> = reduce or limit (កាត់បន្ថយ / រឹតត្បិត): car use is limited ‘to essential trips only’. Expediting would speed it up, and you commend people and attest facts – neither fits limiting car use."
+    },
+    {
+      "id": "v-090",
+      "tag": "avert",
+      "q": "Last-minute negotiations <u>averted</u> a strike by public transport workers. The underlined word or phrase is closest in meaning to",
+      "options": [
+        "caused",
+        "supported",
+        "prevented",
+        "reported"
+      ],
+      "answer": 2,
+      "why": "<b>avert</b> = stop something bad from happening (បង្ការកុំឱ្យកើតឡើង). Negotiations prevented the strike; ‘caused’ is the opposite, and ‘supported’ and ‘reported’ are different actions."
+    }
+  ],
   "reading": [
     {
       "id": "r-01",
