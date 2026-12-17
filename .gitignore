@@ -15,3 +15,6 @@ __pycache__/
 next-env.d.ts
 .env*
 .neon
+
+.vercel
+.env*
