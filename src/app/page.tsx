@@ -1,11 +1,13 @@
 import Link from "next/link";
-import { getLevels, getScholarshipYears, getTestSets, getWords, SET_SIZE } from "@/lib/content";
+import { getLevels, getScholarshipYears, getTestSets, getTopics, getWords, SET_SIZE } from "@/lib/content";
 import { levelSummary } from "@/lib/summary";
 import { getPaperGroups } from "@/lib/papers";
 import { HomeCourse } from "./_components/HomeCourse";
 import { PaperFolders } from "./_components/PapersGrid";
 import { ScholarshipFolders } from "./_components/ScholarshipCards";
 import { StudyDesk, type DailyWord } from "./_components/StudyDesk";
+import { TryQuestion, type SampleQuestion } from "./_components/TryQuestion";
+import { WordRibbon, type RibbonWord } from "./_components/WordRibbon";
 import { Icon, type IconName } from "@/components/Icon";
 import styles from "./page.module.css";
 
@@ -32,6 +34,16 @@ export default async function Home() {
   }))))).flat();
   const step = Math.max(1, Math.floor(all.length / 120));
   const daily = all.filter((_, i) => i % step === 0).slice(0, 120);
+  // Hero: real B1 grammar questions to try (the first question of short topics).
+  const plain = (h: string) => h.replace(/<[^>]+>/g, "");
+  const samples: SampleQuestion[] = (await getTopics("b1"))
+    .map((t) => ({ t, q: t.questions[0] }))
+    .filter(({ q }) => q && plain(q.q).length <= 80 && plain(q.why).length <= 190)
+    .slice(0, 8)
+    .map(({ t, q }) => ({ q: q.q, options: [...q.options], answer: q.answer, why: q.why, topic: t.title, href: `/b1/grammar/${t.id}` }));
+  // The word ribbon: words from every level, mixed.
+  const byLevel = await Promise.all(levels.map(async (l) => (await getWords(l.info.slug)).filter((_, i) => i % 37 === 5).slice(0, 10).map((w) => ({ word: w.word, km: w.km.split(/[;,/]/)[0].trim(), level: l.info.id }))));
+  const ribbon: RibbonWord[] = byLevel[0]?.flatMap((_, i) => byLevel.map((ws) => ws[i]).filter(Boolean)) ?? [];
   return (
     <>
       <section className={styles.hero}>
@@ -52,20 +64,12 @@ export default async function Home() {
               {stats.map(([n, l, i]) => <li key={l}><span className={styles.statIco}><Icon name={i} size={18} /></span><span><b>{n}</b>{l}</span></li>)}
             </ul>
           </div>
-          <div className={styles.journeyCard}>
-            <p className={styles.journeyHead}>Your path to the RSA exam</p>
-          <ol className={styles.journey} aria-label="Your journey">
-            {levels.map((l, i) => (
-              <li key={l.info.slug} className={`lv-${l.info.slug} ${styles.stop}`} style={{ ["--i" as string]: i }}>
-                <span className={styles.stopBadge}>{l.info.id}</span>
-                <span className={styles.stopText}><b>{l.info.name}</b><small>{l.units.length ? `${l.units.length} lessons + exam` : "coming soon"}</small></span>
-              </li>
-            ))}
-            <li className={styles.stopGoal}><span className={styles.stopBadge}><Icon name="star" size={16} /></span><span className={styles.stopText}><b>RSA exam</b><small>you are ready</small></span></li>
-          </ol>
+          <div className={styles.tryCol}>
+            <TryQuestion questions={samples} />
           </div>
         </div>
       </section>
+      <WordRibbon words={ribbon} />
       <main className="wrap">
         <HomeCourse levels={levels}>
           <StudyDesk levels={levels} words={daily} />

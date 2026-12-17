@@ -1,4 +1,4 @@
-.go { position: relative; margin: -40px 0 8px; display: flex; gap: 18px; align-items: center; flex-wrap: wrap; background: var(--sheet); color: var(--ink); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; box-shadow: var(--shadow-up); z-index: 2; }
+.go { position: relative; margin: 28px 0 8px; display: flex; gap: 18px; align-items: center; flex-wrap: wrap; background: var(--sheet); color: var(--ink); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; box-shadow: var(--shadow-up); z-index: 2; }
 .goIco { flex: none; width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; color: #fff; background: var(--lv, var(--accent)); }
 .goTxt { flex: 1; min-width: 200px; }
 .goLab { font-size: .74rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 700; color: var(--gold); }

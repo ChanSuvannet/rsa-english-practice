@@ -7,6 +7,7 @@ import { useStore } from "@/lib/progress/useStore";
 import { buildModules, examStatus, isLevelOpen, levelProgress, nextUnit } from "@/lib/progress/course";
 import { courseOutline } from "@/lib/outline";
 import { CourseCover } from "@/components/CourseCover";
+import { HomeRoad, type RoadStop } from "./HomeRoad";
 import { Icon, type IconName } from "@/components/Icon";
 import styles from "./home.module.css";
 
@@ -36,6 +37,14 @@ export function HomeCourse({ levels, store: injected, children }: { levels: Leve
     if (u) { cont = { level: l, unit: u }; break; }
   }
   const started = !!store && withUnits.some((l) => levelProgress(store, l.units).done > 0);
+  // "You are here" is the level of the Continue card.
+  const stops: RoadStop[] = withUnits.map((l) => {
+    const p = store ? levelProgress(store, l.units) : { done: 0, total: l.units.length };
+    const passed = !!store && examStatus(store, l.info.slug).passed;
+    const pct = p.total ? Math.round((p.done / p.total) * 100) : 0;
+    const status: RoadStop["status"] = !l.units.length ? "soon" : passed ? "done" : cont?.level.info.slug === l.info.slug ? "now" : open(l.info.slug) ? "open" : "locked";
+    return { slug: l.info.slug, id: l.info.id, name: l.info.name, lessons: l.units.length, status, pct };
+  });
 
   return (
     <>
@@ -92,6 +101,8 @@ export function HomeCourse({ levels, store: injected, children }: { levels: Leve
           );
         })}
       </div>
+
+      <HomeRoad stops={stops} />
 
       <ol className={styles.how} aria-label="How the course works">
         {HOW.map(([icon, title, text], i) => (
