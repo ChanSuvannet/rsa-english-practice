@@ -1,6 +1,7 @@
 // Progress store: the only code that touches browser storage.
-// Today progress lives in localStorage; a future account-backed store can implement
-// the same interface without changing any page or progress rule.
+import { ACCOUNT_KEY, syncedStore, type ProgressChanges } from "@/lib/sync";
+// Progress lives in localStorage; when a learner logs in with Telegram, changes are also
+// saved to their account (src/lib/sync.ts), without changing any page or progress rule.
 export interface ProgressStore {
   get<T>(key: string): T | null;
   set(key: string, value: unknown): void;
@@ -49,7 +50,7 @@ export function memoryStore(seed: Record<string, unknown> = {}): ProgressStore {
 }
 
 /** The browser's localStorage if it works, otherwise an in-memory store for this visit. */
-export function localStore(): ProgressStore {
+export function browserStore(): ProgressStore {
   try {
     const ls = window.localStorage;
     const t = "__rsa_probe";
@@ -59,4 +60,14 @@ export function localStore(): ProgressStore {
   } catch {
     return memoryStore();
   }
+}
+
+/** Sends progress changes to the logged-in learner's account. */
+export const sendProgress = (changes: ProgressChanges) =>
+  fetch("/api/progress", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(changes), keepalive: true });
+
+/** The browser store; when a learner is logged in on this browser, changes are also saved to their account. */
+export function localStore(): ProgressStore {
+  const base = browserStore();
+  return base.get(ACCOUNT_KEY) ? syncedStore(base, sendProgress) : base;
 }

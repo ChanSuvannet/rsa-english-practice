@@ -4,6 +4,7 @@ import { Literata, Public_Sans, Noto_Sans_Khmer } from "next/font/google";
 import { GITHUB_URL } from "@/lib/site";
 import { ThemeToggle, themeBootScript } from "@/components/ThemeToggle";
 import { StreakPill } from "@/components/StreakPill";
+import { AccountButton } from "@/components/AccountButton";
 import "./globals.css";
 import styles from "./layout.module.css";
 
@@ -39,6 +40,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <a className={styles.hideS} href={GITHUB_URL}>GitHub</a>
             </nav>
             <StreakPill />
+            <AccountButton />
             <ThemeToggle />
           </div>
         </header>
@@ -47,7 +49,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className={`wrap ${styles.footIn}`}>
             <span className={styles.footBrand}><span className={styles.mark} aria-hidden="true">Aa</span> Free and open source, made for RSA candidates in Cambodia.</span>
             <span className={styles.sp} />
-            <span>Your progress is saved on this device and browser only.</span>
+            <span>Log in with Telegram to keep your progress on every device.</span>
             <a href={GITHUB_URL}>GitHub</a>
           </div>
         </footer>

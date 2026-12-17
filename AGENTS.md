@@ -25,7 +25,7 @@ It is a Next.js 16 app (TypeScript, App Router, Cache Components) deployed on Ve
 push to `main`.
 
 ## Folder layout
-All course content is JSON in the repo (no database):
+All course content is JSON in the repo (pages read only the JSON; `npm run db:seed` copies it to Neon):
 - `data/levels/<lv>/vocabulary.json` – the level's words (`Word[]`). **Append only.**
 - `data/levels/<lv>/grammar.json` – grammar topics (`Topic[]`, 20 questions each).
 - `data/levels/<lv>/reading.json` – reading passages (`Passage[]`, 8–10 questions each).
@@ -44,6 +44,20 @@ All course content is JSON in the repo (no database):
   `data/day-08.example.js`,
   `template/head.html`, `template/tail.html`, `scripts/new_day.py`, `scripts/check.js` build them.
 - `tests/` – Vitest tests, including `tests/data.test.ts`, which checks every content rule.
+
+## Accounts (Telegram login, Neon Postgres)
+Learners log in or sign up with one "Continue with Telegram" button (`/login`, bot @rsa_english_practicebot).
+Progress still lives in the browser (localStorage); when logged in, every change is also sent to
+`/api/progress` and loaded on any other device at login, so learning follows the account.
+- `src/lib/server/` – Telegram hash check, signed session cookie, Neon access (server only).
+- `src/app/api/` – `auth/telegram`, `auth/logout`, `me`, `progress`, `admin/stats` (route handlers).
+- `src/lib/sync.ts`, `src/lib/account.ts`, `src/lib/telegram-login.ts` – browser side.
+- `/account` – the learner's profile; `/admin` – sign-ups and active learners (ids in `ADMIN_TELEGRAM_IDS`).
+- `scripts/db/accounts.sql` – the `users`, `user_progress`, `user_activity_days` tables (`npm run db:migrate`).
+- Env vars (in `.env.local` and on Vercel, never committed): `DATABASE_URL`, `TELEGRAM_BOT_TOKEN`,
+  `NEXT_PUBLIC_TELEGRAM_BOT_USERNAME`, `NEXT_PUBLIC_TELEGRAM_BOT_ID`, `SESSION_SECRET`, `ADMIN_TELEGRAM_IDS`.
+- The bot's domain must be set in @BotFather (`/setdomain` → `rsa-english-practice.vercel.app`).
+- A new progress key must match `rsa-[a-z0-9-]` (see `isStorableKey`), or it will not sync.
 
 ## Checks (all must pass before every commit)
 ```
