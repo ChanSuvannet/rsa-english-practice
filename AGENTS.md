@@ -45,18 +45,21 @@ All course content is JSON in the repo (pages read only the JSON; `npm run db:se
   `template/head.html`, `template/tail.html`, `scripts/new_day.py`, `scripts/check.js` build them.
 - `tests/` – Vitest tests, including `tests/data.test.ts`, which checks every content rule.
 
-## Accounts (Telegram login, Neon Postgres)
-Learners log in or sign up with one "Continue with Telegram" button (`/login`, bot @rsa_english_practicebot).
-Progress still lives in the browser (localStorage); when logged in, every change is also sent to
-`/api/progress` and loaded on any other device at login, so learning follows the account.
-- `src/lib/server/` – Telegram hash check, signed session cookie, Neon access (server only).
-- `src/app/api/` – `auth/telegram`, `auth/logout`, `me`, `progress`, `admin/stats` (route handlers).
-- `src/lib/sync.ts`, `src/lib/account.ts`, `src/lib/telegram-login.ts` – browser side.
-- `/account` – the learner's profile; `/admin` – sign-ups and active learners (ids in `ADMIN_TELEGRAM_IDS`).
+## Accounts (username / phone / email + password, Neon Postgres)
+Learners sign up on `/login` (first name, last name, sex, age, phone, email, username, password) and log in
+with their username, phone or email and password. Progress still lives in the browser (localStorage); when
+logged in, every change is also sent to `/api/progress` and loaded on any other device at login.
+- `src/lib/signup.ts` – form rules (shared by form and server): phone numbers are stored one way
+  (`0XXXXXXXX` for Cambodia, `+…` otherwise), email and username in lower case.
+- `src/lib/server/` – scrypt password hashing, signed session cookie, Neon access (server only).
+  Five wrong passwords lock an account for 15 minutes.
+- `src/app/api/` – `auth/signup`, `auth/login`, `auth/logout`, `account/password`, `me`, `progress`, `admin/stats`.
+- `src/lib/sync.ts`, `src/lib/account.ts` – browser side.
+- `/account` – the learner's profile and password change; `/admin` – sign-ups and active learners
+  (usernames in `ADMIN_USERNAMES`).
 - `scripts/db/accounts.sql` – the `users`, `user_progress`, `user_activity_days` tables (`npm run db:migrate`).
-- Env vars (in `.env.local` and on Vercel, never committed): `DATABASE_URL`, `TELEGRAM_BOT_TOKEN`,
-  `NEXT_PUBLIC_TELEGRAM_BOT_USERNAME`, `NEXT_PUBLIC_TELEGRAM_BOT_ID`, `SESSION_SECRET`, `ADMIN_TELEGRAM_IDS`.
-- The bot's domain must be set in @BotFather (`/setdomain` → `rsa-english-practice.vercel.app`).
+- Env vars (in `.env.local` and on Vercel, never committed): `DATABASE_URL`, `SESSION_SECRET` (32+ characters),
+  `ADMIN_USERNAMES`.
 - A new progress key must match `rsa-[a-z0-9-]` (see `isStorableKey`), or it will not sync.
 
 ## Checks (all must pass before every commit)

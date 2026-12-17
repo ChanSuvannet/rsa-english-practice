@@ -1,58 +1,92 @@
-import { createHash, createHmac } from "node:crypto";
 import { describe, expect, it } from "vitest";
-import { verifyTelegramLogin } from "@/lib/server/telegram";
-import { signSession, readSession, SESSION_DAYS } from "@/lib/server/session";
+import { hashPassword, verifyPassword } from "@/lib/server/password";
+import { readSession, signSession } from "@/lib/server/session";
+import { loginIdentifier, normalizePhone, validateSignup, type SignupInput } from "@/lib/signup";
 
-const TOKEN = "123456:TEST-bot-token";
-const NOW = 1_800_000_000; // seconds
+const NOW = 1_800_000_000;
+const SECRET = "x".repeat(40);
 
-/** Sign login data the way Telegram does: HMAC-SHA256 of the sorted "key=value" lines, keyed by SHA256(bot token). */
-function signed(data: Record<string, string>, token = TOKEN) {
-  const check = Object.keys(data).sort().map((k) => `${k}=${data[k]}`).join("\n");
-  const secret = createHash("sha256").update(token).digest();
-  return { ...data, hash: createHmac("sha256", secret).update(check).digest("hex") };
-}
-const login = (extra: Record<string, string> = {}) => signed({ id: "987654321", first_name: "Sokha", username: "sokha_rsa", auth_date: String(NOW - 60), ...extra });
+const form = (patch: Partial<SignupInput> = {}): SignupInput => ({
+  firstName: "Sokha", lastName: "Chan", sex: "female", age: "24", phone: "012 345 678",
+  email: "Sokha.Chan@Example.com", username: "Sokha_C", password: "rsa-exam-2027", ...patch,
+});
 
-describe("verifyTelegramLogin", () => {
-  it("accepts data signed with the bot token and returns the user", () => {
-    expect(verifyTelegramLogin(login(), TOKEN, NOW)).toEqual({ id: 987654321, firstName: "Sokha", lastName: null, username: "sokha_rsa", photoUrl: null });
+describe("normalizePhone", () => {
+  it("writes Cambodian numbers one way, so +855 and 0 find the same account", () => {
+    expect(normalizePhone("012 345 678")).toBe("012345678");
+    expect(normalizePhone("+855 12-345-678")).toBe("012345678");
+    expect(normalizePhone("85512345678")).toBe("012345678");
+    expect(normalizePhone("(097) 7777 888")).toBe("0977777888");
   });
-  it("rejects a changed field", () => {
-    expect(verifyTelegramLogin({ ...login(), id: "1" }, TOKEN, NOW)).toBeNull();
+  it("keeps other countries' numbers with their +", () => {
+    expect(normalizePhone("+66 81 234 5678")).toBe("+66812345678");
   });
-  it("rejects data signed with another bot's token", () => {
-    expect(verifyTelegramLogin(signed({ id: "5", first_name: "A", auth_date: String(NOW) }, "999:OTHER"), TOKEN, NOW)).toBeNull();
+  it("refuses what is not a phone number", () => {
+    for (const p of ["", "12345", "abc12345678", "0123456789012345678"]) expect(normalizePhone(p)).toBeNull();
   });
-  it("rejects a login older than one day", () => {
-    expect(verifyTelegramLogin(login({ auth_date: String(NOW - 86_401) }), TOKEN, NOW)).toBeNull();
+});
+
+describe("validateSignup", () => {
+  it("accepts a full form and tidies it", () => {
+    const r = validateSignup(form());
+    expect(r.ok).toBe(true);
+    if (r.ok) expect(r.value).toEqual({
+      firstName: "Sokha", lastName: "Chan", sex: "female", age: 24, phone: "012345678",
+      email: "sokha.chan@example.com", username: "sokha_c", password: "rsa-exam-2027",
+    });
   });
-  it("rejects missing hash, id or token", () => {
-    const noHash: Record<string, string> = { ...login() };
-    delete noHash.hash;
-    expect(verifyTelegramLogin(noHash, TOKEN, NOW)).toBeNull();
-    expect(verifyTelegramLogin(signed({ first_name: "A", auth_date: String(NOW) }), TOKEN, NOW)).toBeNull();
-    expect(verifyTelegramLogin(login(), "", NOW)).toBeNull();
+  it("names every field that is wrong", () => {
+    const r = validateSignup(form({ firstName: " ", sex: "x", age: "9", phone: "123", email: "no-at", username: "ab", password: "short" }));
+    expect(r.ok).toBe(false);
+    if (!r.ok) expect(Object.keys(r.errors).sort()).toEqual(["age", "email", "firstName", "password", "phone", "sex", "username"]);
   });
-  it("ignores fields Telegram does not send (e.g. next) when checking the hash", () => {
-    expect(verifyTelegramLogin({ ...login(), next: "/b1" }, TOKEN, NOW)?.id).toBe(987654321);
+  it("refuses a username that looks like a phone number or an email", () => {
+    for (const username of ["012345678", "a@b"]) expect(validateSignup(form({ username })).ok).toBe(false);
+  });
+  it("accepts ages 15 to 80 only", () => {
+    expect(validateSignup(form({ age: "15" })).ok).toBe(true);
+    expect(validateSignup(form({ age: "80" })).ok).toBe(true);
+    expect(validateSignup(form({ age: "14" })).ok).toBe(false);
+    expect(validateSignup(form({ age: "20.5" })).ok).toBe(false);
+  });
+});
+
+describe("loginIdentifier", () => {
+  it("tells a phone, an email and a username apart", () => {
+    expect(loginIdentifier("+855 12 345 678")).toEqual({ kind: "phone", value: "012345678" });
+    expect(loginIdentifier(" Sokha.Chan@Example.com ")).toEqual({ kind: "email", value: "sokha.chan@example.com" });
+    expect(loginIdentifier("Sokha_C")).toEqual({ kind: "username", value: "sokha_c" });
+    expect(loginIdentifier("  ")).toBeNull();
+  });
+});
+
+describe("passwords", () => {
+  it("checks the right password and refuses a wrong one", async () => {
+    const stored = await hashPassword("rsa-exam-2027");
+    expect(stored).not.toContain("rsa-exam-2027");
+    expect(await verifyPassword("rsa-exam-2027", stored)).toBe(true);
+    expect(await verifyPassword("rsa-exam-2028", stored)).toBe(false);
+  });
+  it("salts each hash, so two learners with one password look different", async () => {
+    expect(await hashPassword("same-password")).not.toBe(await hashPassword("same-password"));
+  });
+  it("refuses a broken stored hash", async () => {
+    expect(await verifyPassword("x", "")).toBe(false);
+    expect(await verifyPassword("x", "scrypt$1$2")).toBe(false);
   });
 });
 
 describe("session cookie", () => {
-  const SECRET = "x".repeat(32);
-  it("round-trips the user id until it expires", () => {
+  it("round-trips and expires", () => {
     const v = signSession(42, SECRET, NOW);
     expect(readSession(v, SECRET, NOW + 10)).toBe(42);
-    expect(readSession(v, SECRET, NOW + SESSION_DAYS * 86_400 + 1)).toBeNull();
+    expect(readSession(v, SECRET, NOW + 91 * 86_400)).toBeNull();
   });
-  it("rejects a tampered or foreign cookie", () => {
-    const v = signSession(42, SECRET, NOW);
-    const [body, sig] = v.split(".");
+  it("refuses a changed or foreign cookie", () => {
+    const [body, sig] = signSession(42, SECRET, NOW).split(".");
     const forged = Buffer.from(JSON.stringify({ uid: 1, exp: NOW + 999 })).toString("base64url");
     expect(readSession(`${forged}.${sig}`, SECRET, NOW)).toBeNull();
-    expect(readSession(`${body}.${sig}`, "y".repeat(32), NOW)).toBeNull();
-    expect(readSession("garbage", SECRET, NOW)).toBeNull();
+    expect(readSession(`${body}.${sig}`, "y".repeat(40), NOW)).toBeNull();
     expect(readSession(undefined, SECRET, NOW)).toBeNull();
   });
 });

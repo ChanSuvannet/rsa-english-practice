@@ -1,13 +1,32 @@
--- Learner accounts (Telegram login) and their synced progress.
+-- Learner accounts (sign up with a form, log in with username / phone / email + password)
+-- and their synced progress.
 -- Applied by `npm run db:migrate`. Safe to run again: it only creates what is missing.
 -- `npm run db:seed` never touches these tables.
 
+-- The first version keyed users by Telegram id. It never had a learner, so it is replaced;
+-- the guard below refuses to drop it if it ever holds a row.
+do $$
+begin
+  if exists (select 1 from information_schema.columns where table_name = 'users' and column_name = 'telegram_id') then
+    if exists (select 1 from users) then
+      raise exception 'Old Telegram users table has rows: migrate them by hand';
+    end if;
+    drop table if exists user_activity_days, user_progress, users cascade;
+  end if;
+end $$;
+
 create table if not exists users (
-  telegram_id    bigint primary key,           -- Telegram user id (from the login widget)
+  id             bigint generated always as identity primary key,
+  username       text not null unique,          -- lower case, 3–30 of a-z 0-9 _ .
+  phone          text not null unique,          -- 0XXXXXXXX for Cambodia, +XXXXXXXX otherwise (src/lib/signup.ts)
+  email          text not null unique,          -- lower case
   first_name     text not null,
-  last_name      text,
-  username       text,
-  photo_url      text,
+  last_name      text not null,
+  sex            text not null check (sex in ('male', 'female', 'other')),
+  age            smallint not null check (age between 15 and 80),
+  password_hash  text not null,                 -- scrypt (src/lib/server/password.ts), never the password
+  failed_logins  int not null default 0,        -- wrong passwords in a row; 5 locks the account for 15 minutes
+  locked_until   timestamptz,
   created_at     timestamptz not null default now(),   -- sign-up time
   last_login_at  timestamptz not null default now(),
   last_seen_at   timestamptz not null default now(),   -- last time the site was used while logged in
@@ -15,7 +34,7 @@ create table if not exists users (
 );
 
 create table if not exists user_progress (       -- one row per browser progress key (rsa-b1-vocab-3 …)
-  user_id     bigint not null references users(telegram_id) on delete cascade,
+  user_id     bigint not null references users(id) on delete cascade,
   key         text   not null,
   value       jsonb  not null,
   updated_at  timestamptz not null default now(),
@@ -23,7 +42,7 @@ create table if not exists user_progress (       -- one row per browser progress
 );
 
 create table if not exists user_activity_days (  -- one row per user per day they studied: active-learner stats
-  user_id  bigint not null references users(telegram_id) on delete cascade,
+  user_id  bigint not null references users(id) on delete cascade,
   day      date   not null,
   primary key (user_id, day)
 );

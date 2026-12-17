@@ -1,14 +1,50 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import Link from "next/link";
-import { fetchMe, logout, type Me } from "@/lib/account";
+import { fetchMe, logout, postForm, type Me } from "@/lib/account";
 import { localStore } from "@/lib/progress/store";
 import { streakDays } from "@/lib/progress/streak";
 import { readXp } from "@/lib/progress/xp";
+import { PASSWORD_MIN, SEXES } from "@/lib/signup";
 import { Avatar } from "@/components/AccountButton";
 import styles from "@/components/account.module.css";
 
 const date = (iso: string) => new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+
+function ChangePassword() {
+  const [open, setOpen] = useState(false);
+  const [current, setCurrent] = useState("");
+  const [next, setNext] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null);
+
+  const submit = async (e: FormEvent) => {
+    e.preventDefault();
+    if (next.length < PASSWORD_MIN) { setMessage({ ok: false, text: `The new password needs at least ${PASSWORD_MIN} characters.` }); return; }
+    setBusy(true);
+    const r = await postForm("/api/account/password", { current, next });
+    setBusy(false);
+    setMessage(r.ok ? { ok: true, text: "Password changed." } : { ok: false, text: r.error ?? "Could not change the password." });
+    if (r.ok) { setCurrent(""); setNext(""); }
+  };
+
+  if (!open) return <button className="btn" onClick={() => setOpen(true)}>Change password</button>;
+  return (
+    <form className={`card ${styles.form}`} onSubmit={submit} noValidate style={{ width: "100%" }}>
+      <div className={styles.field}>
+        <label htmlFor="current">Current password</label>
+        <input id="current" type="password" autoComplete="current-password" value={current} onChange={(e) => setCurrent(e.target.value)} />
+      </div>
+      <div className={styles.field}>
+        <label htmlFor="next">New password</label>
+        <input id="next" type="password" autoComplete="new-password" value={next} onChange={(e) => setNext(e.target.value)} />
+        <span className={styles.hint}>At least {PASSWORD_MIN} characters.</span>
+      </div>
+      {message && <p className={message.ok ? styles.ok : styles.error} role={message.ok ? "status" : "alert"}>{message.text}</p>}
+      <button className="btn primary" type="submit" disabled={busy}>{busy ? "Please wait…" : "Save new password"}</button>
+    </form>
+  );
+}
 
 export function AccountPanel() {
   const [state, setState] = useState<{ me: Me | null; enabled: boolean; welcome: boolean; streak: number; xp: number } | null>(null);
@@ -26,7 +62,12 @@ export function AccountPanel() {
     return (
       <div className="card">
         <p>You are not logged in. Your progress is saved in this browser only.</p>
-        {state.enabled && <div className={styles.row}><Link className="btn primary" href="/login?next=/account">Log in with Telegram</Link></div>}
+        {state.enabled && (
+          <div className={styles.row}>
+            <Link className="btn primary" href="/login?next=/account">Log in</Link>
+            <Link className="btn" href="/login?mode=signup">Sign up</Link>
+          </div>
+        )}
       </div>
     );
   }
@@ -35,10 +76,10 @@ export function AccountPanel() {
     <>
       {state.welcome && <p className={styles.ok} role="status">Welcome, {me.name}! Your account is ready and your progress is now saved to it.</p>}
       <div className={`card ${styles.profile}`} style={{ marginTop: 16 }}>
-        <Avatar name={me.name} photoUrl={me.photoUrl} />
+        <Avatar name={me.name} />
         <div>
-          <h2 style={{ margin: 0 }}>{me.name}</h2>
-          {me.username && <div className="muted">@{me.username}</div>}
+          <h2 style={{ margin: 0 }}>{me.fullName}</h2>
+          <div className="muted">@{me.username}</div>
           <div className="muted" style={{ fontSize: ".88rem" }}>Learner since {date(me.joined)}</div>
         </div>
       </div>
@@ -48,7 +89,15 @@ export function AccountPanel() {
         <div className={styles.fact}><b>{state.xp}</b><span>XP</span></div>
         <div className={styles.fact}><b>✓</b><span>progress saved to your account</span></div>
       </div>
-      <p className="muted" style={{ textAlign: "left" }}>Log in with the same Telegram account on any phone or computer and your lessons, scores, streak and mistakes come with you.</p>
+      <div className="card" style={{ marginBottom: 16 }}>
+        <dl className={styles.details}>
+          <dt>Phone</dt><dd>{me.phone}</dd>
+          <dt>Email</dt><dd>{me.email}</dd>
+          <dt>Sex</dt><dd>{SEXES.find((s) => s.value === me.sex)?.label ?? me.sex}</dd>
+          <dt>Age</dt><dd>{me.age}</dd>
+        </dl>
+      </div>
+      <p className="muted" style={{ textAlign: "left" }}>Log in with your username, phone or email on any phone or computer and your lessons, scores, streak and mistakes come with you.</p>
       <div className={styles.row}>
         <Link className="btn primary" href="/#course">Continue learning</Link>
         {me.admin && <Link className="btn" href="/admin">Admin: learners</Link>}
@@ -59,6 +108,7 @@ export function AccountPanel() {
           location.href = "/";
         }}>Log out</button>
       </div>
+      <div className={styles.row} style={{ marginTop: 14 }}><ChangePassword /></div>
     </>
   );
 }

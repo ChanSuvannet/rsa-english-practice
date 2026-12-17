@@ -2,9 +2,12 @@
 import { browserStore, sendProgress } from "@/lib/progress/store";
 import { ACCOUNT_KEY, mergeServerProgress } from "@/lib/sync";
 
-export type Me = { id: string; name: string; username: string | null; photoUrl: string | null; joined: string; daysActive: number; admin: boolean };
+export type Me = {
+  id: string; name: string; fullName: string; username: string; sex: string; age: number;
+  phone: string; email: string; joined: string; daysActive: number; admin: boolean;
+};
 export type MeResponse = { enabled: boolean; user: Me | null };
-export type AccountMarker = { id: string; name: string; photoUrl: string | null };
+export type AccountMarker = { id: string; name: string };
 
 /** The learner remembered on this browser (instant, before the server answers). */
 export const savedAccount = () => browserStore().get<AccountMarker>(ACCOUNT_KEY);
@@ -41,9 +44,21 @@ export async function syncAccount(me: MeResponse): Promise<boolean> {
   const changed = Object.entries(progress).some(([k, v]) => JSON.stringify(store.get(k)) !== JSON.stringify(v));
   const upload = mergeServerProgress(store, progress);
   if (Object.keys(upload).length) await sendProgress({ set: upload, remove: [] }).catch(() => {});
-  store.set(ACCOUNT_KEY, { id: me.user.id, name: me.user.name, photoUrl: me.user.photoUrl } satisfies AccountMarker);
+  store.set(ACCOUNT_KEY, { id: me.user.id, name: me.user.name } satisfies AccountMarker);
   try { sessionStorage.setItem(flag, "1"); } catch { /* ignore */ }
   return changed;
+}
+
+/** Send a form to an auth route. Returns the server's message, or per-field errors. */
+export async function postForm(url: string, body: unknown): Promise<{ ok: boolean; error?: string; errors?: Record<string, string> }> {
+  try {
+    const r = await fetch(url, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
+    const data = (await r.json().catch(() => ({}))) as { error?: string; errors?: Record<string, string> };
+    if (r.ok) return { ok: true };
+    return { ok: false, error: data.error ?? (data.errors ? undefined : "Something went wrong. Please try again."), errors: data.errors };
+  } catch {
+    return { ok: false, error: "No internet connection. Please try again." };
+  }
 }
 
 export async function logout() {

@@ -40,3 +40,27 @@
 .table th, .table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
 .table th { color: var(--pencil); font-weight: 600; font-size: .8rem; }
 .table td.n { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* Log in / sign up form */
+.tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; margin: 18px 0 0; background: var(--sheet);
+  border: 1px solid var(--line); border-radius: 12px; }
+.tab { border: 0; background: none; color: var(--pencil); font: inherit; font-weight: 600; padding: 9px 0; border-radius: 9px; cursor: pointer; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.form { display: grid; gap: 14px; margin-top: 18px; text-align: left; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 420px) { .two { grid-template-columns: 1fr; } }
+.field { display: grid; gap: 5px; min-width: 0; }
+.field label { font-weight: 600; font-size: .88rem; }
+.field input, .field select { width: 100%; font: inherit; font-size: 1rem; color: var(--ink); background: var(--sheet);
+  border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; min-height: 44px; }
+.field input:focus, .field select:focus { outline: 2px solid var(--accent); outline-offset: 0; border-color: var(--accent); }
+.field [aria-invalid="true"] { border-color: var(--wrong); }
+.fieldError { color: var(--wrong); font-size: .82rem; }
+.hint { color: var(--pencil); font-size: .82rem; }
+.check { display: flex; align-items: center; gap: 8px; font-size: .88rem; color: var(--pencil); cursor: pointer; }
+.submit { width: 100%; min-height: 46px; font-size: 1rem; }
+.switch { margin: 0; text-align: center; font-size: .9rem; color: var(--pencil); }
+.switch button { border: 0; background: none; color: var(--accent); font: inherit; font-weight: 600; cursor: pointer; padding: 0; text-decoration: underline; }
+.details { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 0; text-align: left; font-size: .92rem; }
+.details dt { color: var(--pencil); }
+.details dd { margin: 0; overflow-wrap: anywhere; }

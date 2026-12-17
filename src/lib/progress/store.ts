@@ -1,6 +1,6 @@
 // Progress store: the only code that touches browser storage.
 import { ACCOUNT_KEY, syncedStore, type ProgressChanges } from "@/lib/sync";
-// Progress lives in localStorage; when a learner logs in with Telegram, changes are also
+// Progress lives in localStorage; when a learner is logged in, changes are also
 // saved to their account (src/lib/sync.ts), without changing any page or progress rule.
 export interface ProgressStore {
   get<T>(key: string): T | null;

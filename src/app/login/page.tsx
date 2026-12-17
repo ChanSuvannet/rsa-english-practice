@@ -9,8 +9,8 @@ export default function LoginPage() {
     <main className="wrap">
       <div className={styles.panel}>
         <h1>Log in or sign up</h1>
-        <p className="muted">Use your Telegram account to keep your learning on every device.</p>
-        <p className={styles.km}>ចូល ឬចុះឈ្មោះដោយប្រើគណនី Telegram ដើម្បីរក្សាទុកការសិក្សារបស់អ្នកគ្រប់ឧបករណ៍។</p>
+        <p className="muted">Keep your learning on every device with a free account.</p>
+        <p className={styles.km}>ចូល ឬចុះឈ្មោះ ដើម្បីរក្សាទុកការសិក្សារបស់អ្នកគ្រប់ឧបករណ៍។</p>
         <LoginPanel />
       </div>
     </main>

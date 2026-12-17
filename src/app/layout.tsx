@@ -49,7 +49,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className={`wrap ${styles.footIn}`}>
             <span className={styles.footBrand}><span className={styles.mark} aria-hidden="true">Aa</span> Free and open source, made for RSA candidates in Cambodia.</span>
             <span className={styles.sp} />
-            <span>Log in with Telegram to keep your progress on every device.</span>
+            <span>Log in to keep your progress on every device.</span>
             <a href={GITHUB_URL}>GitHub</a>
           </div>
         </footer>

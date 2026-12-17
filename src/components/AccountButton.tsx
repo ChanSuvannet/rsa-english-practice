@@ -1,16 +1,14 @@
 "use client";
 // Header: "Log in" or the logged-in learner. Also keeps this browser in step with the account:
-// finishes a phone login (#tgAuthResult), and brings the account's progress here after login.
+// brings the account's progress here after login.
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { fetchMe, savedAccount, syncAccount, type AccountMarker } from "@/lib/account";
-import { finishLogin, takeTelegramRedirect } from "@/lib/telegram-login";
 import styles from "./account.module.css";
 
-export function Avatar({ name, photoUrl }: { name: string; photoUrl: string | null }) {
-  // eslint-disable-next-line @next/next/no-img-element -- small remote avatar from Telegram's CDN
-  return photoUrl ? <img className={styles.avatar} src={photoUrl} alt="" referrerPolicy="no-referrer" /> : <span className={styles.avatar} aria-hidden="true">{name.slice(0, 1).toUpperCase()}</span>;
+export function Avatar({ name }: { name: string }) {
+  return <span className={styles.avatar} aria-hidden="true">{name.slice(0, 1).toUpperCase()}</span>;
 }
 
 export function AccountButton() {
@@ -23,12 +21,9 @@ export function AccountButton() {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- browser storage only exists after mount
     if (saved) setState({ enabled: true, user: saved });
     const refresh = async () => {
-      // A phone login comes back to the page that opened it; the login page finishes its own.
-      const redirected = location.pathname === "/login" ? null : takeTelegramRedirect();
-      if (redirected) await finishLogin(redirected);
       const me = await fetchMe();
       if (!live) return;
-      setState({ enabled: me.enabled, user: me.user ? { id: me.user.id, name: me.user.name, photoUrl: me.user.photoUrl } : null });
+      setState({ enabled: me.enabled, user: me.user ? { id: me.user.id, name: me.user.name } : null });
       if ((await syncAccount(me)) && location.pathname !== "/login") location.reload();
     };
     refresh();
@@ -40,7 +35,7 @@ export function AccountButton() {
   if (state.user) {
     return (
       <Link className={styles.who} href="/account" title="My account">
-        <Avatar name={state.user.name} photoUrl={state.user.photoUrl} />
+        <Avatar name={state.user.name} />
         <span className={styles.whoName}>{state.user.name}</span>
       </Link>
     );
