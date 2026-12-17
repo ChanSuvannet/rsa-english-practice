@@ -41,5 +41,14 @@ export function AccountButton() {
     );
   }
   // The address is read when clicked (browser only), so the header stays prerendered on every page.
-  return <Link className={styles.login} href="/login" onClick={(e) => { e.preventDefault(); if (location.pathname !== "/login") router.push(`/login?next=${encodeURIComponent(location.pathname)}`); }}>Log in</Link>;
+  const go = (mode: string) => (e: React.MouseEvent) => {
+    e.preventDefault();
+    if (location.pathname !== "/login") router.push(`/login?${mode}next=${encodeURIComponent(location.pathname)}`);
+  };
+  return (
+    <span className={styles.authBtns}>
+      <Link className={styles.loginGhost} href="/login" onClick={go("")}>Log in</Link>
+      <Link className={styles.login} href="/login?mode=signup" onClick={go("mode=signup&")}>Sign up</Link>
+    </span>
+  );
 }

@@ -8,24 +8,27 @@
 .goBtn:hover { filter: brightness(1.08); }
 .h2 { font-size: clamp(1.5rem, 3.4vw, 1.9rem); margin: 44px 0 4px; }
 .sub { margin: 0 0 18px; color: var(--pencil); max-width: 72ch; }
-.levels { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
-.level { position: relative; overflow: hidden; display: flex; flex-direction: column; background: var(--sheet); border: 1px solid var(--line); border-radius: 16px; text-decoration: none; color: var(--ink); box-shadow: var(--shadow); --ring: var(--lv); }
-.lvHead { position: relative; display: flex; justify-content: space-between; align-items: flex-start; height: 92px; padding: 16px; overflow: hidden;
-  background: linear-gradient(135deg, var(--lv), color-mix(in srgb, var(--lv) 70%, #0B1426)); }
-.lvHead::after { content: attr(data-code); position: absolute; right: -6px; bottom: -26px; font-family: var(--serif); font-size: 5.6rem; font-weight: 700; line-height: 1; color: rgba(255,255,255,.16); pointer-events: none; }
-.locked .lvHead { background: linear-gradient(135deg, var(--lock), color-mix(in srgb, var(--lock) 70%, #0B1426)); }
-.badge { width: 2.6rem; height: 2.6rem; border-radius: 10px; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.35); color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 1rem; }
-.tag { display: inline-flex; align-items: center; gap: 4px; font-size: .72rem; font-weight: 700; color: #fff; background: rgba(11, 20, 38, .35); border-radius: 999px; padding: 4px 10px; position: relative; z-index: 1; }
-.tagOk { background: rgba(255,255,255,.9); color: var(--mark); }
-.lvBody { display: flex; flex-direction: column; gap: 6px; padding: 14px 18px 18px; flex: 1; }
-.lvName { margin: 0; font-family: var(--serif); font-size: 1.3rem; }
+.levels { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.level { position: relative; overflow: hidden; display: flex; flex-direction: column; background: var(--sheet); border: 1px solid var(--line);
+  border-radius: 16px; text-decoration: none; color: var(--ink); box-shadow: var(--shadow); }
+.level:hover .lvAction { background: var(--lv); color: #fff; border-color: var(--lv); }
+.lvBody { display: flex; flex-direction: column; gap: 8px; padding: 14px 18px 18px; flex: 1; }
+.lvTags { display: flex; gap: 6px; }
+.tag { display: inline-flex; align-items: center; gap: 4px; font-size: .7rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+  color: var(--pencil); background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 2px 8px; }
+.tagOk { color: var(--mark); background: var(--mark-soft); border-color: transparent; }
+.tagGo { color: var(--accent); background: var(--accent-soft); border-color: transparent; }
+.lvName { margin: 0; font-family: var(--serif); font-size: 1.35rem; line-height: 1.2; }
 .blurb { margin: 0; color: var(--pencil); font-size: .92rem; flex: 1; }
-.tracks { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
-.tracks li { display: inline-flex; align-items: center; gap: 5px; font-size: .8rem; font-weight: 600; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px 3px 8px; }
-.tracks svg { color: var(--lv); }
-.lvFoot { display: flex; align-items: center; gap: 12px; margin-top: 10px; padding-top: 12px; border-top: 1px solid var(--line); }
-.lvMeta { font-size: .85rem; color: var(--pencil); font-weight: 600; }
-.locked .blurb, .locked .lvName { color: var(--pencil); }
+.meta { list-style: none; margin: 4px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; font-size: .84rem; color: var(--pencil); }
+.meta li { display: flex; align-items: center; gap: 6px; }
+.meta svg { color: var(--lv); flex: none; }
+.lvProgress { display: flex; align-items: center; gap: 10px; margin-top: 6px; font-size: .8rem; font-weight: 700; color: var(--pencil); font-variant-numeric: tabular-nums; }
+.bar { flex: 1; height: 6px; border-radius: 999px; background: var(--line); overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--lv); border-radius: inherit; }
+.lvAction { margin-top: 8px; text-align: center; font-weight: 700; font-size: .92rem; padding: 10px 12px; border-radius: 10px;
+  border: 1.5px solid var(--line); color: var(--ink); transition: background .15s, color .15s, border-color .15s; }
+.locked .lvName, .locked .blurb { color: var(--pencil); }
 .papers { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
 .paper { display: grid; gap: 2px; padding: 16px; background: var(--sheet); border: 1px solid var(--line); border-radius: 14px; text-decoration: none; color: inherit; box-shadow: var(--shadow); }
 .paper:hover { border-color: var(--accent); }
@@ -67,3 +70,14 @@
 .folderIco { width: 28px; height: 28px; border-radius: 8px; display: inline-grid; place-items: center; margin-right: 8px; color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); vertical-align: middle; }
 .folderReal .folderIco { color: var(--gold); background: color-mix(in srgb, var(--gold) 14%, transparent); }
 .folderSch { border-left: 4px solid var(--sun, var(--gold)); }
+
+/* How it works: four steps under the courses */
+.how { list-style: none; margin: 22px 0 0; padding: 18px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px;
+  background: var(--sheet); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); counter-reset: how; }
+.how li { display: grid; gap: 3px; align-content: start; font-size: .88rem; color: var(--pencil); position: relative; }
+.how li + li::before { content: ""; position: absolute; left: -10px; top: 4px; bottom: 4px; width: 1px; background: var(--line); }
+.how b { color: var(--ink); font-size: 1.02rem; }
+.howIco { width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; color: var(--accent); background: var(--accent-soft); margin-bottom: 6px; }
+.howNo { font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
+@media (max-width: 760px) { .how { grid-template-columns: 1fr 1fr; } .how li:nth-child(3)::before { display: none; } }
+@media (max-width: 420px) { .how { grid-template-columns: 1fr; } .how li + li::before { display: none; } }

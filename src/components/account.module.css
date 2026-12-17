@@ -6,6 +6,10 @@
 .login { font-weight: 600; font-size: .85rem; text-decoration: none; color: var(--accent-ink); background: var(--accent);
   padding: 6px 12px; border-radius: 8px; white-space: nowrap; }
 .login:hover { filter: brightness(1.08); }
+.authBtns { display: inline-flex; align-items: center; gap: 6px; }
+.loginGhost { font-weight: 600; font-size: .85rem; text-decoration: none; color: var(--ink); padding: 6px 10px; border-radius: 8px; white-space: nowrap; }
+.loginGhost:hover { color: var(--accent); }
+@media (max-width: 480px) { .loginGhost { display: none; } }
 @media (max-width: 560px) { .whoName { display: none; } .who { padding: 3px; } }
 
 .panel { max-width: 460px; margin: 40px auto 0; text-align: center; }

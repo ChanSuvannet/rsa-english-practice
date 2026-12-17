@@ -5,12 +5,19 @@ import type { LevelSummary } from "@/lib/summary";
 import type { ProgressStore } from "@/lib/progress/store";
 import { useStore } from "@/lib/progress/useStore";
 import { buildModules, examStatus, isLevelOpen, levelProgress, nextUnit } from "@/lib/progress/course";
-import { ProgressRing } from "@/components/ProgressRing";
-import { Icon } from "@/components/Icon";
+import { courseOutline } from "@/lib/outline";
+import { CourseCover } from "@/components/CourseCover";
+import { Icon, type IconName } from "@/components/Icon";
 import styles from "./home.module.css";
 
 const KIND = { vocab: "Words", grammar: "Grammar", reading: "Reading" } as const;
 const KIND_ICON = { vocab: "words", grammar: "grammar", reading: "reading" } as const;
+const HOW: [IconName, string, string][] = [
+  ["words", "Learn", "Short lessons: flashcards, a teacher's grammar lesson, a reading text – with Khmer help."],
+  ["target", "Practise", "Quiz questions in the real exam style, with an explanation for every answer."],
+  ["review", "Review", "Every mistake goes to your review list until you get it right."],
+  ["trophy", "Pass", "Take the level exam: 70% opens the next level. Then the full practice papers."],
+];
 const BLURB: Record<string, string> = {
   B1: "Everyday public-service English: core words, the main tenses and finding the main idea.",
   B2: "Longer texts and trickier grammar: passives, conditionals, inference.",
@@ -42,10 +49,7 @@ export function HomeCourse({ levels, store: injected, children }: { levels: Leve
         {cont ? <Link className={styles.goBtn} href={cont.unit.href}>{started ? "Continue →" : "Start →"}</Link> : <a className={styles.goBtn} href="#papers">Practice papers →</a>}
       </div>
 
-      {children && <p className="eyebrow">01 · Your study desk</p>}
-      {children}
-
-      <p className="eyebrow">02 · Choose your course</p>
+      <p className="eyebrow">01 · Choose your course</p>
       <h2 id="course" className={styles.h2}>Courses</h2>
       <p className={styles.sub}>Four levels, B1 to C2. Each course has short lessons in words, grammar and reading, and ends with a level exam: pass it with 70% to open the next course – or take any exam early to skip ahead.</p>
       <div className={styles.levels}>
@@ -53,34 +57,55 @@ export function HomeCourse({ levels, store: injected, children }: { levels: Leve
           const isOpen = open(l.info.slug);
           const p = store ? levelProgress(store, l.units) : { done: 0, total: l.units.length };
           const ex = store ? examStatus(store, l.info.slug) : { passed: false, taken: false, best: 0, inProgress: false };
-          const modules = buildModules(l.info.slug, l.sets, l.topics, l.passages).length;
+          const mods = buildModules(l.info.slug, l.sets, l.topics, l.passages);
+          const { hours } = courseOutline(mods);
           const empty = l.units.length === 0;
           const words = l.sets.reduce((s, x) => s + (x.count ?? 0), 0);
+          const pct = p.total ? Math.round((p.done / p.total) * 100) : 0;
+          const action = empty ? "Coming soon" : ex.passed ? "Review course" : !isOpen ? "Preview course" : p.done ? "Continue" : "Start course";
           return (
             <Link key={l.info.slug} href={`/${l.info.slug}`} className={`lv-${l.info.slug} ${styles.level} lift ${isOpen ? "" : styles.locked}`}>
-              <div className={styles.lvHead} data-code={l.info.id}>
-                <span className={styles.badge}>{l.info.id}</span>
-                {empty ? <span className={styles.tag}>Coming soon</span> : ex.passed ? <span className={`${styles.tag} ${styles.tagOk}`}>Passed ✓</span> : !isOpen ? <span className={styles.tag}><Icon name="lock" size={12} /> Locked</span> : null}
-              </div>
+              <CourseCover code={l.info.id} kicker={`Level ${l.info.id} course`} locked={!isOpen && !empty} />
               <div className={styles.lvBody}>
+                <div className={styles.lvTags}>
+                  {empty ? <span className={styles.tag}>Coming soon</span> : ex.passed ? <span className={`${styles.tag} ${styles.tagOk}`}>Passed ✓</span> : p.done ? <span className={`${styles.tag} ${styles.tagGo}`}>In progress</span> : <span className={styles.tag}>Free</span>}
+                </div>
                 <h3 className={styles.lvName}>{l.info.name}</h3>
                 <p className={styles.blurb}>{BLURB[l.info.id]}</p>
                 {!empty && (
-                  <ul className={styles.tracks}>
-                    <li><Icon name="words" size={15} />{words} words</li>
-                    <li><Icon name="grammar" size={15} />{l.topics.length} topics</li>
-                    <li><Icon name="reading" size={15} />{l.passages.length} texts</li>
+                  <ul className={styles.meta}>
+                    <li><Icon name="review" size={14} />{p.total} lessons</li>
+                    <li><Icon name="clock" size={14} />{hours} h</li>
+                    <li><Icon name="words" size={14} />{words} words</li>
+                    <li><Icon name="exam" size={14} />Level exam</li>
                   </ul>
                 )}
-                <div className={styles.lvFoot}>
-                  {!empty && <ProgressRing pct={p.total ? (p.done / p.total) * 100 : 0} size={3.2} label={`${l.info.id} progress`} />}
-                  <span className={styles.lvMeta}>{empty ? "Lessons are being written" : `${modules} module${modules === 1 ? "" : "s"} · ${p.total} lessons`}</span>
-                </div>
+                {!empty && (
+                  <div className={styles.lvProgress}>
+                    <span className={styles.bar}><i style={{ width: `${pct}%` }} /></span>
+                    <span>{pct}%</span>
+                  </div>
+                )}
+                <span className={styles.lvAction}>{action}{!empty && " →"}</span>
               </div>
             </Link>
           );
         })}
       </div>
+
+      <ol className={styles.how} aria-label="How the course works">
+        {HOW.map(([icon, title, text], i) => (
+          <li key={title}>
+            <span className={styles.howIco}><Icon name={icon} size={20} /></span>
+            <span className={styles.howNo}>Step {i + 1}</span>
+            <b>{title}</b>
+            <span>{text}</span>
+          </li>
+        ))}
+      </ol>
+
+      {children && <p className="eyebrow">02 · Your study desk</p>}
+      {children}
     </>
   );
 }
