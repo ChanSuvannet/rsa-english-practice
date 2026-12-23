@@ -92,6 +92,7 @@ export function CourseDashboard({ summary, levels, store: injected, children }: 
               </div>
               {next ? <Link className={styles.go} href={next.href}>{p.done ? "Continue learning →" : "Start learning →"}</Link> : units.length ? <span className={styles.allDone}>All lessons done ✓</span> : null}
               <Link className={styles.ghost} href={`/${slug}/exam`}>{info.id} exam</Link>
+              {ex?.passed && <Link className={styles.ghost} href={`/${slug}/certificate`}><Icon name="trophy" size={15} /> Your {info.id} certificate</Link>}
               {next && <p className={styles.nextUp}>Next up: <b>{next.title}</b> · {KIND[next.kind].label}</p>}
               {units.length > 0 && (
                 <>
@@ -101,6 +102,7 @@ export function CourseDashboard({ summary, levels, store: injected, children }: 
                     <li><Icon name="grammar" size={16} />{summary.topics.length} grammar lessons</li>
                     <li><Icon name="reading" size={16} />{summary.passages.length} reading passages</li>
                     <li><Icon name="exam" size={16} />150-question level exam</li>
+                    <li><Icon name="trophy" size={16} />Certificate when you pass</li>
                     <li><Icon name="review" size={16} />Review of your mistakes</li>
                   </ul>
                 </>
@@ -180,10 +182,11 @@ export function CourseDashboard({ summary, levels, store: injected, children }: 
                   <div>
                     <span className={styles.modLabel}>Finish line</span>
                     <h3 className={styles.examTitle}>{info.id} level exam</h3>
-                    <p>150 questions (60 Grammar · 45 Vocabulary · 45 Reading), about 135 minutes. Pass with 70% to open the next level.</p>
+                    <p>150 questions (60 Grammar · 45 Vocabulary · 45 Reading), about 135 minutes. Pass with 70% to open the next level and get your {info.id} certificate.</p>
                     {!info.examReady && <p className={styles.preview}>Preview – not counted: the exam question bank is still being written, so a result will not open the next level yet.</p>}
                     {ex && <p><b>{ex.passed ? "Passed ✓" : ex.inProgress ? "In progress" : ex.taken ? `Best score: ${ex.best}` : "Not taken yet"}</b></p>}
                     <Link className={styles.go} href={`/${slug}/exam`}>{ex?.inProgress ? "Continue the exam →" : "Go to the exam →"}</Link>
+                    {" "}<Link className={styles.go} href={`/${slug}/certificate`}>{ex?.passed ? "Your certificate →" : "See the certificate →"}</Link>
                   </div>
                 </div>
               </li>

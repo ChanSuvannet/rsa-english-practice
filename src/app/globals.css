@@ -97,3 +97,13 @@ h3 { font-family: var(--sans); font-weight: 700; line-height: 1.25; }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
+
+/* Certificates print alone, on one A4 landscape page */
+@page cert { size: A4 landscape; margin: 0; }
+@media print {
+  body:has(.cert-print) > header, body:has(.cert-print) > footer, body:has(.cert-print) .no-print { display: none !important; }
+  body:has(.cert-print) { background: #fff; }
+  body:has(.cert-print) main { padding: 0 !important; margin: 0 !important; max-width: none !important; width: auto !important; }
+  .cert-print { page: cert; width: 297mm !important; height: 210mm !important; aspect-ratio: auto !important; border-radius: 0 !important;
+    box-shadow: none !important; break-inside: avoid; }
+}

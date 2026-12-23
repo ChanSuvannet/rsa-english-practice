@@ -64,6 +64,11 @@ describe("course page (level dashboard)", () => {
     expect(screen.getByText(/Coming soon/)).toBeInTheDocument();
   });
 
+  it("offers the level certificate once the level exam is passed", () => {
+    render(<CourseDashboard summary={summary("b1", 1)} levels={LEVELS} store={memoryStore({ [examKey("b1")]: { submitted: true, passed: true } })} />);
+    expect(screen.getAllByRole("link", { name: /certificate/i })[0]).toHaveAttribute("href", "/b1/certificate");
+  });
+
   it("shows B2 as locked until the B1 exam is passed", () => {
     render(<CourseDashboard summary={summary("b2", 2)} levels={LEVELS} store={memoryStore({ [vocabKey("b1", 1)]: { best: 9 } })} />);
     expect(screen.getByText(/Pass the B1 exam to open B2/)).toBeInTheDocument();
@@ -110,6 +115,20 @@ describe("exam in preview mode", () => {
     fireEvent.click(screen.getAllByRole("button", { name: /Submit/ })[0]);
     expect(store.get<ExamRecord>(examKey("b1"))?.passed).toBe(true);
     expect(screen.getByText(/B2 is now open/)).toBeInTheDocument();
+  });
+
+  it("passing the last level (C2) finishes the course and points to the full practice papers", () => {
+    const store = memoryStore();
+    render(<ExamRunner level={LV("c2", 4, true)} bank={bank} links={{ topics: {}, words: {}, skills: {} }} store={store} />);
+    expect(screen.queryByText(/certificate level/)).toBeNull();
+    expect(screen.getByText(/Passing completes the course/)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: /Start the exam/ }));
+    fireEvent.click(within(screen.getByRole("group", { name: "Question 1" })).getAllByRole("button")[0]);
+    fireEvent.click(within(screen.getByRole("group", { name: "Question 2" })).getAllByRole("button")[1]);
+    fireEvent.click(screen.getAllByRole("button", { name: /Submit/ })[0]);
+    expect(store.get<ExamRecord>(examKey("c2"))?.passed).toBe(true);
+    expect(screen.getByText(/You have finished the course/)).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /practice papers/i })).toHaveAttribute("href", "/#papers");
   });
 });
 

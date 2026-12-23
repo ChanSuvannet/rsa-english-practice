@@ -1,0 +1,71 @@
+/* The certificate is always a light, paper-like sheet (also in dark mode) in the A4 landscape shape.
+   Sizes use cqw (1% of the sheet's width) so the screen preview and the printed page look the same. */
+.tools { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 16px; margin: 8px 0 18px; }
+.field { display: grid; gap: 6px; flex: 1 1 260px; font-weight: 600; font-size: .92rem; }
+.field input { font: inherit; font-weight: 500; font-size: 1.05rem; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--sheet); color: var(--ink); }
+.field input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.tip { flex-basis: 100%; margin: 0; color: var(--pencil); font-size: .88rem; }
+.locked { flex: 1; background: var(--gold-soft); border: 1px solid color-mix(in srgb, var(--gold) 35%, transparent); border-radius: 10px;
+  padding: 14px 18px; }
+.locked p { margin: 0 0 8px; }
+.go { font-weight: 700; text-decoration: none; color: var(--accent); }
+
+.cert { --paperc: #FFFDF6; --inkc: #1A2233; --goldc: #A47A1F; --soft: #6B6F7A;
+  position: relative; container-type: inline-size; aspect-ratio: 297 / 210; width: 100%; overflow: hidden; isolation: isolate;
+  color: var(--inkc); color-scheme: light; border-radius: 6px; box-shadow: var(--shadow-up);
+  background:
+    radial-gradient(circle at 50% 46%, color-mix(in srgb, var(--lv) 7%, transparent) 0, transparent 55%),
+    repeating-radial-gradient(circle at 50% 46%, transparent 0 9px, color-mix(in srgb, var(--lv) 5%, transparent) 9px 10px),
+    var(--paperc);
+  print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+/* Two frames: a band in the level colour and a fine gold rule inside it */
+.cert::before { content: ""; position: absolute; inset: 1.6cqw; border: .55cqw solid var(--lv); z-index: -1; }
+.cert::after { content: ""; position: absolute; inset: 2.75cqw; border: .12cqw solid var(--goldc); z-index: -1; }
+
+.corner { position: absolute; width: 9cqw; height: 9cqw; color: var(--goldc); }
+.tl { left: 3.2cqw; top: 3.2cqw; }
+.tr { right: 3.2cqw; top: 3.2cqw; transform: scaleX(-1); }
+.bl { left: 3.2cqw; bottom: 3.2cqw; transform: scaleY(-1); }
+.br { right: 3.2cqw; bottom: 3.2cqw; transform: scale(-1, -1); }
+.ghost { position: absolute; right: 7cqw; top: 50%; transform: translateY(-50%); z-index: -1; font-family: var(--serif); font-weight: 700;
+  font-size: 30cqw; line-height: 1; letter-spacing: -.04em; color: var(--lv); opacity: .045; }
+
+.inner { position: absolute; inset: 5.5cqw 9cqw 3.6cqw; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.inner p { margin: 0; }
+.brand { display: inline-flex; align-items: center; gap: .8cqw; font-size: 1.35cqw; font-weight: 700; letter-spacing: .22em;
+  text-transform: uppercase; color: var(--soft); }
+.mark { display: inline-grid; place-items: center; width: 2.6cqw; height: 2.6cqw; border-radius: .7cqw; background: var(--lv); color: #fff;
+  font-family: var(--serif); font-size: 1.3cqw; letter-spacing: 0; text-transform: none; }
+.kmTitle { margin-top: 1.4cqw !important; font-family: var(--km); font-size: 1.75cqw; line-height: 1.6; color: var(--lv); font-weight: 600; }
+.title { margin: .2cqw 0 0; font-family: var(--serif); font-weight: 700; font-size: 4.5cqw; line-height: 1.1; letter-spacing: .01em;
+  color: var(--inkc); }
+.certify { margin-top: 1.6cqw !important; font-family: var(--serif); font-style: italic; font-size: 1.7cqw; color: var(--soft); }
+.name { margin-top: .6cqw !important; min-width: 46cqw; padding: 0 2cqw .5cqw; border-bottom: .14cqw solid var(--goldc);
+  font-family: var(--serif); font-style: italic; font-weight: 600; font-size: 4.2cqw; line-height: 1.25; color: var(--inkc);
+  overflow-wrap: anywhere; }
+.body { margin-top: 1.5cqw !important; max-width: 62cqw; font-family: var(--serif); font-size: 1.75cqw; line-height: 1.5; }
+.body b { color: var(--lv); }
+.kmBody { margin-top: .5cqw !important; font-family: var(--km); font-size: 1.45cqw; line-height: 1.7; color: var(--soft); }
+.band { margin-top: .9cqw !important; padding: .35cqw 1.4cqw; border-radius: 99cqw; font-size: 1.15cqw; font-weight: 700; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--lv); background: color-mix(in srgb, var(--lv) 10%, transparent); }
+
+.covers { margin-top: 1.4cqw !important; font-size: 1.2cqw; color: var(--soft); letter-spacing: .02em; }
+.covers b { color: var(--inkc); font-weight: 700; }
+.foot { margin-top: auto; width: 100%; display: grid; grid-template-columns: 1fr auto 1fr; align-items: end; gap: 3cqw; }
+.cell { display: grid; gap: .5cqw; justify-items: center; padding-bottom: 2.2cqw; }
+.val { min-width: 22cqw; padding-bottom: .5cqw; border-bottom: .1cqw solid var(--inkc); font-family: var(--serif); font-size: 1.65cqw; font-weight: 600; }
+.mono { font-family: var(--sans); font-size: 1.35cqw; letter-spacing: .06em; }
+.lab { font-size: 1.05cqw; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--soft); }
+
+.seal { width: 12.5cqw; height: auto; margin-bottom: -.6cqw; filter: drop-shadow(0 .3cqw .5cqw rgba(0, 0, 0, .18)); }
+.rosette { fill: var(--lv); }
+.ribbon { fill: color-mix(in srgb, var(--lv) 72%, #000); }
+.ringText { fill: #fff; font-family: var(--sans); font-size: 7.6px; font-weight: 700; letter-spacing: 1.2px; }
+.sealCode { fill: #fff; font-family: var(--serif); font-size: 30px; font-weight: 700; }
+
+.note { margin-top: 1cqw !important; font-size: .95cqw; color: var(--soft); max-width: 70cqw; }
+
+.sample { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(-18deg); padding: .6cqw 4cqw;
+  border: .4cqw solid color-mix(in srgb, var(--wrong) 70%, transparent); border-radius: 1cqw; font-family: var(--sans); font-weight: 800;
+  font-size: 7cqw; letter-spacing: .2em; text-transform: uppercase; color: color-mix(in srgb, var(--wrong) 55%, transparent); pointer-events: none; }

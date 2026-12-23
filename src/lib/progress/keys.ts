@@ -26,5 +26,7 @@ export type ExamRecord = {
   last?: number;
   best?: number;
   passed?: boolean;
+  passedAt?: number; // when the exam was first passed (shown on the certificate)
+  passedPct?: number; // the score of that pass, in %
   attempts?: number;
 };

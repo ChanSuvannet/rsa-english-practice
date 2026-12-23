@@ -61,7 +61,9 @@ export function ExamRunner({ level, bank, links, store: injected }: Props) {
     setArmed(false);
     const r = scoreExam(items, answers);
     const passedNow = level.examReady && hasPassed(r, level.passMark);
-    save({ ...rec, submitted: true, submittedAt: Date.now(), last: r.total, best: Math.max(rec.best ?? 0, r.total), passed: rec.passed === true || passedNow, attempts: (rec.attempts ?? 0) + 1 });
+    const now = Date.now();
+    const firstPass = passedNow && !rec.passed ? { passedAt: now, passedPct: Math.round((r.total / Math.max(1, r.max)) * 100) } : {};
+    save({ ...rec, ...firstPass, submitted: true, submittedAt: now, last: r.total, best: Math.max(rec.best ?? 0, r.total), passed: rec.passed === true || passedNow, attempts: (rec.attempts ?? 0) + 1 });
     window.scrollTo({ top: 0 });
   };
 
@@ -78,7 +80,7 @@ export function ExamRunner({ level, bank, links, store: injected }: Props) {
         <p>{size} questions drawn at random: Grammar, Vocabulary and Reading, like the real RSA exam. You see your answers marked only after you submit.</p>
         <ul>
           <li>Time: about {EXAM_MINUTES} minutes for 150 questions (the clock is a guide, not a limit).</li>
-          <li>Pass mark: 70%. Passing opens {NEXT[level.id] ?? "the certificate level"}.</li>
+          <li>Pass mark: 70%. {NEXT[level.id] ? `Passing opens ${NEXT[level.id]}.` : "Passing completes the course."}</li>
           <li>Your answers are saved as you go – you can close the page and come back.</li>
         </ul>
         {preview}
@@ -101,7 +103,11 @@ export function ExamRunner({ level, bank, links, store: injected }: Props) {
           <div className={styles.big}>{result.total}<span> / {result.max}</span></div>
           <p className={styles.pct}>{pct}%</p>
           {!level.examReady ? preview : passedNow || rec.passed ? (
-            <p className={styles.pass}>You passed the {level.id} exam. {NEXT[level.id] ? `${NEXT[level.id]} is now open.` : ""}</p>
+            <p className={styles.pass}>
+              You passed the {level.id} exam.{" "}
+              {NEXT[level.id] ? `${NEXT[level.id]} is now open.` : <>You have finished the course – now take the full <Link href="/#papers">RSA practice papers</Link>.</>}
+              {" "}<Link className={styles.certLink} href={`/${level.slug}/certificate`}>Get your certificate →</Link>
+            </p>
           ) : (
             <p className={styles.fail}>Not yet – you need {need} / {result.max} to pass. Review the areas below, then try again.</p>
           )}
