@@ -53,6 +53,14 @@
     "name": "Proficient",
     "order": 4,
     "passMark": 0.7,
-    "examReady": false
+    "examReady": true,
+    "outcomes": [
+      "Choose the exact tense and aspect for a shade of meaning, and use advanced verb patterns (object to doing, prevent someone from doing, have something done).",
+      "Move information for emphasis or balance: fronting, sentences that begin with It (It remains to be seen whether …) and precise negation (not so much … as, no fewer than).",
+      "Write in a formal, careful style: hedging (would appear to, is liable to), turning verbs into nouns, and long but clear noun phrases.",
+      "Control the small words examiners test: articles, determiners, formal relatives (the extent to which), linking words (whereupon, insofar as), complex prepositions, adverb position and reference words.",
+      "Know 800 precise words for politics, law, economics, diplomacy, ethics, the environment, technology and reasoning, with their Khmer meanings.",
+      "Read dense, abstract texts of 330–520 words quickly: follow the argument, separate what is stated from what is implied, and judge the writer’s purpose."
+    ]
   }
 ]

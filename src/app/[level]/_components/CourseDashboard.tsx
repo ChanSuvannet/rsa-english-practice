@@ -23,6 +23,7 @@ export function CourseDashboard({ summary, levels, store: injected, children }: 
   const store = useStore(injected);
   const { info } = summary;
   const slug = info.slug;
+  const reward = levels.some((l) => l.order > info.order) ? "open the next level" : "finish the course";
   const modules = buildModules(slug, summary.sets, summary.topics, summary.passages);
   const units = modules.flatMap((m) => m.units);
   const p = store ? levelProgress(store, units) : { done: 0, total: units.length, vocab: [0, 0], grammar: [0, 0], reading: [0, 0] };
@@ -65,7 +66,7 @@ export function CourseDashboard({ summary, levels, store: injected, children }: 
           <nav className={styles.crumb} aria-label="Breadcrumb"><Link href="/#course">Courses</Link><span aria-hidden="true">›</span><span>{info.id} {info.name}</span></nav>
           <span className={styles.eyebrow}>Level {info.id} course · free</span>
           <div className={styles.titleRow}><h1>{info.name}</h1></div>
-          <p className={styles.lead}>Learn the words, grammar and reading skills of level {info.id}, one short lesson at a time, with Khmer help and instant feedback – then pass the {info.id} exam to open the next level.</p>
+          <p className={styles.lead}>Learn the words, grammar and reading skills of level {info.id}, one short lesson at a time, with Khmer help and instant feedback – then pass the {info.id} exam to {reward}.</p>
           {units.length > 0 && (
             <ul className={styles.heroMeta}>
               <li><Icon name="review" size={16} />{modules.length} modules · {units.length} lessons</li>
@@ -182,8 +183,8 @@ export function CourseDashboard({ summary, levels, store: injected, children }: 
                   <div>
                     <span className={styles.modLabel}>Finish line</span>
                     <h3 className={styles.examTitle}>{info.id} level exam</h3>
-                    <p>150 questions (60 Grammar · 45 Vocabulary · 45 Reading), about 135 minutes. Pass with 70% to open the next level and get your {info.id} certificate.</p>
-                    {!info.examReady && <p className={styles.preview}>Preview – not counted: the exam question bank is still being written, so a result will not open the next level yet.</p>}
+                    <p>150 questions (60 Grammar · 45 Vocabulary · 45 Reading), about 135 minutes. Pass with 70% to {reward} and get your {info.id} certificate.</p>
+                    {!info.examReady && <p className={styles.preview}>Preview – not counted: the exam question bank is still being written, so a result will not {reward} yet.</p>}
                     {ex && <p><b>{ex.passed ? "Passed ✓" : ex.inProgress ? "In progress" : ex.taken ? `Best score: ${ex.best}` : "Not taken yet"}</b></p>}
                     <Link className={styles.go} href={`/${slug}/exam`}>{ex?.inProgress ? "Continue the exam →" : "Go to the exam →"}</Link>
                     {" "}<Link className={styles.go} href={`/${slug}/certificate`}>{ex?.passed ? "Your certificate →" : "See the certificate →"}</Link>

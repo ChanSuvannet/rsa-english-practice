@@ -29,11 +29,16 @@ describe("content repository", () => {
     expect(await getTopic("b1", "nope")).toBeNull();
     expect((await getTopics("b1")).map((t) => t.id)).toContain("present-perfect");
     expect((await getPassage("b1", "main-idea"))?.questions.length).toBe(10);
-    expect(await getPassage("c2", "main-idea")).toBeNull();
+    expect((await getPassage("c2", "main-idea"))?.questions.length).toBe(10);
+    expect(await getPassage("c2", "nope")).toBeNull();
   });
 
-  it("returns the exam bank, and empty banks for levels not written yet", async () => {
-    expect((await getExamBank("b1"))?.vocabulary.length).toBeGreaterThan(0);
-    expect(await getExamBank("c2")).toEqual({ grammar: [], vocabulary: [], reading: [] });
+  it("returns a full exam bank for every level", async () => {
+    for (const l of await getLevels()) {
+      const bank = await getExamBank(l.slug);
+      expect(bank?.grammar.length, l.id).toBeGreaterThanOrEqual(120);
+      expect(bank?.vocabulary.length, l.id).toBeGreaterThanOrEqual(90);
+      expect(bank?.reading.length, l.id).toBeGreaterThanOrEqual(10);
+    }
   });
 });

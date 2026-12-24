@@ -57,6 +57,15 @@ describe("course page (level dashboard)", () => {
     expect(screen.getByText(/^Module 1/)).toHaveTextContent("you are here");
   });
 
+  it("says the exam opens the next level, but that the last level (C2) finishes the course", () => {
+    const { unmount } = render(<CourseDashboard summary={summary("b1", 1)} levels={LEVELS} store={memoryStore()} />);
+    expect(screen.getAllByText(/to open the next level/).length).toBeGreaterThan(0);
+    unmount();
+    render(<CourseDashboard summary={summary("c2", 4)} levels={LEVELS} store={memoryStore()} />);
+    expect(screen.queryByText(/open the next level/)).toBeNull();
+    expect(screen.getAllByText(/to finish the course/).length).toBeGreaterThan(0);
+  });
+
   it("shows an incomplete word set as Coming soon, not a link", () => {
     render(<CourseDashboard summary={summary("b1", 1)} levels={LEVELS} store={memoryStore()} />);
     expect(screen.getByRole("link", { name: /Vocabulary part 1/ })).toHaveAttribute("href", "/b1/vocabulary/1");
