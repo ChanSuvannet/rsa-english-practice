@@ -38,7 +38,7 @@ export default async function PassagePage({ params }: Params) {
         courseHref={`/${level.slug}`} courseTitle={`${level.id} ${level.name}`} moduleLabel={moduleLabel(summary, href)}
         title={`${x.skill}: ${x.title}`} kindLabel="Reading" storageKey={key} modules={summary.modules} currentHref={href}
         steps={[
-          { label: "The skill", content: <><LockNotice level={level} levels={levels} /><Goal goal={x.goal} goalKm={x.goalKm} /><LearnBlock learn={x.learn} learnKm={x.learnKm} />{x.examples.length > 0 && <div style={{ marginTop: 14 }}><Examples examples={x.examples} /></div>}</> },
+          { label: "The skill", content: <><LockNotice level={level} levels={levels} /><Goal goal={x.goal} goalKm={x.goalKm} /><LearnBlock learn={x.learn} learnKm={x.learnKm} />{x.examples.length > 0 && <Examples examples={x.examples} title="Examples" titleKm="ឧទាហរណ៍" />}</> },
           { label: "Watch out", content: <><Intro>The traps to avoid when you answer this kind of question.</Intro><Trap html={x.trap} /></> },
           { label: "Read & answer", content: <><ReadingSplit passage={x.passage} words={x.words}><QuizStepper questions={x.questions} storageKey={key} nextHref={next?.href} nextLabel={next ? `Next: ${next.title} →` : undefined} backHref={`/${level.slug}`} /></ReadingSplit><ReportLink title={`${level.id} Reading: ${x.skill}`} /></> },
         ]}

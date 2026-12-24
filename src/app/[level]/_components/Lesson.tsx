@@ -1,6 +1,7 @@
 // Server-rendered building blocks of lesson steps (no browser code).
 import type { Gloss } from "@/types/content";
 import { Html } from "@/components/Html";
+import { Icon } from "@/components/Icon";
 import styles from "./unit.module.css";
 
 export function Goal({ goal, goalKm }: { goal: string; goalKm?: string }) {
@@ -25,16 +26,23 @@ export function LearnBlock({ learn, learnKm }: { learn: string; learnKm?: string
   );
 }
 
-export function Examples({ examples }: { examples: [string, string][] }) {
+/** Example cards: a sentence, and under it the note that says what it shows. Both may hold <b> and <i>. */
+export function Examples({ examples, title, titleKm }: { examples: [string, string][]; title?: string; titleKm?: string }) {
   return (
-    <div className={styles.exList}>
-      {examples.map(([s, note], i) => (
-        <div key={i} className={styles.exCard}>
-          <Html className={styles.exSentence} html={s} />
-          <p className={styles.exNote}>{note}</p>
-        </div>
-      ))}
-    </div>
+    <>
+      {title && <h2 className={styles.exTitle}>{title} {titleKm && <span lang="km">{titleKm}</span>}</h2>}
+      <ol className={styles.exList}>
+        {examples.map(([s, note], i) => (
+          <li key={i} className={styles.exCard}>
+            <div className={styles.exTop}>
+              <span className={styles.exNum} aria-hidden="true">{i + 1}</span>
+              <Html className={styles.exSentence} html={s} />
+            </div>
+            <div className={styles.exNote}><span className={styles.exBulb}><Icon name="bulb" size={18} /></span><Html html={note} inline /></div>
+          </li>
+        ))}
+      </ol>
+    </>
   );
 }
 

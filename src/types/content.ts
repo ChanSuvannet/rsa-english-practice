@@ -36,7 +36,7 @@ export type Topic = {
   learn: string; // HTML: how to make it (the form, often a <table class="form">)
   lesson?: GrammarLesson;
   learnKm?: string; // short Khmer note, 2–3 sentences max
-  examples: [string, string][]; // [sentence HTML, note]
+  examples: [string, string][]; // [sentence, note], both simple HTML
   trap: string; // HTML
   words: Gloss[];
   questions: Question[]; // exactly 20
