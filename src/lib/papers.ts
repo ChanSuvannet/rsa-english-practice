@@ -26,7 +26,7 @@ export function getPaperGroups(): PaperGroup[] {
   const groups: PaperGroup[] = [];
   if (list.pastPapers.length) groups.push({ slug: "past-papers", title: "Real past papers", note: "Real RSA exams from earlier years, with a corrected answer key.", papers: list.pastPapers.map(readPaper) });
   for (const y of [...list.years].sort((a, b) => b.year - a.year)) {
-    groups.push({ slug: String(y.year), title: String(y.year), note: `Practice papers written in ${y.year}, with up-to-date topics and words.`, papers: y.papers.map(readPaper) });
+    groups.push({ slug: String(y.year), title: String(y.year), note: `Practice papers for ${y.year}, with up-to-date topics and words.`, papers: y.papers.map(readPaper) });
   }
   return groups;
 }

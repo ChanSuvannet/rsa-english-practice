@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Practice Paper 1 (2027) – RSA English Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Public+Sans:wght@400;500;600;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F6F7F9; --sheet:#FFFFFF; --ink:#1B2A4A; --pencil:#5B6474; --line:#D9DDE5;
+  --mark:#1F6F5C; --mark-soft:#E3F1EC; --wrong:#B3261E; --wrong-soft:#FBE9E7; --gold:#9A6B00;
+  --serif:"Literata", Georgia, "Times New Roman", serif;
+  --sans:"Public Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#11161F; --sheet:#18202C; --ink:#E4E9F2; --pencil:#9AA4B5; --line:#2C3646;
+    --mark:#5BC0A0; --mark-soft:#173229; --wrong:#F2877D; --wrong-soft:#3A1E1C; --gold:#E0B44E;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#11161F; --sheet:#18202C; --ink:#E4E9F2; --pencil:#9AA4B5; --line:#2C3646;
+  --mark:#5BC0A0; --mark-soft:#173229; --wrong:#F2877D; --wrong-soft:#3A1E1C; --gold:#E0B44E;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--sheet)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+
+header.top{max-width:1180px;margin:0 auto;padding:28px 20px 8px}
+.paper-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-end;border-bottom:3px double var(--ink);padding-bottom:14px}
+.paper-head h1{font-family:var(--serif);font-weight:700;font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.15;margin:0}
+.paper-head p{margin:4px 0 0;color:var(--pencil)}
+.day{font-family:var(--serif);font-size:clamp(2.6rem,7vw,4.2rem);font-weight:700;line-height:1;color:var(--mark)}
+.day small{display:block;font-family:var(--sans);font-size:.85rem;font-weight:500;color:var(--pencil);text-align:right}
+.meta{display:flex;flex-wrap:wrap;gap:6px 28px;padding:10px 0;color:var(--pencil);font-size:.95rem}
+.meta b{color:var(--ink)}
+
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--sheet);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1180px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.clock{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.2rem;min-width:5.2ch}
+.clock.low{color:var(--wrong)}
+.count{color:var(--pencil)}
+.bar .sp{flex:1}
+.btn{border:1.5px solid var(--ink);background:transparent;border-radius:6px;padding:7px 14px;font-weight:600;cursor:pointer}
+.btn.primary{background:var(--ink);color:var(--sheet)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn.armed{background:var(--wrong);border-color:var(--wrong);color:#fff}
+.sheet-toggle{display:none}
+
+.wrap{max-width:1180px;margin:0 auto;padding:18px 20px 80px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;align-items:start}
+main{min-width:0}
+aside{position:sticky;top:calc(env(safe-area-inset-top,0px) + 70px)}
+
+.notice{background:var(--sheet);border:1px solid var(--line);border-left:4px solid var(--mark);padding:14px 16px;border-radius:4px;margin-bottom:22px}
+.notice p{margin:0 0 6px}.notice p:last-child{margin:0}
+
+.part{margin:34px 0 8px;display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:6px}
+.part h2{font-family:var(--serif);font-size:1.45rem;margin:0}
+.part span{font-weight:600;color:var(--pencil)}
+.instr{font-weight:600;margin:20px 0 10px}
+.passage{background:var(--sheet);border:1px solid var(--line);border-radius:4px;padding:18px 22px;font-family:var(--serif);line-height:1.75;max-width:72ch}
+.passage h3{font-size:1.1rem;margin:0 0 8px}
+.passage p{margin:0 0 12px;text-indent:1.4em}
+.passage p.np{text-indent:0}
+.passage p:last-child{margin-bottom:0}
+.passage .pn{font-family:var(--sans);font-weight:700;color:var(--mark)}
+.summ{list-style:none;padding:0;margin:0;font-style:italic}
+.summ li{padding:3px 0}
+.summ b{font-style:normal;display:inline-block;width:1.8em}
+
+.q{padding:16px 0;border-bottom:1px solid var(--line);max-width:72ch}
+.q-text{font-family:var(--serif);font-size:1.06rem;line-height:1.65;margin:0 0 10px}
+.q-text .n{font-family:var(--sans);font-weight:700;color:var(--mark);margin-right:6px}
+.q-text u{text-decoration-thickness:2px;text-underline-offset:3px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px}
+.opts.letters{grid-template-columns:repeat(10,minmax(0,2.6rem));gap:6px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;background:transparent;border:1px solid transparent;border-radius:6px;padding:6px 8px;cursor:pointer;line-height:1.4}
+.opt:hover{border-color:var(--line)}
+.bub{flex:none;width:1.6rem;height:1.6rem;border-radius:50%;border:1.5px solid var(--pencil);display:grid;place-items:center;font-size:.8rem;font-weight:700;color:var(--pencil)}
+.opt.sel .bub{background:var(--mark);border-color:var(--mark);color:var(--sheet)}
+.opt.sel{background:var(--mark-soft)}
+.letters .opt{justify-content:center;padding:4px}
+.q.done .opt{cursor:default}
+.q.done .opt.right{background:var(--mark-soft);border-color:var(--mark)}
+.q.done .opt.right .bub{background:var(--mark);border-color:var(--mark);color:var(--sheet)}
+.q.done .opt.sel.bad{background:var(--wrong-soft);border-color:var(--wrong)}
+.q.done .opt.sel.bad .bub{background:var(--wrong);border-color:var(--wrong);color:var(--sheet)}
+.ex{display:none;margin-top:10px;padding:10px 12px;border-radius:4px;background:var(--paper);border-left:3px solid var(--gold);font-size:.95rem}
+.q.done .ex{display:block}
+.ex b{color:var(--gold)}
+.ex b.fix,.ex .fix{color:var(--wrong)}
+.fixp{margin:0 0 6px}
+.tbl{margin-top:8px;display:grid;gap:0;border-top:1px solid var(--line)}
+.tbl .r{display:grid;grid-template-columns:9.5rem 1fr;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}
+.tbl .k{font-weight:600;color:var(--pencil);font-size:.88rem}
+.tbl .v i{font-style:normal;font-weight:600}
+[lang="km"]{font-family:"Noto Sans Khmer",var(--sans);line-height:1.7}
+.gloss{max-width:72ch;margin:12px 0 4px;background:var(--sheet);border:1px solid var(--line);border-radius:4px;padding:10px 14px}
+.gloss summary{cursor:pointer;font-weight:600;color:var(--mark)}
+.gloss table{width:100%;border-collapse:collapse;margin-top:10px;font-size:.93rem}
+.gloss th{text-align:left;color:var(--pencil);font-weight:600;border-bottom:2px solid var(--line);padding:6px 8px 6px 0}
+.gloss td{border-bottom:1px solid var(--line);padding:6px 8px 6px 0;vertical-align:top}
+@media (max-width:620px){.tbl .r{grid-template-columns:1fr;gap:2px}}
+.hide-right .q.done.ok{display:none}
+
+.sheet{background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:14px}
+.sheet h3{margin:0 0 4px;font-size:1rem}
+.sheet p{margin:0 0 10px;font-size:.85rem;color:var(--pencil)}
+.grid{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.cell{aspect-ratio:1;border:1px solid var(--line);border-radius:4px;font-size:.68rem;display:grid;place-items:center;text-decoration:none;color:var(--pencil);font-variant-numeric:tabular-nums}
+.cell.ans{background:var(--mark);border-color:var(--mark);color:var(--sheet);font-weight:700}
+.cell.good{background:var(--mark);border-color:var(--mark);color:var(--sheet)}
+.cell.badc{background:var(--wrong);border-color:var(--wrong);color:var(--sheet)}
+.grid-label{font-size:.75rem;color:var(--pencil);margin:10px 0 4px}
+
+.result{background:var(--sheet);border:2px solid var(--ink);border-radius:6px;padding:20px 22px;margin-bottom:24px}
+.result .big{font-family:var(--serif);font-size:3.2rem;font-weight:700;line-height:1;color:var(--mark)}
+.result .big span{font-size:1.4rem;color:var(--pencil)}
+.scores{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.scores div{border-top:3px solid var(--line);padding-top:6px}
+.scores b{display:block;font-size:1.3rem}
+.result .row{display:flex;gap:10px;flex-wrap:wrap}
+.verdict{margin:8px 0 0;color:var(--pencil)}
+.hidden{display:none!important}
+.home-link{display:inline-block;margin-bottom:10px;color:var(--mark);font-weight:600;text-decoration:none}
+
+@media (max-width:1000px){
+  .wrap{grid-template-columns:minmax(0,1fr)}
+  aside{position:static;order:-1}
+  aside.closed{display:none}
+  .sheet-toggle{display:inline-block}
+}
+@media (max-width:620px){
+  .opts{grid-template-columns:1fr}
+  .opts.letters{grid-template-columns:repeat(5,minmax(0,2.8rem))}
+  .scores{grid-template-columns:1fr}
+  .passage{padding:14px 16px}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home-link" href="/">← All papers</a>
+  <div class="paper-head">
+    <div>
+      <h1>Senior Civil Servant Entrance Exam<br>English Practice Paper</h1>
+      <p>Modelled on the Royal School of Administration format</p>
+    </div>
+    <div class="day">Practice 1<small>2027 · real-exam level</small></div>
+  </div>
+  <div class="meta"><span><b>Time allowed:</b> 90 minutes</span><span><b>Total:</b> 100 points</span><span><b>Sections:</b> Grammar 40, Vocabulary 30, Reading 30</span></div>
+</header>
+
+<div class="bar"><div class="bar-in">
+  <span class="clock" id="clock">90:00</span>
+  <button class="btn" id="startBtn">Start timer</button>
+  <button class="btn hidden" id="resetBtn">Reset timer</button>
+  <span class="count" id="count">0 / 100 answered</span>
+  <span class="sp"></span>
+  <button class="btn sheet-toggle" id="sheetToggle">Answer sheet</button>
+  <button class="btn primary" id="submitBtn">Submit answers</button>
+</div></div>
+
+<div class="wrap">
+  <main id="main">
+    <div class="result hidden" id="result"></div>
+    <div class="notice">
+      <p><b>Instructions:</b> Choose the best answer for each question. Each correct answer is worth 1 point.</p>
+      <p>After you submit, every grammar question shows its form, key clue, what’s missing, why, and hard words; every vocabulary question shows the meaning, Khmer and the wrong options. Each reading passage has a “Hard words” list – try to open it only after the test.</p>
+      <p>Your answers are saved in this browser, so you can close the page and come back.</p>
+    </div>
+    <div id="paper"></div>
+  </main>
+  <aside class="closed" id="aside">
+    <div class="sheet">
+      <h3>Answer sheet</h3>
+      <p>Tap a number to jump to that question.</p>
+      <div class="grid-label">Grammar 1–40</div><div class="grid" id="g1"></div>
+      <div class="grid-label">Vocabulary 41–70</div><div class="grid" id="g2"></div>
+      <div class="grid-label">Reading 71–100</div><div class="grid" id="g3"></div>
+    </div>
+  </aside>
+</div>
+
+<script>
+const KEY = "rsa-english-2027-day1";
+const L = "ABCDEFGHIJ";
+
+const G = (form, clue, miss, why, fix) => ({form, clue, miss, why, fix});
+const V = (w, m, km, wrong, note, fix) => ({w, m, km, wrong, note, fix});
+
+const P1 = "<h3>Leaving the Group of Least Developed Countries</h3>\n<p>Since 1971 the United Nations has kept a list of the world’s least developed countries, or LDCs. Countries on the list have low incomes, weak results in health and education, and economies that are easily damaged by droughts or by sudden falls in export prices. Cambodia joined the list in 1991. After meeting the conditions for leaving it at the reviews of 2021 and 2024, the country is due to “graduate” on 19 December 2029.</p>\n<p>Graduation is, above all, a sign of progress. It tells investors that incomes have risen, that people are healthier and better educated, and that the economy has become more resilient. The step is also unusual: in the first fifty years of the list, only six countries graduated.</p>\n<p>The change, however, has a price. As an LDC, Cambodia can sell many, though not all, of its goods in large markets such as the European Union without paying import duties. When these trade preferences end, more products, such as garments, shoes and bicycles, may face tariffs and become more expensive than those of competitors. Graduated countries may also receive fewer grants, although many lenders look mainly at a country’s income rather than at its LDC status.</p>\n<p>The loss will not be sudden. The usual period of preparation is three years, but the United Nations gave Cambodia five. Some markets also continue their preferences for a time after graduation; the European Union, for example, normally allows three more years.</p>\n<p>How should this time be used? Economists often advise producing a wider range of goods, lowering the cost of electricity and transport, and signing trade agreements that do not depend on LDC status. Cambodia already belongs to the Regional Comprehensive Economic Partnership and has free trade agreements with China and South Korea. Such agreements cannot replace every benefit, but for a country that prepares well, graduation need not be a fall from a cliff. It can be a bridge.</p>";
+const P2 = "<h3>Preventing Rabies</h3>\n<p>Rabies is a viral disease that attacks the brain. It is estimated to kill tens of thousands of people every year, most of them in Asia and Africa. Once the signs of the disease appear, it is almost always fatal. Yet nearly every one of these deaths could be prevented.</p>\n<p>Up to 99 percent of human cases are caused by dogs, usually through a bite or a scratch. The virus travels slowly along the nerves towards the brain, so weeks or even months may pass before the person feels ill. This delay is both a danger and an opportunity. It is a danger because victims who feel healthy may decide that treatment is unnecessary. It is an opportunity because vaccination soon after the bite can stop the virus before it reaches the brain.</p>\n<p>Anyone who is bitten should therefore act at once. The wound should be washed with soap and running water for at least fifteen minutes, even if it looks small. The person should then go without delay to a health centre that offers the vaccine, which is given in several doses. Putting chilli powder or herbs on the wound wastes valuable time and may make matters worse.</p>\n<p>Treating people, however, does not remove the source of the problem. Health experts agree that vaccinating dogs is the most effective way to save human lives at a low cost. When about 70 percent of the dogs in an area are vaccinated, the disease can no longer spread easily among them. Children need special attention too. They often play with animals, and they may keep quiet about a small bite for fear of being scolded. Teaching them to leave strange dogs alone, and to report every bite, costs almost nothing.</p>";
+const SUMM = [
+ "Citizens should be invited to judge the work of officials.",
+ "A reform should be able to survive a change of leader.",
+ "Early successes should be made visible to keep people motivated.",
+ "Managers must set an example by their own behaviour.",
+ "Leaders should find supporters throughout the organisation.",
+ "Reforms succeed more quickly when salaries are increased.",
+ "New tasks require training and practical support.",
+ "Staff need to understand the reasons for a reform.",
+ "It is safer to try out a reform on a small scale first.",
+ "Objections from employees can contain useful warnings."
+];
+const P3 = "<h3>Leading Change in Public Organisations</h3>\n<p class=\"np\"><span class=\"pn\">89.</span> Many reforms fail at the very beginning because employees are told what will change but not why. People are more willing to give up familiar habits when leaders explain clearly which problem the new system is meant to solve.</p>\n<p class=\"np\"><span class=\"pn\">90.</span> No director can transform a ministry alone. A small group of respected colleagues from different departments, who believe in the new approach and are ready to defend it, can carry the message into every office.</p>\n<p class=\"np\"><span class=\"pn\">91.</span> A plan that promises everything at once usually delivers little. It is wiser to begin with one service or one district, learn from what goes wrong there and only then extend the new method to the whole country.</p>\n<p class=\"np\"><span class=\"pn\">92.</span> Resistance is not always laziness or bad will. An experienced clerk who criticises a new computer system may have noticed a real weakness in it. Managers who listen can often correct mistakes before they become expensive.</p>\n<p class=\"np\"><span class=\"pn\">93.</span> Asking people to work in a new way without preparing them is unfair. If officials have to handle digital files, they need lessons, time to practise and someone to call when the screen freezes.</p>\n<p class=\"np\"><span class=\"pn\">94.</span> Employees watch what their superiors do more closely than what they say. If a director demands punctuality but arrives late, or praises online forms but still asks for paper copies, nobody will take the reform seriously.</p>\n<p class=\"np\"><span class=\"pn\">95.</span> Large changes may take years, and enthusiasm fades when no results can be seen. Showing that waiting times have fallen by ten minutes, or thanking a team in public, gives people the energy to go on.</p>\n<p class=\"np\"><span class=\"pn\">96.</span> Some reforms disappear as soon as the person who started them moves to another post. To last, the new practice has to be written into procedures, job descriptions and budgets, so that it no longer depends on one individual.</p>";
+const CLOZE = "<p>In the past, a Cambodian who wanted to open a small restaurant might have had to visit several departments, some of them in the provincial capital. One Window Service Offices were created to make this <b>(63)</b> ______ easier. Based in district and municipal halls, they bring many administrative services together <b>(64)</b> ______ one roof. A resident can, for example, apply <b>(65)</b> ______ a permit for a minor building project, register a small family business or have copies of documents certified. The staff at the counter receive the file, pass it to the right officials and return the finished document. Two features are especially <b>(66)</b> ______. First, the official fee and the waiting time for each service are displayed in public, <b>(67)</b> ______ makes it harder for anyone to ask for extra money. Second, because decisions are taken closer to home, people spend less on travel. <b>(68)</b> ______, the system still faces difficulties. Some villagers do not know that the offices <b>(69)</b> ______, and others are unsure which papers to bring. Clear signs, helpful staff and better information online would <b>(70)</b> ______ more citizens to use the service.</p>";
+const GLOSS_CLOZE = [["administrative services","official work done for citizens (licences, papers)","សេវារដ្ឋបាល"],["permit","an official paper that allows something","លិខិតអនុញ្ញាត"],["certified","officially confirmed as true copies","បញ្ជាក់ថាត្រឹមត្រូវតាមច្បាប់ដើម"],["counter","the desk where visitors are served","បញ្ជរ"],["fee","money paid for a service","កម្រៃសេវា"],["displayed","shown where people can see","បិទបង្ហាញ"]];
+const GLOSS1 = [["least developed countries","the UN’s group of the poorest and weakest economies","ប្រទេសអភិវឌ្ឍន៍តិចតួច (LDC)"],["export prices","prices of goods sold abroad","តម្លៃទំនិញនាំចេញ"],["reviews","official examinations of a country’s situation","ការពិនិត្យវាយតម្លៃ"],["investors","people who put money into businesses","វិនិយោគិន"],["import duties","taxes on goods that enter a country","ពន្ធនាំចូល"],["trade preferences","special rules that let poorer countries sell with low or no duties","ការអនុគ្រោះពាណិជ្ជកម្ម"],["garments","clothes","សម្លៀកបំពាក់"],["tariffs","taxes on imports","ពន្ធគយ"],["competitors","others who sell the same kind of goods","គូប្រជែង"],["grants","money that is given and not paid back","ជំនួយឥតសំណង"],["free trade agreements","agreements to lower or remove duties between countries","កិច្ចព្រមព្រៀងពាណិជ្ជកម្មសេរី"]];
+const GLOSS2 = [["viral disease","an illness caused by a virus","ជំងឺបង្កដោយវីរុស"],["estimated","calculated roughly","ប៉ាន់ស្មាន"],["scratch","a small cut made by claws","ស្នាមខ្វាច"],["nerves","the lines that carry messages between body and brain","សរសៃប្រសាទ"],["victims","people who have been hurt","ជនរងគ្រោះ"],["vaccination","an injection that protects against a disease","ការចាក់វ៉ាក់សាំង"],["wound","a cut or hole in the skin","របួស"],["doses","amounts of medicine given at one time","ដូស"],["source","where something comes from","ប្រភព"],["strange","not known","ចម្លែក / មិនស្គាល់"]];
+const GLOSS3 = [["approach","a way of doing something","វិធីសាស្ត្រ"],["extend","make something reach further","ពង្រីក"],["resistance","refusing to accept something new","ការជំទាស់ / ការប្រឆាំង"],["clerk","an office worker who deals with papers","ស្មៀន"],["superiors","people of higher rank","ថ្នាក់លើ"],["punctuality","being on time","ការគោរពពេលវេលា"],["enthusiasm","strong interest and energy","ភាពសាទរ"],["fades","slowly becomes weaker","ថយចុះបន្តិចម្តងៗ"],["procedures","official ways of doing things","នីតិវិធី"],["job descriptions","written lists of the duties of a post","ការពិពណ៌នាការងារ"]];
+const GLOSS4 = [["counters","desks where visitors are served","បញ្ជរ"],["urgent","needing to be dealt with at once","បន្ទាន់"],["coral reefs","hard structures built by tiny sea animals","ផ្កាថ្ម"],["crumbles","breaks into small pieces","បាក់បែកបន្តិចម្តងៗ"],["retired","no longer working because of age","ចូលនិវត្តន៍"],["pensions","money paid regularly to retired people","ប្រាក់សោធន"]];
+const HW = {
+ 1:[["manage","control and take care of","គ្រប់គ្រង"]],
+ 3:[["exporters","people who sell goods abroad","អ្នកនាំចេញ"]],
+ 4:[["customs officer","an official who checks goods at the border","មន្ត្រីគយ"],["duties","taxes on imported goods","ពន្ធ"]],
+ 5:[["negotiations","formal discussions to reach an agreement","ការចរចា"],["threaten","say that you will do something bad","គំរាម"]],
+ 6:[["public funds","money that belongs to the state","ថវិការដ្ឋ"]],
+ 8:[["commune","a local government area","ឃុំ"]],
+ 9:[["ballot","a voting paper","សន្លឹកឆ្នោត"]],
+ 10:[["special economic zone","an area with special rules for factories","តំបន់សេដ្ឋកិច្ចពិសេស"]],
+ 12:[["legal adviser","a person who gives advice about the law","ទីប្រឹក្សាច្បាប់"]],
+ 14:[["evidence","facts that show something is true","ភស្តុតាង"]],
+ 17:[["thorny","covered with sharp points","មានបន្លា"]],
+ 18:[["illegal wildlife trade","the buying and selling of protected animals","ការជួញដូរសត្វព្រៃខុសច្បាប់"]],
+ 19:[["outbreak","a sudden start of a disease","ការផ្ទុះឡើង (ជំងឺ)"]],
+ 23:[["qualified","having the right training","មានគុណវុឌ្ឍិ"]],
+ 24:[["fisheries","areas where fish are caught","តំបន់នេសាទ"]],
+ 26:[["contractor","a company that does building work","អ្នកម៉ៅការ"]],
+ 30:[["auditor","a person who checks accounts","សវនករ"]],
+ 32:[["head office","the main office of a company","ការិយាល័យកណ្តាល"]],
+ 37:[["objected to","said that they were against","ជំទាស់នឹង"],["consulted","asked for an opinion","ពិគ្រោះយោបល់"]],
+ 38:[["released","made public","ផ្សព្វផ្សាយជាសាធារណៈ"]],
+ 39:[["sand mining","digging up sand to sell","ការបូមខ្សាច់"]],
+ 40:[["loans","borrowed money","ប្រាក់កម្ចី"]]
+};
+
+const PARTS = [
+ {title:"Part I. Grammar", pts:"40 points", blocks:[
+  {instr:"For questions 1 to 25, choose A, B, C or D that best fills the gap in each sentence.", start:1, qs:[
+   ["The Mekong River Commission, ______ in 1995, helps four countries to manage the river together.",["establishing","was established","it established","established"],3,G("Subject, <b>V3</b> + time, main verb (reduced relative)","Two commas; the main verb is “helps”; the Commission was established by others (passive).","A past participle (= which was established).","<i>was established</i> adds a second main verb without <i>which</i>; <i>establishing</i> is active; <i>it established</i> starts a new sentence inside the commas.")],
+   ["______ the provincial hospital has modern equipment, it does not have enough trained nurses.",["Despite","However","Although","In spite of"],2,G("<b>Although</b> + clause, main clause","A full clause follows: “the provincial hospital has …”, and the second idea is a surprise.","A conjunction of contrast.","<i>Despite</i> and <i>In spite of</i> need a noun or -ing; <i>However</i> cannot join two clauses with only a comma.")],
+   ["______ worries many small exporters is the rising cost of transport to the seaport.",["That","It","What","Which"],2,G("<b>What</b> + verb + object + <b>is</b> … (noun clause as subject)","Two verbs, “worries” and “is”: everything before “is” must be the subject.","What (= the thing that).","<i>It</i> and <i>That</i> give one subject two main verbs (“It worries … is …”); <i>Which</i> would need a noun before it.")],
+   ["The job of a customs officer is to inspect goods, to check documents and ______ the correct duties.",["to collect","collecting","collects","collection of"],0,G("Parallel infinitives: <b>to V, to V and to V</b>","“to inspect …, to check … and ___”.","Another to-infinitive.","<i>collecting</i> is a gerund, <i>collects</i> is a finite verb and <i>collection of</i> is a noun phrase, so none of them matches the list.")],
+   ["At no time during the negotiations ______ to leave the talks.",["either side threatened","did either side threaten","either side did threaten","threatened either side"],1,G("<b>At no time</b> + did + subject + base verb (inversion)","A negative phrase, “At no time”, opens the sentence.","did + subject + base verb.","<i>either side threatened</i> and <i>either side did threaten</i> keep normal word order; <i>threatened either side</i> puts a full verb before the subject without <i>did</i>.")],
+   ["The agency is looking for candidates ______ experience includes managing public funds.",["who","whose","which","whom"],1,G("people, <b>whose</b> + noun + verb","“___ experience” – the experience belongs to the candidates.","A possessive relative pronoun.","<i>who</i>, <i>which</i> and <i>whom</i> cannot stand before a noun to show possession.")],
+   ["The sooner a leaking water pipe is repaired, ______ water is wasted.",["the less","less","the least","the fewer"],0,G("<b>The</b> + comparative …, <b>the</b> + comparative …","“The sooner …” opens the sentence; “water” is uncountable.","the + comparative for an uncountable noun.","<i>less</i> has no <i>the</i>; <i>the least</i> is a superlative; <i>the fewer</i> goes with plural countable nouns.")],
+   ["It is at the commune level ______ most citizens first come into contact with the state.",["which","what","there","that"],3,G("<b>It is</b> + phrase + <b>that</b> + clause (cleft sentence)","“It is at the commune level …” puts a place phrase in focus.","that.","<i>which</i> cannot refer back to a phrase with a preposition such as “at the commune level”; <i>what</i> cannot follow the part in focus; <i>there</i> does not join two clauses.")],
+   ["Not until every ballot had been checked ______ the result.",["the committee announced","the committee did announce","announced the committee","did the committee announce"],3,G("<b>Not until</b> + clause, + did + subject + base verb","“Not until …” opens the sentence, so the main clause is inverted.","did + subject + base verb.","<i>the committee announced</i> and <i>the committee did announce</i> have normal word order; <i>announced the committee</i> has no auxiliary <i>did</i>.")],
+   ["A number of factories in the special economic zone ______ already switched to solar power.",["has","is","have","having"],2,G("<b>A number of</b> + plural noun + <b>plural verb</b>","“A number of factories” = several factories; “already switched” needs have.","A plural present perfect auxiliary.","<i>has</i> and <i>is</i> are singular (<i>The number of</i> takes a singular verb, <i>A number of</i> does not); <i>having</i> is not a finite verb.")],
+   ["The speed ______ a message travels on social media makes false news hard to control.",["which","to which","of which","at which"],3,G("noun + <b>preposition + which</b> + clause","We say “travel <u>at</u> a speed”.","at + which.","<i>which</i> alone leaves out the preposition; <i>to which</i> and <i>of which</i> have the wrong preposition for “speed”.")],
+   ["______ the contract twice, the legal adviser recommended several changes.",["Have read","Having read","Being read","To have read"],1,G("<b>Having + V3</b> …, subject + verb (earlier action first)","The adviser read first and then recommended.","A perfect participle.","<i>Have read</i> is a finite verb without a subject; <i>Being read</i> is passive; <i>To have read</i> does not give an earlier action with this meaning.")],
+   ["Residents were asked ______ they wanted a new market or preferred to repair the old one.",["that","what","whether","unless"],2,G("ask + <b>whether</b> … or …","“asked” + a choice with “or”.","whether.","<i>that</i> introduces a statement, not a question; <i>what</i> would have to be the object of “wanted”, which already has one (“a new market”); <i>unless</i> (= if not) gives a condition.")],
+   ["The evidence was not strong ______ to bring the case to court.",["enough","too","so","as"],0,G("adjective + <b>enough</b> + to-infinitive","“strong ___ to bring”.","enough (after the adjective).","<i>too</i> goes before the adjective; <i>so</i> needs “that”; <i>as</i> needs “as … as”.")],
+   ["The district has more than forty primary schools, ______ were built after 2000.",["most of them","most of that","most of which","which most"],2,G("things, <b>most of which</b> + verb","The comma joins a second clause to “schools”.","A quantifier + of + relative pronoun.","<i>most of them</i> makes two sentences joined only by a comma; <i>most of that</i> cannot refer to plural schools or join clauses; <i>which most</i> has the wrong order.")],
+   ["Renewing a licence online takes about half ______ doing it on paper.",["as longer as","as long as","as long than","so long"],1,G("<b>half as</b> + adjective/adverb + <b>as</b>","“half ___ doing it on paper”.","as … as.","<i>as longer as</i> puts a comparative where the simple form <i>long</i> is needed; <i>as long than</i> mixes two patterns; <i>so long</i> has no second <i>as</i>.")],
+   ["The durian, ______ with a strong smell and a thorny shell, is widely grown in Kampot Province.",["a fruit","is a fruit","it is a fruit","a fruit which"],0,G("Subject, <b>noun phrase</b>, main verb (apposition)","The main verb is “is widely grown”; the commas hold an explanation of “durian”.","A noun phrase.","<i>is a fruit</i> and <i>it is a fruit</i> add a second main verb; <i>a fruit which</i> starts a relative clause that has no verb.")],
+   ["Only by working together ______ the illegal wildlife trade.",["ASEAN countries can stop","can ASEAN countries stop","ASEAN countries stop","stop can ASEAN countries"],1,G("<b>Only by</b> + V-ing + modal + subject + verb","“Only by …” opens the sentence.","can + subject + base verb.","<i>ASEAN countries can stop</i> and <i>ASEAN countries stop</i> are not inverted; in <i>stop can ASEAN countries</i> the main verb is in the wrong place.")],
+   ["Very ______ information was available in the first weeks of the outbreak.",["few","a little","little","small"],2,G("very <b>little</b> + uncountable noun","“information” is uncountable; “Very ___”.","A quantifier for an uncountable noun.","<i>few</i> goes with plural nouns; <i>a little</i> cannot follow <i>very</i>; <i>small</i> describes size, not quantity.")],
+   ["______ the old bridge was unsafe had been known for years before it was finally closed.",["That","What","Because","Although"],0,G("<b>That</b> + full clause + verb (noun clause as subject)","“had been known” needs a subject: the whole clause “___ the old bridge was unsafe”.","that.","<i>What</i> cannot stand before a clause that is already complete; <i>Because</i> and <i>Although</i> make adverb clauses, which cannot be a subject.")],
+   ["The storm caused ______ damage that the school had to close for a month.",["so serious","such a serious","too serious","such serious"],3,G("<b>such</b> + adjective + uncountable noun + <b>that</b>","An adjective + the noun “damage” (uncountable) + “that”.","such, without a / an.","<i>so serious</i> cannot stand directly before an uncountable noun (we say “the damage was so serious that …”); <i>such a serious</i> needs a singular countable noun; <i>too serious</i> is not used with a “that” clause of result.")],
+   ["Families ______ near the river bank are advised to move their animals to higher ground.",["live","lived","who living","living"],3,G("noun + <b>V-ing</b> (= who live) + main verb","The main verb is “are advised”; the families live there (active).","A present participle.","<i>live</i> adds a second main verb; <i>lived</i> would be passive in meaning here; <i>who living</i> has a pronoun but no full verb.")],
+   ["______ a shortage of qualified engineers, several building projects have been delayed.",["Because","Now that","Owing to","Even if"],2,G("<b>Owing to</b> + noun phrase, main clause","Only a noun phrase follows: “a shortage of qualified engineers” (no verb).","A preposition of reason.","<i>Because</i>, <i>Now that</i> and <i>Even if</i> are conjunctions and need a subject and a verb.")],
+   ["The Tonle Sap is one of ______ freshwater fisheries in the world.",["most productive","the most productive","the most productively","the most production"],1,G("one of <b>the most</b> + adjective + plural noun","“one of … in the world”.","A superlative adjective with <i>the</i>.","<i>most productive</i> has no <i>the</i>; <i>productively</i> is an adverb and <i>production</i> is a noun, but an adjective must describe “fisheries”.")],
+   ["The new law makes ______ illegal to burn rubbish in public places.",["it","that","this","there"],0,G("make + <b>it</b> + adjective + to-infinitive","The real object, “to burn rubbish”, comes later.","An empty object: it.","<i>that</i>, <i>this</i> and <i>there</i> cannot stand for an infinitive that comes later.")]
+  ]},
+  {instr:"For questions 26 to 40, choose A, B, C or D that best completes each sentence.", start:26, qs:[
+   ["If the contractor had followed the safety rules, the accident ______.",["would not happen","will not have happened","would not have happened","had not happened"],2,G("If + past perfect, <b>would (not) have + V3</b> (3rd conditional)","“had followed” – an unreal past.","would not have + V3.","<i>would not happen</i> is for the present or future; <i>will not have happened</i> is not used for an unreal past; <i>had not happened</i> has no <i>would</i>.")],
+   ["If Dara had studied engineering at university, he ______ for a construction company now.",["would have worked","would be working","will be working","had been working"],1,G("If + past perfect, <b>would + V</b> … now (mixed conditional)","The condition is past (“had studied”), but the result is “now”.","would + be + V-ing.","<i>would have worked</i> is a past result and does not go with “now”; <i>will be working</i> is a real future; <i>had been working</i> has no <i>would</i>.")],
+   ["______ any help with the form, please speak to the officer at the front desk.",["You should need","Would you need","Should you need","Had you needed"],2,G("<b>Should</b> + subject + base verb (= If you should need), imperative","The second part is an instruction: “please speak to …”.","An inverted condition about the future.","<i>You should need</i> is a statement, not a condition; <i>Would you need</i> is not used to make a condition; <i>Had you needed</i> is an unreal past and does not go with an instruction now.")],
+   ["The mayor wishes the town ______ its old market before the developers arrived in 2015.",["protects","has protected","would protect","had protected"],3,G("wish + <b>past perfect</b> (regret about the past)","“before the developers arrived in 2015” – the time is past.","The past perfect.","<i>protects</i> and <i>has protected</i> are real present forms; <i>would protect</i> is a wish about the future.")],
+   ["The auditor proposed that every payment ______ by two officials.",["approves","be approved","to be approved","being approved"],1,G("propose <b>that</b> + subject + <b>base verb</b> (subjunctive, passive)","“proposed that …”; a payment is approved by people (passive).","be + V3.","<i>approves</i> is active; <i>to be approved</i> and <i>being approved</i> are not finite verbs, so they cannot follow “that every payment”.")],
+   ["The ancient ship is believed ______ in a storm about eight hundred years ago.",["to have lost","to be lost","having been lost","to have been lost"],3,G("is believed + <b>to have been + V3</b> (past, passive)","“eight hundred years ago” – earlier than “is believed”; a ship is lost (passive).","A perfect passive infinitive.","<i>to have lost</i> is active and has no object; <i>to be lost</i> is not past; <i>having been lost</i> is not an infinitive.")],
+   ["The company is considering ______ its head office from the capital to the coast.",["to move","move","moved","moving"],3,G("consider + <b>V-ing</b>","“is considering ___”.","A gerund.","After <i>consider</i> (= think about) we do not use <i>to move</i>, <i>move</i> or <i>moved</i>, only -ing.")],
+   ["The lights are off and the gate is locked, so everyone ______ home already.",["can’t have gone","needn’t have gone","must have gone","must go"],2,G("<b>must have + V3</b> (sure about the past)","The lights and the locked gate are evidence of a past action.","A certain past deduction.","<i>can’t have gone</i> says the opposite; <i>needn’t have gone</i> means that it was not necessary; <i>must go</i> is an order for now, not a conclusion.")],
+   ["Bus companies must have their vehicles ______ twice a year.",["inspected","inspect","to inspect","inspecting"],0,G("have + object + <b>V3</b> (someone else does it)","The vehicles do not inspect; they are inspected.","A past participle.","<i>inspect</i>, <i>to inspect</i> and <i>inspecting</i> are active, as if the vehicles did the work.")],
+   ["By the time the stadium opens next May, the workers ______ on it for three years.",["will work","will have been working","have worked","are working"],1,G("By the time + present, <b>will have been + V-ing</b> … for","“By the time … opens next May” + “for three years”.","The future perfect continuous.","<i>will work</i> does not count the time up to a future point; <i>have worked</i> and <i>are working</i> are about now, not next May.")],
+   ["Thank you for bringing copies to yesterday’s meeting, but you ______ them; we had already printed enough for everyone.",["mustn’t have brought","needn’t bring","needn’t have brought","don’t need to bring"],2,G("<b>needn’t have + V3</b> (done, but not necessary)","The person has already brought the copies (“Thank you for …”, “yesterday’s meeting”).","Unnecessary past action.","<i>mustn’t have brought</i> does not express “it was not necessary”; <i>needn’t bring</i> and <i>don’t need to bring</i> are about the present or future, but the meeting was yesterday.")],
+   ["The villagers objected to ______ without being consulted first.",["being moved","be moved","moved","have moved"],0,G("object <b>to</b> + <b>being + V3</b>","“to” is a preposition here; other people move the villagers (passive).","A passive gerund.","<i>be moved</i>, <i>moved</i> and <i>have moved</i> cannot follow a preposition; only -ing can.")],
+   ["The journalist asked the official when ______ to the public.",["would the figures be released","will the figures be released","the figures would release","the figures would be released"],3,G("ask + when + <b>subject + verb</b> (indirect question)","“asked the official when …” – a reported question.","Normal word order and a passive verb.","<i>would the figures be released</i> and <i>will the figures be released</i> keep question order; <i>the figures would release</i> is active, but figures are released by people.")],
+   ["It is high time the authorities ______ action against illegal sand mining.",["to take","took","will take","have taken"],1,G("It is (high) time + subject + <b>past simple</b>","“It is high time the authorities ___”.","The past simple (meaning now).","<i>to take</i> would need “for the authorities”; <i>will take</i> and <i>have taken</i> are not used after <i>it is high time</i>.")],
+   ["Small loans have enabled many rural women ______ their own businesses.",["to start","start","starting","started"],0,G("enable + person + <b>to-infinitive</b>","“enabled many rural women ___”.","A to-infinitive.","<i>start</i>, <i>starting</i> and <i>started</i> do not follow <i>enable somebody</i>; compare <i>let somebody start</i>, without <i>to</i>.")]
+  ]}
+ ]},
+ {title:"Part II. Vocabulary", pts:"30 points", blocks:[
+  {instr:"For questions 41 to 52, choose A, B, C or D that has the closest meaning to the underlined word.", start:41, qs:[
+   ["Parliament voted to <u>amend</u> the law on road traffic.",["put an end to","make changes to","explain in detail","publish at once"],1,V("amend (v.)","change a law or a document to improve it","ធ្វើវិសោធនកម្ម / កែប្រែ","put an end to = បញ្ចប់; explain in detail = ពន្យល់លម្អិត; publish at once = ផ្សាយភ្លាមៗ")],
+   ["The discovery of gas leaks <u>hastened</u> the closure of the old power station.",["speeded up","prevented","put off","criticised"],0,V("hasten (v.)","make something happen sooner","ពន្លឿន","prevented = រារាំង; put off = ពន្យារពេល (the opposite); criticised = រិះគន់")],
+   ["Skilled carpenters are becoming <u>scarce</u> because young people prefer office jobs.",["easy to find","expensive to hire","in short supply","slow to finish"],2,V("scarce (adj.)","not enough; hard to find","ខ្វះខាត / កម្រ","easy to find = ងាយរក (the opposite); expensive to hire = ថ្លៃឈ្នួល (perhaps a result, but not the meaning); slow to finish = ធ្វើការយឺត")],
+   ["Engineers were sent to <u>assess</u> the damage to the dam.",["repair","prevent","hide","evaluate"],3,V("assess (v.)","judge how large, good or serious something is","វាយតម្លៃ","repair = ជួសជុល; prevent = បង្ការ; hide = លាក់")],
+   ["The city decided to <u>abolish</u> the fee for using public libraries.",["reduce slightly","raise again","collect monthly","end officially"],3,V("abolish (v.)","officially end a law, a fee or a system","លុបចោល","reduce slightly = បន្ថយបន្តិច; raise again = ដំឡើងម្តងទៀត; collect monthly = ប្រមូលប្រចាំខែ")],
+   ["The police carried out a <u>thorough</u> search of the building.",["quick and simple","secret and illegal","careful and complete","late and useless"],2,V("thorough (adj.)","done carefully, with nothing left out","ហ្មត់ចត់","quick and simple = រហ័ស និងសាមញ្ញ; secret and illegal = សម្ងាត់ និងខុសច្បាប់; late and useless = យឺត និងឥតប្រយោជន៍")],
+   ["Much of the equipment in the laboratory is now <u>obsolete</u>.",["out of order","out of date","in great demand","in good condition"],1,V("obsolete (adj.)","no longer used because something newer exists","ហួសសម័យ / លែងប្រើ","out of order = ខូច (old equipment may still work); in great demand = មានតម្រូវការខ្ពស់; in good condition = មានសភាពល្អ")],
+   ["Work on the new ring road will <u>commence</u> in March.",["finish","pause","begin","continue"],2,V("commence (v., formal)","begin","ចាប់ផ្តើម","finish = បញ្ចប់ (the opposite); pause = ផ្អាក; continue = បន្ត")],
+   ["Short sight is now <u>prevalent</u> among teenagers in many Asian cities.",["common","rare","incurable","painful"],0,V("prevalent (adj.)","existing very widely in a place or group","ដែលមានជាទូទៅ / រីករាលដាល","rare = កម្រ (the opposite); incurable = មិនអាចព្យាបាលបាន; painful = ឈឺចាប់")],
+   ["The drought had an <u>adverse</u> effect on the rice harvest.",["helpful","sudden","slight","harmful"],3,V("adverse (adj.)","negative; causing harm","អវិជ្ជមាន / អាក្រក់","helpful = មានប្រយោជន៍ (the opposite); sudden = ភ្លាមៗ; slight = បន្តិចបន្តួច")],
+   ["Poor roads <u>impede</u> the delivery of medicine to remote villages.",["make less expensive","make more difficult","make much safer","make unnecessary"],1,V("impede (v.)","slow something down or make it difficult","រារាំង / ធ្វើឱ្យយឺតយ៉ាវ","make less expensive = ធ្វើឱ្យថោកជាងមុន; make much safer = ធ្វើឱ្យមានសុវត្ថិភាពជាងមុន; make unnecessary = ធ្វើឱ្យលែងចាំបាច់")],
+   ["Growing pepper has become a <u>lucrative</u> business for some families.",["profitable","risky","traditional","seasonal"],0,V("lucrative (adj.)","producing a lot of money","ដែលចំណេញច្រើន","risky = មានហានិភ័យ; traditional = តាមប្រពៃណី; seasonal = តាមរដូវ")]
+  ]},
+  {instr:"For questions 53 to 62, choose A, B, C or D that best fills the gap in each sentence.", start:53, qs:[
+   ["The ministry has ______ up a five-year plan to improve rural clinics.",["broken","drawn","signed","grown"],1,V("draw up (a plan) (phr. v.)","prepare and write a plan, a list or a contract","រៀបចំ / តាក់តែង (ផែនការ)","break up = បំបែក / បែកបាក់; sign up = ចុះឈ្មោះ; grow up = ធំដឹងក្តី")],
+   ["All public purchases must be made in ______ with the procurement law.",["accordance","according","regard","favour"],0,V("in accordance with (phrase)","following a rule or a law","អនុលោមតាម / ស្របតាម","according is used in “according to”; “with regard to” and “in favour of” are the correct forms of the other two")],
+   ["After the bridge collapsed, the government ______ up a committee to find out why.",["put","set","took","gave"],1,V("set up (a committee) (phr. v.)","create; establish","បង្កើត (គណៈកម្មការ)","put up = សាងសង់ / លើកឡើង (a building, a notice); take up = ចាប់ផ្តើមធ្វើ (a hobby, a job); give up = បោះបង់")],
+   ["More than two hundred students took ______ in the national reading competition.",["part","place","care","share"],0,V("take part in (phrase)","join in an activity","ចូលរួមក្នុង","take place = កើតឡើង / ប្រព្រឹត្តទៅ (events take place, not people); take care = ប្រុងប្រយ័ត្ន; “take share in” is not an English phrase")],
+   ["The team worked all weekend to ______ the deadline for the budget proposal.",["catch","win","meet","arrive"],2,V("meet a deadline (phrase)","finish by the time that was fixed","បញ្ចប់ទាន់ថ្ងៃកំណត់","catch, win and arrive do not go with “deadline”; the opposite is <i>miss a deadline</i>")],
+   ["Economic growth should not come at the ______ of the environment.",["expense","payment","charge","loss"],0,V("at the expense of (phrase)","causing harm to something else","ដោយធ្វើឱ្យខូចប្រយោជន៍ដល់","payment = ការបង់ប្រាក់; charge = ថ្លៃសេវា; loss = ការបាត់បង់ – none of them is used in “at the … of” with this meaning")],
+   ["Talks between the workers and the factory owners broke ______ last night, and the strike will continue.",["out","in","down","away"],2,V("break down (talks) (phr. v.)","fail and stop","បរាជ័យ / ជាប់គាំង (ការចរចា)","break out = ផ្ទុះឡើង (wars, diseases, fires); break in = ចូលលួច; break away = បំបែកខ្លួនចេញ")],
+   ["Plastic waste ______ a serious threat to sea turtles.",["puts","poses","does","gives"],1,V("pose a threat (phrase)","be a danger","បង្កការគំរាមកំហែង","puts, does and gives do not go with “a threat to”")],
+   ["Candidates must ______ their applications before five o’clock on Friday.",["commit","admit","permit","submit"],3,V("submit an application (phrase)","send or hand in a request for a job or a place","ដាក់ពាក្យ","commit = ប្រព្រឹត្ត / ប្តេជ្ញា; admit = ទទួលស្គាល់; permit = អនុញ្ញាត – look-alike words")],
+   ["The inspector promised to ______ the complaint and publish the results within a month.",["look like","look down on","look forward to","look into"],3,V("look into (phr. v.)","examine the facts about something","ស៊ើបអង្កេត / ពិនិត្យមើល","look like = មើលទៅដូច; look down on = មើលងាយ; look forward to = ទន្ទឹងរង់ចាំ")]
+  ]},
+  {instr:"For questions 63 to 70, read the passage and choose the most suitable word for each space.", start:63, passage:CLOZE, gloss:GLOSS_CLOZE, qs:[
+   ["(63)",["progress","profit","product","process"],3,V("process (n.)","a series of steps to get something done","ដំណើរការ","progress = ការរីកចម្រើន; profit = ប្រាក់ចំណេញ; product = ផលិតផល – look-alike words")],
+   ["(64)",["on","in","under","below"],2,V("under one roof (phrase)","in one building","នៅក្រោមដំបូលតែមួយ (នៅកន្លែងតែមួយ)","the fixed phrase is <i>under one roof</i>; on, in and below are not used in it")],
+   ["(65)",["to","for","on","with"],1,V("apply for (phr.)","ask officially for (a job, a licence)","ដាក់ពាក្យសុំ","we apply <i>to</i> an office but <i>for</i> a permit; <i>apply on</i> and <i>apply with</i> do not fit “a permit”")],
+   ["(66)",["use","usefully","usefulness","useful"],3,V("useful (adj.)","helpful","មានប្រយោជន៍","after “are especially” we need an adjective: use = noun / verb; usefully = adverb; usefulness = noun")],
+   ["(67)",["which","that","what","it"],0,V("which (relative pronoun)","refers to the whole idea before the comma","ដែល (សំដៅលើគំនិតខាងដើមទាំងមូល)","that cannot follow a comma here; what cannot refer back; it would make two sentences joined only by a comma")],
+   ["(68)",["However","Therefore","Moreover","For example"],0,V("however (adv.)","but; in contrast","ទោះជាយ៉ាងណា","Therefore = ដូច្នេះ (result); Moreover = លើសពីនេះ (adds a similar point); For example = ឧទាហរណ៍ – but the text turns from advantages to problems")],
+   ["(69)",["existence","existing","exist","to exist"],2,V("exist (v.)","be there; be real","មាន / មានអត្ថិភាព","“that the offices ___” needs a full verb: existence = noun; existing = -ing form; to exist = infinitive")],
+   ["(70)",["discourage","encourage","make","let"],1,V("encourage (v.)","give somebody the wish or confidence to do something","លើកទឹកចិត្ត","discourage = ធ្វើឱ្យបាក់ទឹកចិត្ត (the opposite); make and let are followed by a verb without “to”")]
+  ]}
+ ]},
+ {title:"Part III. Reading Comprehension", pts:"30 points", blocks:[
+  {instr:"For questions 71 to 80, read the passage and answer the questions that follow.", start:71, passage:P1, gloss:GLOSS1, qs:[
+   ["What is the passage mainly about?",["How the United Nations chooses the countries that receive the most aid","Why Cambodian garments cost more than those of other countries","What graduation will mean for Cambodia and how to prepare for it","How trade between Cambodia and Europe has developed since 1971"],2,"The passage explains graduation, its good side, its price and how the time before it can be used. Aid, garment prices and trade with Europe are only details, and the passage gives no history of that trade."],
+   ["According to paragraph 1, what happened in 1991?",["The United Nations made its first list of LDCs.","Cambodia was placed on the list of LDCs.","Cambodia met the conditions for leaving the list.","The rules for joining the list were changed."],1,"“Cambodia joined the list in 1991.” The list began in 1971, the conditions for leaving were met in 2021 and 2024, and a change of rules is not mentioned."],
+   ["Which of the following is NOT mentioned as a feature of LDCs?",["Low incomes","Weak results in education","A fast-growing population","An economy that is easily damaged"],2,"Population is not mentioned. The other three are in paragraph 1: “low incomes, weak results in health and education, and economies that are easily damaged”."],
+   ["The word “resilient” in paragraph 2 is closest in meaning to",["dependent on foreign markets","attractive to rich tourists","controlled by the government","able to recover from shocks"],3,"resilient = strong enough to recover (ធន់). It is the opposite of “easily damaged” in paragraph 1. Dependence on foreign markets, tourism and state control are different ideas and are not mentioned in the paragraph."],
+   ["Why does the writer say that only six countries graduated in the first fifty years of the list?",["To prove that the list is no longer needed","To explain why Cambodia joined the list so late","To show that graduation does not happen often","To suggest that Cambodia will not be ready in time"],2,"The sentence begins “The step is also unusual”, so the number shows how rare graduation is. The writer never says that the list is useless, that Cambodia joined late or that it will fail."],
+   ["What may happen to some Cambodian products when trade preferences end?",["They may cost more than similar goods from elsewhere.","They may no longer be allowed into the European Union.","They may have to be made in neighbouring countries.","They may need to reach a higher standard of quality."],0,"They “may face tariffs and become more expensive than those of competitors”. The passage does not speak of a ban, of moving factories or of quality."],
+   ["What can be understood from paragraph 3 about lenders?",["Most of them refuse to lend money to countries that have graduated.","They prefer to lend to countries that export garments and shoes.","They will ask Cambodia to return the grants that it has received.","Many of them pay more attention to income than to LDC status."],3,"“many lenders look mainly at a country’s income rather than at its LDC status”. So graduation alone does not stop loans; exports and the return of grants are not linked to lenders in the text."],
+   ["How long is the period of preparation that Cambodia was given?",["Five years","Two years","Three years","Eight years"],0,"“The usual period of preparation is three years, but the United Nations gave Cambodia five.” Three is the usual period; two is the difference; eight adds the three extra years of the European Union."],
+   ["The phrase “a fall from a cliff” in paragraph 5 describes",["a long and tiring journey","a sudden and serious loss","a natural disaster in the hills","a slow return to the LDC list"],1,"Falling from a cliff is quick and harmful. The writer says that a country which prepares well can avoid such a shock and compares graduation to a bridge instead. The other options are slow, or take the words literally."],
+   ["With which statement would the writer most probably agree?",["Cambodia should ask the United Nations to keep it on the list after 2029.","Cambodia should use the years before 2029 to broaden its economy.","Trade agreements can replace all the advantages of being an LDC.","The garment industry has no future once the preferences have ended."],1,"Paragraph 5 supports “producing a wider range of goods”. The writer sees graduation as progress, says that agreements “cannot replace every benefit”, and says only that garments may become more expensive."]
+  ]},
+  {instr:"For questions 81 to 88, read the passage and answer the questions that follow.", start:81, passage:P2, gloss:GLOSS2, qs:[
+   ["What is the main purpose of the passage?",["To describe how the vaccine against rabies was discovered","To persuade families not to keep dogs at home","To compare rabies with other diseases of the brain","To explain how deaths from rabies can be avoided"],3,"Paragraph 1 says that nearly every death “could be prevented”, and the rest of the passage shows how. The discovery of the vaccine, a life without dogs and other diseases are not discussed."],
+   ["According to paragraph 1, rabies",["is found only in Asia and in Africa","can be cured if a doctor sees the signs early","nearly always kills once its signs can be seen","is a less serious disease than it was in the past"],2,"“Once the signs of the disease appear, it is almost always fatal.” Most deaths, not all cases, are in Asia and Africa; a cure after the signs appear and a comparison with the past are not in the text."],
+   ["What does “This delay” in paragraph 2 refer to?",["The time that people wait at a health centre","The time between the bite and the illness","The time between one dose and the next","The time that a dog is ill before it bites"],1,"The sentence before says that “weeks or even months may pass before the person feels ill”. Waiting at a health centre, the time between doses and the dog’s illness are not mentioned there."],
+   ["Why may some victims decide not to have treatment?",["They have no money for the vaccine.","They think that dogs cannot carry the virus.","They still feel well.","They are afraid of the injection."],2,"“victims who feel healthy may decide that treatment is unnecessary”. Money, wrong ideas about dogs and fear of injections may be real problems, but the passage does not give them."],
+   ["What should a person who has been bitten do first?",["Wash the wound for at least fifteen minutes","Cover the wound with herbs or chilli powder","Wait to see whether the wound becomes painful","Take the dog to the nearest health centre"],0,"Paragraph 3 begins with washing and then says that the person “should then go without delay to a health centre”. Herbs and chilli powder make things worse; waiting is dangerous; taking the dog there is not mentioned."],
+   ["Why is it useful to vaccinate about 70 percent of the dogs in an area?",["The virus then finds it hard to spread.","The other dogs then leave the area.","People who are bitten then need fewer doses.","The dogs then become less likely to bite children."],0,"At that level “the disease can no longer spread easily among them”. The passage does not say that dogs leave, that treatment changes or that vaccinated dogs bite less."],
+   ["The word “scolded” in paragraph 4 is closest in meaning to",["taken to hospital","spoken to angrily","bitten a second time","laughed at by friends"],1,"scolded = told angrily that you did something wrong (ត្រូវស្តីបន្ទោស). Children hide a bite because they fear their parents’ anger; the other options are different fears."],
+   ["What can be inferred from the passage?",["Small bites do not need to be treated by a health worker.","Most people die because the vaccine does not work.","Children catch rabies more easily than dogs do.","Protecting dogs from rabies also protects people."],3,"Dogs cause “Up to 99 percent of human cases”, so fewer sick dogs mean fewer human deaths. A small wound also needs care; people die without vaccination, not in spite of it; children and dogs are not compared."]
+  ]},
+  {instr:"For questions 89 to 96, read the text on LEADING CHANGE IN PUBLIC ORGANISATIONS. Choose the summary sentence (A–J) that best matches each paragraph. There are more summary sentences than needed.", start:89, passage:P3, gloss:GLOSS3, summaries:SUMM, letters:true, qs:[
+   ["Paragraph 89",null,7,"H. Employees “are told what will change but not why”, so leaders must explain the problem behind the reform."],
+   ["Paragraph 90",null,4,"E. The paragraph is about “respected colleagues from different departments” who help the director."],
+   ["Paragraph 91",null,8,"I. “begin with one service or one district”, learn, and only then extend: this is a trial."],
+   ["Paragraph 92",null,9,"J. A clerk who criticises “may have noticed a real weakness”, so managers should listen."],
+   ["Paragraph 93",null,6,"G. Officials “need lessons, time to practise and someone to call”."],
+   ["Paragraph 94",null,3,"D. Staff watch what superiors do “more closely than what they say”."],
+   ["Paragraph 95",null,2,"C. “enthusiasm fades when no results can be seen”, so small results and public thanks help."],
+   ["Paragraph 96",null,1,"B. The reform must not depend “on one individual”, so it is written into procedures and budgets."]
+  ]},
+  {instr:"For questions 97 to 100, read each short paragraph and choose A, B, C or D that is the best ending.", start:97, gloss:GLOSS4, qs:[
+   ["A district office received most of its visitors on Monday mornings, when people waited for up to two hours. On other days the counters were almost empty. The office did not have enough money to employ more staff. The manager therefore put up a notice that advised residents to ______",["arrive earlier on Mondays so that they could join the queue","ask for one of the new jobs that were available there","take their documents to an office in another province","come later in the week if their business was not urgent"],3,"The problem is too many visitors on one morning, so they should be spread over the empty days. Arriving earlier on Mondays keeps the crowd; there is no money for new jobs; nothing suggests that another province should do the work."],
+   ["Coral reefs protect many coasts because they break the force of large waves before these reach the land. When a reef dies, its hard structure slowly crumbles, and the water above it becomes deeper. A village that once lay behind a healthy reef may therefore ______",["suffer more damage during storms","be better protected against high waves","no longer need walls against the sea","have calmer water near its beaches"],0,"Without the reef, waves reach the land with more force, so storms do more harm. Better protection, no need for walls and calmer water are all the opposite of what follows."],
+   ["A factory printed a safety notice that filled a whole page with small letters. A month later, few workers could remember any of it. The factory then replaced the notice with five short sentences and a drawing, and this time most workers could repeat the main points. It seems that safety information ______",["should be given only to workers who have just been employed","must include as many details as possible","is remembered better when it is short and clear","has little effect, however it is presented"],2,"The only change was a shorter, clearer notice, and workers then remembered it. The text says nothing about new workers, more details had the worst result, and the presentation clearly made a difference."],
+   ["In many countries people are living longer and having fewer children. As a result, there are fewer workers for every retired person than there were in the past, while spending on pensions and health care is rising. Unless people retire later or pay more into the system, governments ______",["will have more money to spend on schools","may find it difficult to pay for pensions","may need to build fewer hospitals for the old","will be able to lower the age of retirement"],1,"Fewer workers pay in and more money goes out, so there may not be enough for pensions. More money for schools, fewer hospitals and earlier retirement all contradict the paragraph."]
+  ]}
+ ]}
+];
+
+// ---------- build ----------
+const Q = []; // flat list
+const paper = document.getElementById("paper");
+const row = (k,v) => v ? `<div class="r"><span class="k">${k}</span><span class="v">${v}</span></div>` : "";
+function exHTML(item){
+  const e = item.ex, A = `<b>Answer ${L[item.ans]}${item.letters ? "" : " – " + item.opts[item.ans]}.</b>`;
+  if (typeof e === "string") return A + " " + e;
+  const fix = e.fix ? `<p class="fixp"><b class="fix">Answer key corrected</b> (original key: ${e.fix}).</p>` : "";
+  if (e.form) return fix + A + `<div class="tbl">${row("Form",e.form)}${row("Key clue",e.clue)}${row("What’s missing",e.miss)}${row("Why",e.why)}${HW[item.n] ? row("Hard words", HW[item.n].map(r=>`<b>${r[0]}</b> = ${r[1]} (<span lang="km">${r[2]}</span>)`).join("<br>")) : ""}</div>`;
+  return fix + A + `<div class="tbl">${row("Word",e.w)}${row("Meaning",e.m)}${row("Khmer",`<span lang="km">${e.km}</span>`)}${row("Answer",item.opts[item.ans])}${row("Wrong options to know",e.wrong)}${row("Note",e.note)}</div>`;
+}
+function glossHTML(g){
+  return `<details class="gloss"><summary>Hard words with Khmer meaning</summary><table><thead><tr><th>Word</th><th>Meaning</th><th>Khmer</th></tr></thead><tbody>${g.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td lang="km">${r[2]}</td></tr>`).join("")}</tbody></table></details>`;
+}
+PARTS.forEach((part, pi) => {
+  const h = document.createElement("div");
+  h.className = "part";
+  h.innerHTML = `<h2>${part.title}</h2><span>${part.pts}</span>`;
+  paper.appendChild(h);
+  part.blocks.forEach(b => {
+    const ins = document.createElement("p"); ins.className = "instr"; ins.textContent = b.instr; paper.appendChild(ins);
+    if (b.passage){ const p = document.createElement("div"); p.className="passage"; p.innerHTML = b.passage; paper.appendChild(p); }
+    if (!b.gloss && pi === 0){ const g = b.qs.flatMap((q,i)=>(HW[b.start+i]||[]).map(r=>[`${r[0]} <small>(Q${b.start+i})</small>`,r[1],r[2]])); if (g.length) b.gloss = g; }
+    if (b.gloss && !b.passage){ const gd=document.createElement("div"); gd.innerHTML=glossHTML(b.gloss); paper.appendChild(gd.firstChild); }
+    if (b.gloss && b.passage){ const gd=document.createElement("div"); gd.innerHTML=glossHTML(b.gloss); paper.appendChild(gd.firstChild); }
+    if (b.summaries){
+      const s = document.createElement("div"); s.className="passage"; s.style.marginTop="12px";
+      s.innerHTML = "<h3>Summary sentences</h3><ul class='summ'>" + b.summaries.map((t,i)=>`<li><b>${L[i]})</b>${t}</li>`).join("") + "</ul>";
+      paper.appendChild(s);
+    }
+    b.qs.forEach((q, i) => {
+      const n = b.start + i;
+      const opts = b.letters ? b.summaries.map((_,k)=>L[k]) : q[1];
+      const item = {n, text:q[0], opts, ans:q[2], ex:q[3], letters:!!b.letters, part:pi};
+      Q.push(item);
+      const el = document.createElement("div"); el.className = "q"; el.id = "q"+n;
+      el.innerHTML = `<p class="q-text"><span class="n">${n}.</span>${item.text}</p>
+        <div class="opts ${item.letters?'letters':''}" role="radiogroup" aria-label="Question ${n}">
+        ${opts.map((o,k)=> item.letters
+          ? `<button class="opt" role="radio" aria-checked="false" data-n="${n}" data-k="${k}" aria-label="${L[k]}"><span class="bub">${L[k]}</span></button>`
+          : `<button class="opt" role="radio" aria-checked="false" data-n="${n}" data-k="${k}"><span class="bub">${L[k]}</span><span>${o}</span></button>`).join("")}
+        </div>
+        <div class="ex">${exHTML(item)}</div>`;
+      paper.appendChild(el);
+    });
+  });
+});
+
+// answer sheet grid
+const grids = [document.getElementById("g1"),document.getElementById("g2"),document.getElementById("g3")];
+Q.forEach(q => {
+  const a = document.createElement("a"); a.className="cell"; a.href="#q"+q.n; a.textContent=q.n; a.id="c"+q.n;
+  grids[q.part].appendChild(a);
+});
+
+// ---------- state ----------
+let S = {answers:{}, start:null, submitted:false};
+try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch(e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} };
+
+function paint(){
+  Q.forEach(q => {
+    const el = document.getElementById("q"+q.n);
+    const chosen = S.answers[q.n];
+    el.querySelectorAll(".opt").forEach(b => {
+      const k = +b.dataset.k;
+      b.classList.toggle("sel", chosen === k);
+      b.setAttribute("aria-checked", chosen === k ? "true":"false");
+      b.classList.toggle("right", S.submitted && k === q.ans);
+      b.classList.toggle("bad", S.submitted && chosen === k && k !== q.ans);
+      b.disabled = S.submitted;
+    });
+    el.classList.toggle("done", S.submitted);
+    el.classList.toggle("ok", S.submitted && chosen === q.ans);
+    const c = document.getElementById("c"+q.n);
+    c.className = "cell" + (S.submitted ? (chosen === q.ans ? " good" : " badc") : (chosen !== undefined ? " ans" : ""));
+  });
+  const done = Object.keys(S.answers).length;
+  document.getElementById("count").textContent = `${done} / 100 answered`;
+  document.getElementById("submitBtn").disabled = S.submitted;
+  document.getElementById("startBtn").classList.toggle("hidden", !!S.start || S.submitted);
+  document.getElementById("resetBtn").classList.toggle("hidden", !S.start || S.submitted);
+  if (S.submitted) showResult();
+}
+
+paper.addEventListener("click", e => {
+  const b = e.target.closest(".opt"); if (!b || S.submitted) return;
+  const n = +b.dataset.n, k = +b.dataset.k;
+  if (S.answers[n] === k) delete S.answers[n]; else S.answers[n] = k;
+  if (!S.start) S.start = Date.now();
+  save(); paint(); tick();
+});
+
+function confirmTap(btn, label, action){
+  if (btn.dataset.armed){ clearTimeout(btn._t); delete btn.dataset.armed; btn.textContent = btn.dataset.orig; btn.classList.remove("armed"); action(); return; }
+  btn.dataset.orig = btn.textContent; btn.dataset.armed = "1"; btn.textContent = label; btn.classList.add("armed");
+  btn._t = setTimeout(() => { delete btn.dataset.armed; btn.textContent = btn.dataset.orig; btn.classList.remove("armed"); }, 4000);
+}
+// ---------- timer ----------
+const LIMIT = 90*60*1000;
+const clock = document.getElementById("clock");
+function tick(){
+  if (!S.start){ clock.textContent = "90:00"; return; }
+  const end = S.submittedAt || Date.now();
+  let left = LIMIT - (end - S.start);
+  const over = left < 0; left = Math.abs(left);
+  const m = Math.floor(left/60000), s = Math.floor(left/1000)%60;
+  clock.textContent = (over ? "+" : "") + String(m).padStart(2,"0") + ":" + String(s).padStart(2,"0");
+  clock.classList.toggle("low", over || left < 10*60*1000);
+  clock.title = over ? "Time is over – this shows how long you went past 90 minutes" : "Time remaining";
+}
+setInterval(tick, 1000); tick();
+document.getElementById("startBtn").onclick = () => { S.start = Date.now(); save(); paint(); tick(); };
+document.getElementById("resetBtn").onclick = (e) => {
+  confirmTap(e.currentTarget, "Tap again to reset time", () => { S.start = null; delete S.submittedAt; save(); paint(); tick(); });
+};
+
+// ---------- submit & results ----------
+document.getElementById("submitBtn").onclick = (e) => {
+  const left = 100 - Object.keys(S.answers).length;
+  const go = () => { S.submitted = true; S.submittedAt = Date.now(); if (!S.start) S.start = S.submittedAt; save(); paint(); tick(); window.scrollTo({top:0}); };
+  if (left > 0) confirmTap(e.currentTarget, `${left} unanswered – tap again to submit`, go); else go();
+};
+
+function showResult(){
+  const sc = [0,0,0]; Q.forEach(q => { if (S.answers[q.n] === q.ans) sc[q.part]++; });
+  const total = sc[0]+sc[1]+sc[2];
+  if (!S.score || S.score[0]!==total){ S.score=[total,sc[0],sc[1],sc[2]]; save(); }
+  const used = Math.round(((S.submittedAt||Date.now()) - S.start)/60000);
+  const weakest = ["Grammar","Vocabulary","Reading"][[sc[0]/40,sc[1]/30,sc[2]/30].reduce((m,v,i,a)=>v<a[m]?i:m,0)];
+  const r = document.getElementById("result");
+  r.classList.remove("hidden");
+  r.innerHTML = `<div class="big">${total}<span> / 100</span></div>
+    <p class="verdict">Finished in ${used} minute${used===1?"":"s"}. Your weakest part today: <b>${weakest}</b>. Read the explanations below, then write each mistake in your notebook.</p>
+    <div class="scores"><div>Grammar<b>${sc[0]} / 40</b></div><div>Vocabulary<b>${sc[1]} / 30</b></div><div>Reading<b>${sc[2]} / 30</b></div></div>
+    <div class="row"><button class="btn" id="onlyWrong">Show only mistakes</button><button class="btn" id="retry">Clear answers and retake</button></div>`;
+  document.getElementById("onlyWrong").onclick = (e) => {
+    const on = paper.classList.toggle("hide-right");
+    e.target.textContent = on ? "Show all questions" : "Show only mistakes";
+  };
+  document.getElementById("retry").onclick = (e) => {
+    confirmTap(e.currentTarget, "Tap again to clear everything", () => {
+      S = {answers:{}, start:null, submitted:false}; save();
+      r.classList.add("hidden"); r.innerHTML = ""; paper.classList.remove("hide-right"); paint(); tick(); window.scrollTo({top:0});
+    });
+  };
+}
+
+// mobile answer sheet toggle
+const aside = document.getElementById("aside");
+document.getElementById("sheetToggle").onclick = () => aside.classList.toggle("closed");
+if (window.matchMedia("(min-width:1001px)").matches) aside.classList.remove("closed");
+window.matchMedia("(min-width:1001px)").addEventListener("change", m => { if (m.matches) aside.classList.remove("closed"); });
+
+paint();
+</script>
+</body>
+</html>

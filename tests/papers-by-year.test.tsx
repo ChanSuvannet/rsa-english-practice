@@ -15,9 +15,11 @@ describe("practice papers grouped by year", () => {
 
   it("puts the real past papers first, then the years newest first, keeping the saved-progress keys", () => {
     const groups = getPaperGroups();
-    expect(groups.map((g) => [g.title, g.slug])).toEqual([["Real past papers", "past-papers"], ["2026", "2026"]]);
+    expect(groups.map((g) => [g.title, g.slug])).toEqual([["Real past papers", "past-papers"], ["2027", "2027"], ["2026", "2026"]]);
     expect(groups[0].papers[0]).toMatchObject({ key: "rsa-english-pastpaper-2016", href: "/papers/past-paper-2016.html" });
-    expect(groups[1].papers.map((p) => p.key)).toEqual([1, 2, 3, 4, 5, 6, 7, 8].map((n) => `rsa-english-day${n}`));
+    expect(groups[1].papers.map((p) => p.key)).toEqual([1, 2, 3, 4, 5].map((n) => `rsa-english-2027-day${n}`));
+    expect(groups[2].papers.map((p) => p.key)).toEqual([1, 2, 3, 4, 5, 6, 7, 8].map((n) => `rsa-english-day${n}`));
+    expect(groups[1].note).toMatch(/^Practice papers for 2027/);
     expect(getPaperGroup("2026")?.papers).toHaveLength(8);
     expect(getPaperGroup("1999")).toBeNull();
   });
@@ -41,7 +43,8 @@ describe("practice papers grouped by year", () => {
 
 describe("papers as a road", () => {
   it("names papers Practice 1, 2, 3 … (not Day 1) and keeps the real past paper's name", () => {
-    const [past, y2026] = getPaperGroups();
+    const [past, y2027, y2026] = getPaperGroups();
+    expect(y2027.papers.map((p) => p.label)).toEqual([1, 2, 3, 4, 5].map((n) => `Practice ${n}`));
     expect(y2026.papers.map((p) => p.label)).toEqual([1, 2, 3, 4, 5, 6, 7, 8].map((n) => `Practice ${n}`));
     expect(y2026.papers[0].title).toBe("Practice paper 1");
     expect(y2026.papers[2].level).toBe("Hard");

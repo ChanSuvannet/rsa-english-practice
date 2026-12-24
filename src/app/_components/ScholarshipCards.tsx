@@ -21,7 +21,7 @@ export function ScholarshipFolders({ years, store: injected }: { years: { year: 
         <Link key={y.year} href={`/scholarship/${y.year}`} className={`${styles.folder} ${styles.folderSch} lift`}>
           <span className={styles.folderKind}><span className={styles.folderIco}><Icon name="trophy" size={16} /></span>Scholarship set</span>
           <span className={styles.folderTitle}>{y.year}</span>
-          <span className={styles.folderNote}>Hard scholarship tests written in {y.year}, with up-to-date topics and words.</span>
+          <span className={styles.folderNote}>Hard scholarship tests for {y.year}, with up-to-date topics and words.</span>
           <span className={styles.folderFoot}>
             <span>{y.tests.length} test{y.tests.length === 1 ? "" : "s"}</span>
             <span>{y.tests.filter((t) => taken(rec(store, t.id))).length} taken</span>

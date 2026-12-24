@@ -22,13 +22,16 @@ const summary = (slug: LevelInfo["slug"], order: number) => {
 };
 
 describe("practice papers on the home page", () => {
-  it("lists the 9 papers with their original storage keys and shows saved scores", () => {
+  it("lists every paper once, keeps the 9 original storage keys and shows saved scores", () => {
     const papers = getPapers();
-    expect(papers.map((p) => p.key).sort()).toEqual([1, 2, 3, 4, 5, 6, 7, 8].map((n) => `rsa-english-day${n}`).concat("rsa-english-pastpaper-2016").sort());
+    const keys = papers.map((p) => p.key);
+    expect(new Set(keys).size).toBe(keys.length);
+    expect(keys).toEqual(expect.arrayContaining([1, 2, 3, 4, 5, 6, 7, 8].map((n) => `rsa-english-day${n}`).concat("rsa-english-pastpaper-2016")));
+    expect(keys).toEqual(expect.arrayContaining([1, 2, 3, 4, 5].map((n) => `rsa-english-2027-day${n}`)));
     expect(papers[0].href).toBe("/papers/past-paper-2016.html");
     const store = memoryStore({ "rsa-english-day1": { score: [82, 30, 25, 27] } });
     const { container } = render(<PapersGrid papers={papers} store={store} />);
-    expect(container.querySelectorAll("[data-key]")).toHaveLength(9);
+    expect(container.querySelectorAll("[data-key]")).toHaveLength(papers.length);
     expect(screen.getByText("Score 82/100 · G 30 · V 25 · R 27")).toBeInTheDocument();
   });
 });

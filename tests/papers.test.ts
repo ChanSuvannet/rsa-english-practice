@@ -29,8 +29,8 @@ describe("practice papers", () => {
     expect(readFileSync(path.join(DIR, f), "utf8")).toContain(`const KEY = "${key}"`);
   });
 
-  it("still pass scripts/check.js", () => {
-    const r = spawnSync(process.execPath, [path.join(ROOT, "scripts", "check.js"), path.join(DIR, "day-01.html")], { encoding: "utf8" });
+  it.each(["day-01.html", ...readdirSync(DIR).filter((f) => /^20\d\d-day-\d+\.html$/.test(f))])("%s passes scripts/check.js", (f) => {
+    const r = spawnSync(process.execPath, [path.join(ROOT, "scripts", "check.js"), path.join(DIR, f)], { encoding: "utf8" });
     expect(r.status, r.stderr).toBe(0);
   });
 });

@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Practice Paper 3 (2027) – RSA English Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Public+Sans:wght@400;500;600;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F6F7F9; --sheet:#FFFFFF; --ink:#1B2A4A; --pencil:#5B6474; --line:#D9DDE5;
+  --mark:#1F6F5C; --mark-soft:#E3F1EC; --wrong:#B3261E; --wrong-soft:#FBE9E7; --gold:#9A6B00;
+  --serif:"Literata", Georgia, "Times New Roman", serif;
+  --sans:"Public Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#11161F; --sheet:#18202C; --ink:#E4E9F2; --pencil:#9AA4B5; --line:#2C3646;
+    --mark:#5BC0A0; --mark-soft:#173229; --wrong:#F2877D; --wrong-soft:#3A1E1C; --gold:#E0B44E;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#11161F; --sheet:#18202C; --ink:#E4E9F2; --pencil:#9AA4B5; --line:#2C3646;
+  --mark:#5BC0A0; --mark-soft:#173229; --wrong:#F2877D; --wrong-soft:#3A1E1C; --gold:#E0B44E;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--sheet)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+
+header.top{max-width:1180px;margin:0 auto;padding:28px 20px 8px}
+.paper-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-end;border-bottom:3px double var(--ink);padding-bottom:14px}
+.paper-head h1{font-family:var(--serif);font-weight:700;font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.15;margin:0}
+.paper-head p{margin:4px 0 0;color:var(--pencil)}
+.day{font-family:var(--serif);font-size:clamp(2.6rem,7vw,4.2rem);font-weight:700;line-height:1;color:var(--mark)}
+.day small{display:block;font-family:var(--sans);font-size:.85rem;font-weight:500;color:var(--pencil);text-align:right}
+.meta{display:flex;flex-wrap:wrap;gap:6px 28px;padding:10px 0;color:var(--pencil);font-size:.95rem}
+.meta b{color:var(--ink)}
+
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--sheet);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1180px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.clock{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.2rem;min-width:5.2ch}
+.clock.low{color:var(--wrong)}
+.count{color:var(--pencil)}
+.bar .sp{flex:1}
+.btn{border:1.5px solid var(--ink);background:transparent;border-radius:6px;padding:7px 14px;font-weight:600;cursor:pointer}
+.btn.primary{background:var(--ink);color:var(--sheet)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn.armed{background:var(--wrong);border-color:var(--wrong);color:#fff}
+.sheet-toggle{display:none}
+
+.wrap{max-width:1180px;margin:0 auto;padding:18px 20px 80px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;align-items:start}
+main{min-width:0}
+aside{position:sticky;top:calc(env(safe-area-inset-top,0px) + 70px)}
+
+.notice{background:var(--sheet);border:1px solid var(--line);border-left:4px solid var(--mark);padding:14px 16px;border-radius:4px;margin-bottom:22px}
+.notice p{margin:0 0 6px}.notice p:last-child{margin:0}
+
+.part{margin:34px 0 8px;display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:6px}
+.part h2{font-family:var(--serif);font-size:1.45rem;margin:0}
+.part span{font-weight:600;color:var(--pencil)}
+.instr{font-weight:600;margin:20px 0 10px}
+.passage{background:var(--sheet);border:1px solid var(--line);border-radius:4px;padding:18px 22px;font-family:var(--serif);line-height:1.75;max-width:72ch}
+.passage h3{font-size:1.1rem;margin:0 0 8px}
+.passage p{margin:0 0 12px;text-indent:1.4em}
+.passage p.np{text-indent:0}
+.passage p:last-child{margin-bottom:0}
+.passage .pn{font-family:var(--sans);font-weight:700;color:var(--mark)}
+.summ{list-style:none;padding:0;margin:0;font-style:italic}
+.summ li{padding:3px 0}
+.summ b{font-style:normal;display:inline-block;width:1.8em}
+
+.q{padding:16px 0;border-bottom:1px solid var(--line);max-width:72ch}
+.q-text{font-family:var(--serif);font-size:1.06rem;line-height:1.65;margin:0 0 10px}
+.q-text .n{font-family:var(--sans);font-weight:700;color:var(--mark);margin-right:6px}
+.q-text u{text-decoration-thickness:2px;text-underline-offset:3px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px}
+.opts.letters{grid-template-columns:repeat(10,minmax(0,2.6rem));gap:6px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;background:transparent;border:1px solid transparent;border-radius:6px;padding:6px 8px;cursor:pointer;line-height:1.4}
+.opt:hover{border-color:var(--line)}
+.bub{flex:none;width:1.6rem;height:1.6rem;border-radius:50%;border:1.5px solid var(--pencil);display:grid;place-items:center;font-size:.8rem;font-weight:700;color:var(--pencil)}
+.opt.sel .bub{background:var(--mark);border-color:var(--mark);color:var(--sheet)}
+.opt.sel{background:var(--mark-soft)}
+.letters .opt{justify-content:center;padding:4px}
+.q.done .opt{cursor:default}
+.q.done .opt.right{background:var(--mark-soft);border-color:var(--mark)}
+.q.done .opt.right .bub{background:var(--mark);border-color:var(--mark);color:var(--sheet)}
+.q.done .opt.sel.bad{background:var(--wrong-soft);border-color:var(--wrong)}
+.q.done .opt.sel.bad .bub{background:var(--wrong);border-color:var(--wrong);color:var(--sheet)}
+.ex{display:none;margin-top:10px;padding:10px 12px;border-radius:4px;background:var(--paper);border-left:3px solid var(--gold);font-size:.95rem}
+.q.done .ex{display:block}
+.ex b{color:var(--gold)}
+.ex b.fix,.ex .fix{color:var(--wrong)}
+.fixp{margin:0 0 6px}
+.tbl{margin-top:8px;display:grid;gap:0;border-top:1px solid var(--line)}
+.tbl .r{display:grid;grid-template-columns:9.5rem 1fr;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}
+.tbl .k{font-weight:600;color:var(--pencil);font-size:.88rem}
+.tbl .v i{font-style:normal;font-weight:600}
+[lang="km"]{font-family:"Noto Sans Khmer",var(--sans);line-height:1.7}
+.gloss{max-width:72ch;margin:12px 0 4px;background:var(--sheet);border:1px solid var(--line);border-radius:4px;padding:10px 14px}
+.gloss summary{cursor:pointer;font-weight:600;color:var(--mark)}
+.gloss table{width:100%;border-collapse:collapse;margin-top:10px;font-size:.93rem}
+.gloss th{text-align:left;color:var(--pencil);font-weight:600;border-bottom:2px solid var(--line);padding:6px 8px 6px 0}
+.gloss td{border-bottom:1px solid var(--line);padding:6px 8px 6px 0;vertical-align:top}
+@media (max-width:620px){.tbl .r{grid-template-columns:1fr;gap:2px}}
+.hide-right .q.done.ok{display:none}
+
+.sheet{background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:14px}
+.sheet h3{margin:0 0 4px;font-size:1rem}
+.sheet p{margin:0 0 10px;font-size:.85rem;color:var(--pencil)}
+.grid{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.cell{aspect-ratio:1;border:1px solid var(--line);border-radius:4px;font-size:.68rem;display:grid;place-items:center;text-decoration:none;color:var(--pencil);font-variant-numeric:tabular-nums}
+.cell.ans{background:var(--mark);border-color:var(--mark);color:var(--sheet);font-weight:700}
+.cell.good{background:var(--mark);border-color:var(--mark);color:var(--sheet)}
+.cell.badc{background:var(--wrong);border-color:var(--wrong);color:var(--sheet)}
+.grid-label{font-size:.75rem;color:var(--pencil);margin:10px 0 4px}
+
+.result{background:var(--sheet);border:2px solid var(--ink);border-radius:6px;padding:20px 22px;margin-bottom:24px}
+.result .big{font-family:var(--serif);font-size:3.2rem;font-weight:700;line-height:1;color:var(--mark)}
+.result .big span{font-size:1.4rem;color:var(--pencil)}
+.scores{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.scores div{border-top:3px solid var(--line);padding-top:6px}
+.scores b{display:block;font-size:1.3rem}
+.result .row{display:flex;gap:10px;flex-wrap:wrap}
+.verdict{margin:8px 0 0;color:var(--pencil)}
+.hidden{display:none!important}
+.home-link{display:inline-block;margin-bottom:10px;color:var(--mark);font-weight:600;text-decoration:none}
+
+@media (max-width:1000px){
+  .wrap{grid-template-columns:minmax(0,1fr)}
+  aside{position:static;order:-1}
+  aside.closed{display:none}
+  .sheet-toggle{display:inline-block}
+}
+@media (max-width:620px){
+  .opts{grid-template-columns:1fr}
+  .opts.letters{grid-template-columns:repeat(5,minmax(0,2.8rem))}
+  .scores{grid-template-columns:1fr}
+  .passage{padding:14px 16px}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home-link" href="/">← All papers</a>
+  <div class="paper-head">
+    <div>
+      <h1>Senior Civil Servant Entrance Exam<br>English Practice Paper</h1>
+      <p>Modelled on the Royal School of Administration format</p>
+    </div>
+    <div class="day">Practice 3<small>2027 · real-exam level</small></div>
+  </div>
+  <div class="meta"><span><b>Time allowed:</b> 90 minutes</span><span><b>Total:</b> 100 points</span><span><b>Sections:</b> Grammar 40, Vocabulary 30, Reading 30</span></div>
+</header>
+
+<div class="bar"><div class="bar-in">
+  <span class="clock" id="clock">90:00</span>
+  <button class="btn" id="startBtn">Start timer</button>
+  <button class="btn hidden" id="resetBtn">Reset timer</button>
+  <span class="count" id="count">0 / 100 answered</span>
+  <span class="sp"></span>
+  <button class="btn sheet-toggle" id="sheetToggle">Answer sheet</button>
+  <button class="btn primary" id="submitBtn">Submit answers</button>
+</div></div>
+
+<div class="wrap">
+  <main id="main">
+    <div class="result hidden" id="result"></div>
+    <div class="notice">
+      <p><b>Instructions:</b> Choose the best answer for each question. Each correct answer is worth 1 point.</p>
+      <p>After you submit, every grammar question shows its form, key clue, what’s missing, why, and hard words; every vocabulary question shows the meaning, Khmer and the wrong options. Each reading passage has a “Hard words” list – try to open it only after the test.</p>
+      <p>Your answers are saved in this browser, so you can close the page and come back.</p>
+    </div>
+    <div id="paper"></div>
+  </main>
+  <aside class="closed" id="aside">
+    <div class="sheet">
+      <h3>Answer sheet</h3>
+      <p>Tap a number to jump to that question.</p>
+      <div class="grid-label">Grammar 1–40</div><div class="grid" id="g1"></div>
+      <div class="grid-label">Vocabulary 41–70</div><div class="grid" id="g2"></div>
+      <div class="grid-label">Reading 71–100</div><div class="grid" id="g3"></div>
+    </div>
+  </aside>
+</div>
+
+<script>
+const KEY = "rsa-english-2027-day3";
+const L = "ABCDEFGHIJ";
+
+const G = (form, clue, miss, why, fix) => ({form, clue, miss, why, fix});
+const V = (w, m, km, wrong, note, fix) => ({w, m, km, wrong, note, fix});
+
+const P1 = "<h3>Two Currencies, One Economy: Dollarisation in Cambodia</h3>\n<p>In a Cambodian market it is quite normal to pay in United States dollars and to receive change in riel. Economists call this “dollarisation”: people in one country use the money of another for saving, borrowing and daily payments. Nobody planned it. Under the Khmer Rouge money was abolished completely, and although the riel returned in 1980, many people had little faith in it. In the early 1990s a large United Nations mission spent heavily in dollars, and foreign aid, garment exports and tourism later brought in more. In recent years dollars have still made up more than 80 percent of the money in bank deposits.</p>\n<p>The arrangement has clear benefits. Because the riel is kept close to the dollar, prices are fairly predictable, and foreign investors need not worry that a sudden fall in the local currency will wipe out their profits. Families, too, have become more willing to put their savings in a bank instead of keeping gold at home.</p>\n<p>There is, however, a price to pay. The National Bank of Cambodia can issue riel, but it cannot print dollars. When the economy slows, it has little power to help by changing interest rates, because most loans are made in a currency that another country controls. It would also find it hard to rescue a bank that suddenly ran out of dollars. In addition, people who earn riel but owe dollars are vulnerable if the exchange rate moves.</p>\n<p>The authorities have chosen persuasion rather than force. Using dollars is not forbidden. Instead, banks have been told to make at least 10 percent of their loans in riel, civil servants are paid in riel, and the Bakong payment system, launched in 2020, lets people send either currency by telephone.</p>\n<p>Experience elsewhere suggests that such patience is wise. When some Latin American countries suddenly blocked dollar accounts in the 1980s, savings fled abroad and the black market grew. Confidence cannot be ordered by law: people will choose the riel when they find it as safe and as useful as the dollar.</p>";
+const P2 = "<h3>The Last Dolphins of the Mekong</h3>\n<p>A grey dolphin with a rounded head and no beak lives in the Mekong River in north-eastern Cambodia. Irrawaddy dolphins are found along many coasts of South and Southeast Asia, but only a few groups spend their whole lives in fresh water. The Mekong group once ranged widely; today it is mainly confined to less than 200 kilometres of river between Kratie and the border with Laos. In the dry season the animals gather in a small number of deep pools.</p>\n<p>Their numbers fell sharply in the twentieth century. Many were killed in the years of war, some for their oil. Later the greatest danger was the gillnet, a net that hangs in the water like a curtain and is almost invisible. A dolphin that swims into one cannot come up to breathe, and it drowns. The first official count, in 1997, gave a figure of about 200 animals. By 2020 the estimate had dropped to 89.</p>\n<p>Protection has slowly improved. Gillnets are banned in the main dolphin areas, and river guards patrol by day and by night. Researchers follow the population closely, although counting is not easy, because a dolphin shows its back for only a second or two. They photograph the fins and recognise each animal by its scars and marks. In 2024 the estimate rose to about 105, a sign that the work is having some effect.</p>\n<p>The dolphins are worth far more alive than dead. Visitors pay local families to take them out by boat, and they also spend money on food and rooms in Kratie. Even so, the population remains fragile. A female usually gives birth to a single calf every two or three years, so numbers grow slowly. Illegal nets, electric fishing and changes in the flow of the river are still threats, and one bad year could undo the progress of several good ones.</p>";
+const SUMM = [
+ "Managers should first find out why work is poor.",
+ "Managers should be chosen by the people who work for them.",
+ "A rating should rest on written records.",
+ "Staff need to know from the beginning what is expected of them.",
+ "Employees must have the chance to question their assessment.",
+ "Criticism should describe facts, not attack a person.",
+ "Good salaries attract better candidates to the public service.",
+ "Rewards ought to depend on how well people work.",
+ "Frequent conversations are better than one yearly meeting.",
+ "A colleague’s check can reduce hidden favouritism."
+];
+const P3 = "<h3>Managing Performance Fairly</h3>\n<p class=\"np\"><span class=\"pn\">89.</span> Nobody can do a job well without knowing what “well” means. At the start of the year, a manager and each member of staff should agree on a few targets, written in plain words and possible to measure.</p>\n<p class=\"np\"><span class=\"pn\">90.</span> Many offices hold a single performance meeting in December. By then, a small problem from January may have become a serious one. Short talks every few weeks allow mistakes to be corrected early and good work to be praised at once.</p>\n<p class=\"np\"><span class=\"pn\">91.</span> Memory is a poor judge. Supervisors tend to remember what happened last month and forget what happened last spring. Brief notes of results, both good and bad, kept through the whole year, give the final rating a solid basis.</p>\n<p class=\"np\"><span class=\"pn\">92.</span> It is tempting to give higher marks to people who share our home town, our hobbies or our opinions, and most managers do so without noticing it. Asking a second manager to look at the marks helps to remove such preferences.</p>\n<p class=\"np\"><span class=\"pn\">93.</span> “You are careless” tells an employee nothing useful and sounds like an insult. “Three of the five letters had the wrong date” describes what happened, can be checked and shows exactly what must change.</p>\n<p class=\"np\"><span class=\"pn\">94.</span> Weak results are not always a sign of laziness. A clerk may lack training, use an old computer or be doing the work of two people. Before blaming anyone, a wise manager asks what is standing in the way.</p>\n<p class=\"np\"><span class=\"pn\">95.</span> Assessment should move in both directions. Staff must be able to see their marks, add comments of their own and ask a higher officer to look again if they believe that a mark is wrong. Without this right, trust soon disappears.</p>\n<p class=\"np\"><span class=\"pn\">96.</span> When excellent and careless workers receive the same pay rise, the best people stop trying or look for another job. Promotions, training places and public thanks should follow results, so that everyone can see that effort matters.</p>";
+const CLOZE = "<p>Online shopping has become part of everyday life in Cambodia. Many small traders now sell clothes, cosmetics and food on social media, often <b>(63)</b> ______ live video, and receive payment by telephone within seconds. For customers this is quick and convenient, but it also <b>(64)</b> ______ risks. The goods that arrive may be fake, damaged or quite different <b>(65)</b> ______ the ones shown on the screen, and a dishonest seller can simply close the account and <b>(66)</b> ______. In November 2019 Cambodia enacted two laws that deal with such problems: one on electronic commerce and the other on consumer <b>(67)</b> ______. Together they are meant to give buyers clear information and a way to complain when something goes wrong. <b>(68)</b> ______, laws alone cannot make every purchase safe. Buyers should check a seller’s name, address and reviews, keep a record of every message and payment, and be <b>(69)</b> ______ of offers that seem too good to be true. Honest sellers also benefit, because customers who feel safe are more <b>(70)</b> ______ to buy again.</p>";
+const GLOSS_CLOZE = [["cosmetics","products for the face, skin or hair","គ្រឿងសម្អាង"],["convenient","easy and saving time","ងាយស្រួល"],["fake","not real; a copy","ក្លែងក្លាយ"],["enacted","made into law","អនុម័តជាច្បាប់"],["electronic commerce","buying and selling by computer or telephone","ពាណិជ្ជកម្មតាមប្រព័ន្ធអេឡិចត្រូនិក"],["reviews","opinions written by other customers","មតិវាយតម្លៃ"]];
+const GLOSS1 = [["change","the money returned when you pay too much","ប្រាក់អាប់"],["abolished","officially ended","លុបបំបាត់"],["mission","a group sent to do an official job","បេសកកម្ម"],["garment","a piece of clothing","សម្លៀកបំពាក់"],["deposits","money kept in a bank","ប្រាក់បញ្ញើ"],["wipe out","destroy completely","បំផ្លាញទាំងស្រុង"],["issue","produce officially","បោះផ្សាយ (ប្រាក់)"],["interest rates","the price of borrowing money","អត្រាការប្រាក់"],["owe","have to pay back","ជំពាក់"],["exchange rate","the value of one currency in another","អត្រាប្តូរប្រាក់"],["fled","escaped quickly","រត់គេច / ហូរចេញ"],["black market","illegal trade","ទីផ្សារងងឹត"]];
+const GLOSS2 = [["beak","the long, pointed mouth of some animals","ចំពុះ"],["fresh water","water that is not salty","ទឹកសាប"],["ranged","lived and moved over an area","រស់នៅរាយប៉ាយ"],["drowns","dies under water","លង់ទឹកស្លាប់"],["patrol","go around an area to guard it","ល្បាត"],["fins","the thin parts that help a fish or dolphin to swim","ព្រុយ"],["scars","marks left by old wounds","ស្លាកស្នាម"],["calf","a young dolphin (also a young cow)","កូនផ្សោត"],["electric fishing","catching fish with electric current","ការនេសាទដោយឆក់អគ្គិសនី"],["undo","destroy the good effect of","ធ្វើឱ្យបាត់បង់វិញ"]];
+const GLOSS3 = [["targets","results that you try to reach","គោលដៅ"],["praised","said to be good","សរសើរ"],["supervisors","people who are in charge of others at work","អ្នកគ្រប់គ្រងផ្ទាល់"],["rating","a mark for how good something is","ការដាក់ពិន្ទុ / ពិន្ទុវាយតម្លៃ"],["tempting","attractive although it may be wrong","គួរឱ្យចង់ធ្វើ"],["insult","rude words that hurt somebody","ពាក្យប្រមាថ"],["laziness","not wanting to work","ភាពខ្ជិលច្រអូស"],["assessment","a judgement of how good something is","ការវាយតម្លៃ"],["promotions","moves to a higher position","ការដំឡើងឋានៈ"]];
+const GLOSS4 = [["route","the way that a bus or a road takes","ខ្សែផ្លូវធ្វើដំណើរ"],["remote","far from towns","ដាច់ស្រយាល"],["reliable","that you can trust to work","ដែលអាចទុកចិត្តបាន"],["survey","questions asked to many people","ការស្ទង់មតិ"],["average","ordinary; typical","មធ្យម"]];
+const HW = {
+ 1:[["land disputes","arguments about who owns land","វិវាទដីធ្លី"],["clerks","office workers who keep records","ស្មៀន / ក្រឡាបញ្ជី (នៅតុលាការ)"]],
+ 2:[["landfill","a place where rubbish is buried","ទីលានចាក់សំរាម"]],
+ 3:[["auditors","people who check accounts","សវនករ"]],
+ 5:[["investigators","people who try to find the truth","អ្នកស៊ើបអង្កេត"],["warehouse","a large building for storing goods","ឃ្លាំងទំនិញ"]],
+ 6:[["polluted","made dirty and harmful","រងការបំពុល"]],
+ 8:[["public consultation","asking people for their opinions","ការពិគ្រោះយោបល់សាធារណៈ"]],
+ 9:[["tunnel","a passage under the ground or through a mountain","ផ្លូវរូង"]],
+ 11:[["urgent","needing action at once","បន្ទាន់"]],
+ 14:[["complaints","statements that something is wrong","ការតវ៉ា / បណ្តឹងតវ៉ា"]],
+ 16:[["replaced","took the place of","ជំនួស"]],
+ 17:[["fertile","good for growing crops","មានជីជាតិ"],["threatened","in danger","រងការគំរាមកំហែង"]],
+ 19:[["postponed","moved to a later time","លើកពេល"]],
+ 22:[["vet","an animal doctor","ពេទ្យសត្វ"],["bird flu","a disease of birds that people can also catch","ជំងឺផ្តាសាយបក្សី"]],
+ 24:[["declared","officially said to be","ប្រកាសថា"],["lorries","large vehicles for goods","រថយន្តដឹកទំនិញ"]],
+ 26:[["waste","useless material that is thrown away","កាកសំណល់"]],
+ 27:[["contract","a written agreement","កិច្ចសន្យា"],["fee","money paid for a service","កម្រៃ / ថ្លៃសេវា"]],
+ 30:[["faulty","not working correctly","មានបញ្ហា / ខូច"]],
+ 34:[["digital files","documents stored on a computer","ឯកសារឌីជីថល"]],
+ 37:[["insured","protected by insurance","បានធានារ៉ាប់រង"]],
+ 38:[["generator","a machine that makes electricity","ម៉ាស៊ីនភ្លើង"]],
+ 39:[["opposed to","against (an idea or a plan)","ប្រឆាំងនឹង"]]
+};
+
+const PARTS = [
+ {title:"Part I. Grammar", pts:"40 points", blocks:[
+  {instr:"For questions 1 to 25, choose A, B, C or D that best fills the gap in each sentence.", start:1, qs:[
+   ["The provincial court, ______ most land disputes in the area are first heard, has hired six additional clerks.",["which","that","there","in which"],3,G("place, <b>in which</b> + full clause, main verb","Commas; the clause “most land disputes … are first heard” already has a subject and a verb.","A preposition + relative pronoun (= where).","<i>which</i> would have to be the subject or object, but the clause is already complete; <i>that</i> does not begin a relative clause between commas; <i>there</i> does not join two clauses.")],
+   ["Residents ______ near the landfill have complained of headaches and breathing problems.",["living","live","lived","are living"],0,G("Noun + <b>V-ing</b> (= who live), main verb","Main verb: “have complained”; the residents live there (active).","A present participle that describes “residents”.","<i>live</i>, <i>lived</i> and <i>are living</i> are full verbs, so the sentence would have two main verbs with nothing to join them.")],
+   ["______ by the auditors twice before, the company was now being watched closely.",["Having warned","Having been warned","To be warned","It was warned"],1,G("<b>Having been + V3</b> …, subject + verb","“by the auditors” → passive; “twice before” → an earlier action.","A perfect passive participle.","<i>Having warned</i> is active, but the auditors gave the warning; <i>To be warned</i> shows a purpose; <i>It was warned</i> makes two sentences joined only by a comma.")],
+   ["______ the harvest was poor, rice prices in the capital hardly changed.",["Despite","In spite of","Nevertheless","Although"],3,G("<b>Although</b> + subject + verb, main clause","A full clause follows (“the harvest was poor”) and the result is surprising.","A conjunction of contrast.","<i>Despite</i> and <i>In spite of</i> are followed by a noun or V-ing, not by a clause; <i>Nevertheless</i> is an adverb and cannot join two clauses.")],
+   ["After a week of interviews, the investigators still could not agree on ______ had caused the fire at the warehouse.",["that","what","it","how"],1,G("preposition + <b>what</b> + verb (noun clause)","“agree on ___ had caused”: the gap is the subject of “had caused”.","A word that joins the clause and is also its subject.","<i>that</i> cannot follow a preposition here; <i>it</i> does not join clauses; <i>how</i> cannot be the subject of “had caused”.")],
+   ["______ the river is polluted has been known to local people for years.",["That","What","It","Because"],0,G("<b>That</b> + clause + verb (the clause is the subject)","Two verbs: “is polluted” and “has been known”; the first clause is complete.","That (= the fact that).","<i>What</i> needs a missing subject or object in its clause; <i>It</i> leaves two verbs with nothing to join them; a clause with <i>Because</i> cannot be the subject of “has been known”.")],
+   ["The new clerk is responsible for answering letters, updating records and ______ visitors to the right office.",["directs","directing","direct","to direct"],1,G("for + <b>V-ing, V-ing and V-ing</b> (parallel)","“for answering …, updating … and ___”.","A gerund, like the other two.","<i>directs</i>, <i>direct</i> and <i>to direct</i> break the list of -ing forms after “for”.")],
+   ["Seldom ______ a public consultation attract so many young people.",["does","is","has","do"],0,G("<b>Seldom</b> + does + subject + <b>base verb</b>","“Seldom” begins the sentence; “attract” is a base verb; “a public consultation” is singular.","The auxiliary does.","<i>is</i> and <i>has</i> cannot be used with the base verb “attract”; <i>do</i> is plural.")],
+   ["Not only ______ the road shorter, but it also made the journey safer.",["the new tunnel made","made the new tunnel","did the new tunnel make","the new tunnel did make"],2,G("<b>Not only</b> + did + subject + base verb, but … also","“Not only” begins the sentence, so the order changes as in a question.","did + subject + make.","<i>the new tunnel made</i> and <i>the new tunnel did make</i> keep the normal order; <i>made the new tunnel</i> has no auxiliary.")],
+   ["Only by working together ______ the spread of the disease.",["neighbouring countries can stop","can stop neighbouring countries","neighbouring countries stopping","can neighbouring countries stop"],3,G("<b>Only by</b> + V-ing, + modal + subject + verb","“Only by working together” begins the sentence.","can + subject + stop.","<i>neighbouring countries can stop</i> is the normal order; in <i>can stop neighbouring countries</i> the subject comes after the main verb; <i>neighbouring countries stopping</i> has no full verb.")],
+   ["With half of its staff ______ from home, the office could deal only with urgent calls.",["worked","work","working","were working"],2,G("<b>With</b> + noun + <b>V-ing</b>, main clause","“With half of its staff ___” is not a full clause; the staff are active.","A present participle.","<i>worked</i>, <i>work</i> and <i>were working</i> are full verbs, which cannot be used after “with + noun”.")],
+   ["It was during the night shift ______ the gas leak was discovered.",["which","what","that","so"],2,G("<b>It was</b> + the stressed part + <b>that</b> + clause (cleft)","“It was during the night shift ___”: the time is being stressed.","that.","<i>which</i> and <i>what</i> would have to be the subject or object of the next clause, but that clause is complete; <i>so</i> introduces a result and does not go with “It was …” in this pattern.")],
+   ["The quality of the medicines sold in small shops ______ from province to province.",["varies","vary","are varying","have varied"],0,G("<b>The quality</b> of + plural noun … + <b>singular verb</b>","The head noun is “quality”, not “medicines” or “shops”.","A singular verb.","<i>vary</i>, <i>are varying</i> and <i>have varied</i> are plural forms that agree with the nearest nouns, not with the real subject.")],
+   ["A number of complaints about the new ticket machines ______ this week.",["has been received","have been received","have received","was received"],1,G("<b>A number of</b> + plural noun + <b>plural verb</b> (passive)","“A number of” = several; complaints are received (passive).","A plural passive verb.","<i>has been received</i> and <i>was received</i> are singular; <i>have received</i> is active, but complaints do not receive anything.")],
+   ["The longer the council delays the repairs, ______ they will be.",["more expensive","the more expensive","the most expensive","the expensive"],1,G("<b>The</b> + comparative …, <b>the</b> + comparative …","“The longer the council delays …”.","the + comparative adjective.","<i>more expensive</i> has no “the”; <i>the most expensive</i> is a superlative; <i>the expensive</i> is not a comparative.")],
+   ["The new water plant supplies ______ the one it replaced.",["twice as much homes as","twice as many homes than","twice as many homes as","as twice many homes as"],2,G("<b>twice as many</b> + plural noun + <b>as</b>","“homes” can be counted; two plants are compared.","twice + as many … as.","<i>much</i> is not used with the plural “homes”; <i>as many</i> goes with <i>as</i>, not with <i>than</i>; <i>twice</i> must come before the first <i>as</i>.")],
+   ["The Mekong Delta, ______, is threatened by rising sea levels.",["is one of the most fertile regions in Asia","it is one of the most fertile regions in Asia","one of the most fertile regions in Asia","which one of the most fertile regions in Asia"],2,G("Subject, <b>noun phrase</b>, main verb (apposition)","Two commas; the main verb is “is threatened”.","A noun phrase that gives more information about the subject.","The options with <i>is one of</i> and <i>it is one of</i> add a second main verb; the option with <i>which</i> has no verb after it.")],
+   ["______ the patients treated at the clinic live more than ten kilometres away.",["Most of","Most","Almost","The most of"],0,G("<b>Most of</b> + the + plural noun","“the patients” – a particular group.","A quantifier with “of”.","<i>Most</i> goes directly before a noun without “the” (most patients); <i>Almost</i> needs “all of”; <i>The most of</i> is not a quantifier that can come before a group.")],
+   ["There was ______ time left to discuss the budget that the vote was postponed until Friday.",["so little","so few","too little","very little"],0,G("<b>so little</b> + uncountable noun + <b>that</b> + result","“time” cannot be counted here; “that the vote was postponed” is the result.","so + little.","<i>so few</i> is for plural nouns; <i>too little</i> and <i>very little</i> cannot be followed by a “that” clause of result.")],
+   ["______ heavy traffic on the main road, the ambulance took forty minutes to arrive.",["Because","Because of","Although","Even though"],1,G("<b>Because of</b> + noun phrase, main clause","Only a noun phrase follows: “heavy traffic on the main road” has no verb.","A preposition of reason.","<i>Because</i>, <i>Although</i> and <i>Even though</i> are conjunctions and need a subject and a verb.")],
+   ["The tax forms ______ by the shop owners last week have not yet been checked.",["were submitted","submitting","have been submitted","submitted"],3,G("Noun + <b>V3</b> + by … (= which were submitted), main verb","Main verb: “have not yet been checked”; the forms were submitted (passive).","A past participle.","<i>were submitted</i> and <i>have been submitted</i> add a second main verb; <i>submitting</i> is active.")],
+   ["The provincial vet was the first official ______ farmers about the danger of bird flu.",["warned","warns","to warn","has warned"],2,G("the first + noun + <b>to + base verb</b>","“the first official ___ farmers”; the main verb is “was”.","An infinitive (= who warned).","<i>warned</i>, <i>warns</i> and <i>has warned</i> are full verbs and would need “who” before them.")],
+   ["Mobile payments have made ______ easier for small traders to keep records of their sales.",["them","there","its","it"],3,G("make + <b>it</b> + adjective + for somebody + to-infinitive","The real object, “to keep records”, comes at the end.","The empty object “it”.","<i>them</i> would have to mean some things already mentioned, and then “to keep records” has no place; <i>there</i> cannot be the object of “made”; <i>its</i> needs a noun after it.")],
+   ["The bridge was declared unsafe; ______, lorries continued to use it.",["therefore","although","nevertheless","otherwise"],2,G("clause; <b>nevertheless</b>, clause (contrast)","Unsafe bridge ↔ lorries still used it; semicolon before and comma after the gap.","A linking adverb of contrast.","<i>therefore</i> shows a result, not a contrast; <i>although</i> is a conjunction and is not followed by a comma; <i>otherwise</i> means “if not”.")],
+   ["The city has seventeen public markets, ______ were built before 1970.",["several of them","which several","several which","several of which"],3,G("noun, <b>several of which</b> + verb","A comma but no “and”; the second part describes the markets.","A quantifier + of + relative pronoun.","<i>several of them</i> joins two sentences with only a comma; <i>which several</i> has the wrong order; <i>several which</i> has no “of”.")]
+  ]},
+  {instr:"For questions 26 to 40, choose A, B, C or D that best completes each sentence.", start:26, qs:[
+   ["If the factory had treated its waste properly, the river ______ clean enough to swim in today.",["will be","would be","is","had been"],1,G("Mixed conditional: if + <b>had + V3</b> (past), <b>would</b> + verb (now)","“had treated” (past) + “today” (present result).","would + base verb.","<i>will be</i> and <i>is</i> are for real situations; <i>had been</i> belongs in the if-clause, not in the result.")],
+   ["______ the contract more carefully, the lawyers would have noticed the extra fee.",["Had they read","They had read","Did they read","Should they read"],0,G("<b>Had</b> + subject + <b>V3</b> (= If they had read), … would have + V3","“would have noticed” → an unreal past; there is no “if”.","had + subject + past participle.","<i>They had read</i> is a separate statement, not a condition; <i>Did they read</i> is a question; <i>Should they read</i> is about a possible future.")],
+   ["I wish our office ______ a better translation system; the present one makes too many mistakes.",["has","will have","is having","had"],3,G("wish + subject + <b>past simple</b> (unreal present)","“the present one makes too many mistakes” → a wish about now.","A past form.","<i>has</i>, <i>will have</i> and <i>is having</i> are real present or future forms, which are not used after “wish”.")],
+   ["Several members demanded that the vote ______ again.",["be taken","to be taken","being taken","be taking"],0,G("demand <b>that</b> + subject + <b>be + V3</b> (subjunctive)","“demanded that the vote ___”; a vote is taken (passive).","The base form of a passive verb.","<i>to be taken</i> and <i>being taken</i> are not full verbs for a “that” clause; <i>be taking</i> is active.")],
+   ["The fire is thought ______ by a faulty cable in the storeroom.",["to have caused","having been caused","that it was caused","to have been caused"],3,G("is thought + <b>to have been + V3</b>","“by a faulty cable” → passive; the fire is already over → perfect.","A perfect passive infinitive.","<i>to have caused</i> is active; <i>having been caused</i> cannot follow “is thought”; <i>that it was caused</i> needs “It is thought”.")],
+   ["There is no point in ______ the road until the pipes underneath it have been replaced.",["to repair","repair","repairing","repaired"],2,G("There is no point <b>in + V-ing</b>","The preposition “in” is just before the gap.","A gerund.","<i>to repair</i>, <i>repair</i> and <i>repaired</i> cannot follow a preposition.")],
+   ["The passengers heard nothing about the delay until midnight. They ______ much earlier.",["should have told","should have been telling","should have been told","must have been told"],2,G("<b>should have been + V3</b> (a past mistake, passive)","They “heard nothing … until midnight” → this was wrong; somebody had to tell them (passive).","A past passive form of should.","<i>should have told</i> and <i>should have been telling</i> are active; <i>must have been told</i> means that it surely happened, but it did not.")],
+   ["The editor made the team ______ the whole report again because the figures were wrong.",["to write","write","writing","wrote"],1,G("make + person + <b>base verb</b>","“made the team ___”.","A base verb without “to”.","<i>to write</i> is used after “force” or in the passive (were made to write); <i>writing</i> and <i>wrote</i> do not follow “make somebody”.")],
+   ["By the time the new building opens next spring, the library ______ all of its old newspapers into digital files.",["will have converted","converted","has converted","had converted"],0,G("By the time + present, <b>will have + V3</b>","“By the time … opens next spring” → finished before a future moment.","The future perfect.","<i>converted</i> and <i>had converted</i> are past; <i>has converted</i> describes the situation now, not next spring.")],
+   ["It is high time the province ______ a secondary school on the island; the children still cross the sea by boat every morning.",["will open","opened","opening","to open"],1,G("It is (high) time + subject + <b>past simple</b>","“It is high time the province ___”; “still” shows that nothing has been done yet.","A past form with a present meaning.","<i>will open</i> is a future form, which is not used in this pattern; <i>opening</i> is not a full verb; <i>to open</i> needs “for” before the subject (It is high time for the province to open …).")],
+   ["The director is going to have the old air conditioners ______ before the hot season.",["replaced","replace","to replace","replacing"],0,G("have + thing + <b>V3</b> (somebody else does it)","“have the old air conditioners ___”: the machines are replaced (passive).","A past participle.","<i>replace</i>, <i>to replace</i> and <i>replacing</i> are active, as if the air conditioners did the work.")],
+   ["The museum will lend the statue ______ it is insured for its full value.",["unless","provided that","in spite of","because of"],1,G("main clause + <b>provided that</b> (= only if) + clause","Insurance is the condition for lending the statue.","A conjunction of condition.","<i>unless</i> gives the opposite meaning (if it is not insured); <i>in spite of</i> and <i>because of</i> need a noun, not a clause.")],
+   ["Please remember ______ the generator before you leave tonight.",["switching off","switch off","switched off","to switch off"],3,G("remember <b>to + verb</b> (not forget to do it)","“before you leave tonight” → the action is still to be done.","An infinitive with “to”.","<i>switching off</i> means remembering something already done; <i>switch off</i> and <i>switched off</i> cannot follow “remember” here.")],
+   ["The shop workers are strongly opposed to ______ while they work.",["be filmed","have been filmed","being filmed","filmed"],2,G("be opposed <b>to + being + V3</b>","In “opposed to”, “to” is a preposition; other people film the workers (passive).","A passive gerund.","<i>be filmed</i> and <i>have been filmed</i> treat “to” as part of an infinitive; <i>filmed</i> alone cannot follow this preposition.")],
+   ["The engineer could not tell us when ______.",["would the road reopen","will the road reopen","did the road reopen","the road would reopen"],3,G("tell somebody <b>when</b> + subject + verb (indirect question)","“could not tell us when ___” is a statement, not a direct question.","Normal word order: subject, then verb.","<i>would the road reopen</i>, <i>will the road reopen</i> and <i>did the road reopen</i> all have the order of a direct question.")]
+  ]}
+ ]},
+ {title:"Part II. Vocabulary", pts:"30 points", blocks:[
+  {instr:"For questions 41 to 52, choose A, B, C or D that has the closest meaning to the underlined word.", start:41, qs:[
+   ["The reform will <u>entail</u> major changes to the way schools are funded.",["prevent","delay","involve","announce"],2,V("entail (v.)","make something necessary; involve","តម្រូវឱ្យមាន / នាំឱ្យមាន","prevent = ទប់ស្កាត់; delay = ពន្យារពេល; announce = ប្រកាស")],
+   ["Land ownership remains a <u>contentious</u> issue in many growing cities.",["quickly forgotten","easy to settle","causing disagreement","strictly private"],2,V("contentious (adj.)","likely to cause argument","ដែលបង្កជម្លោះ / ចម្រូងចម្រាស","quickly forgotten = ដែលគេឆាប់ភ្លេច; easy to settle = ងាយដោះស្រាយ (the opposite); strictly private = ជាឯកជនទាំងស្រុង")],
+   ["The health department published the figures to <u>dispel</u> rumours about the vaccine.",["clear away","spread","repeat","look into"],0,V("dispel (v.)","make a false idea or a feeling go away","លុបបំបាត់ (ពាក្យចចាមអារ៉ាម)","spread = ផ្សព្វផ្សាយ (the opposite); repeat = និយាយដដែលៗ; look into = ស៊ើបអង្កេត")],
+   ["The council voted to <u>rescind</u> the parking rule after only two months.",["cancel","extend","explain","strengthen"],0,V("rescind (v.)","officially end a law, rule or decision","លុបចោល / និរាករណ៍","extend = ពន្យារ; explain = ពន្យល់; strengthen = ពង្រឹង")],
+   ["Students pay a <u>nominal</u> fee to use the sports centre.",["monthly","very small","unfair","rising"],1,V("nominal (adj.)","very small compared with the real value","តិចតួចបំផុត (គ្រាន់តែជានិមិត្តរូប)","monthly = ប្រចាំខែ; unfair = អយុត្តិធម៌; rising = កំពុងកើនឡើង")],
+   ["Some private clinics charge <u>exorbitant</u> prices for simple operations.",["clearly displayed","slightly reduced","fixed by law","much too high"],3,V("exorbitant (adj.)","far more expensive than is reasonable","ថ្លៃហួសហេតុ","clearly displayed = ដែលបង្ហាញច្បាស់; slightly reduced = ដែលបញ្ចុះបន្តិច; fixed by law = ដែលកំណត់ដោយច្បាប់")],
+   ["The bank has promised to <u>rectify</u> the mistake by the end of the day.",["report","hide","correct","examine"],2,V("rectify (v.)","put something right","កែតម្រូវ","report = រាយការណ៍; hide = លាក់បាំង; examine = ពិនិត្យ")],
+   ["The court’s answer was <u>unequivocal</u>: the agreement was not valid.",["partly true","long delayed","widely criticised","completely clear"],3,V("unequivocal (adj.)","with only one possible meaning; leaving no doubt","ច្បាស់លាស់ ឥតមន្ទិល","partly true = ពិតមួយផ្នែក; long delayed = ដែលយឺតយ៉ាវយូរ; widely criticised = ដែលត្រូវគេរិះគន់យ៉ាងទូលំទូលាយ")],
+   ["Heavy storms <u>thwarted</u> the team’s attempt to reach the island before dark.",["prevented","assisted","recorded","inspired"],0,V("thwart (v.)","stop a plan from succeeding","រារាំង / ធ្វើឱ្យបរាជ័យ","assisted = ជួយ (the opposite); recorded = កត់ត្រា; inspired = ជំរុញទឹកចិត្ត")],
+   ["Small firms say that the new reporting duties are too <u>onerous</u>.",["strange and unclear","light and simple","old and forgotten","heavy and difficult"],3,V("onerous (adj.)","needing a lot of effort; a heavy burden","ជាបន្ទុកធ្ងន់ធ្ងរ","strange and unclear = ចម្លែក និងមិនច្បាស់; light and simple = ស្រាល និងងាយ (the opposite); old and forgotten = ចាស់ និងដែលគេភ្លេច")],
+   ["He travelled to the province <u>ostensibly</u> to visit relatives, but in fact he was looking for land to buy.",["secretly","apparently","frequently","gladly"],1,V("ostensibly (adv.)","seeming or claimed to be the reason, although the truth may be different","មើលពីសម្បកក្រៅ / តាមការអះអាង","secretly = ដោយសម្ងាត់ (the visit to relatives was the open reason, not the secret one); frequently = ជាញឹកញាប់; gladly = ដោយរីករាយ")],
+   ["The proposal has <u>garnered</u> support from both employers and trade unions.",["lost","gained","refused","repaid"],1,V("garner (v.)","collect or win (support, votes, information)","ទទួលបាន / ប្រមូលបាន (ការគាំទ្រ)","lost = បាត់បង់ (the opposite); refused = បដិសេធ; repaid = សងវិញ")]
+  ]},
+  {instr:"For questions 53 to 62, choose A, B, C or D that best fills the gap in each sentence.", start:53, qs:[
+   ["This year’s tax income ______ short of the target by nearly ten percent.",["fell","ran","cut","made"],0,V("fall short of (phrase)","not reach (a target or a standard)","មិនដល់ (គោលដៅ) / ខ្វះពីគោលដៅ","run short of = have almost none left of a supply (run short of water), not a target; cut and made do not go with “short of the target”")],
+   ["The missing signatures have called the whole contract into ______.",["trouble","argument","mistake","question"],3,V("call something into question (phrase)","make people doubt something","ធ្វើឱ្យមានការសង្ស័យលើ","trouble (get into trouble), argument (get into an argument) and mistake (make a mistake) do not go with “call … into”")],
+   ["The error only came to ______ when a second doctor checked the file.",["sight","life","light","open"],2,V("come to light (phrase)","become known","លេចចេញឱ្យដឹង / ត្រូវបានគេរកឃើញ","sight needs “into” (come into sight = begin to be seen); come to life = become active or exciting; open needs “into the” (come into the open)")],
+   ["Safety rules were tightened in the ______ of the factory fire.",["back","wake","rear","follow"],1,V("in the wake of (phrase)","after and as a result of","ក្រោយពី / ជាលទ្ធផលនៃ (ហេតុការណ៍មួយ)","back = ខាងក្រោយ and rear = ផ្នែកខាងក្រោយ are places; follow is a verb (following the fire ✓)")],
+   ["New satellite images have ______ light on how fast the forest is changing.",["put","made","opened","shed"],3,V("shed light on (phrase)","make something easier to understand","បំភ្លឺ / ធ្វើឱ្យយល់កាន់តែច្បាស់អំពី","put, made and opened do not go with “light on” (also correct: thrown or cast light on)")],
+   ["The negotiators worked all night because thousands of jobs were at ______.",["stake","danger","loss","doubt"],0,V("be at stake (phrase)","able to be lost, depending on what happens","ប្រឈមនឹងការបាត់បង់ / ជាប់ពាក់ព័ន្ធ","in danger ✓ and in doubt ✓, but not with “at”; at a loss = not knowing what to do")],
+   ["The authorities are ______ down on shops that sell fake medicine.",["cracking","breaking","knocking","turning"],0,V("crack down on (phr. v.)","act more strictly against something illegal","បង្ក្រាប","break down = ខូច (stop working); knock down = វាយរំលំ; turn down = បដិសេធ – none of them is followed by “on” in this sense")],
+   ["All new buildings must be constructed in ______ with the fire regulations.",["obedience","respect","compliance","approval"],2,V("in compliance with (phrase)","obeying a rule or a law","អនុលោមតាម / ស្របតាម","in obedience takes “to”; with respect to = regarding; approval = ការអនុម័ត is not used in this phrase")],
+   ["The company has thirty days to ______ an appeal against the decision.",["put","lodge","set","hold"],1,V("lodge an appeal (phrase)","officially ask a higher body to change a decision","ដាក់បណ្តឹងឧទ្ធរណ៍ / ប្តឹងតវ៉ា","put, set and hold do not go with “an appeal” in this sense (also correct: file or make an appeal)")],
+   ["Lawyers believe that the ruling will set a ______ for similar cases.",["precedence","predecessor","precedent","president"],2,V("set a precedent (phrase)","be an example or a rule for later cases","បង្កើតជាគំរូសម្រាប់ករណីក្រោយៗ","precedence = អាទិភាព (take precedence over); predecessor = អ្នកកាន់តំណែងមុន; president = ប្រធានាធិបតី / ប្រធាន")]
+  ]},
+  {instr:"For questions 63 to 70, read the passage and choose the most suitable word for each space.", start:63, passage:CLOZE, gloss:GLOSS_CLOZE, qs:[
+   ["(63)",["among","beside","instead","via"],3,V("via (prep.)","by means of; through","តាមរយៈ","among = ក្នុងចំណោម; beside = នៅក្បែរ; instead = ជំនួសវិញ (an adverb; it needs “of” before a noun)")],
+   ["(64)",["wears","carries","lifts","pulls"],1,V("carry a risk (phrase)","have a danger as a part of it","មានហានិភ័យ","wears = ស្លៀកពាក់; lifts = លើក; pulls = ទាញ – none of them goes with “risks”")],
+   ["(65)",["as","from","of","with"],1,V("different from (phrase)","not the same as","ខុសពី","as goes with “the same”; of and with do not follow “different”")],
+   ["(66)",["disappear","disappoint","disapprove","disagree"],0,V("disappear (v.)","go away and not be found","បាត់ខ្លួន","disappoint = ធ្វើឱ្យខកចិត្ត (needs an object); disapprove = មិនយល់ព្រម; disagree = មិនឯកភាព – words that look alike")],
+   ["(67)",["protect","protective","protected","protection"],3,V("consumer protection (n.)","keeping buyers safe from unfair sellers","កិច្ចការពារអ្នកប្រើប្រាស់","after “on consumer” we need a noun: protect = verb; protective = adjective; protected = verb form / adjective")],
+   ["(68)",["Therefore","Otherwise","However","For example"],2,V("however (adv.)","but; in spite of this","ទោះយ៉ាងណាក៏ដោយ","the sentence contrasts with the one before: Therefore = result; Otherwise = if not; For example = an example")],
+   ["(69)",["suspicious","suspicion","suspected","suspect"],0,V("suspicious of (adj.)","not trusting","សង្ស័យ / មិនទុកចិត្តលើ","after “be” and before “of” we need the adjective for the person who doubts: suspicion = noun; suspected = thought to be guilty; suspect = verb / noun (as an adjective it describes the thing that people do not trust)")],
+   ["(70)",["like","alike","likely","likewise"],2,V("be likely to (phrase)","will probably","ទំនងជា","like = ដូច / ចូលចិត្ត; alike = ដូចគ្នា; likewise = ដូចគ្នាដែរ (adverb) – none of them fits “more ___ to buy”")]
+  ]}
+ ]},
+ {title:"Part III. Reading Comprehension", pts:"30 points", blocks:[
+  {instr:"For questions 71 to 80, read the passage and answer the questions that follow.", start:71, passage:P1, gloss:GLOSS1, qs:[
+   ["What is the passage mainly about?",["How the United Nations persuaded Cambodia to replace the riel with the dollar","Why foreign investors prefer Cambodia to other countries","Why Cambodia uses two currencies and what this means for its economy","How to exchange dollars for riel in a market"],2,"Paragraph 1 explains how the two currencies came to be used, and the others give the benefits, the costs and the policy. The passage says that “nobody planned it”, so the United Nations did not persuade anyone; investors and markets are only details."],
+   ["According to paragraph 1, what brought large amounts of dollars into Cambodia in the early 1990s?",["A United Nations mission","The return of the riel in 1980","A new law on bank deposits","The abolition of money"],0,"“In the early 1990s a large United Nations mission spent heavily in dollars.” The return of the riel and the end of money came earlier and brought in no dollars; no law on deposits is mentioned."],
+   ["In paragraph 1, the word “it” in “many people had little faith in it” refers to",["the dollar","the Khmer Rouge","the 1980s","the riel"],3,"“although the riel returned in 1980, many people had little faith in it”: the thing that returned in 1980 and was not trusted is the riel. The dollar did not “return”; the Khmer Rouge is the government that had abolished money; and a date is not something to have faith in."],
+   ["Which of the following is NOT given as a benefit of dollarisation?",["Prices that are easier to predict","Less currency risk for investors from abroad","Higher wages for garment workers","A greater willingness to save in banks"],2,"Wages are never mentioned. The other three are in paragraph 2: “prices are fairly predictable”, investors “need not worry” about a sudden fall, and families are “more willing to put their savings in a bank”."],
+   ["Why can the National Bank do little to help when the economy slows?",["It is not allowed to issue any money of its own","Private banks refuse to obey its instructions","It keeps its savings in gold","Most lending is not in riel"],3,"“most loans are made in a currency that another country controls.” The National Bank can issue riel; the passage does not say that banks refuse to obey, and gold was kept by families, not by the National Bank."],
+   ["The word “vulnerable” in paragraph 3 is closest in meaning to",["well prepared","at risk","not interested","very grateful"],1,"vulnerable = easily hurt (ងាយរងគ្រោះ). If the dollar becomes more expensive, people with riel incomes must pay more riel for the same debt. <i>well prepared</i> is almost the opposite, and the other two do not fit the idea of “a price to pay”."],
+   ["Which of these people would lose most if the dollar rose against the riel?",["A shopkeeper with an income in riel and a loan in dollars","An exporter who is paid in dollars and also keeps savings in dollars","A civil servant with a salary in riel and no debts to any bank","A hotel that both earns and borrows in dollars"],0,"Paragraph 3: “people who earn riel but owe dollars are vulnerable”. The exporter and the hotel earn dollars, so they are protected; the civil servant has no debt to pay in dollars."],
+   ["Which statement about the present policy is true?",["Banks must make most of their loans in riel.","People may still pay in dollars.","The Bakong system can be used only for payments in riel.","Civil servants can choose the currency in which they are paid."],1,"“Using dollars is not forbidden.” Banks were given a minimum of 10 percent, not most of their loans; Bakong “lets people send either currency”; and “civil servants are paid in riel”."],
+   ["Why does the writer mention some Latin American countries?",["To warn against sudden, forced change","To show that dollar accounts always cause a crisis","To prove that black markets can help poor countries","To compare their exports with those of Cambodia"],0,"They “suddenly blocked dollar accounts”, and “savings fled abroad and the black market grew”. The example supports patience. The writer does not say that dollar accounts always cause a crisis or that black markets help, and exports there are not discussed."],
+   ["With which statement would the writer most probably agree?",["Cambodia should give up the riel and use only dollars.","A strict law could solve the whole problem within a year.","Dollarisation has brought the country no benefits at all.","Trust in the riel must be won step by step."],3,"“Confidence cannot be ordered by law”, and patience “is wise”. A strict law is the opposite of this view; paragraph 2 lists clear benefits; and the last sentence hopes that people will choose the riel."]
+  ]},
+  {instr:"For questions 81 to 88, read the passage and answer the questions that follow.", start:81, passage:P2, gloss:GLOSS2, qs:[
+   ["What does the passage mainly describe?",["The different kinds of dolphin that live along the coasts of Southeast Asia","The history of tourism in Kratie","A rare river dolphin, its decline and the efforts to protect it","The dangers of fishing at night on the Mekong"],2,"The passage moves from where the dolphins live to their losses, their protection and their future. Coasts and tourism are only details, and the dangers of night fishing are not discussed."],
+   ["What is unusual about the dolphins of the Mekong?",["They have a long beak and a pointed head.","They are found only near Cambodian beaches.","They leave the river in the dry season.","They never live in the sea."],3,"“only a few groups spend their whole lives in fresh water”, and the Mekong group is one of them. They have “no beak”, they live in a river and not near beaches, and in the dry season they gather in its deep pools."],
+   ["The word “confined” in paragraph 1 is closest in meaning to",["attracted","compared","returned","limited"],3,"The group “once ranged widely” but today lives mainly in less than 200 kilometres of river, so it is limited to a small area (កម្រិតត្រឹម). <i>attracted</i>, <i>compared</i> and <i>returned</i> do not show this contrast."],
+   ["Why is a gillnet so dangerous to a dolphin?",["The dolphin cannot see it easily and is trapped under water.","It poisons the deep pools in which the dolphins gather in the dry season.","It is made to catch dolphins for their oil.","It keeps the river guards away."],0,"The net “is almost invisible”, and a dolphin that swims into it “cannot come up to breathe”. Poison is not mentioned; the killing for oil belongs to the years of war; and guards are not kept away by nets."],
+   ["How do researchers know one dolphin from another?",["By the sounds that they make under water","By marks on their fins","By small radios fixed to their backs","By the size of their heads"],1,"“They photograph the fins and recognise each animal by its scars and marks.” Sounds, radios and the size of the head are not mentioned."],
+   ["Which of the counts in the passage gave the lowest figure?",["The count in 1997","The count in 2020","The count in 2024","The count made in the years of war"],1,"The figures are about 200 (1997), 89 (2020) and about 105 (2024). The passage gives no count for the years of war: “the first official count” was in 1997."],
+   ["The word “fragile” in paragraph 4 is closest in meaning to",["well protected","hard to count","easily harmed","quickly growing"],2,"fragile = weak and easily damaged (ផុយស្រួយ / ងាយរងគ្រោះ). The next sentences explain why: few births and many threats. <i>quickly growing</i> is wrong because “numbers grow slowly”; <i>well protected</i> is almost the opposite; counting is a different problem."],
+   ["What can be concluded from the last paragraph?",["The recent increase could easily be lost.","Tourism does the dolphins more harm than good.","The dolphins will soon move to another part of the river.","Electric fishing has now been completely stopped."],0,"“one bad year could undo the progress of several good ones.” Tourism is described as a benefit, a move is not mentioned, and electric fishing is “still” a threat."]
+  ]},
+  {instr:"For questions 89 to 96, read the text on MANAGING PERFORMANCE FAIRLY. Choose the summary sentence (A–J) that best matches each paragraph. There are more summary sentences than needed.", start:89, passage:P3, gloss:GLOSS3, summaries:SUMM, letters:true, qs:[
+   ["Paragraph 89",null,3,"D. Targets are agreed “at the start of the year”, so that people know what “well” means."],
+   ["Paragraph 90",null,8,"I. “Short talks every few weeks” are compared with “a single performance meeting in December”."],
+   ["Paragraph 91",null,2,"C. “Memory is a poor judge”, but “brief notes of results” give the rating “a solid basis”."],
+   ["Paragraph 92",null,9,"J. Managers prefer people like themselves “without noticing it”; “a second manager” can remove this."],
+   ["Paragraph 93",null,5,"F. The first comment “sounds like an insult”; the second “describes what happened”."],
+   ["Paragraph 94",null,0,"A. Training, equipment or too much work may be the cause; the manager asks “what is standing in the way”."],
+   ["Paragraph 95",null,4,"E. Staff can “add comments of their own” and “ask a higher officer to look again”."],
+   ["Paragraph 96",null,7,"H. “Promotions, training places and public thanks should follow results.”"]
+  ]},
+  {instr:"For questions 97 to 100, read each short paragraph and choose A, B, C or D that is the best ending.", start:97, gloss:GLOSS4, qs:[
+   ["A city doubled the number of buses on its busiest route, but the journey still took more than an hour, because the buses were stuck in the same traffic as the cars. Later it gave buses a lane of their own. No new buses were bought, but the journey now takes thirty-five minutes. This shows that ______",["buses need space on the road, not only greater numbers","the city should have bought even more buses for the busiest route","passengers do not mind how long their journey takes","cars should be banned from every street in the city"],0,"More buses did not help, but a separate lane did. Buying even more buses repeats the measure that failed; nothing is said about what passengers feel; and one lane on one route does not lead to a ban on all cars."],
+   ["Vaccines lose their strength if they become too warm, so they must be kept cold all the way from the factory to the village. In remote areas without reliable electricity, however, an ordinary refrigerator may stop working for several hours a day. For this reason, many health centres in such areas ______",["give vaccines only to patients who live in the nearest city","use refrigerators that run on solar power","keep their vaccines beside a sunny window","no longer need to check the temperature of their medicines"],1,"The problem is electricity, so another source of power solves it. Vaccinating only city patients would not help the village; a sunny window makes vaccines warm; and an unreliable supply means that the temperature must be checked more, not less."],
+   ["In a survey, visitors to a website were asked whether they had read its rules before accepting them. Most of them said yes. The records of the website, however, showed that the average visitor had spent only four seconds on a page that takes about ten minutes to read. It seems that ______",["most visitors had read the rules more than once before accepting them","the page of rules was too short to be useful","many of the answers in the survey were not true","the visitors were not asked about the rules"],2,"Nobody can read ten minutes of text in four seconds, so many people who said yes had not really read it. Reading the rules more than once would take even longer; the page was long, not short; and the visitors were asked about the rules."],
+   ["When a ministry moved an application form online, the number of applications from towns rose quickly, but the number from villages hardly changed. Interviews showed that most villagers had a telephone and an internet connection. They found the form confusing, however, and were afraid of making a mistake. To reach these people, the ministry should ______",["give every family in the villages a new telephone","remove the online form and accept only letters from the towns","wait until the number of applications from towns has fallen","make the form simpler and offer help with it"],3,"The cause is a confusing form and the fear of mistakes, so a simpler form and some help are the answer. Villagers already have telephones; removing the form or waiting would not help the villages."]
+  ]}
+ ]}
+];
+
+// ---------- build ----------
+const Q = []; // flat list
+const paper = document.getElementById("paper");
+const row = (k,v) => v ? `<div class="r"><span class="k">${k}</span><span class="v">${v}</span></div>` : "";
+function exHTML(item){
+  const e = item.ex, A = `<b>Answer ${L[item.ans]}${item.letters ? "" : " – " + item.opts[item.ans]}.</b>`;
+  if (typeof e === "string") return A + " " + e;
+  const fix = e.fix ? `<p class="fixp"><b class="fix">Answer key corrected</b> (original key: ${e.fix}).</p>` : "";
+  if (e.form) return fix + A + `<div class="tbl">${row("Form",e.form)}${row("Key clue",e.clue)}${row("What’s missing",e.miss)}${row("Why",e.why)}${HW[item.n] ? row("Hard words", HW[item.n].map(r=>`<b>${r[0]}</b> = ${r[1]} (<span lang="km">${r[2]}</span>)`).join("<br>")) : ""}</div>`;
+  return fix + A + `<div class="tbl">${row("Word",e.w)}${row("Meaning",e.m)}${row("Khmer",`<span lang="km">${e.km}</span>`)}${row("Answer",item.opts[item.ans])}${row("Wrong options to know",e.wrong)}${row("Note",e.note)}</div>`;
+}
+function glossHTML(g){
+  return `<details class="gloss"><summary>Hard words with Khmer meaning</summary><table><thead><tr><th>Word</th><th>Meaning</th><th>Khmer</th></tr></thead><tbody>${g.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td lang="km">${r[2]}</td></tr>`).join("")}</tbody></table></details>`;
+}
+PARTS.forEach((part, pi) => {
+  const h = document.createElement("div");
+  h.className = "part";
+  h.innerHTML = `<h2>${part.title}</h2><span>${part.pts}</span>`;
+  paper.appendChild(h);
+  part.blocks.forEach(b => {
+    const ins = document.createElement("p"); ins.className = "instr"; ins.textContent = b.instr; paper.appendChild(ins);
+    if (b.passage){ const p = document.createElement("div"); p.className="passage"; p.innerHTML = b.passage; paper.appendChild(p); }
+    if (!b.gloss && pi === 0){ const g = b.qs.flatMap((q,i)=>(HW[b.start+i]||[]).map(r=>[`${r[0]} <small>(Q${b.start+i})</small>`,r[1],r[2]])); if (g.length) b.gloss = g; }
+    if (b.gloss && !b.passage){ const gd=document.createElement("div"); gd.innerHTML=glossHTML(b.gloss); paper.appendChild(gd.firstChild); }
+    if (b.gloss && b.passage){ const gd=document.createElement("div"); gd.innerHTML=glossHTML(b.gloss); paper.appendChild(gd.firstChild); }
+    if (b.summaries){
+      const s = document.createElement("div"); s.className="passage"; s.style.marginTop="12px";
+      s.innerHTML = "<h3>Summary sentences</h3><ul class='summ'>" + b.summaries.map((t,i)=>`<li><b>${L[i]})</b>${t}</li>`).join("") + "</ul>";
+      paper.appendChild(s);
+    }
+    b.qs.forEach((q, i) => {
+      const n = b.start + i;
+      const opts = b.letters ? b.summaries.map((_,k)=>L[k]) : q[1];
+      const item = {n, text:q[0], opts, ans:q[2], ex:q[3], letters:!!b.letters, part:pi};
+      Q.push(item);
+      const el = document.createElement("div"); el.className = "q"; el.id = "q"+n;
+      el.innerHTML = `<p class="q-text"><span class="n">${n}.</span>${item.text}</p>
+        <div class="opts ${item.letters?'letters':''}" role="radiogroup" aria-label="Question ${n}">
+        ${opts.map((o,k)=> item.letters
+          ? `<button class="opt" role="radio" aria-checked="false" data-n="${n}" data-k="${k}" aria-label="${L[k]}"><span class="bub">${L[k]}</span></button>`
+          : `<button class="opt" role="radio" aria-checked="false" data-n="${n}" data-k="${k}"><span class="bub">${L[k]}</span><span>${o}</span></button>`).join("")}
+        </div>
+        <div class="ex">${exHTML(item)}</div>`;
+      paper.appendChild(el);
+    });
+  });
+});
+
+// answer sheet grid
+const grids = [document.getElementById("g1"),document.getElementById("g2"),document.getElementById("g3")];
+Q.forEach(q => {
+  const a = document.createElement("a"); a.className="cell"; a.href="#q"+q.n; a.textContent=q.n; a.id="c"+q.n;
+  grids[q.part].appendChild(a);
+});
+
+// ---------- state ----------
+let S = {answers:{}, start:null, submitted:false};
+try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch(e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} };
+
+function paint(){
+  Q.forEach(q => {
+    const el = document.getElementById("q"+q.n);
+    const chosen = S.answers[q.n];
+    el.querySelectorAll(".opt").forEach(b => {
+      const k = +b.dataset.k;
+      b.classList.toggle("sel", chosen === k);
+      b.setAttribute("aria-checked", chosen === k ? "true":"false");
+      b.classList.toggle("right", S.submitted && k === q.ans);
+      b.classList.toggle("bad", S.submitted && chosen === k && k !== q.ans);
+      b.disabled = S.submitted;
+    });
+    el.classList.toggle("done", S.submitted);
+    el.classList.toggle("ok", S.submitted && chosen === q.ans);
+    const c = document.getElementById("c"+q.n);
+    c.className = "cell" + (S.submitted ? (chosen === q.ans ? " good" : " badc") : (chosen !== undefined ? " ans" : ""));
+  });
+  const done = Object.keys(S.answers).length;
+  document.getElementById("count").textContent = `${done} / 100 answered`;
+  document.getElementById("submitBtn").disabled = S.submitted;
+  document.getElementById("startBtn").classList.toggle("hidden", !!S.start || S.submitted);
+  document.getElementById("resetBtn").classList.toggle("hidden", !S.start || S.submitted);
+  if (S.submitted) showResult();
+}
+
+paper.addEventListener("click", e => {
+  const b = e.target.closest(".opt"); if (!b || S.submitted) return;
+  const n = +b.dataset.n, k = +b.dataset.k;
+  if (S.answers[n] === k) delete S.answers[n]; else S.answers[n] = k;
+  if (!S.start) S.start = Date.now();
+  save(); paint(); tick();
+});
+
+function confirmTap(btn, label, action){
+  if (btn.dataset.armed){ clearTimeout(btn._t); delete btn.dataset.armed; btn.textContent = btn.dataset.orig; btn.classList.remove("armed"); action(); return; }
+  btn.dataset.orig = btn.textContent; btn.dataset.armed = "1"; btn.textContent = label; btn.classList.add("armed");
+  btn._t = setTimeout(() => { delete btn.dataset.armed; btn.textContent = btn.dataset.orig; btn.classList.remove("armed"); }, 4000);
+}
+// ---------- timer ----------
+const LIMIT = 90*60*1000;
+const clock = document.getElementById("clock");
+function tick(){
+  if (!S.start){ clock.textContent = "90:00"; return; }
+  const end = S.submittedAt || Date.now();
+  let left = LIMIT - (end - S.start);
+  const over = left < 0; left = Math.abs(left);
+  const m = Math.floor(left/60000), s = Math.floor(left/1000)%60;
+  clock.textContent = (over ? "+" : "") + String(m).padStart(2,"0") + ":" + String(s).padStart(2,"0");
+  clock.classList.toggle("low", over || left < 10*60*1000);
+  clock.title = over ? "Time is over – this shows how long you went past 90 minutes" : "Time remaining";
+}
+setInterval(tick, 1000); tick();
+document.getElementById("startBtn").onclick = () => { S.start = Date.now(); save(); paint(); tick(); };
+document.getElementById("resetBtn").onclick = (e) => {
+  confirmTap(e.currentTarget, "Tap again to reset time", () => { S.start = null; delete S.submittedAt; save(); paint(); tick(); });
+};
+
+// ---------- submit & results ----------
+document.getElementById("submitBtn").onclick = (e) => {
+  const left = 100 - Object.keys(S.answers).length;
+  const go = () => { S.submitted = true; S.submittedAt = Date.now(); if (!S.start) S.start = S.submittedAt; save(); paint(); tick(); window.scrollTo({top:0}); };
+  if (left > 0) confirmTap(e.currentTarget, `${left} unanswered – tap again to submit`, go); else go();
+};
+
+function showResult(){
+  const sc = [0,0,0]; Q.forEach(q => { if (S.answers[q.n] === q.ans) sc[q.part]++; });
+  const total = sc[0]+sc[1]+sc[2];
+  if (!S.score || S.score[0]!==total){ S.score=[total,sc[0],sc[1],sc[2]]; save(); }
+  const used = Math.round(((S.submittedAt||Date.now()) - S.start)/60000);
+  const weakest = ["Grammar","Vocabulary","Reading"][[sc[0]/40,sc[1]/30,sc[2]/30].reduce((m,v,i,a)=>v<a[m]?i:m,0)];
+  const r = document.getElementById("result");
+  r.classList.remove("hidden");
+  r.innerHTML = `<div class="big">${total}<span> / 100</span></div>
+    <p class="verdict">Finished in ${used} minute${used===1?"":"s"}. Your weakest part today: <b>${weakest}</b>. Read the explanations below, then write each mistake in your notebook.</p>
+    <div class="scores"><div>Grammar<b>${sc[0]} / 40</b></div><div>Vocabulary<b>${sc[1]} / 30</b></div><div>Reading<b>${sc[2]} / 30</b></div></div>
+    <div class="row"><button class="btn" id="onlyWrong">Show only mistakes</button><button class="btn" id="retry">Clear answers and retake</button></div>`;
+  document.getElementById("onlyWrong").onclick = (e) => {
+    const on = paper.classList.toggle("hide-right");
+    e.target.textContent = on ? "Show all questions" : "Show only mistakes";
+  };
+  document.getElementById("retry").onclick = (e) => {
+    confirmTap(e.currentTarget, "Tap again to clear everything", () => {
+      S = {answers:{}, start:null, submitted:false}; save();
+      r.classList.add("hidden"); r.innerHTML = ""; paper.classList.remove("hide-right"); paint(); tick(); window.scrollTo({top:0});
+    });
+  };
+}
+
+// mobile answer sheet toggle
+const aside = document.getElementById("aside");
+document.getElementById("sheetToggle").onclick = () => aside.classList.toggle("closed");
+if (window.matchMedia("(min-width:1001px)").matches) aside.classList.remove("closed");
+window.matchMedia("(min-width:1001px)").addEventListener("change", m => { if (m.matches) aside.classList.remove("closed"); });
+
+paint();
+</script>
+</body>
+</html>
