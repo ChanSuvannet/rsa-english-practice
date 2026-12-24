@@ -14,6 +14,7 @@ import { courseOutline, LESSON_MINUTES } from "@/lib/outline";
 import { ProgressRing } from "@/components/ProgressRing";
 import { LockNotice } from "./LockNotice";
 import { Icon } from "@/components/Icon";
+import { SectionLinks } from "./SectionLinks";
 import styles from "./dashboard.module.css";
 
 const COLUMN = { vocab: "Vocabulary", grammar: "Grammar", reading: "Reading" } as const;
@@ -114,11 +115,7 @@ export function CourseDashboard({ summary, levels, store: injected, children }: 
 
         <div className={styles.main}>
           {units.length > 0 && (
-            <nav className={styles.sections} aria-label="On this page">
-              <a href="#about">What you will learn</a>
-              <a href="#content">Course content</a>
-              <a href="#exam">Exam and certificate</a>
-            </nav>
+            <SectionLinks sections={[["about", "What you will learn"], ["content", "Course content"], ["exam", "Exam and certificate"]]} />
           )}
           <LockNotice level={info} levels={levels} store={store ?? undefined} />
           <div id="about" className={styles.anchor}>{children}</div>

@@ -10,6 +10,7 @@ import { useStore } from "@/lib/progress/useStore";
 import type { UnitRecord } from "@/lib/progress/keys";
 import { isUnitDone, type Module } from "@/lib/progress/course";
 import { setOutlineClosed } from "@/lib/outlinePanel";
+import { Icon } from "./Icon";
 import { ProgressBar } from "./ProgressBar";
 import styles from "./LessonShell.module.css";
 
@@ -27,6 +28,7 @@ type Props = {
   store?: ProgressStore;
 };
 
+const KIND = { vocab: "words", grammar: "grammar", reading: "reading" } as const;
 const ICON = { vocab: "Aa", grammar: "G", reading: "R" } as const;
 
 /** The course outline: modules that fold, with a tick on every finished lesson. */
@@ -74,6 +76,11 @@ export function LessonShell({ courseHref, courseTitle, moduleLabel, title, kindL
   const after = at >= 0 ? units[at + 1] ?? null : null;
   const finished = store ? units.filter((u) => isUnitDone(store, u.kind, u.href.split("/")[1], u.id)).length : 0;
 
+  // "Module 2 · Past simple or past continuous?" is shown on two lines; "B1 Intermediate" as a badge and a name.
+  const [part, ...rest] = moduleLabel.split(" · ");
+  const about = rest.join(" · ") || part;
+  const [level, ...name] = courseTitle.split(" ");
+
   // Keep the current lesson (outline) and the current step (phone step bar) in view, without moving the page.
   const showCurrent = () => {
     const box = side.current, here = box?.querySelector<HTMLElement>('[aria-current="page"]');
@@ -111,14 +118,28 @@ export function LessonShell({ courseHref, courseTitle, moduleLabel, title, kindL
 
   return (
     <div className={`${styles.shell} lv-${courseHref.replace(/^\//, "").split("/")[0]}`}>
-      <div className={styles.bar}>
-        <div className={`wrap ${styles.barIn}`}>
+      <nav className={styles.bar} aria-label="Lesson">
+        <div className={styles.barIn}>
           <button ref={showBtn} type="button" className={styles.showBtn} onClick={showOutline}>☰ Show lessons</button>
-          <Link className={styles.back} href={courseHref}>← {courseTitle}</Link>
-          <span className={styles.meta}>{moduleLabel} · {kindLabel}</span>
+          <Link className={styles.back} href={courseHref} aria-label={`Back to the course: ${courseTitle}`}>
+            <span className={styles.arrow} aria-hidden="true">←</span><span className={styles.badge}>{level}</span><span className={styles.course}>{name.join(" ")}</span>
+          </Link>
+          <span className={styles.crumb}>
+            {rest.length > 0 && <small>{part}</small>}
+            <span>{about.charAt(0).toUpperCase() + about.slice(1)}</span>
+          </span>
+          <span className={styles.kind}><Icon name={KIND[units[at]?.kind ?? "vocab"]} size={16} /><span>{kindLabel}</span></span>
+          {at >= 0 && <span className={styles.count}>Lesson <b>{at + 1}</b> of {units.length}</span>}
+          {(before || after) && (
+            <span className={styles.arrows}>
+              {before ? <Link href={before.href} aria-label={`Previous: ${before.title}`} title={`Previous: ${before.title}`}>‹</Link> : <span aria-hidden="true">‹</span>}
+              {after ? <Link href={after.href} aria-label={`Next: ${after.title}`} title={`Next: ${after.title}`}>›</Link> : <span aria-hidden="true">›</span>}
+            </span>
+          )}
           <button type="button" className={styles.sylBtn} onClick={() => setOpen(true)} aria-haspopup="dialog">☰ Syllabus</button>
         </div>
-      </div>
+        <span className={styles.track} aria-hidden="true"><i style={{ width: `${(100 * finished) / Math.max(1, units.length)}%` }} /></span>
+      </nav>
 
       <div className={styles.frame}>
       <aside ref={side} className={styles.side} aria-label="Course outline">

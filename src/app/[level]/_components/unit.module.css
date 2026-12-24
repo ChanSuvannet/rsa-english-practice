@@ -20,7 +20,7 @@
 .passage { background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; font-family: var(--serif); line-height: 1.8; box-shadow: var(--shadow); }
 .passage h3 { font-size: 1.15rem; margin: 0 0 8px; }
 .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: start; }
-.splitText { position: sticky; top: 122px; max-height: calc(100vh - 130px); overflow-y: auto; }
+.splitText { position: sticky; top: 127px; max-height: calc(100vh - 135px); overflow-y: auto; }
 @media (max-width: 900px) {
   .split { grid-template-columns: 1fr; }
   .splitText { position: static; max-height: none; overflow: visible; }

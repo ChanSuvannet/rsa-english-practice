@@ -113,11 +113,13 @@
 .reading .chipIco { color: #B5476B; background: color-mix(in srgb, #B5476B 10%, var(--sheet)); border-color: color-mix(in srgb, #B5476B 25%, var(--line)); }
 
 /* Section links that stay under the header, and (small screens) the next lesson at the thumb */
-.anchor { scroll-margin-top: 124px; }
-.sections { position: sticky; top: 60px; z-index: 5; display: flex; gap: 4px; margin: 0 -4px 18px; padding: 8px 4px; overflow-x: auto; scrollbar-width: none; background: var(--paper); border-bottom: 1px solid var(--line); }
+.anchor { scroll-margin-top: 56px; } /* added to the 72px of html { scroll-padding-top }: the section stops just under this bar */
+.sections { position: sticky; top: 60px; z-index: 5; display: flex; gap: 4px; margin: 0 -4px 18px; padding: 0 4px; overflow-x: auto; scrollbar-width: none; background: var(--paper); border-bottom: 1px solid var(--line); }
 .sections::-webkit-scrollbar { display: none; }
-.sections a { flex: none; padding: 9px 14px; border-radius: 9px; font-weight: 600; font-size: .92rem; color: var(--pencil); text-decoration: none; white-space: nowrap; }
+.sections a { position: relative; flex: none; padding: 15px 14px; border-radius: 9px 9px 0 0; font-weight: 600; font-size: .92rem; color: var(--pencil); text-decoration: none; white-space: nowrap; }
 .sections a:hover { color: var(--accent); background: var(--accent-soft); }
+.sections a[aria-current] { color: var(--ink); }
+.sections a[aria-current]::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 0; height: 3px; border-radius: 3px 3px 0 0; background: var(--lv, var(--accent)); }
 .dock { display: none; }
 
 @media (max-width: 960px) {
