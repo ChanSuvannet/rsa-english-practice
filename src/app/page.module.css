@@ -18,14 +18,14 @@
 .ctaGhost { color: #fff; font-weight: 600; text-decoration: none; padding: 13px 20px; border-radius: 10px; border: 1px solid rgba(255,255,255,.35); }
 .ctaGhost:hover { background: rgba(255,255,255,.08); }
 .place { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 16px 0 26px !important; color: rgba(255,255,255,.78) !important; font-size: .95rem !important; }
-.place a { color: #fff; font-weight: 600; }
+.place a { color: #fff; font-weight: 600; padding: 9px 0; }
 .stats { list-style: none; margin: 0; padding: 20px 0 0; display: grid; grid-template-columns: repeat(2, auto); justify-content: start; gap: 16px 48px; border-top: 1px solid rgba(255,255,255,.14); }
 .stats li { display: flex; align-items: center; gap: 10px; font-size: .84rem; color: rgba(255,255,255,.7); }
 .stats li > span:last-child { display: grid; line-height: 1.25; }
 .statIco { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; background: rgba(255,255,255,.08); color: var(--sun); }
 .stats b { font-size: 1.3rem; color: #fff; font-weight: 700; }
 .journeyCard { border-radius: 16px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.13); padding: 18px 20px 10px; backdrop-filter: none; }
-.journeyHead { margin: 0 0 4px !important; font-size: .74rem !important; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #F3D28C !important; }
+.journeyHead { margin: 0 0 4px !important; font-size: .75rem !important; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #F3D28C !important; }
 .journey { list-style: none; margin: 0; padding: 0; display: grid; position: relative; }
 .journey::before { content: ""; position: absolute; left: 21px; top: 30px; bottom: 30px; width: 2px; background: linear-gradient(var(--jade), var(--sky), var(--saffron), var(--lotus), var(--sun)); opacity: .7; }
 .stop, .stopGoal { position: relative; display: flex; align-items: center; gap: 14px; padding: 11px 0; }
@@ -44,6 +44,6 @@
 @media (max-width: 520px) { .tests { grid-template-columns: 1fr; } }
 .test { display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: var(--sheet); border: 1px solid var(--line); border-left: 4px solid var(--lv); border-radius: 12px; color: var(--ink); text-decoration: none; }
 .test svg { color: var(--lv); flex: none; }
-.testBadge { flex: none; width: 2.4rem; height: 2.4rem; border-radius: 10px; display: grid; place-items: center; color: #fff; background: var(--lv); font-weight: 700; }
+.testBadge { flex: none; width: 2.4rem; height: 2.4rem; border-radius: 10px; display: grid; place-items: center; color: #fff; background: var(--lv-deep); font-weight: 700; }
 .testTxt { flex: 1; min-width: 0; display: grid; line-height: 1.3; }
 .testTxt small { color: var(--pencil); font-size: .84rem; }

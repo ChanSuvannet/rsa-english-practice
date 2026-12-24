@@ -22,7 +22,7 @@ export default async function ScholarshipTestPage({ params }: Params) {
   if (!test || String(test.year) !== p.year) notFound();
   return (
     <main className="wrap" style={{ paddingBottom: 48 }}>
-      <p style={{ marginTop: 20 }}><Link href={`/scholarship/${test.year}`}>← {test.year} scholarship tests</Link></p>
+      <p className="back"><Link href={`/scholarship/${test.year}`}>← {test.year} scholarship tests</Link></p>
       <h1 style={{ margin: "4px 0 12px" }}>{test.title}</h1>
       <ScholarshipRunner test={test} />
       <ReportLink title={`${test.title} (${test.year})`} />

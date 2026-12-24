@@ -1,5 +1,4 @@
 .note { color: var(--pencil); }
-.empty { background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
 .summary { margin: 0 0 6px; color: var(--pencil); }
 .summary b { color: var(--ink); }
 .h2 { font-size: 1.2rem; margin: 22px 0 10px; }

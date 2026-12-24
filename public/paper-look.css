@@ -1,0 +1,86 @@
+/* The look of every practice paper (public/papers/*.html), on top of the styles inside each paper.
+   Change the look here: the papers themselves hold the questions and must stay as they are. */
+:root{
+  --paper:#F7F5F0; --sheet:#FFFFFF; --ink:#1A2233; --pencil:#5B6272; --line:#E7E2D8;
+  --mark:#13795B; --mark-soft:#E3F3EC; --wrong:#C23B4C; --wrong-soft:#FBE9EB; --gold:#8F5F00;
+  --accent:#1F4FBF; --accent-soft:#E9EFFB; --accent-ink:#FFFFFF; --hero:#13223F;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0E1320; --sheet:#161D2B; --ink:#E5E8EE; --pencil:#9AA2B3; --line:#273041;
+    --mark:#46C29A; --mark-soft:#12302A; --wrong:#F07C8A; --wrong-soft:#3A1C23; --gold:#E2B45C;
+    --accent:#82A6FF; --accent-soft:#1B2846; --accent-ink:#0F141F; --hero:#0B1426;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0E1320; --sheet:#161D2B; --ink:#E5E8EE; --pencil:#9AA2B3; --line:#273041;
+  --mark:#46C29A; --mark-soft:#12302A; --wrong:#F07C8A; --wrong-soft:#3A1C23; --gold:#E2B45C;
+  --accent:#82A6FF; --accent-soft:#1B2846; --accent-ink:#0F141F; --hero:#0B1426;
+}
+
+/* Top line: the site name, back to the folder, light or dark */
+header.top{padding-top:12px}
+.look-top{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap;margin-bottom:18px}
+.look-brand{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:700;font-size:1.1rem;color:var(--ink);text-decoration:none}
+.look-brand i{font-style:normal;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;font-size:.9rem;color:#fff;background:var(--hero);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+.look-brand b{color:var(--accent)}
+.home-link{display:inline-flex;align-items:center;min-height:44px;margin:0;color:var(--accent)}
+.home-link:hover{text-decoration:underline}
+.look-theme{margin-left:auto;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:none;cursor:pointer}
+.day{color:var(--accent)}
+
+/* Bar: buttons like the site, and a line that fills with your answers */
+.bar{box-shadow:0 4px 18px rgba(16,24,40,.05)}
+.btn{min-height:42px;border-color:var(--line);border-radius:8px;background:var(--sheet)}
+.btn:hover:not(:disabled){border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.armed{background:var(--wrong);border-color:var(--wrong);color:var(--sheet)}
+.look-line{position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--line)}
+.look-line i{display:block;width:0;height:100%;background:var(--accent);transition:width .25s ease}
+
+/* Answers: clear cards that are easy to tap */
+.opts{gap:8px}
+.opt{align-items:center;min-height:46px;padding:9px 12px;background:var(--sheet);border:1.5px solid var(--line);border-radius:10px}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt.sel{background:var(--accent-soft);border-color:var(--accent)}
+.opt.sel .bub{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.letters .opt{min-height:44px}
+.passage,.gloss,.notice,.sheet{border-radius:12px}
+.notice{border-left-color:var(--accent)}
+.gloss{padding:0 14px}
+.gloss[open]{padding-bottom:10px}
+.gloss summary{padding:11px 0;color:var(--accent)}
+.result{border:2px solid var(--mark);border-radius:16px}
+
+/* Answer sheet */
+.grid{grid-template-columns:repeat(10,minmax(0,1fr))}
+.cell{font-size:.75rem;border-radius:7px;color:var(--ink)}
+.cell:hover{border-color:var(--accent)}
+.cell.ans{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.grid-label{font-size:.8rem;font-weight:600}
+.look-tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.look-close{display:none}
+
+@media (max-width:1000px){
+  /* The answer sheet slides up from the bottom, so it opens where you are in the paper */
+  aside{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:20;max-height:72vh;overflow:auto;overscroll-behavior:contain;background:var(--sheet);border-radius:18px 18px 0 0;box-shadow:0 -12px 40px rgba(16,24,40,.28);padding-bottom:env(safe-area-inset-bottom,0px)}
+  .sheet{border:0;padding:16px 18px 20px;max-width:760px;margin:0 auto;position:relative}
+  .sheet h3{font-size:1.15rem}
+  .look-close{display:grid;place-items:center;position:absolute;top:10px;right:12px;width:44px;height:44px;border:0;border-radius:50%;background:var(--paper);font-size:1.1rem;cursor:pointer}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:6px}
+  .cell{aspect-ratio:auto;min-height:42px;font-size:.9rem;font-weight:600}
+}
+@media (max-width:620px){
+  header.top{padding:8px 16px 4px}
+  .look-top{gap:0 14px;margin-bottom:12px}
+  .home-link{order:3;width:100%}
+  .paper-head{gap:12px}
+  .day{font-size:2.3rem}
+  .day small{text-align:left;margin-top:6px}
+  .bar-in{gap:8px;padding:8px 12px 11px;flex-wrap:nowrap}
+  .bar-in:has(.armed){flex-wrap:wrap}
+  .clock{font-size:1.05rem;min-width:0}
+  .count{font-size:.82rem;white-space:nowrap}
+  .bar .btn{padding:7px 12px}
+  .wrap{padding:14px 16px 80px}
+}

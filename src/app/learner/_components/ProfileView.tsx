@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Performance } from "@/lib/performance";
 import { aboutLine, facebookUrl, showPhoneNumber, telegramUrl } from "@/lib/profile";
 import { initial } from "@/lib/name";
+import { EmptyState } from "@/components/EmptyState";
 import { Icon } from "@/components/Icon";
 import styles from "./profile.module.css";
 
@@ -17,7 +18,7 @@ const ACTIVE = { today: "Active today", week: "Active this week", earlier: "Not 
 
 export function ProfileView({ data, levels }: { data: LearnerAnswer; levels: LevelTotal[] }) {
   const u = data.learner;
-  if (!u) return <div className="card"><p style={{ margin: 0 }}>This profile is private or does not exist. <Link href="/leaders">See the top learners</Link></p></div>;
+  if (!u) return <EmptyState as="h1" icon="rank" title="Profile not found" actions={[["See the top learners", "/leaders"]]}><p>This profile is private or does not exist.</p></EmptyState>;
   const { performance: p, contact: c } = u;
   const since = new Date(u.joined).toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "Asia/Phnom_Penh" });
   const external = { target: "_blank", rel: "noopener noreferrer nofollow" };

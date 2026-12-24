@@ -9,6 +9,7 @@ import { recordAnswer } from "@/lib/progress/xp";
 import { findMistakes, markFixed, type Mistake, type ReviewUnit } from "@/lib/review";
 import { QuestionCard, LETTERS } from "@/components/QuestionCard";
 import { Html } from "@/components/Html";
+import { EmptyState } from "@/components/EmptyState";
 import styles from "./review.module.css";
 
 type LevelRef = { slug: LevelSlug; id: string; name: string };
@@ -32,7 +33,14 @@ export function ReviewMistakes({ levels, load = fetchUnits, store: injected }: {
 
   if (!found) return <p className={styles.note}>Loading your mistakes…</p>;
   const all = found.flatMap((f) => f.mistakes);
-  if (!all.length) return <p className={styles.empty}>No mistakes to review. Every wrong answer in a lesson comes here, so you can try it again later. <Link href="/#course">Go to your course →</Link></p>;
+  if (!all.length) {
+    return (
+      <EmptyState icon="review" title="No mistakes to review" actions={[["Go to your course", "/#course"], ["Take a practice paper", "/#papers"]]}>
+        <p>When you answer a question wrong in a lesson, it comes here. Try it again, and a right answer takes it off the list.</p>
+        <p lang="km">សំណួរដែលអ្នកឆ្លើយខុស នឹងមកនៅទីនេះ។</p>
+      </EmptyState>
+    );
+  }
 
   const count = (k: keyof typeof KIND) => all.filter((m) => m.unit.kind === k).length;
   let n = 0;

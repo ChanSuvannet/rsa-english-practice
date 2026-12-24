@@ -5,6 +5,8 @@ import type { ProgressStore } from "@/lib/progress/store";
 import { useStore } from "@/lib/progress/useStore";
 import styles from "./home.module.css";
 import { Icon } from "@/components/Icon";
+import { testParts } from "@/lib/testParts";
+import { SetSide } from "./SetSide";
 
 type PaperRecord = { score?: [number, number, number, number]; answers?: Record<string, number> };
 
@@ -79,5 +81,18 @@ export function PaperRoad({ papers, store: injected }: { papers: Paper[]; store?
         );
       })}
     </ol>
+  );
+}
+
+/** One folder's page: the road of papers with the learner's progress beside it. */
+export function PaperSet({ papers, store: injected }: { papers: Paper[]; store?: ProgressStore }) {
+  const store = useStore(injected);
+  const scores = papers.map((p) => store?.get<PaperRecord>(p.key)?.score?.[0]).filter((n): n is number => typeof n === "number");
+  return (
+    <div className={styles.set}>
+      <PaperRoad papers={papers} store={injected} />
+      <SetSide taken={scores.length} total={papers.length} best={scores.length ? Math.max(...scores) : null} max={100} minutes={90}
+        parts={testParts(40, 30, 30, ["Gaps and mistakes to find", "Words in sentences and meanings", "Passages and summary sentences"])} />
+    </div>
   );
 }

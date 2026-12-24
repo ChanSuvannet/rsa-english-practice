@@ -2,7 +2,7 @@
 .card { position: relative; z-index: 1; background: var(--sheet); color: var(--ink); border-radius: 18px; padding: 18px 20px 16px;
   box-shadow: 0 24px 60px rgba(4, 10, 24, .45), 0 2px 6px rgba(4, 10, 24, .2); border: 1px solid rgba(255, 255, 255, .08); }
 .head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-.live { display: inline-flex; align-items: center; gap: 8px; font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
+.live { display: inline-flex; align-items: center; gap: 8px; font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
 .live i { width: 8px; height: 8px; border-radius: 50%; background: var(--mark); box-shadow: 0 0 0 0 color-mix(in srgb, var(--mark) 60%, transparent);
   animation: pulse 2s infinite; }
 @keyframes pulse { 70% { box-shadow: 0 0 0 8px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
@@ -33,7 +33,7 @@
 .hint { font-size: .85rem; color: var(--pencil); }
 .next { border: 0; background: var(--accent); color: var(--accent-ink); font-weight: 700; padding: 8px 14px; border-radius: 9px; cursor: pointer; }
 .next:hover { filter: brightness(1.08); }
-.lesson { font-size: .85rem; font-weight: 600; color: var(--accent); }
+.lesson { display: inline-flex; align-items: center; min-height: 40px; font-size: .85rem; font-weight: 600; color: var(--accent); }
 
 /* Little floating labels around the card */
 .float { position: absolute; z-index: 2; display: inline-flex; gap: 8px; align-items: center; padding: 7px 12px; border-radius: 12px; font-size: .82rem; white-space: nowrap;

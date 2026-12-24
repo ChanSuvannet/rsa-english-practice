@@ -43,6 +43,9 @@ All course content is JSON in the repo (pages read only the JSON; `npm run db:se
 - `public/papers/` – the practice papers (static HTML), grouped by year in `data/papers.json`.
   `data/day-08.example.js`,
   `template/head.html`, `template/tail.html`, `scripts/new_day.py`, `scripts/check.js` build them.
+  Their look and phone behaviour are shared: change `public/paper-look.css` and `public/paper-look.js`, never the papers.
+- `src/components/TestPaper.tsx` – start screen, test bar with the question finder, and marked answers for every
+  test (level exam, scholarship, placement). `src/components/EmptyState.tsx` – pages with nothing to show yet.
 - `tests/` – Vitest tests, including `tests/data.test.ts`, which checks every content rule.
 
 ## Accounts (username / phone / email + password, Neon Postgres)

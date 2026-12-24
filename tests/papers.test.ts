@@ -1,4 +1,4 @@
-// The 9 practice papers must stay byte-identical and keep their saved-progress keys.
+// The 9 practice papers must stay byte-identical (except for the line that loads the shared look) and keep their saved-progress keys.
 import { describe, it, expect } from "vitest";
 import { execFileSync, spawnSync } from "node:child_process";
 import { readFileSync, readdirSync } from "node:fs";
@@ -19,9 +19,11 @@ describe("practice papers", () => {
   const rename = (s: string) => s
     .replace(/<title>Example Exam Day (\d+)/, "<title>Practice Paper $1")
     .replace(/<div class="day">Day (\d+)<small>of 30/, '<div class="day">Practice $1<small>2026');
-  it.each(files)("%s is identical to the published paper except for its name", (f) => {
+  // One line in the head loads the shared look (public/paper-look.css and .js), see tests/paper-look.test.ts.
+  const LOOK = '<link rel="stylesheet" href="/paper-look.css"><script src="/paper-look.js"></script>\n';
+  it.each(files)("%s is identical to the published paper except for its name and look", (f) => {
     const before = rename(execFileSync("git", ["show", `${ORIGINAL}:papers/${f}`], { cwd: ROOT }).toString("utf8"));
-    expect(readFileSync(path.join(DIR, f), "utf8")).toBe(before);
+    expect(readFileSync(path.join(DIR, f), "utf8").replace(LOOK, "")).toBe(before);
   });
 
   it.each(files)("%s keeps its storage key", (f) => {

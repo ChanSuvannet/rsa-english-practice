@@ -4,6 +4,8 @@ import type { ExamQuestion } from "@/lib/exam";
 
 export const SCHOLARSHIP_SIZE = 50;
 export const SCHOLARSHIP_MINUTES = 60;
+/** What each part of a test is: grammar, vocabulary, reading. */
+export const SCHOLARSHIP_PARTS: [string, string, string] = ["From B1 to C1, five of each level", "Academic and formal words", "Two academic passages, 10 questions each"];
 export const scholarshipKey = (id: string) => `rsa-scholarship-${id}`;
 export const scholarshipHref = (t: { id: string; year: number }) => `/scholarship/${t.year}/${t.id}`;
 

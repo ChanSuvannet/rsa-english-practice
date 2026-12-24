@@ -5,6 +5,7 @@
   --gold: #8F5F00; --gold-soft: #FBF3E1; --hero: #13223F; --lock: #A0A6B4; --sun: #E3A72F;
   --accent: #1F4FBF; --accent-soft: #E9EFFB; --accent-ink: #FFFFFF;
   --saffron: #C98A1B; --lotus: #B4506C; --jade: #2C8A6E; --sky: #3A6FCF;
+  --jade-ink: #1F7159; --sky-ink: #2C5BB5; --saffron-ink: #855400; --lotus-ink: #9C3B5A;
   --shadow: 0 1px 2px rgba(20, 33, 61, .05), 0 2px 8px rgba(20, 33, 61, .04);
   --shadow-up: 0 2px 4px rgba(20, 33, 61, .06), 0 10px 24px rgba(20, 33, 61, .09);
   --serif: var(--font-literata), Georgia, "Times New Roman", serif;
@@ -19,6 +20,7 @@
   --mark: #46C29A; --mark-soft: #12302A; --wrong: #F07C8A; --wrong-soft: #3A1C23;
   --gold: #E2B45C; --gold-soft: #2F2715; --hero: #0B1426; --lock: #5E6678; --sun: #E9B54A;
   --accent: #82A6FF; --accent-soft: #1B2846; --accent-ink: #0F141F;
+  --jade-ink: #5FC7A5; --sky-ink: #8AB0FF; --saffron-ink: #E9B45A; --lotus-ink: #EE93AE;
   --shadow: 0 1px 2px rgba(0, 0, 0, .3);
   --shadow-up: 0 8px 24px rgba(0, 0, 0, .35);
   color-scheme: dark;
@@ -29,17 +31,21 @@
   --mark: #46C29A; --mark-soft: #12302A; --wrong: #F07C8A; --wrong-soft: #3A1C23;
   --gold: #E2B45C; --gold-soft: #2F2715; --hero: #0B1426; --lock: #5E6678; --sun: #E9B54A;
   --accent: #82A6FF; --accent-soft: #1B2846; --accent-ink: #0F141F;
+  --jade-ink: #5FC7A5; --sky-ink: #8AB0FF; --saffron-ink: #E9B45A; --lotus-ink: #EE93AE;
   --shadow: 0 1px 2px rgba(0, 0, 0, .3);
   --shadow-up: 0 8px 24px rgba(0, 0, 0, .35);
   color-scheme: dark;
   }
 }
-/* Level colours */
-.lv-b1 { --lv: var(--jade); } .lv-b2 { --lv: var(--sky); } .lv-c1 { --lv: var(--saffron); } .lv-c2 { --lv: var(--lotus); }
+/* Level colours: --lv for lines and shapes, --lv-deep behind white letters, --lv-text for letters on the page */
+.lv-b1 { --lv: var(--jade); --lv-deep: #1F7159; --lv-text: var(--jade-ink); }
+.lv-b2 { --lv: var(--sky); --lv-deep: #2C5BB5; --lv-text: var(--sky-ink); }
+.lv-c1 { --lv: var(--saffron); --lv-deep: #855400; --lv-text: var(--saffron-ink); }
+.lv-c2 { --lv: var(--lotus); --lv-deep: #9C3B5A; --lv-text: var(--lotus-ink); }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-padding-top: 72px; }
 body {
-  margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans);
+  margin: 0; min-height: 100vh; min-height: 100dvh; background: var(--paper); color: var(--ink); font-family: var(--sans);
   font-size: 16px; line-height: 1.55; padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 a { color: var(--mark); }
@@ -49,7 +55,7 @@ button { font: inherit; color: inherit; }
 h1, h2 { font-family: var(--display); font-weight: 700; line-height: 1.18; letter-spacing: -.01em; }
 h3 { font-family: var(--sans); font-weight: 700; line-height: 1.25; }
 /* Section label above a heading: "01 · Your study desk" */
-.eyebrow { display: flex; align-items: center; gap: 10px; margin: 52px 0 2px; font-size: .74rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
+.eyebrow { display: flex; align-items: center; gap: 10px; margin: 52px 0 2px; font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
 .eyebrow::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 .eyebrow + h2 { margin-top: 4px !important; }
 /* Cards that are links lift a little on hover */
@@ -59,6 +65,10 @@ h3 { font-family: var(--sans); font-weight: 700; line-height: 1.25; }
 .wrap { max-width: 1040px; margin: 0 auto; padding: 0 18px; }
 .narrow { max-width: 780px; margin: 0 auto; padding: 0 18px; }
 .muted { color: var(--pencil); }
+/* "← Back" line at the top of a page */
+.back { margin: 10px 0 2px; }
+.back a { display: inline-flex; align-items: center; min-height: 40px; font-weight: 600; text-decoration: none; }
+.back a:hover { text-decoration: underline; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1.5px solid var(--line);
   background: var(--sheet); color: var(--ink); border-radius: 8px; padding: 10px 18px; font-weight: 600;

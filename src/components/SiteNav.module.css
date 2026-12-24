@@ -14,7 +14,7 @@
 .backdrop { position: fixed; inset: 60px 0 0; background: rgba(8, 14, 30, .5); z-index: 19; }
 .menu { position: fixed; top: 60px; right: 0; z-index: 20; width: min(100%, 400px); max-height: calc(100vh - 60px); max-height: calc(100dvh - 60px); overflow-y: auto; overscroll-behavior: contain;
   padding: 14px 18px calc(24px + env(safe-area-inset-bottom, 0px)); background: var(--sheet); border-bottom: 1px solid var(--line); border-left: 1px solid var(--line); box-shadow: var(--shadow-up); }
-.label { margin: 8px 0; font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--pencil); }
+.label { margin: 8px 0; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--pencil); }
 .levels { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 14px; }
 .levels a { display: grid; place-items: center; min-height: 48px; border-radius: 12px; font-family: var(--serif); font-weight: 700; font-size: 1.1rem; text-decoration: none; color: var(--ink);
   background: color-mix(in srgb, var(--lv) 18%, var(--sheet)); border: 1px solid color-mix(in srgb, var(--lv) 50%, var(--line)); }

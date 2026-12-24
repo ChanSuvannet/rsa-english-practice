@@ -2,7 +2,7 @@
 .head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline; }
 .count { font-weight: 700; font-size: .85rem; letter-spacing: .05em; color: var(--pencil); text-transform: uppercase; }
 .dots { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 4px; }
-.dot { width: 2rem; height: 2rem; border-radius: 6px; border: 1px solid var(--line); background: var(--paper); font-size: .78rem; font-weight: 700; color: var(--pencil); cursor: pointer; }
+.dot { width: 2.5rem; height: 2.5rem; border-radius: 6px; border: 1px solid var(--line); background: var(--paper); font-size: .78rem; font-weight: 700; color: var(--pencil); cursor: pointer; }
 .dot:hover { border-color: var(--accent); }
 .cur { border-color: var(--accent); color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
 .ok { background: var(--mark); border-color: var(--mark); color: var(--sheet); }

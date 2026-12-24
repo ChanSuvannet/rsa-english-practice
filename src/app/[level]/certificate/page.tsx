@@ -24,8 +24,8 @@ export default async function CertificatePage({ params }: Params) {
   };
   return (
     <main className="wrap cert-page">
-      <p className="no-print" style={{ margin: "18px 0 6px" }}>
-        <Link href={`/${level.slug}`} style={{ fontWeight: 600, textDecoration: "none" }}>← {level.id} {level.name}</Link>
+      <p className="back no-print">
+        <Link href={`/${level.slug}`}>← {level.id} {level.name}</Link>
       </p>
       <h1 className="no-print" style={{ fontSize: "clamp(1.7rem,5vw,2.3rem)", margin: "0 0 4px" }}>{level.id} certificate</h1>
       <CertificateView level={level} counts={counts} />

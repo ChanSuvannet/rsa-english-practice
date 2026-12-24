@@ -7,6 +7,7 @@ import { useStore } from "@/lib/progress/useStore";
 import { PLACEMENT_KEY, PLACEMENT_PER_LEVEL, placementAdvice, type PlacementAction, type PlacementItem, type PlacementRecord } from "@/lib/placement";
 import { QuestionCard } from "@/components/QuestionCard";
 import { ProgressBar } from "@/components/ProgressBar";
+import { TestBar } from "@/components/TestPaper";
 import styles from "./placement.module.css";
 
 const NEXT: Record<PlacementAction, [string, string][]> = {
@@ -20,6 +21,7 @@ export function PlacementTest({ items, store: injected }: { items: PlacementItem
   const [answers, setAnswers] = useState<Record<number, number>>({});
   const [result, setResult] = useState<PlacementRecord | null>(null);
   const [checked, setChecked] = useState(false);
+  const [armed, setArmed] = useState(false); // pressed "See my level" with empty questions: ask again
 
   useEffect(() => {
     if (!store) return;
@@ -32,6 +34,8 @@ export function PlacementTest({ items, store: injected }: { items: PlacementItem
   const score = (lv: "b1" | "b2") => items.reduce((s, q, i) => s + (q.level === lv && answers[i + 1] === q.answer ? 1 : 0), 0);
 
   const submit = () => {
+    if (answered < items.length && !armed) { setArmed(true); return; }
+    setArmed(false);
     const b1 = score("b1"), b2 = score("b2");
     const rec: PlacementRecord = { at: Date.now(), b1, b2, action: placementAdvice(b1, b2).action };
     store?.set(PLACEMENT_KEY, rec);
@@ -82,14 +86,14 @@ export function PlacementTest({ items, store: injected }: { items: PlacementItem
           <div key={i}>
             {i === 0 && <h2 className={styles.h2}>Part 1 · B1</h2>}
             {i === PLACEMENT_PER_LEVEL && <h2 className={styles.h2}>Part 2 · B2</h2>}
-            <QuestionCard n={i + 1} question={q} chosen={answers[i + 1]} reveal={false} locked={false} onChoose={(k) => setAnswers((a) => ({ ...a, [i + 1]: k }))} />
+            <QuestionCard n={i + 1} question={q} chosen={answers[i + 1]} reveal={false} locked={false} onChoose={(k) => { setArmed(false); setAnswers((a) => ({ ...a, [i + 1]: k })); }} />
           </div>
         ))}
       </section>
-      <div className={styles.bar}>
-        <span>{answered} / {items.length} answered</span>
-        <button type="button" className="btn primary" onClick={submit} disabled={answered === 0}>See my level</button>
-      </div>
+      <TestBar
+        place="bottom" groups={(["b1", "b2"] as const).map((lv, k) => ({ title: `Part ${k + 1} · ${lv.toUpperCase()}`, items: items.map((q, i) => ({ n: i + 1, level: q.level, answered: answers[i + 1] !== undefined })).filter((q) => q.level === lv) }))}
+        submitLabel={armed ? `${items.length - answered} empty – tap again` : "See my level"} armed={armed} disabled={answered === 0} onSubmit={submit}
+      />
     </>
   );
 }

@@ -11,7 +11,7 @@ export default async function LearnerPage() {
   const levels = await Promise.all((await getLevels()).map(async (l) => ({ level: l.id, name: l.name, lessons: (await levelSummary(l)).units.length })));
   return (
     <main className="narrow" style={{ paddingBottom: 48 }}>
-      <p style={{ margin: "18px 0 12px" }}><Link href="/leaders" style={{ fontWeight: 600, textDecoration: "none" }}>← Top learners</Link></p>
+      <p className="back"><Link href="/leaders">← Top learners</Link></p>
       <Suspense fallback={<p className="muted">Loading…</p>}><LearnerProfile levels={levels} /></Suspense>
     </main>
   );

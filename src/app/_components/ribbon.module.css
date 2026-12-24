@@ -4,7 +4,7 @@
 .ribbon:hover .track { animation-play-state: paused; }
 .track li { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px 6px 6px; border-radius: 999px; background: var(--paper);
   border: 1px solid var(--line); white-space: nowrap; font-size: .9rem; }
-.lv { display: inline-grid; place-items: center; height: 22px; padding: 0 7px; border-radius: 999px; font-size: .68rem; font-weight: 700; color: #fff; background: var(--lv); }
+.lv { display: inline-grid; place-items: center; height: 22px; padding: 0 7px; border-radius: 999px; font-size: .75rem; font-weight: 700; color: #fff; background: var(--lv-deep); }
 .track b { font-family: var(--serif); font-weight: 700; }
 .km { color: var(--pencil); font-size: .88rem; line-height: 1.3 !important; }
 @keyframes slide { to { transform: translateX(calc(-50% - 6px)); } }

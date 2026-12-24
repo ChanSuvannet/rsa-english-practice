@@ -5,9 +5,9 @@ import type { ScholarshipTest } from "@/types/content";
 import type { ProgressStore } from "@/lib/progress/store";
 import { useStore } from "@/lib/progress/useStore";
 import { scoreExam, type ExamQuestion, type Section } from "@/lib/exam";
-import { SCHOLARSHIP_MINUTES, scholarshipBand, scholarshipKey, scholarshipQuestions, type ScholarshipRecord } from "@/lib/scholarship";
-import { QuestionCard } from "@/components/QuestionCard";
-import { Html } from "@/components/Html";
+import { SCHOLARSHIP_MINUTES, SCHOLARSHIP_PARTS, scholarshipBand, scholarshipKey, scholarshipQuestions, type ScholarshipRecord } from "@/lib/scholarship";
+import { testParts } from "@/lib/testParts";
+import { questionGroups, TestAnswers, TestBar, TestIntro, TestQuestions } from "@/components/TestPaper";
 import styles from "../../[level]/exam/_components/exam.module.css";
 
 const SECTION: Record<Section, string> = { grammar: "Grammar", vocabulary: "Vocabulary", reading: "Reading" };
@@ -57,16 +57,22 @@ export function ScholarshipRunner({ test, store: injected }: { test: Scholarship
 
   if (!running && !result) {
     return (
-      <div className={styles.intro}>
-        <p>{items.length} hard questions: 15 grammar (B1 to C1), 15 vocabulary and 2 academic reading passages with 10 questions each. Every option looks possible – read carefully. You see your answers marked only after you submit.</p>
-        <ul>
-          <li>Time: about {SCHOLARSHIP_MINUTES} minutes (the clock is a guide, not a limit).</li>
-          <li>80% or more is a strong, scholarship-ready result.</li>
-          <li>Your answers are saved as you go – you can close the page and come back.</li>
-        </ul>
+      <TestIntro
+        facts={[
+          { icon: "exam", value: String(items.length), label: "hard questions" },
+          { icon: "clock", value: String(SCHOLARSHIP_MINUTES), label: "minutes" },
+          { icon: "trophy", value: "80%", label: "scholarship-ready" },
+        ]}
+        parts={testParts(test.grammar.length, test.vocabulary.length, test.reading.reduce((n, p) => n + p.questions.length, 0), SCHOLARSHIP_PARTS)}
+        notes={[
+          "Every option looks possible, so read carefully.",
+          "The clock is a guide, not a limit. You see your answers marked only after you submit.",
+          "Your answers are saved as you go – you can close the page and come back.",
+        ]}
+      >
         {typeof rec.best === "number" && <p>Your best so far: <b>{rec.best} / {items.length}</b></p>}
         {items.length === 0 ? <p><b>This test is being written.</b></p> : <button type="button" className="btn primary" onClick={start}>Start the test</button>}
-      </div>
+      </TestIntro>
     );
   }
 
@@ -92,46 +98,20 @@ export function ScholarshipRunner({ test, store: injected }: { test: Scholarship
           )}
           <button type="button" className="btn primary" onClick={start}>Take the test again</button>
         </div>
-        <h2 className={styles.h2}>Your answers, with explanations</h2>
-        <Questions items={items} answers={answers} reveal onChoose={() => {}} />
+        <TestAnswers items={items} answers={answers} title="Your answers, with explanations" />
       </>
     );
   }
 
   const elapsed = now ? Math.max(0, Math.floor((now - (rec.startedAt ?? now)) / 1000)) : 0;
-  const left = SCHOLARSHIP_MINUTES * 60 - elapsed;
-  const mm = Math.floor(Math.abs(left) / 60), ss = Math.abs(left) % 60;
-  const submitLabel = armed ? `${unanswered} unanswered – tap again to submit` : "Submit answers";
+  const submitLabel = armed ? `${unanswered} unanswered – tap again to submit` : <>Submit<span className={styles.wide}> answers</span></>;
   return (
     <>
-      <div className={styles.bar}>
-        <span className={`${styles.clock} ${left < 300 ? styles.low : ""}`} title="Time remaining (a guide, not a limit)">{left < 0 ? "+" : ""}{String(mm).padStart(2, "0")}:{String(ss).padStart(2, "0")}</span>
-        <span className="muted">{items.length - unanswered} / {items.length} answered</span>
-        <span style={{ flex: 1 }} />
-        <button type="button" className={`btn ${armed ? "armed" : "primary"}`} onClick={submit}>{submitLabel}</button>
-      </div>
-      <Questions items={items} answers={answers} reveal={false} onChoose={choose} />
+      <TestBar clock={{ left: SCHOLARSHIP_MINUTES * 60 - elapsed, low: 300 }} groups={questionGroups(items, answers)} submitLabel={submitLabel} armed={armed} onSubmit={submit} />
+      <TestQuestions items={items} answers={answers} reveal={false} onChoose={choose} />
       <div style={{ marginTop: 24 }}>
-        <button type="button" className={`btn ${armed ? "armed" : "primary"}`} onClick={submit}>{submitLabel}</button>
+        <button type="button" className={`btn ${armed ? "armed" : "primary"}`} onClick={submit}>{armed ? `${unanswered} unanswered – tap again to submit` : "Submit answers"}</button>
       </div>
     </>
-  );
-}
-
-function Questions({ items, answers, reveal, onChoose }: { items: ExamQuestion[]; answers: Record<string, number>; reveal: boolean; onChoose: (q: ExamQuestion, k: number) => void }) {
-  return (
-    <div>
-      {items.map((q, i) => {
-        const newSection = i === 0 || items[i - 1].section !== q.section;
-        const newPassage = q.passage && (i === 0 || items[i - 1].passage?.id !== q.passage.id);
-        return (
-          <div key={q.key}>
-            {newSection && <h2 className={styles.h2}>{SECTION[q.section]}</h2>}
-            {newPassage && q.passage && <Html className={styles.passage} html={q.passage.passage} />}
-            <QuestionCard n={q.n} question={q.question} chosen={answers[q.key]} reveal={reveal} locked={reveal} onChoose={(k) => onChoose(q, k)} />
-          </div>
-        );
-      })}
-    </div>
   );
 }

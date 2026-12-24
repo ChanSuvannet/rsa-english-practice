@@ -3,8 +3,10 @@
 import Link from "next/link";
 import type { ProgressStore } from "@/lib/progress/store";
 import { useStore } from "@/lib/progress/useStore";
-import { SCHOLARSHIP_MINUTES, SCHOLARSHIP_SIZE, scholarshipHref, scholarshipKey, scholarshipStatus, type ScholarshipRecord } from "@/lib/scholarship";
+import { SCHOLARSHIP_MINUTES, SCHOLARSHIP_PARTS, SCHOLARSHIP_SIZE, scholarshipHref, scholarshipKey, scholarshipStatus, type ScholarshipRecord } from "@/lib/scholarship";
 import { Icon } from "@/components/Icon";
+import { testParts } from "@/lib/testParts";
+import { SetSide } from "./SetSide";
 import styles from "./home.module.css";
 
 type TestRef = { id: string; title: string; year: number };
@@ -53,5 +55,18 @@ export function ScholarshipRoad({ tests, store: injected }: { tests: TestRef[]; 
         );
       })}
     </ol>
+  );
+}
+
+/** One year's page: the road of tests with the learner's progress beside it. */
+export function ScholarshipSet({ tests, store: injected }: { tests: TestRef[]; store?: ProgressStore }) {
+  const store = useStore(injected);
+  const done = tests.map((t) => rec(store, t.id)).filter(taken);
+  return (
+    <div className={styles.set}>
+      <ScholarshipRoad tests={tests} store={injected} />
+      <SetSide taken={done.length} total={tests.length} best={done.length ? Math.max(...done.map((r) => r?.best ?? 0)) : null}
+        max={SCHOLARSHIP_SIZE} minutes={SCHOLARSHIP_MINUTES} parts={testParts(15, 15, 20, SCHOLARSHIP_PARTS)} />
+    </div>
   );
 }

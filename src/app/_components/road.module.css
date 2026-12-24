@@ -3,7 +3,7 @@
     radial-gradient(50% 80% at 100% 0%, rgba(227, 167, 47, .18), transparent 70%),
     radial-gradient(50% 90% at 0% 100%, rgba(58, 111, 207, .28), transparent 70%), var(--hero); }
 .head { max-width: 560px; }
-.kicker { font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #F3D28C; }
+.kicker { font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #F3D28C; }
 .head h2 { margin: 4px 0 6px; color: #fff; font-size: clamp(1.4rem, 3.2vw, 1.8rem); }
 .head p { margin: 0; color: rgba(255, 255, 255, .75); font-size: .94rem; }
 
@@ -15,7 +15,7 @@
 .stops { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0 0 30px; height: 270px; }
 .stop { position: absolute; transform: translate(-50%, -28px); display: grid; justify-items: center; text-align: center; width: 150px; }
 .badge { width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 1.05rem; color: #fff; text-decoration: none;
-  background: var(--lv, var(--sun)); box-shadow: 0 0 0 6px var(--hero), 0 0 0 8px rgba(255, 255, 255, .18), 0 10px 24px rgba(0, 0, 0, .35);
+  background: var(--lv-deep, var(--sun)); box-shadow: 0 0 0 6px var(--hero), 0 0 0 8px rgba(255, 255, 255, .18), 0 10px 24px rgba(0, 0, 0, .35);
   transition: transform .15s ease; }
 .badge:hover { transform: scale(1.08); }
 .label { display: grid; margin-top: 12px; line-height: 1.3; }
@@ -26,7 +26,7 @@
 .done .badge { background: var(--mark); }
 .now .badge { box-shadow: 0 0 0 6px var(--hero), 0 0 0 9px var(--sun), 0 10px 24px rgba(0, 0, 0, .35); }
 .goal .badge { width: 64px; height: 64px; background: var(--sun); color: #1A1406; }
-.pin { position: absolute; bottom: calc(100% - 18px); transform: translateY(-14px); white-space: nowrap; font-size: .72rem; font-weight: 700;
+.pin { position: absolute; bottom: calc(100% - 18px); transform: translateY(-14px); white-space: nowrap; font-size: .75rem; font-weight: 700;
   background: var(--sun); color: #1A1406; padding: 4px 10px; border-radius: 999px; animation: hop 2.4s ease-in-out infinite; }
 .pin::after { content: ""; position: absolute; left: 50%; top: 100%; margin-left: -5px; border: 5px solid transparent; border-top-color: var(--sun); }
 @keyframes hop { 50% { translate: 0 -5px; } }

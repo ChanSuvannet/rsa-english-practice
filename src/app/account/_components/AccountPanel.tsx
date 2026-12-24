@@ -7,6 +7,7 @@ import { streakDays } from "@/lib/progress/streak";
 import { readXp } from "@/lib/progress/xp";
 import { PASSWORD_MIN, SEXES } from "@/lib/signup";
 import { Avatar } from "@/components/AccountButton";
+import { EmptyState } from "@/components/EmptyState";
 import { EditProfile } from "./EditProfile";
 import { HideName } from "./HideName";
 import { aboutLine, facebookUrl, showPhoneNumber, telegramUrl } from "@/lib/profile";
@@ -66,15 +67,9 @@ export function AccountPanel() {
   const { me } = state;
   if (!me) {
     return (
-      <div className="card">
-        <p>You are not logged in. Your progress is saved in this browser only.</p>
-        {state.enabled && (
-          <div className={styles.row}>
-            <Link className="btn primary" href="/login?next=/account">Log in</Link>
-            <Link className="btn" href="/login?mode=signup">Sign up</Link>
-          </div>
-        )}
-      </div>
+      <EmptyState icon="lock" title="You are not logged in" actions={state.enabled ? [["Log in", "/login?next=/account"], ["Sign up free", "/login?mode=signup"]] : []}>
+        <p>Your progress is saved in this browser only. With a free account you can continue on any phone or computer.</p>
+      </EmptyState>
     );
   }
 

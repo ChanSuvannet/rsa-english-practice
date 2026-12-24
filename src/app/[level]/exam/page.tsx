@@ -27,7 +27,7 @@ export default async function ExamPage({ params }: Params) {
   for (const p of await getPassages(slug)) links.skills[p.skill] ??= `/${slug}/reading/${p.id}`;
   return (
     <main className="narrow">
-      <p style={{ margin: "18px 0 6px" }}><Link href={`/${slug}`} style={{ fontWeight: 600, textDecoration: "none" }}>← {level.id} {level.name}</Link></p>
+      <p className="back"><Link href={`/${slug}`}>← {level.id} {level.name}</Link></p>
       <h1 style={{ fontSize: "clamp(1.7rem,5vw,2.3rem)", margin: "0 0 12px" }}>{level.id} level exam</h1>
       <ExamRunner level={level} bank={bank} links={links} />
       <ReportLink title={`${level.id} level exam`} />

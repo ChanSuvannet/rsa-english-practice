@@ -1,7 +1,7 @@
 .desk { margin: 36px 0 0; min-height: 420px; }
 .hello { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 14px; margin-bottom: 14px; }
 .h { margin: 0; font-size: 1.5rem; }
-.link { background: none; border: 0; padding: 0; color: var(--accent); font-weight: 600; font-size: .88rem; cursor: pointer; text-decoration: none; align-self: flex-start; }
+.link { display: inline-flex; align-items: center; min-height: 40px; background: none; border: 0; padding: 0; color: var(--accent); font-weight: 600; font-size: .88rem; cursor: pointer; text-decoration: none; align-self: flex-start; }
 .link:hover { text-decoration: underline; }
 .nameForm { display: flex; gap: 8px; align-items: center; }
 .input { font: inherit; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--sheet); color: var(--ink); min-width: 0; }
@@ -15,7 +15,7 @@
 
 .card { background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 .cardHead { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-.lab { display: inline-flex; align-items: center; gap: 8px; font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--pencil); }
+.lab { display: inline-flex; align-items: center; gap: 8px; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--pencil); }
 .meta { font-size: .85rem; color: var(--pencil); }
 .meta b { color: var(--ink); }
 .small { margin: 0; color: var(--pencil); font-size: .9rem; }
@@ -27,14 +27,14 @@
 .bar i { display: block; height: 100%; background: var(--accent); }
 
 .week { list-style: none; margin: 2px 0 0; padding: 0; display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
-.week li { display: grid; justify-items: center; gap: 3px; font-size: .7rem; color: var(--pencil); }
+.week li { display: grid; justify-items: center; gap: 3px; font-size: .75rem; color: var(--pencil); }
 .week i { width: 100%; max-width: 30px; height: 10px; border-radius: 3px; background: var(--line); }
 .some i { background: color-mix(in srgb, var(--accent) 40%, var(--line)); }
 .met i { background: var(--accent); }
 .isToday small { color: var(--ink); font-weight: 700; }
 .goals { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .goals .tiny { margin-right: 2px; }
-.goals button { border: 1px solid var(--line); background: var(--sheet); border-radius: 6px; padding: 4px 10px; font-size: .8rem; font-weight: 600; cursor: pointer; color: var(--pencil); }
+.goals button { min-height: 40px; border: 1px solid var(--line); background: var(--sheet); border-radius: 8px; padding: 4px 10px; font-size: .8rem; font-weight: 600; cursor: pointer; color: var(--pencil); }
 .goals button:hover { border-color: var(--accent); }
 .goals .goalOn { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .dateLab { display: grid; gap: 4px; font-size: .85rem; font-weight: 600; }
@@ -47,12 +47,12 @@
 
 .miles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 4px 16px; }
 .miles li { display: flex; align-items: center; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line); color: var(--pencil); }
-.check { flex: none; width: 1.3rem; height: 1.3rem; border-radius: 50%; border: 1.5px solid var(--line); display: grid; place-items: center; font-size: .7rem; font-weight: 700; }
+.check { flex: none; width: 1.3rem; height: 1.3rem; border-radius: 50%; border: 1.5px solid var(--line); display: grid; place-items: center; font-size: .75rem; font-weight: 700; }
 .has .check { background: var(--mark); border-color: var(--mark); color: #fff; }
 .has { color: var(--ink); }
 .mileText { display: grid; min-width: 0; flex: 1; }
 .mileText b { font-size: .88rem; font-weight: 600; }
-.mileText small { font-size: .74rem; color: var(--pencil); }
-.new { font-style: normal; font-size: .66rem; font-weight: 700; text-transform: uppercase; color: var(--mark); background: var(--mark-soft); border-radius: 4px; padding: 2px 6px; }
+.mileText small { font-size: .75rem; color: var(--pencil); }
+.new { font-style: normal; font-size: .75rem; font-weight: 700; text-transform: uppercase; color: var(--mark); background: var(--mark-soft); border-radius: 4px; padding: 2px 6px; }
 
 .labIco { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }

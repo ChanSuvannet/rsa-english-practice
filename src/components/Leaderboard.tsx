@@ -102,7 +102,7 @@ export function Leaderboard({ limit = 10 }: { limit?: number }) {
   const goal = data ? nextGoal(data.xp) : null;
   return (
     <>
-      <div className={styles.boards}>
+      <div className={`${styles.boards} ${limit <= 3 ? styles.swipe : ""}`}>
         <Board id="xp" icon="flame" title="Most XP" km="ពិន្ទុរៀនច្រើនជាងគេ" note="10 XP for a right answer, 2 XP for trying." limit={limit} goal={["Start a lesson", "/#course"]}
           rows={data?.xp ?? null} value={(r) => <b>{r.xp.toLocaleString("en-US")} XP</b>} detail={(r) => r.title} />
         <Board id="exams" icon="target" title="Best exam scores" km="ពិន្ទុប្រឡងខ្ពស់ជាងគេ" note="The best score in a level exam (150 questions)." limit={limit} goal={["Take a level exam", "/b1/exam"]}

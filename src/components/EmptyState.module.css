@@ -1,0 +1,7 @@
+.box { display: grid; justify-items: center; gap: 8px; margin: 24px 0; padding: 40px 24px; text-align: center; background: var(--sheet); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); }
+.ico { width: 68px; height: 68px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 6px; color: var(--accent); background: var(--accent-soft); box-shadow: 0 0 0 8px color-mix(in srgb, var(--accent-soft) 45%, transparent); }
+.title { margin: 6px 0 0; font-size: clamp(1.4rem, 4vw, 1.8rem); }
+.text { max-width: 52ch; color: var(--pencil); }
+.text p { margin: 0 0 4px; }
+.row { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 12px; }
+@media (max-width: 480px) { .box { padding: 30px 18px; } .row { width: 100%; } .row > * { flex: 1 1 auto; } }

@@ -7,8 +7,8 @@ import type { ProgressStore } from "@/lib/progress/store";
 import { useStore } from "@/lib/progress/useStore";
 import { examKey, type ExamRecord } from "@/lib/progress/keys";
 import { drawExam, resolveDraw, scoreExam, hasPassed, seededRng, EXAM_MINUTES, type ExamQuestion, type Section } from "@/lib/exam";
-import { QuestionCard } from "@/components/QuestionCard";
-import { Html } from "@/components/Html";
+import { testParts } from "@/lib/testParts";
+import { questionGroups, TestAnswers, TestBar, TestIntro, TestQuestions } from "@/components/TestPaper";
 import styles from "./exam.module.css";
 
 export type ExamLinks = { topics: Record<string, string>; words: Record<string, string>; skills: Record<string, string> };
@@ -74,18 +74,26 @@ export function ExamRunner({ level, bank, links, store: injected }: Props) {
   if (!store) return null;
 
   if (!running && !rec.submitted) {
-    const size = Math.min(60, bank.grammar.length) + Math.min(45, bank.vocabulary.length) + bank.reading.slice(0, 5).reduce((s, p) => s + p.questions.length, 0);
+    const counts = [Math.min(60, bank.grammar.length), Math.min(45, bank.vocabulary.length), bank.reading.slice(0, 5).reduce((s, p) => s + p.questions.length, 0)] as const;
+    const size = counts[0] + counts[1] + counts[2];
     return (
-      <div className={styles.intro}>
-        <p>{size} questions drawn at random: Grammar, Vocabulary and Reading, like the real RSA exam. You see your answers marked only after you submit.</p>
-        <ul>
-          <li>Time: about {EXAM_MINUTES} minutes for 150 questions (the clock is a guide, not a limit).</li>
-          <li>Pass mark: 70%. {NEXT[level.id] ? `Passing opens ${NEXT[level.id]}.` : "Passing completes the course."}</li>
-          <li>Your answers are saved as you go – you can close the page and come back.</li>
-        </ul>
+      <TestIntro
+        facts={[
+          { icon: "exam", value: String(size), label: size === 1 ? "question" : "questions" },
+          { icon: "clock", value: String(EXAM_MINUTES), label: "minutes" },
+          { icon: "target", value: `${Math.round(level.passMark * 100)}%`, label: "to pass" },
+        ]}
+        parts={testParts(...counts, ["Fill the gap, like the real RSA exam", "Choose the word that fits", "Short texts with questions"])}
+        notes={[
+          NEXT[level.id] ? `Passing opens ${NEXT[level.id]}. You can try as many times as you like.` : "Passing completes the course. You can try as many times as you like.",
+          "The questions are drawn at random, so each exam is different.",
+          "The clock is a guide, not a limit. You see your answers marked only after you submit.",
+          "Your answers are saved as you go – you can close the page and come back.",
+        ]}
+      >
         {preview}
         {size === 0 ? <p><b>No exam questions yet – coming soon.</b></p> : <button type="button" className="btn primary" onClick={start}>Start the exam</button>}
-      </div>
+      </TestIntro>
     );
   }
 
@@ -124,46 +132,21 @@ export function ExamRunner({ level, bank, links, store: injected }: Props) {
           )}
           <button type="button" className="btn primary" onClick={start}>Start a new exam</button>
         </div>
-        <h2 className={styles.h2}>Your answers</h2>
-        <ExamQuestions items={items} answers={answers} reveal onChoose={() => {}} />
+        <TestAnswers items={items} answers={answers} title="Your answers" />
       </>
     );
   }
 
   const elapsed = now ? Math.max(0, Math.floor((now - (rec.startedAt ?? now)) / 1000)) : 0;
-  const left = EXAM_MINUTES * 60 - elapsed;
-  const mm = Math.floor(Math.abs(left) / 60), ss = Math.abs(left) % 60;
+  const submitLabel = armed ? `${unanswered} unanswered – tap again to submit` : <>Submit<span className={styles.wide}> answers</span></>;
   return (
     <>
       {preview}
-      <div className={styles.bar}>
-        <span className={`${styles.clock} ${left < 600 ? styles.low : ""}`} title="Time remaining (a guide, not a limit)">{left < 0 ? "+" : ""}{String(mm).padStart(2, "0")}:{String(ss).padStart(2, "0")}</span>
-        <span className="muted">{items.length - unanswered} / {items.length} answered</span>
-        <span style={{ flex: 1 }} />
-        <button type="button" className={`btn ${armed ? "armed" : "primary"}`} onClick={submit}>{armed ? `${unanswered} unanswered – tap again to submit` : "Submit answers"}</button>
-      </div>
-      <ExamQuestions items={items} answers={answers} reveal={false} onChoose={choose} />
+      <TestBar clock={{ left: EXAM_MINUTES * 60 - elapsed, low: 600 }} groups={questionGroups(items, answers)} submitLabel={submitLabel} armed={armed} onSubmit={submit} />
+      <TestQuestions items={items} answers={answers} reveal={false} onChoose={choose} />
       <div style={{ marginTop: 24 }}>
         <button type="button" className={`btn ${armed ? "armed" : "primary"}`} onClick={submit}>{armed ? `${unanswered} unanswered – tap again to submit` : "Submit answers"}</button>
       </div>
     </>
-  );
-}
-
-function ExamQuestions({ items, answers, reveal, onChoose }: { items: ExamQuestion[]; answers: Record<string, number>; reveal: boolean; onChoose: (q: ExamQuestion, k: number) => void }) {
-  return (
-    <div>
-      {items.map((q, i) => {
-        const newSection = i === 0 || items[i - 1].section !== q.section;
-        const newPassage = q.passage && (i === 0 || items[i - 1].passage?.id !== q.passage.id);
-        return (
-          <div key={q.key}>
-            {newSection && <h2 className={styles.h2}>{SECTION[q.section]}</h2>}
-            {newPassage && q.passage && <Html className={styles.passage} html={q.passage.passage} />}
-            <QuestionCard n={q.n} question={q.question} chosen={answers[q.key]} reveal={reveal} locked={reveal} onChoose={(k) => onChoose(q, k)} />
-          </div>
-        );
-      })}
-    </div>
   );
 }
