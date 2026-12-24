@@ -59,7 +59,7 @@ logged in, every change is also sent to `/api/progress` and loaded on any other 
   (usernames in `ADMIN_USERNAMES`).
 - `/leaders` – the public Top 10 (XP, best exam score, highest certificate): `src/lib/leaders.ts` ranks and checks the saved
   progress, `api/leaders` returns full names and public profile ids; learners can hide themselves in `/account`.
-- `/learner?id=<public id>` – a learner’s public profile: name, activity and results (`src/lib/performance.ts`). Phone, Facebook and
+- `/learner?id=<public id>` – a learner’s public profile: name, role, university or workplace, bio, activity and results (`src/lib/performance.ts`). Phone, Facebook and
   Telegram appear only if the learner shares them, and only to logged-in learners. Edited in `/account` (`src/lib/profile.ts`,
   `api/account/profile`); links are stored as names, never as addresses. There is no photo upload (owner’s rule): the avatar is a letter.
 - `scripts/db/accounts.sql` – the `users`, `user_progress`, `user_activity_days` tables (`npm run db:migrate`).

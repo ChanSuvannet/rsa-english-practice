@@ -7,7 +7,7 @@ import { Icon, type IconName } from "./Icon";
 import styles from "./Leaderboard.module.css";
 
 type Answer = Leaders & { enabled: boolean };
-type Row = { rank: number; name: string; profile: string; me?: true };
+type Row = { rank: number; name: string; profile: string; about?: string; me?: true };
 const MEDAL: Record<number, string> = { 1: "Gold", 2: "Silver", 3: "Bronze" };
 
 function Board<T extends Row>({ id, icon, title, km, note, rows, limit, value, detail }: {
@@ -31,7 +31,7 @@ function Board<T extends Row>({ id, icon, title, km, note, rows, limit, value, d
           {rows.slice(0, limit).map((r, i) => (
             <li key={i} className={`${styles.row} ${MEDAL[r.rank] ? `${styles.medal} ${styles[`p${r.rank}`]}` : ""} ${r.me ? styles.me : ""}`}>
               <span className={styles.rank}>{r.rank === 1 && <span className={styles.crown}><Icon name="crown" size={18} /></span>}<span className={styles.sr}>{MEDAL[r.rank] ? `${MEDAL[r.rank]}, place ` : "Place "}</span>{r.rank}</span>
-              <span className={styles.who}><Link className={styles.name} href={`/learner?id=${r.profile}`}>{r.name}</Link>{r.me && <span className={styles.you}>You</span>}{detail && <small>{detail(r)}</small>}</span>
+              <span className={styles.who}><Link className={styles.name} href={`/learner?id=${r.profile}`}>{r.name}</Link>{r.me && <span className={styles.you}>You</span>}{r.about && <small className={styles.about}>{r.about}</small>}{detail && <small>{detail(r)}</small>}</span>
               <span className={styles.value}>{value(r)}</span>
             </li>
           ))}
@@ -63,7 +63,7 @@ export function Leaderboard({ limit = 10 }: { limit?: number }) {
     <>
       <div className={styles.boards} aria-busy={data === null}>
         <Board id="xp" icon="flame" title="Most XP" km="ពិន្ទុរៀនច្រើនជាងគេ" note="10 XP for a right answer, 2 XP for trying." limit={limit}
-          rows={data?.xp ?? null} value={(r) => <b>{r.xp.toLocaleString("en-US")} XP</b>} detail={(r) => r.title} />
+          rows={data?.xp ?? null} value={(r) => <b>{r.xp.toLocaleString("en-US")} XP</b>} detail={(r) => `XP rank: ${r.title}`} />
         <Board id="exams" icon="target" title="Best exam scores" km="ពិន្ទុប្រឡងខ្ពស់ជាងគេ" note="The best score in a level exam (150 questions)." limit={limit}
           rows={data?.exams ?? null} value={(r) => <b>{r.pct}%</b>} detail={(r) => `${r.level} exam`} />
         <Board id="certificates" icon="trophy" title="Highest certificates" km="វិញ្ញាបនបត្រខ្ពស់ជាងគេ" note="The highest level passed with 70% or more." limit={limit}

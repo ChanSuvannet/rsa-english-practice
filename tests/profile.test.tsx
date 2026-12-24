@@ -25,16 +25,31 @@ describe("social links", () => {
   });
 });
 
-const input = (x: Partial<ProfileInput> = {}): ProfileInput => ({ firstName: "Dara", lastName: "Sok", sex: "male", age: "25", phone: "+855 12 345 678", email: "Dara@Gmail.com", facebook: "", telegram: "", showPhone: false, showLinks: false, ...x });
+const input = (x: Partial<ProfileInput> = {}): ProfileInput => ({ firstName: "Dara", lastName: "Sok", sex: "male", age: "25", phone: "+855 12 345 678", email: "Dara@Gmail.com", headline: "", school: "", bio: "", facebook: "", telegram: "", showPhone: false, showLinks: false, ...x });
 
 describe("validateProfile", () => {
   it("tidies a good form", () => {
-    expect(validateProfile(input({ facebook: "fb.com/dara.sok", telegram: "@dara_sok", showLinks: true }))).toEqual({ ok: true, value: { firstName: "Dara", lastName: "Sok", sex: "male", age: 25, phone: "012345678", email: "dara@gmail.com", facebook: "dara.sok", telegram: "dara_sok", showPhone: false, showLinks: true } });
+    expect(validateProfile(input({ facebook: "fb.com/dara.sok", telegram: "@dara_sok", showLinks: true }))).toEqual({ ok: true, value: { firstName: "Dara", lastName: "Sok", sex: "male", age: 25, phone: "012345678", email: "dara@gmail.com", headline: "", school: "", bio: "", facebook: "dara.sok", telegram: "dara_sok", showPhone: false, showLinks: true } });
   });
   it("names every field that is wrong", () => {
     const r = validateProfile(input({ firstName: " ", age: "7", phone: "x", email: "x", facebook: "https://evil.com/x", telegram: "ab" }));
     expect(r.ok).toBe(false);
     if (!r.ok) expect(Object.keys(r.errors).sort()).toEqual(["age", "email", "facebook", "firstName", "phone", "telegram"]);
+  });
+});
+
+describe("role, university and bio", () => {
+  it("tidies the text and accepts Khmer", () => {
+    const r = validateProfile(input({ headline: "  Student ", school: "Royal  University of Phnom Penh", bio: " I study law.\n\nខ្ញុំចង់ប្រឡងចូលសាលាភូមិន្ទរដ្ឋបាល។ " }));
+    expect(r.ok && [r.value.headline, r.value.school, r.value.bio]).toEqual(["Student", "Royal University of Phnom Penh", "I study law. ខ្ញុំចង់ប្រឡងចូលសាលាភូមិន្ទរដ្ឋបាល។"]);
+  });
+  it("refuses text that is too long and any link", () => {
+    const bad = (x: Partial<ProfileInput>) => { const r = validateProfile(input(x)); return r.ok ? [] : Object.keys(r.errors); };
+    expect(bad({ headline: "x".repeat(61) })).toEqual(["headline"]);
+    expect(bad({ school: "x".repeat(101) })).toEqual(["school"]);
+    expect(bad({ bio: "x".repeat(301) })).toEqual(["bio"]);
+    for (const s of ["see https://evil.com", "www.win-money.xyz", "go to evil.com/now", "t.me/joinchat"]) expect(bad({ bio: s })).toEqual(["bio"]);
+    for (const s of ["I finished in 2026.Now I work.", "Grade 12.5 / 20", "B.A. in law"]) expect(bad({ bio: s })).toEqual([]);
   });
 });
 
@@ -58,7 +73,7 @@ describe("buildPerformance", () => {
 });
 
 const answer = (x: Partial<NonNullable<LearnerAnswer["learner"]>> = {}): LearnerAnswer => ({ learner: {
-  name: "Dara Sok", me: false, hidden: false, active: "today", joined: "2026-12-01T00:00:00Z", daysActive: 12, contact: { phone: null, facebook: null, telegram: null }, contactLocked: false,
+  name: "Dara Sok", headline: "", school: "", bio: "", me: false, hidden: false, active: "today", joined: "2026-12-01T00:00:00Z", daysActive: 12, contact: { phone: null, facebook: null, telegram: null }, contactLocked: false,
   performance: buildPerformance({ "rsa-xp": { total: 1600 }, "rsa-b1-grammar-articles": { done: true }, "rsa-b1-exam": { best: 120, passed: true } }, ["b1", "b2", "c1", "c2"], 10), ...x } });
 const LEVELS = [{ level: "B1", name: "Intermediate", lessons: 105 }, { level: "B2", name: "Upper-intermediate", lessons: 105 }];
 
@@ -73,6 +88,16 @@ describe("ProfileView", () => {
     expect(b1).toHaveTextContent("80%");
     expect(screen.queryByRole("img")).toBeNull(); // no photos
     expect(screen.queryByRole("link", { name: /edit/i })).toBeNull();
+  });
+  it("shows the learner's own role, university and bio, and names the XP rank as a rank", () => {
+    const { rerender } = render(<ProfileView data={answer({ headline: "Student", school: "Royal University of Phnom Penh", bio: "I study law." })} levels={LEVELS} />);
+    expect(screen.getByText("Student · Royal University of Phnom Penh")).toBeInTheDocument();
+    expect(within(screen.getByRole("region", { name: "About" })).getByText("I study law.")).toBeInTheDocument();
+    expect(screen.getByText(/XP rank/)).toHaveTextContent("Senior Officer");
+    rerender(<ProfileView data={answer()} levels={LEVELS} />);
+    expect(screen.queryByRole("region", { name: "About" })).toBeNull();
+    rerender(<ProfileView data={answer({ me: true })} levels={LEVELS} />);
+    expect(screen.getByText(/add your university, role and a short bio/i)).toBeInTheDocument();
   });
   it("shows contacts only when they are shared, with safe links", () => {
     render(<ProfileView data={answer({ contact: { phone: "012345678", facebook: "dara.sok", telegram: "dara_sok" } })} levels={LEVELS} />);
@@ -95,7 +120,7 @@ describe("ProfileView", () => {
 
 describe("EditProfile", () => {
   afterEach(() => vi.unstubAllGlobals());
-  const me = { id: "1", name: "Dara", firstName: "Dara", lastName: "Sok", fullName: "Dara Sok", username: "dara", sex: "male", age: 25, phone: "012345678", email: "d@g.com", joined: "", daysActive: 1, admin: false, publicId: "abc", facebook: "", telegram: "", showPhone: false, showLinks: false } as Me;
+  const me = { id: "1", name: "Dara", firstName: "Dara", lastName: "Sok", fullName: "Dara Sok", username: "dara", sex: "male", age: 25, phone: "012345678", email: "d@g.com", joined: "", daysActive: 1, admin: false, publicId: "abc", headline: "", school: "", bio: "", facebook: "", telegram: "", showPhone: false, showLinks: false } as Me;
 
   it("stops a wrong link before sending and saves a good form", async () => {
     const send = vi.fn<(url: string, init?: RequestInit) => Promise<{ ok: boolean; json: () => Promise<unknown> }>>(async () => ({ ok: true, json: async () => ({ ok: true }) }));
@@ -108,10 +133,13 @@ describe("EditProfile", () => {
     expect(send).not.toHaveBeenCalled();
 
     fireEvent.change(screen.getByLabelText("Facebook"), { target: { value: "fb.com/dara.sok" } });
+    fireEvent.change(screen.getByLabelText("University or workplace"), { target: { value: "RUPP" } });
+    fireEvent.change(screen.getByLabelText("Bio"), { target: { value: "I study law." } });
+    expect(screen.getByText("12 / 300")).toBeInTheDocument();
     fireEvent.click(screen.getByRole("checkbox", { name: /show my facebook and telegram/i }));
     fireEvent.click(screen.getByRole("button", { name: /save/i }));
     await waitFor(() => expect(saved).toHaveBeenCalled());
-    expect(JSON.parse(String(send.mock.calls[0][1]?.body))).toMatchObject({ facebook: "fb.com/dara.sok", showLinks: true, showPhone: false });
+    expect(JSON.parse(String(send.mock.calls[0][1]?.body))).toMatchObject({ facebook: "fb.com/dara.sok", school: "RUPP", bio: "I study law.", showLinks: true, showPhone: false });
   });
 
   it("has no photo upload", () => {

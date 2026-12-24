@@ -1,14 +1,14 @@
 // A learner's profile as other people see it: name, activity, results and the contacts they share. No photos.
 import Link from "next/link";
 import type { Performance } from "@/lib/performance";
-import { facebookUrl, showPhoneNumber, telegramUrl } from "@/lib/profile";
+import { aboutLine, facebookUrl, showPhoneNumber, telegramUrl } from "@/lib/profile";
 import { initial } from "@/lib/name";
 import { Icon } from "@/components/Icon";
 import styles from "./profile.module.css";
 
 export type LearnerAnswer = {
   learner: {
-    name: string; me: boolean; hidden: boolean; active: "today" | "week" | "earlier"; joined: string; daysActive: number;
+    name: string; headline: string; school: string; bio: string; me: boolean; hidden: boolean; active: "today" | "week" | "earlier"; joined: string; daysActive: number;
     contact: { phone: string | null; facebook: string | null; telegram: string | null }; contactLocked: boolean; performance: Performance;
   } | null;
 };
@@ -27,12 +27,16 @@ export function ProfileView({ data, levels }: { data: LearnerAnswer; levels: Lev
         <span className={styles.avatar} aria-hidden="true">{initial(u.name)}</span>
         <div className={styles.who}>
           <h1>{u.name}</h1>
-          <p className={styles.rank}>{p.title} <span lang="km">{p.titleKm}</span></p>
+          {aboutLine(u.headline, u.school) && <p className={styles.role}>{aboutLine(u.headline, u.school)}</p>}
+          <p className={styles.badgeXp}><Icon name="rank" size={15} /> XP rank: {p.title} <span lang="km">{p.titleKm}</span></p>
           <p className={styles.meta}><span className={`${styles.dot} ${styles[u.active]}`} aria-hidden="true" />{ACTIVE[u.active]} · learner since {since}</p>
         </div>
         {u.me && <Link className={styles.edit} href="/account?edit"><Icon name="grammar" size={16} /> Edit my profile</Link>}
       </section>
       {u.me && u.hidden && <p className={styles.tip}>Only you can see this page: your name is hidden from the Top 10 lists.</p>}
+
+      {u.me && !(u.headline || u.school || u.bio) && <p className={styles.tip}>Tell other learners who you are: <Link href="/account?edit">add your university, role and a short bio</Link>.</p>}
+      {u.bio && <section className={styles.bio} aria-label="About"><h2>About</h2><p>{u.bio}</p></section>}
 
       {(c.phone || c.facebook || c.telegram) && (
         <section className={styles.contacts} aria-label="Contact">

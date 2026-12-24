@@ -9,7 +9,7 @@ import { PASSWORD_MIN, SEXES } from "@/lib/signup";
 import { Avatar } from "@/components/AccountButton";
 import { EditProfile } from "./EditProfile";
 import { HideName } from "./HideName";
-import { facebookUrl, showPhoneNumber, telegramUrl } from "@/lib/profile";
+import { aboutLine, facebookUrl, showPhoneNumber, telegramUrl } from "@/lib/profile";
 import styles from "@/components/account.module.css";
 
 const date = (iso: string) => new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
@@ -85,6 +85,7 @@ export function AccountPanel() {
         <Avatar name={me.name} />
         <div>
           <h2 style={{ margin: 0 }}>{me.fullName}</h2>
+          {aboutLine(me.headline, me.school) && <div style={{ fontWeight: 600 }}>{aboutLine(me.headline, me.school)}</div>}
           <div className="muted">@{me.username} · <Link href={`/learner?id=${me.publicId}`}>See my profile</Link></div>
           <div className="muted" style={{ fontSize: ".88rem" }}>Learner since {date(me.joined)}</div>
         </div>
@@ -101,6 +102,7 @@ export function AccountPanel() {
       ) : (
       <div className="card" style={{ marginBottom: 16 }}>
         <dl className={styles.details}>
+          <dt>Bio</dt><dd>{me.bio || <span className="muted">not added</span>}</dd>
           <dt>Phone</dt><dd>{showPhoneNumber(me.phone)}{me.showPhone && <span className="muted"> · shared</span>}</dd>
           <dt>Facebook</dt><dd>{me.facebook ? <a href={facebookUrl(me.facebook)} target="_blank" rel="noopener noreferrer">{me.facebook}</a> : <span className="muted">not added</span>}{me.facebook && me.showLinks && <span className="muted"> · shared</span>}</dd>
           <dt>Telegram</dt><dd>{me.telegram ? <a href={telegramUrl(me.telegram)} target="_blank" rel="noopener noreferrer">@{me.telegram}</a> : <span className="muted">not added</span>}{me.telegram && me.showLinks && <span className="muted"> · shared</span>}</dd>

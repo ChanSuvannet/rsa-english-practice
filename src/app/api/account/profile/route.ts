@@ -12,10 +12,10 @@ export async function POST(request: NextRequest) {
 
   let body: Partial<Record<keyof ProfileInput, unknown>>;
   try { body = await request.json(); } catch { return NextResponse.json({ error: "Bad JSON" }, { status: 400 }); }
-  const text = (k: keyof ProfileInput) => String(body?.[k] ?? "").slice(0, 300);
+  const text = (k: keyof ProfileInput) => String(body?.[k] ?? "").slice(0, 1000);
   const checked = validateProfile({
     firstName: text("firstName"), lastName: text("lastName"), sex: text("sex"), age: text("age"), phone: text("phone"), email: text("email"),
-    facebook: text("facebook"), telegram: text("telegram"), showPhone: body?.showPhone === true, showLinks: body?.showLinks === true,
+    headline: text("headline"), school: text("school"), bio: text("bio"), facebook: text("facebook"), telegram: text("telegram"), showPhone: body?.showPhone === true, showLinks: body?.showLinks === true,
   });
   if (!checked.ok) return NextResponse.json({ errors: checked.errors }, { status: 400 });
   const v = checked.value;
@@ -26,8 +26,8 @@ export async function POST(request: NextRequest) {
   if (Object.keys(errors).length) return NextResponse.json({ errors }, { status: 409 });
   try {
     await sql.query(
-      `update users set first_name = $2, last_name = $3, sex = $4, age = $5, phone = $6, email = $7, facebook = $8, telegram = $9, show_phone = $10, show_links = $11 where id = $1`,
-      [id, v.firstName, v.lastName, v.sex, v.age, v.phone, v.email, v.facebook, v.telegram, v.showPhone, v.showLinks],
+      `update users set first_name = $2, last_name = $3, sex = $4, age = $5, phone = $6, email = $7, facebook = $8, telegram = $9, show_phone = $10, show_links = $11, headline = $12, school = $13, bio = $14 where id = $1`,
+      [id, v.firstName, v.lastName, v.sex, v.age, v.phone, v.email, v.facebook, v.telegram, v.showPhone, v.showLinks, v.headline, v.school, v.bio],
     );
   } catch (e) {
     if ((e as { code?: string }).code === "23505") return NextResponse.json({ error: "This phone number or email was just taken by another account." }, { status: 409 });

@@ -24,6 +24,7 @@
 .name { font-weight: 700; overflow-wrap: anywhere; color: var(--ink); text-decoration: none; padding: 4px 0; }
 .name:hover { color: var(--accent); text-decoration: underline; }
 .who small { flex-basis: 100%; color: var(--pencil); font-size: .8rem; }
+.who small.about { color: var(--ink); overflow-wrap: anywhere; }
 .you { font-size: .7rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--accent-ink); background: var(--accent); border-radius: 999px; padding: 1px 8px; }
 .value { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .levels { display: inline-flex; gap: 4px; }

@@ -39,6 +39,9 @@ alter table users add column if not exists facebook   text not null default ''; 
 alter table users add column if not exists telegram   text not null default '';   -- name without @
 alter table users add column if not exists show_phone boolean not null default false;
 alter table users add column if not exists show_links boolean not null default false;
+alter table users add column if not exists headline   text not null default '';   -- role or job, at most 60 characters
+alter table users add column if not exists school     text not null default '';   -- university or workplace, at most 100
+alter table users add column if not exists bio        text not null default '';   -- at most 300, no links
 create unique index if not exists users_public_id_idx on users (public_id);
 
 create table if not exists user_progress (       -- one row per browser progress key (rsa-b1-vocab-3 …)

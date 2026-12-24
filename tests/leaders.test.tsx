@@ -28,6 +28,11 @@ describe("ranking", () => {
     expect(buildLeaders([row("1", "A", "B", { "rsa-xp": { total: 0 } })], READY).xp).toEqual([]);
   });
 
+  it("shows the learner's own role and university when they wrote them", () => {
+    const { xp } = buildLeaders([{ ...row("1", "A", "B", { "rsa-xp": { total: 900 } }), headline: "Student", school: "RUPP" }, row("2", "C", "D", { "rsa-xp": { total: 800 } })], READY);
+    expect(xp.map((x) => x.about)).toEqual(["Student · RUPP", undefined]);
+  });
+
   it("gives equal scores the same rank", () => {
     const { xp } = buildLeaders([row("1", "A", "B", { "rsa-xp": { total: 50 } }), row("2", "C", "D", { "rsa-xp": { total: 50 } }), row("3", "E", "F", { "rsa-xp": { total: 20 } })], READY);
     expect(xp.map((x) => x.rank)).toEqual([1, 1, 3]);
