@@ -102,7 +102,7 @@ export default async function Home() {
 
         <p className="eyebrow">06 · Learn together</p>
         <h2 id="leaders" className={styles.h2}>Top learners</h2>
-        <p className={styles.sub}>The three best in each list: most XP, best exam score and highest certificate. <Link href="/leaders">See the full Top 10 →</Link></p>
+        <p className={styles.sub}>The three best in each list: most XP, best exam score and highest certificate. <Link href="/leaders">See the full Top 10 →</Link></p>
         <Leaderboard limit={3} />
       </main>
     </>
