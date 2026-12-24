@@ -5,6 +5,7 @@ import { accountsEnabled, db, isAdmin, sessionUserId, touch } from "@/lib/server
 type Row = {
   id: string; username: string; first_name: string; last_name: string; sex: string; age: number;
   phone: string; email: string; created_at: string; days_active: number;
+  public_id: string; facebook: string; telegram: string; show_phone: boolean; show_links: boolean;
 };
 
 export async function GET(request: NextRequest) {
@@ -15,6 +16,7 @@ export async function GET(request: NextRequest) {
 
   const rows = (await sql.query(
     `select u.id::text as id, u.username, u.first_name, u.last_name, u.sex, u.age, u.phone, u.email, u.created_at,
+            u.public_id, u.facebook, u.telegram, u.show_phone, u.show_links,
             (select count(*)::int from user_activity_days d where d.user_id = u.id) as days_active
      from users u where u.id = $1`,
     [id],
@@ -25,8 +27,9 @@ export async function GET(request: NextRequest) {
   return NextResponse.json({
     enabled,
     user: {
-      id: u.id, name: u.first_name, fullName: `${u.first_name} ${u.last_name}`, username: u.username, sex: u.sex, age: u.age,
+      id: u.id, name: u.first_name, firstName: u.first_name, lastName: u.last_name, fullName: `${u.first_name} ${u.last_name}`, username: u.username, sex: u.sex, age: u.age,
       phone: u.phone, email: u.email, joined: u.created_at, daysActive: u.days_active, admin: isAdmin(u.username),
+      publicId: u.public_id, facebook: u.facebook, telegram: u.telegram, showPhone: u.show_phone, showLinks: u.show_links,
     },
   });
 }

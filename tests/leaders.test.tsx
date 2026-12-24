@@ -1,21 +1,20 @@
 // Top learners: who is listed, in which order, and what is shown about them.
 import { describe, it, expect, vi, afterEach } from "vitest";
 import { render, screen, within, waitFor } from "@testing-library/react";
-import { buildLeaders, shortName, type LeaderRow } from "@/lib/leaders";
+import { buildLeaders, type LeaderRow } from "@/lib/leaders";
+import { fullName, initial } from "@/lib/name";
 import { Leaderboard } from "@/components/Leaderboard";
 
 const READY = ["b1", "b2", "c1", "c2"];
-const row = (id: string, first: string, last: string, items: Record<string, unknown>, days = 10): LeaderRow => ({ id, firstName: first, lastName: last, daysActive: days, items });
+const row = (id: string, first: string, last: string, items: Record<string, unknown>, days = 10): LeaderRow => ({ id, publicId: `pub${id}`, firstName: first, lastName: last, daysActive: days, items });
 const exam = (best: number, passedAt?: number) => ({ best, attempts: 1, passed: best >= 105, ...(passedAt ? { passedAt, passedPct: Math.round((best / 150) * 100) } : {}) });
 
-describe("short names", () => {
-  it("shows the first name and only the first letter of the family name", () => {
-    expect(shortName("Dara", "Sok")).toBe("Dara S.");
-    expect(shortName(" srey  mom ", "chan")).toBe("srey mom C.");
-    expect(shortName("Dara", "")).toBe("Dara");
-  });
-  it("keeps a whole Khmer letter cluster", () => {
-    expect(shortName("ដារ៉ា", "សុខ")).toBe("ដារ៉ា សុ.");
+describe("names", () => {
+  it("tidies the full name and takes a whole first letter, also in Khmer", () => {
+    expect(fullName(" srey  mom ", " Chan ")).toBe("srey mom Chan");
+    expect(fullName("Dara", "")).toBe("Dara");
+    expect(initial("dara")).toBe("D");
+    expect(initial("សុខ")).toBe("សុ");
   });
 });
 
@@ -24,7 +23,7 @@ describe("ranking", () => {
     const rows = Array.from({ length: 13 }, (_, i) => row(String(i + 1), `L${i + 1}`, "X", { "rsa-xp": { total: i * 100 } }));
     const { xp } = buildLeaders(rows, READY);
     expect(xp).toHaveLength(10);
-    expect(xp[0]).toMatchObject({ rank: 1, name: "L13 X.", xp: 1200 });
+    expect(xp[0]).toMatchObject({ rank: 1, name: "L13 X", profile: "pub13", xp: 1200 });
     expect(xp.map((x) => x.xp)).toEqual([1200, 1100, 1000, 900, 800, 700, 600, 500, 400, 300]);
     expect(buildLeaders([row("1", "A", "B", { "rsa-xp": { total: 0 } })], READY).xp).toEqual([]);
   });
@@ -41,7 +40,7 @@ describe("ranking", () => {
       row("3", "Vuthy", "Lim", { "rsa-b2-exam": exam(135) }),
       row("4", "New", "One", { "rsa-b1-exam": { draw: {}, answers: {} } }),
     ], READY);
-    expect(exams.map((x) => [x.name, x.level, x.pct])).toEqual([["Srey C.", "C1", 90], ["Vuthy L.", "B2", 90], ["Dara S.", "B1", 80]]);
+    expect(exams.map((x) => [x.name, x.level, x.pct])).toEqual([["Srey Chan", "C1", 90], ["Vuthy Lim", "B2", 90], ["Dara Sok", "B1", 80]]);
   });
 
   it("ranks certificates by the highest level, then by how many, then by the score", () => {
@@ -51,7 +50,7 @@ describe("ranking", () => {
       row("3", "Vuthy", "Lim", { "rsa-b2-exam": exam(145, 4) }),
       row("4", "Fail", "Ed", { "rsa-b1-exam": exam(80) }),
     ], READY);
-    expect(certificates.map((x) => [x.name, x.levels])).toEqual([["Srey C.", ["C1"]], ["Dara S.", ["B1", "B2"]], ["Vuthy L.", ["B2"]]]);
+    expect(certificates.map((x) => [x.name, x.levels])).toEqual([["Srey Chan", ["C1"]], ["Dara Sok", ["B1", "B2"]], ["Vuthy Lim", ["B2"]]]);
   });
 
   it("ignores values a browser could not have earned", () => {
@@ -63,7 +62,7 @@ describe("ranking", () => {
     ], READY);
     expect(bad.xp).toEqual([]);
     expect(bad.certificates).toEqual([]);
-    expect(bad.exams.map((x) => x.name)).toEqual(["Said P."]);
+    expect(bad.exams.map((x) => x.name)).toEqual(["Said Passed"]);
   });
 
   it("does not count an exam that is still a preview", () => {
@@ -74,17 +73,17 @@ describe("ranking", () => {
 
   it("leaves out learners who hide their name, but still tells them their own place", () => {
     const rows = [row("1", "Dara", "Sok", { "rsa-xp": { total: 500 }, "rsa-leaderboard": { hide: true } }), row("2", "Srey", "Chan", { "rsa-xp": { total: 100 } })];
-    expect(buildLeaders(rows, READY).xp.map((x) => x.name)).toEqual(["Srey C."]);
+    expect(buildLeaders(rows, READY).xp.map((x) => x.name)).toEqual(["Srey Chan"]);
     const mine = buildLeaders(rows, READY, "2");
     expect(mine.xp[0].me).toBe(true);
     expect(mine.me).toEqual({ hidden: false, xp: 1, exams: null, certificates: null });
     expect(buildLeaders(rows, READY, "1").me).toMatchObject({ hidden: true, xp: null });
   });
 
-  it("never returns ids, usernames or contact details", () => {
-    const json = JSON.stringify(buildLeaders([row("77", "Dara", "Sokha", { "rsa-xp": { total: 500 } })], READY));
+  it("returns a public profile id, never the account id", () => {
+    const json = JSON.stringify(buildLeaders([{ ...row("77", "Dara", "Sokha", { "rsa-xp": { total: 500 } }), publicId: "a1b2" }], READY));
     expect(json).not.toContain("77");
-    expect(json).not.toContain("Sokha");
+    expect(json).toContain("a1b2");
   });
 });
 
@@ -104,9 +103,10 @@ describe("Leaderboard", () => {
     render(<Leaderboard />);
     const xp = await screen.findByRole("region", { name: /most xp/i });
     expect(within(xp).getAllByRole("listitem")).toHaveLength(2);
-    expect(within(xp).getByText("Dara S.")).toBeInTheDocument();
+    expect(within(xp).getByText("Dara Sok")).toBeInTheDocument();
     expect(within(xp).getByText("1,600 XP")).toBeInTheDocument();
     expect(within(xp).getByText("You")).toBeInTheDocument();
+    expect(within(xp).getByRole("link", { name: /Dara Sok/ })).toHaveAttribute("href", "/learner?id=pub1");
     expect(within(screen.getByRole("region", { name: /exam scores/i })).getByText("90%")).toBeInTheDocument();
     expect(within(screen.getByRole("region", { name: /certificates/i })).getByText("C1")).toBeInTheDocument();
   });

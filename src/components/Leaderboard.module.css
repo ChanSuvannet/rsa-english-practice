@@ -7,13 +7,22 @@
 .list { list-style: none; margin: 0; padding: 6px 10px; display: grid; gap: 2px; }
 .row { display: flex; align-items: center; gap: 12px; padding: 9px 8px; border-radius: 10px; }
 .row + .row { border-top: 1px solid color-mix(in srgb, var(--line) 60%, transparent); }
-.me { background: var(--accent-soft); }
 .rank { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: .85rem; font-variant-numeric: tabular-nums; color: var(--pencil); background: var(--paper); border: 1px solid var(--line); }
-.m1 { color: #3B2A00; background: #F2C14E; border-color: #D9A62E; }
-.m2 { color: #26303D; background: #CBD3DD; border-color: #AEB8C4; }
-.m3 { color: #3A1E08; background: #DDA06A; border-color: #C28450; }
+/* Gold, silver and bronze: the row, the number and a crown for the first place */
+.medal { --m: #C28450; --ink-m: #3A1E08; position: relative; margin: 3px 0; border: 1px solid color-mix(in srgb, var(--m) 60%, var(--line)); background: linear-gradient(100deg, color-mix(in srgb, var(--m) 26%, var(--sheet)), color-mix(in srgb, var(--m) 7%, var(--sheet)) 70%); }
+.row.medal + .row { border-top-width: 1px; }
+.p1 { --m: #E3AE2B; --ink-m: #3B2A00; padding: 14px 10px; box-shadow: 0 4px 18px color-mix(in srgb, var(--m) 28%, transparent); }
+.p2 { --m: #A9B4C2; --ink-m: #26303D; padding: 11px 10px; }
+.p3 { --m: #C98A55; --ink-m: #3A1E08; }
+.medal .rank { position: relative; color: var(--ink-m); border-color: color-mix(in srgb, var(--m) 80%, #000); background: linear-gradient(145deg, color-mix(in srgb, var(--m) 45%, #fff), var(--m)); }
+.p1 .rank { width: 38px; height: 38px; font-size: 1rem; }
+.p1 .name { font-size: 1.12rem; }
+.crown { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); color: var(--m); }
+.me { outline: 2px solid var(--accent); outline-offset: -1px; }
+.me:not(.medal) { background: var(--accent-soft); }
 .who { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; }
-.name { font-weight: 600; overflow-wrap: anywhere; }
+.name { font-weight: 700; overflow-wrap: anywhere; color: var(--ink); text-decoration: none; padding: 4px 0; }
+.name:hover { color: var(--accent); text-decoration: underline; }
 .who small { flex-basis: 100%; color: var(--pencil); font-size: .8rem; }
 .you { font-size: .7rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--accent-ink); background: var(--accent); border-radius: 999px; padding: 1px 8px; }
 .value { white-space: nowrap; font-variant-numeric: tabular-nums; }

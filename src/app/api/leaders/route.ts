@@ -1,4 +1,4 @@
-// The public Top 10 lists (see src/lib/leaders.ts). Short names only: no ids, usernames or contact details.
+// The public Top 10 lists (see src/lib/leaders.ts). Names and public profile ids only: no account ids, usernames or contact details.
 import { NextResponse, type NextRequest } from "next/server";
 import levels from "@data/levels.json";
 import { buildLeaders, LEADERBOARD_KEY, type LeaderRow } from "@/lib/leaders";
@@ -13,7 +13,7 @@ async function rows(sql: NonNullable<ReturnType<typeof db>>): Promise<LeaderRow[
   const now = Date.now();
   if (saved && now - saved.at < KEEP_MS) return saved.rows;
   const list = (await sql.query(
-    `select u.id::text as id, u.first_name as "firstName", u.last_name as "lastName",
+    `select u.id::text as id, u.public_id as "publicId", u.first_name as "firstName", u.last_name as "lastName",
             (select count(*)::int from user_activity_days d where d.user_id = u.id) as "daysActive",
             jsonb_object_agg(p.key, case when jsonb_typeof(p.value) = 'object' then p.value - 'draw' - 'answers' - 'days' else 'null'::jsonb end) as items
      from users u join user_progress p on p.user_id = u.id and p.key = any($1::text[])

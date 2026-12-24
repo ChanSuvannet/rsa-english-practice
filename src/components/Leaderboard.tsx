@@ -7,7 +7,8 @@ import { Icon, type IconName } from "./Icon";
 import styles from "./Leaderboard.module.css";
 
 type Answer = Leaders & { enabled: boolean };
-type Row = { rank: number; name: string; me?: true };
+type Row = { rank: number; name: string; profile: string; me?: true };
+const MEDAL: Record<number, string> = { 1: "Gold", 2: "Silver", 3: "Bronze" };
 
 function Board<T extends Row>({ id, icon, title, km, note, rows, limit, value, detail }: {
   id: string; icon: IconName; title: string; km: string; note: string; rows: T[] | null; limit: number; value: (r: T) => ReactNode; detail?: (r: T) => ReactNode;
@@ -28,9 +29,9 @@ function Board<T extends Row>({ id, icon, title, km, note, rows, limit, value, d
       ) : (
         <ol className={styles.list}>
           {rows.slice(0, limit).map((r, i) => (
-            <li key={i} className={`${styles.row} ${r.me ? styles.me : ""}`}>
-              <span className={`${styles.rank} ${r.rank <= 3 ? styles[`m${r.rank}`] : ""}`}><span className={styles.sr}>Place </span>{r.rank}</span>
-              <span className={styles.who}><span className={styles.name}>{r.name}</span>{r.me && <span className={styles.you}>You</span>}{detail && <small>{detail(r)}</small>}</span>
+            <li key={i} className={`${styles.row} ${MEDAL[r.rank] ? `${styles.medal} ${styles[`p${r.rank}`]}` : ""} ${r.me ? styles.me : ""}`}>
+              <span className={styles.rank}>{r.rank === 1 && <span className={styles.crown}><Icon name="crown" size={18} /></span>}<span className={styles.sr}>{MEDAL[r.rank] ? `${MEDAL[r.rank]}, place ` : "Place "}</span>{r.rank}</span>
+              <span className={styles.who}><Link className={styles.name} href={`/learner?id=${r.profile}`}>{r.name}</Link>{r.me && <span className={styles.you}>You</span>}{detail && <small>{detail(r)}</small>}</span>
               <span className={styles.value}>{value(r)}</span>
             </li>
           ))}

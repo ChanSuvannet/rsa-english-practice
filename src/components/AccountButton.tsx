@@ -5,10 +5,11 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { fetchMe, savedAccount, syncAccount, type AccountMarker } from "@/lib/account";
+import { initial } from "@/lib/name";
 import styles from "./account.module.css";
 
 export function Avatar({ name }: { name: string }) {
-  return <span className={styles.avatar} aria-hidden="true">{name.slice(0, 1).toUpperCase()}</span>;
+  return <span className={styles.avatar} aria-hidden="true">{initial(name)}</span>;
 }
 
 export function AccountButton() {

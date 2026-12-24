@@ -3,8 +3,9 @@ import { browserStore, sendProgress } from "@/lib/progress/store";
 import { ACCOUNT_KEY, mergeServerProgress } from "@/lib/sync";
 
 export type Me = {
-  id: string; name: string; fullName: string; username: string; sex: string; age: number;
+  id: string; name: string; firstName: string; lastName: string; fullName: string; username: string; sex: string; age: number;
   phone: string; email: string; joined: string; daysActive: number; admin: boolean;
+  publicId: string; facebook: string; telegram: string; showPhone: boolean; showLinks: boolean;
 };
 export type MeResponse = { enabled: boolean; user: Me | null };
 export type AccountMarker = { id: string; name: string };

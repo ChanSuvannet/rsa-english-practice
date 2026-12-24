@@ -144,7 +144,7 @@ export function LoginPanel() {
         )}
         <label className={styles.check}><input type="checkbox" checked={show} onChange={(e) => setShow(e.target.checked)} /> Show password</label>
         {error && <p className={styles.error} role="alert">{error}</p>}
-        {mode === "signup" && <p className={styles.hint} style={{ margin: 0 }}>Your first name and the first letter of your family name can appear in the Top 10 lists. You can hide them in My account.</p>}
+        {mode === "signup" && <p className={styles.hint} style={{ margin: 0 }}>Your name and learning results can appear in the Top 10 lists and on your profile page. You can hide them in My account. Your phone and email are never shown unless you choose to share your phone.</p>}
         <button className={`btn primary ${styles.submit}`} type="submit" disabled={busy}>
           {busy ? "Please wait…" : mode === "login" ? "Log in" : "Create my account"}
         </button>

@@ -11,7 +11,7 @@ export default function LeadersPage() {
       <h1 style={{ fontSize: "clamp(1.8rem,5vw,2.5rem)", margin: "0 0 4px" }}>Top learners</h1>
       <p className="muted" style={{ margin: "0 0 20px", maxWidth: "65ch" }}>The Top 10 in each list. Every right answer, exam and certificate moves you up. <span lang="km">សិស្សឆ្នើមទាំង ១០ នាក់។</span></p>
       <Leaderboard />
-      <p className="muted" style={{ marginTop: 18, fontSize: ".9rem" }}>Only your first name and the first letter of your family name are shown. You can hide your name in <Link href="/account">My account</Link>.</p>
+      <p className="muted" style={{ marginTop: 18, fontSize: ".9rem" }}>Tap a name to see the learner’s profile. You can hide your name, or edit your profile, in <Link href="/account">My account</Link>.</p>
     </main>
   );
 }

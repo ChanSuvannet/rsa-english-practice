@@ -11,7 +11,7 @@ export function HideName({ store: injected }: { store?: ProgressStore }) {
   return (
     <label className={styles.check}>
       <input type="checkbox" checked={show} onChange={(e) => { setShow(e.target.checked); store.set(LEADERBOARD_KEY, { hide: !e.target.checked }); }} />
-      Show my name in the Top 10 lists
+      Show my name in the Top 10 lists and let others open my profile
     </label>
   );
 }

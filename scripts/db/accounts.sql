@@ -33,6 +33,14 @@ create table if not exists users (
   login_count    int not null default 1
 );
 
+-- Public profile: an address that does not reveal the account id, and contacts the learner may choose to share.
+alter table users add column if not exists public_id  text not null default left(replace(gen_random_uuid()::text, '-', ''), 12);
+alter table users add column if not exists facebook   text not null default '';   -- name or number only (src/lib/profile.ts)
+alter table users add column if not exists telegram   text not null default '';   -- name without @
+alter table users add column if not exists show_phone boolean not null default false;
+alter table users add column if not exists show_links boolean not null default false;
+create unique index if not exists users_public_id_idx on users (public_id);
+
 create table if not exists user_progress (       -- one row per browser progress key (rsa-b1-vocab-3 …)
   user_id     bigint not null references users(id) on delete cascade,
   key         text   not null,

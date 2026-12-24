@@ -7,7 +7,9 @@ import { streakDays } from "@/lib/progress/streak";
 import { readXp } from "@/lib/progress/xp";
 import { PASSWORD_MIN, SEXES } from "@/lib/signup";
 import { Avatar } from "@/components/AccountButton";
+import { EditProfile } from "./EditProfile";
 import { HideName } from "./HideName";
+import { facebookUrl, showPhoneNumber, telegramUrl } from "@/lib/profile";
 import styles from "@/components/account.module.css";
 
 const date = (iso: string) => new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
@@ -49,12 +51,15 @@ function ChangePassword() {
 
 export function AccountPanel() {
   const [state, setState] = useState<{ me: Me | null; enabled: boolean; welcome: boolean; streak: number; xp: number } | null>(null);
+  const [editing, setEditing] = useState(false);
+  const [saved, setSaved] = useState(false);
 
-  useEffect(() => {
-    fetchMe().then((r) => {
+  const load = () => fetchMe().then((r) => {
       const store = localStore();
       setState({ me: r.user, enabled: r.enabled, welcome: new URLSearchParams(location.search).has("welcome"), streak: streakDays(store), xp: readXp(store).total });
     });
+  useEffect(() => {
+    load().then(() => { if (new URLSearchParams(location.search).has("edit")) setEditing(true); });
   }, []);
 
   if (!state) return <p className="muted">Loading…</p>;
@@ -80,7 +85,7 @@ export function AccountPanel() {
         <Avatar name={me.name} />
         <div>
           <h2 style={{ margin: 0 }}>{me.fullName}</h2>
-          <div className="muted">@{me.username}</div>
+          <div className="muted">@{me.username} · <Link href={`/learner?id=${me.publicId}`}>See my profile</Link></div>
           <div className="muted" style={{ fontSize: ".88rem" }}>Learner since {date(me.joined)}</div>
         </div>
       </div>
@@ -90,17 +95,25 @@ export function AccountPanel() {
         <div className={styles.fact}><b>{state.xp}</b><span>XP</span></div>
         <div className={styles.fact}><b>✓</b><span>progress saved to your account</span></div>
       </div>
+      {saved && !editing && <p className={styles.ok} role="status" style={{ marginBottom: 16 }}>Your profile is saved.</p>}
+      {editing ? (
+        <EditProfile me={me} onCancel={() => setEditing(false)} onSaved={async () => { await load(); setEditing(false); setSaved(true); window.dispatchEvent(new Event("rsa-account")); }} />
+      ) : (
       <div className="card" style={{ marginBottom: 16 }}>
         <dl className={styles.details}>
-          <dt>Phone</dt><dd>{me.phone}</dd>
+          <dt>Phone</dt><dd>{showPhoneNumber(me.phone)}{me.showPhone && <span className="muted"> · shared</span>}</dd>
+          <dt>Facebook</dt><dd>{me.facebook ? <a href={facebookUrl(me.facebook)} target="_blank" rel="noopener noreferrer">{me.facebook}</a> : <span className="muted">not added</span>}{me.facebook && me.showLinks && <span className="muted"> · shared</span>}</dd>
+          <dt>Telegram</dt><dd>{me.telegram ? <a href={telegramUrl(me.telegram)} target="_blank" rel="noopener noreferrer">@{me.telegram}</a> : <span className="muted">not added</span>}{me.telegram && me.showLinks && <span className="muted"> · shared</span>}</dd>
           <dt>Email</dt><dd>{me.email}</dd>
           <dt>Sex</dt><dd>{SEXES.find((s) => s.value === me.sex)?.label ?? me.sex}</dd>
           <dt>Age</dt><dd>{me.age}</dd>
         </dl>
+        <div className={styles.row} style={{ marginTop: 14 }}><button className="btn" type="button" onClick={() => { setSaved(false); setEditing(true); }}>Edit my profile</button></div>
       </div>
+      )}
       <div className="card" style={{ marginBottom: 16, textAlign: "left" }}>
         <HideName />
-        <p className="muted" style={{ margin: "6px 0 0", fontSize: ".88rem" }}>Other learners see only your first name and the first letter of your family name. <Link href="/leaders">See the Top 10</Link></p>
+        <p className="muted" style={{ margin: "6px 0 0", fontSize: ".88rem" }}>Other learners see your name and learning results, and only the contacts you share. <Link href="/leaders">See the Top 10</Link></p>
       </div>
       <p className="muted" style={{ textAlign: "left" }}>Log in with your username, phone or email on any phone or computer and your lessons, scores, streak and mistakes come with you.</p>
       <div className={styles.row}>
