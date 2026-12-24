@@ -2,7 +2,9 @@ import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { Literata, Public_Sans, Noto_Sans_Khmer } from "next/font/google";
 import { GITHUB_URL } from "@/lib/site";
-import { ThemeToggle, themeBootScript } from "@/components/ThemeToggle";
+import { ThemeToggle } from "@/components/ThemeToggle";
+import { themeBootScript } from "@/lib/theme";
+import { outlineBootScript } from "@/lib/outlinePanel";
 import { StreakPill } from "@/components/StreakPill";
 import { AccountButton } from "@/components/AccountButton";
 import { SiteNav } from "@/components/SiteNav";
@@ -25,7 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${literata.variable} ${publicSans.variable} ${khmer.variable}`} suppressHydrationWarning>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
+        <script dangerouslySetInnerHTML={{ __html: `${themeBootScript};${outlineBootScript}` }} />
       </head>
       <body>
         <header className={styles.top}>

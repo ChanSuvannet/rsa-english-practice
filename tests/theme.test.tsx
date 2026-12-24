@@ -1,6 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { render, screen, fireEvent } from "@testing-library/react";
-import { ThemeToggle, THEME_KEY } from "@/components/ThemeToggle";
+import { ThemeToggle } from "@/components/ThemeToggle";
+import { THEME_KEY } from "@/lib/theme";
 
 describe("theme switch", () => {
   it("switches between light and dark and remembers the choice", () => {

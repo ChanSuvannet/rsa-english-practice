@@ -2,20 +2,29 @@
 .barIn { display: flex; align-items: center; gap: 14px; height: 48px; }
 .back { color: #fff; text-decoration: none; font-weight: 600; padding: 10px 0; white-space: nowrap; min-width: 0; overflow: hidden; text-overflow: ellipsis; flex-shrink: 1; }
 .meta { color: rgba(255,255,255,.75); font-size: .88rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; min-width: 0; }
-.sylBtn { background: rgba(255,255,255,.12); color: #fff; border: 1px solid rgba(255,255,255,.25); border-radius: 8px; padding: 6px 12px; font-weight: 700; cursor: pointer; white-space: nowrap; }
-.sylBtn:hover { background: rgba(255,255,255,.2); }
+.sylBtn, .showBtn { background: rgba(255,255,255,.12); color: #fff; border: 1px solid rgba(255,255,255,.25); border-radius: 8px; padding: 6px 12px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+.sylBtn:hover, .showBtn:hover { background: rgba(255,255,255,.2); }
 .frame { max-width: 1080px; margin: 0 auto; }
 .body { min-width: 0; padding: 0 18px; }
 .panel { max-width: 100%; }
 /* Course outline beside the lesson (wide screens only) */
-.side { display: none; }
-.sideHead { display: grid; gap: 6px; padding: 4px 8px 14px; border-bottom: 1px solid var(--line); }
+.side, .showBtn { display: none; }
+/* The course title and the Close button stay in view while the list scrolls */
+.sideHead { position: sticky; top: 0; z-index: 1; display: grid; gap: 6px; padding: 18px 8px 14px; background: var(--sheet); border-bottom: 1px solid var(--line); }
+.sideTop { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.closeSide { flex: none; min-height: 32px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); font-size: .82rem; font-weight: 600; cursor: pointer; }
+.closeSide:hover { border-color: var(--accent); background: var(--accent-soft); }
 .sideHead span { color: var(--pencil); font-size: .85rem; }
 @media (min-width: 1100px) {
   .frame { display: grid; grid-template-columns: 310px minmax(0, 1fr); max-width: 1320px; }
-  .side { display: block; position: sticky; top: 111px; align-self: start; height: calc(100vh - 111px); overflow-y: auto; overscroll-behavior: contain; padding: 18px 12px 40px; border-right: 1px solid var(--line); background: var(--sheet); scrollbar-width: thin; }
+  .side { display: block; position: sticky; top: 111px; align-self: start; height: calc(100vh - 111px); overflow-y: auto; overscroll-behavior: contain; padding: 0 12px 40px; border-right: 1px solid var(--line); background: var(--sheet); scrollbar-width: thin; }
   .body { padding: 0 36px; max-width: 960px; }
   .sylBtn { display: none; }
+  /* Outline closed: the lesson takes the full width */
+  :global(html[data-outline="closed"]) .side { display: none; }
+  :global(html[data-outline="closed"]) .showBtn { display: inline-block; }
+  :global(html[data-outline="closed"]) .frame { display: block; max-width: 1080px; }
+  :global(html[data-outline="closed"]) .body { max-width: none; padding: 0 18px; }
 }
 .around { display: flex; justify-content: space-between; gap: 12px; margin-top: 18px; }
 .around a { flex: 1 1 0; max-width: 48%; min-width: 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--sheet); color: var(--ink); font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }

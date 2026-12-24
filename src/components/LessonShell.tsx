@@ -1,6 +1,7 @@
 "use client";
 // The lesson player: one step at a time (Learn → … → Practice), a step bar and Back/Next. The course
-// outline stays beside the lesson on wide screens and opens as a drawer on small ones.
+// outline stays beside the lesson on wide screens (it can be closed for a full-width lesson) and opens as
+// a drawer on small ones.
 // The current step is remembered in the unit's saved record (field `step`).
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
@@ -8,6 +9,7 @@ import type { ProgressStore } from "@/lib/progress/store";
 import { useStore } from "@/lib/progress/useStore";
 import type { UnitRecord } from "@/lib/progress/keys";
 import { isUnitDone, type Module } from "@/lib/progress/course";
+import { setOutlineClosed } from "@/lib/outlinePanel";
 import { ProgressBar } from "./ProgressBar";
 import styles from "./LessonShell.module.css";
 
@@ -64,6 +66,8 @@ export function LessonShell({ courseHref, courseTitle, moduleLabel, title, kindL
   const [open, setOpen] = useState(false);
   const side = useRef<HTMLElement>(null);
   const tabs = useRef<HTMLDivElement>(null);
+  const closeBtn = useRef<HTMLButtonElement>(null);
+  const showBtn = useRef<HTMLButtonElement>(null);
   const units = modules.flatMap((m) => m.units);
   const at = units.findIndex((u) => u.href === currentHref);
   const before = at > 0 ? units[at - 1] : null;
@@ -71,10 +75,11 @@ export function LessonShell({ courseHref, courseTitle, moduleLabel, title, kindL
   const finished = store ? units.filter((u) => isUnitDone(store, u.kind, u.href.split("/")[1], u.id)).length : 0;
 
   // Keep the current lesson (outline) and the current step (phone step bar) in view, without moving the page.
-  useEffect(() => {
+  const showCurrent = () => {
     const box = side.current, here = box?.querySelector<HTMLElement>('[aria-current="page"]');
     if (box && here) box.scrollTop = Math.max(0, here.offsetTop - box.clientHeight / 3);
-  }, [currentHref]);
+  };
+  useEffect(showCurrent, [currentHref]);
   useEffect(() => {
     const bar = tabs.current, on = bar?.querySelector<HTMLElement>('[aria-selected="true"]');
     if (bar && on) bar.scrollLeft = on.offsetLeft - (bar.clientWidth - on.clientWidth) / 2;
@@ -93,6 +98,10 @@ export function LessonShell({ courseHref, courseTitle, moduleLabel, title, kindL
     if (typeof s === "number" && s >= 0 && s < steps.length) setStep(s);
   }, [store, storageKey, steps.length]);
 
+  // Which of the two buttons is visible comes from the CSS (html[data-outline]), so nothing flashes on load.
+  const closeOutline = () => { setOutlineClosed(true); showBtn.current?.focus(); };
+  const showOutline = () => { setOutlineClosed(false); showCurrent(); closeBtn.current?.focus({ preventScroll: true }); };
+
   const go = (i: number) => {
     const s = Math.max(0, Math.min(steps.length - 1, i));
     setStep(s);
@@ -104,6 +113,7 @@ export function LessonShell({ courseHref, courseTitle, moduleLabel, title, kindL
     <div className={`${styles.shell} lv-${courseHref.replace(/^\//, "").split("/")[0]}`}>
       <div className={styles.bar}>
         <div className={`wrap ${styles.barIn}`}>
+          <button ref={showBtn} type="button" className={styles.showBtn} onClick={showOutline}>☰ Show lessons</button>
           <Link className={styles.back} href={courseHref}>← {courseTitle}</Link>
           <span className={styles.meta}>{moduleLabel} · {kindLabel}</span>
           <button type="button" className={styles.sylBtn} onClick={() => setOpen(true)} aria-haspopup="dialog">☰ Syllabus</button>
@@ -113,7 +123,10 @@ export function LessonShell({ courseHref, courseTitle, moduleLabel, title, kindL
       <div className={styles.frame}>
       <aside ref={side} className={styles.side} aria-label="Course outline">
         <div className={styles.sideHead}>
-          <b>{courseTitle}</b>
+          <div className={styles.sideTop}>
+            <b>{courseTitle}</b>
+            <button ref={closeBtn} type="button" className={styles.closeSide} onClick={closeOutline} aria-label="Close the lesson list" title="Close the list and focus on the lesson">✕ Close</button>
+          </div>
           <span>{finished} of {units.length} lessons done</span>
           <ProgressBar done={finished} total={Math.max(1, units.length)} label="Course progress" />
         </div>
