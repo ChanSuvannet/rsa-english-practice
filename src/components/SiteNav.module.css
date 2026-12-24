@@ -1,0 +1,22 @@
+.row { display: flex; gap: 20px; }
+.row a { font-weight: 600; font-size: .92rem; text-decoration: none; color: var(--pencil); white-space: nowrap; padding: 8px 0; }
+.row a:hover { color: var(--accent); }
+.btn { display: none; order: 9; flex: none; width: 44px; height: 44px; margin-right: -8px; place-items: center; background: none; border: 0; border-radius: 10px; cursor: pointer; }
+.btn:hover { background: var(--accent-soft); }
+.lines { position: relative; display: block; width: 20px; height: 14px; }
+.lines i { position: absolute; left: 0; right: 0; height: 2px; border-radius: 2px; background: var(--ink); transition: transform .2s, opacity .2s; }
+.lines i:nth-child(1) { top: 0; } .lines i:nth-child(2) { top: 6px; } .lines i:nth-child(3) { top: 12px; }
+.x i:nth-child(1) { transform: translateY(6px) rotate(45deg); } .x i:nth-child(2) { opacity: 0; } .x i:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+.backdrop { position: fixed; inset: 60px 0 0; background: rgba(8, 14, 30, .5); z-index: 19; }
+.menu { position: fixed; top: 60px; right: 0; z-index: 20; width: min(100%, 400px); max-height: calc(100vh - 60px); max-height: calc(100dvh - 60px); overflow-y: auto; overscroll-behavior: contain;
+  padding: 14px 18px calc(24px + env(safe-area-inset-bottom, 0px)); background: var(--sheet); border-bottom: 1px solid var(--line); border-left: 1px solid var(--line); box-shadow: var(--shadow-up); }
+.label { margin: 8px 0; font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--pencil); }
+.levels { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 14px; }
+.levels a { display: grid; place-items: center; min-height: 48px; border-radius: 12px; font-family: var(--serif); font-weight: 700; font-size: 1.1rem; text-decoration: none; color: var(--ink);
+  background: color-mix(in srgb, var(--lv) 18%, var(--sheet)); border: 1px solid color-mix(in srgb, var(--lv) 50%, var(--line)); }
+.item { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 6px; border-radius: 12px; color: var(--ink); font-weight: 600; text-decoration: none; }
+.item:hover { background: var(--accent-soft); }
+.item small { display: block; font-weight: 400; font-size: .82rem; line-height: 1.5; color: var(--pencil); }
+.ico { flex: none; width: 38px; height: 38px; display: grid; place-items: center; border-radius: 10px; color: var(--accent); background: var(--accent-soft); }
+.git { display: block; margin-top: 10px; padding: 12px 6px; font-size: .9rem; color: var(--pencil); border-top: 1px solid var(--line); }
+@media (max-width: 940px) { .row { display: none; } .btn { display: grid; } }

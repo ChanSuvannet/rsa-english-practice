@@ -57,6 +57,8 @@ logged in, every change is also sent to `/api/progress` and loaded on any other 
 - `src/lib/sync.ts`, `src/lib/account.ts` – browser side.
 - `/account` – the learner's profile and password change; `/admin` – sign-ups and active learners
   (usernames in `ADMIN_USERNAMES`).
+- `/leaders` – the public Top 10 (XP, best exam score, highest certificate): `src/lib/leaders.ts` ranks and checks the saved
+  progress, `api/leaders` returns short names only (first name + first letter); learners can hide their name in `/account`.
 - `scripts/db/accounts.sql` – the `users`, `user_progress`, `user_activity_days` tables (`npm run db:migrate`).
 - Env vars (in `.env.local` and on Vercel, never committed): `DATABASE_URL`, `SESSION_SECRET` (32+ characters),
   `ADMIN_USERNAMES`.

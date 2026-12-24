@@ -47,3 +47,27 @@ describe("LessonShell", () => {
     expect(within(panel).getByRole("link", { name: /Present perfect/ })).toHaveAttribute("aria-current", "page");
   });
 });
+
+describe("LessonShell course outline", () => {
+  it("keeps the outline beside the lesson, with the course progress and the current lesson marked", () => {
+    render(shell(memoryStore({ [vocabKey("b1", 1)]: { best: 9 } })));
+    const outline = screen.getByRole("complementary", { name: "Course outline" });
+    expect(within(outline).getByText("1 of 3 lessons done")).toBeInTheDocument();
+    expect(within(outline).getByRole("link", { name: /Present perfect/ })).toHaveAttribute("aria-current", "page");
+    expect(within(outline).getByText("1/3")).toBeInTheDocument();
+  });
+
+  it("links to the previous and the next lesson", () => {
+    render(shell());
+    const around = screen.getByRole("navigation", { name: /previous and next lesson/i });
+    expect(within(around).getByRole("link", { name: /Previous lesson/ })).toHaveAttribute("href", "/b1/vocabulary/1");
+    expect(within(around).getByRole("link", { name: /Next lesson/ })).toHaveAttribute("href", "/b1/reading/main-idea");
+  });
+
+  it("closes the syllabus drawer with Escape", () => {
+    render(shell());
+    fireEvent.click(screen.getByRole("button", { name: /Syllabus/ }));
+    fireEvent.keyDown(document, { key: "Escape" });
+    expect(screen.queryByRole("dialog")).toBeNull();
+  });
+});

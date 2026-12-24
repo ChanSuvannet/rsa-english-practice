@@ -60,6 +60,16 @@ describe("course page (level dashboard)", () => {
     expect(screen.getByText(/^Module 1/)).toHaveTextContent("you are here");
   });
 
+  it("has links to the parts of the page and keeps the next lesson at hand", () => {
+    const { container } = render(<CourseDashboard summary={summary("b1", 1)} levels={LEVELS} store={memoryStore({ "rsa-b1-vocab-1": { best: 8, done: true } })} />);
+    const links = within(screen.getByRole("navigation", { name: "On this page" })).getAllByRole("link").map((a) => a.getAttribute("href"));
+    expect(links).toEqual(["#about", "#content", "#exam"]);
+    for (const h of links) expect(container.querySelector(h!)).not.toBeNull();
+    const dock = screen.getByRole("region", { name: "Your next lesson" });
+    expect(within(dock).getByRole("link")).toHaveAttribute("href", "/b1/grammar/present-perfect");
+    expect(dock).toHaveTextContent("33% done");
+  });
+
   it("says the exam opens the next level, but that the last level (C2) finishes the course", () => {
     const { unmount } = render(<CourseDashboard summary={summary("b1", 1)} levels={LEVELS} store={memoryStore()} />);
     expect(screen.getAllByText(/to open the next level/).length).toBeGreaterThan(0);

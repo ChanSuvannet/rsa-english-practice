@@ -107,3 +107,8 @@ h3 { font-family: var(--sans); font-weight: 700; line-height: 1.25; }
   .cert-print { page: cert; width: 297mm !important; height: 210mm !important; aspect-ratio: auto !important; border-radius: 0 !important;
     box-shadow: none !important; break-inside: avoid; }
 }
+
+/* Fingers need at least 40px */
+@media (pointer: coarse), (max-width: 640px) {
+  main summary { min-height: 40px; align-content: center; }
+}

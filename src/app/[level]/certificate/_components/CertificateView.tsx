@@ -137,7 +137,7 @@ function Seal({ code }: { code: string }) {
       <g className={styles.rosette}>
         {Array.from({ length: 28 }, (_, i) => {
           const a = (i / 28) * Math.PI * 2;
-          return <circle key={i} cx={70 + Math.cos(a) * 52} cy={64 + Math.sin(a) * 52} r="9" />;
+          return <circle key={i} cx={(70 + Math.cos(a) * 52).toFixed(2)} cy={(64 + Math.sin(a) * 52).toFixed(2)} r="9" />;
         })}
         <circle cx="70" cy="64" r="52" />
       </g>

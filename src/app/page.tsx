@@ -9,6 +9,7 @@ import { StudyDesk, type DailyWord } from "./_components/StudyDesk";
 import { TryQuestion, type SampleQuestion } from "./_components/TryQuestion";
 import { WordRibbon, type RibbonWord } from "./_components/WordRibbon";
 import { Icon, type IconName } from "@/components/Icon";
+import { Leaderboard } from "@/components/Leaderboard";
 import styles from "./page.module.css";
 
 export default async function Home() {
@@ -98,6 +99,11 @@ export default async function Home() {
             </li>
           ))}
         </ul>
+
+        <p className="eyebrow">06 · Learn together</p>
+        <h2 id="leaders" className={styles.h2}>Top learners</h2>
+        <p className={styles.sub}>The three best in each list: most XP, best exam score and highest certificate. <Link href="/leaders">See the full Top 10 →</Link></p>
+        <Leaderboard limit={3} />
       </main>
     </>
   );

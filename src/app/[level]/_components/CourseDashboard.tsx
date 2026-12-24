@@ -113,9 +113,16 @@ export function CourseDashboard({ summary, levels, store: injected, children }: 
         </aside>
 
         <div className={styles.main}>
+          {units.length > 0 && (
+            <nav className={styles.sections} aria-label="On this page">
+              <a href="#about">What you will learn</a>
+              <a href="#content">Course content</a>
+              <a href="#exam">Exam and certificate</a>
+            </nav>
+          )}
           <LockNotice level={info} levels={levels} store={store ?? undefined} />
-          {children}
-          <div className={styles.contentHead}>
+          <div id="about" className={styles.anchor}>{children}</div>
+          <div id="content" className={`${styles.contentHead} ${styles.anchor}`}>
             <h2 className={styles.h2}>Course content</h2>
             {units.length > 0 && <span className={styles.contentMeta}>{modules.length} modules · {units.length} lessons · about {outline.hours} h</span>}
           </div>
@@ -177,7 +184,7 @@ export function CourseDashboard({ summary, levels, store: injected, children }: 
               );
             })}
             {modules.length > 0 && (
-              <li className={`${styles.stop} ${styles.finish}`}>
+              <li id="exam" className={`${styles.stop} ${styles.finish} ${styles.anchor}`}>
                 <div className={`${styles.examCard}`}>
                   <span className={styles.examIco}><Icon name="trophy" size={26} /></span>
                   <div>
@@ -198,6 +205,12 @@ export function CourseDashboard({ summary, levels, store: injected, children }: 
           ))}
         </div>
       </div>
+      {next && (
+        <div className={styles.dock} role="region" aria-label="Your next lesson">
+          <span className={styles.dockText}><small>{p.done ? `${pct}% done · next lesson` : "First lesson"}</small><b>{next.title}</b></span>
+          <Link className={styles.dockGo} href={next.href} aria-label="Open the next lesson">{p.done ? "Go on" : "Begin"} →</Link>
+        </div>
+      )}
     </div>
   );
 }

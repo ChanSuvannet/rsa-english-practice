@@ -5,6 +5,7 @@ import { GITHUB_URL } from "@/lib/site";
 import { ThemeToggle, themeBootScript } from "@/components/ThemeToggle";
 import { StreakPill } from "@/components/StreakPill";
 import { AccountButton } from "@/components/AccountButton";
+import { SiteNav } from "@/components/SiteNav";
 import "./globals.css";
 import styles from "./layout.module.css";
 
@@ -33,13 +34,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <span className={styles.mark} aria-hidden="true">Aa</span>
               <span>RSA <b>English</b></span>
             </Link>
-            <nav className={styles.nav}>
-              <Link className={styles.hideXS} href="/#course">Courses</Link>
-              <Link className={styles.hideXS} href="/#papers">Papers</Link>
-              <Link className={styles.hideXS} href="/review">Review</Link>
-              <a className={styles.hideS} href={GITHUB_URL}>GitHub</a>
-            </nav>
-            <StreakPill />
+            <SiteNav />
+            <span className={styles.pill}><StreakPill /></span>
             <AccountButton />
             <ThemeToggle />
           </div>

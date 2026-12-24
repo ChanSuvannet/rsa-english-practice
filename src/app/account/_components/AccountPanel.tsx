@@ -7,6 +7,7 @@ import { streakDays } from "@/lib/progress/streak";
 import { readXp } from "@/lib/progress/xp";
 import { PASSWORD_MIN, SEXES } from "@/lib/signup";
 import { Avatar } from "@/components/AccountButton";
+import { HideName } from "./HideName";
 import styles from "@/components/account.module.css";
 
 const date = (iso: string) => new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
@@ -96,6 +97,10 @@ export function AccountPanel() {
           <dt>Sex</dt><dd>{SEXES.find((s) => s.value === me.sex)?.label ?? me.sex}</dd>
           <dt>Age</dt><dd>{me.age}</dd>
         </dl>
+      </div>
+      <div className="card" style={{ marginBottom: 16, textAlign: "left" }}>
+        <HideName />
+        <p className="muted" style={{ margin: "6px 0 0", fontSize: ".88rem" }}>Other learners see only your first name and the first letter of your family name. <Link href="/leaders">See the Top 10</Link></p>
       </div>
       <p className="muted" style={{ textAlign: "left" }}>Log in with your username, phone or email on any phone or computer and your lessons, scores, streak and mistakes come with you.</p>
       <div className={styles.row}>
