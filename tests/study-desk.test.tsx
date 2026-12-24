@@ -30,8 +30,8 @@ describe("study desk on the home page", () => {
     render(<StudyDesk levels={LEVELS} words={WORDS} store={memoryStore()} now={NOW} />);
     expect(screen.getByRole("heading", { name: /Good evening/ })).toBeInTheDocument();
     expect(screen.getByText("0 / 20")).toBeInTheDocument();
-    expect(screen.getByText("Candidate")).toBeInTheDocument();
-    expect(screen.getByText(/100 XP to Trainee/)).toBeInTheDocument();
+    expect(screen.getByText("New Learner")).toBeInTheDocument();
+    expect(screen.getByText(/100 XP to Active Learner/)).toBeInTheDocument();
     expect(screen.getAllByTestId("week-day")).toHaveLength(7);
   });
 

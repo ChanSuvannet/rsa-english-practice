@@ -78,16 +78,17 @@ export function goalDays(store: ProgressStore): number {
 }
 
 export type Rank = { xp: number; title: string; km: string; icon: string };
+// The XP level names. They describe learning and are never job titles: a learner is not an "Officer" because of XP.
 export const RANKS: Rank[] = [
-  { xp: 0, title: "Candidate", km: "បេក្ខជន", icon: "🎒" },
-  { xp: 100, title: "Trainee", km: "សិក្ខាកាម", icon: "📘" },
-  { xp: 300, title: "Clerk", km: "ស្មៀន", icon: "🖋️" },
-  { xp: 700, title: "Officer", km: "មន្ត្រី", icon: "🗂️" },
-  { xp: 1500, title: "Senior Officer", km: "មន្ត្រីជាន់ខ្ពស់", icon: "📊" },
-  { xp: 3000, title: "Chief of Office", km: "ប្រធានការិយាល័យ", icon: "🏢" },
-  { xp: 5500, title: "Deputy Director", km: "អនុប្រធាននាយកដ្ឋាន", icon: "🎖️" },
-  { xp: 9000, title: "Director", km: "ប្រធាននាយកដ្ឋាន", icon: "🏛️" },
-  { xp: 14000, title: "Director-General", km: "អគ្គនាយក", icon: "👑" },
+  { xp: 0, title: "New Learner", km: "អ្នករៀនថ្មី", icon: "🌱" },
+  { xp: 100, title: "Active Learner", km: "អ្នករៀនសកម្ម", icon: "📘" },
+  { xp: 300, title: "Regular Learner", km: "អ្នករៀនទៀងទាត់", icon: "📅" },
+  { xp: 700, title: "Dedicated Learner", km: "អ្នករៀនឧស្សាហ៍", icon: "🔥" },
+  { xp: 1500, title: "Skilled Learner", km: "អ្នករៀនមានជំនាញ", icon: "🎯" },
+  { xp: 3000, title: "Strong Learner", km: "អ្នករៀនពូកែ", icon: "💪" },
+  { xp: 5500, title: "Outstanding Learner", km: "អ្នករៀនឆ្នើម", icon: "⭐" },
+  { xp: 9000, title: "Champion", km: "ជើងឯក", icon: "🏆" },
+  { xp: 14000, title: "Grand Champion", km: "ជើងឯកកំពូល", icon: "👑" },
 ];
 
 export function rankOf(total: number) {

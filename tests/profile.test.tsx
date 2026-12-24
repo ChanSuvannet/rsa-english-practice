@@ -63,7 +63,7 @@ describe("buildPerformance", () => {
   };
   it("counts lessons, words, exams, papers and tests", () => {
     const p = buildPerformance(items, ["b1", "b2", "c1", "c2"], 10);
-    expect(p).toMatchObject({ xp: 1600, title: "Senior Officer", words: 4, certificates: ["B1"], papers: { taken: 2, best: 91 }, scholarship: { taken: 1, best: 82 } });
+    expect(p).toMatchObject({ xp: 1600, title: "Skilled Learner", words: 4, certificates: ["B1"], papers: { taken: 2, best: 91 }, scholarship: { taken: 1, best: 82 } });
     expect(p.levels.map((l) => [l.level, l.lessons, l.exam])).toEqual([["B1", 2, 80], ["B2", 0, 40], ["C1", 0, null], ["C2", 0, null]]);
   });
   it("copes with nothing and with nonsense", () => {
@@ -89,11 +89,11 @@ describe("ProfileView", () => {
     expect(screen.queryByRole("img")).toBeNull(); // no photos
     expect(screen.queryByRole("link", { name: /edit/i })).toBeNull();
   });
-  it("shows the learner's own role, university and bio, and names the XP rank as a rank", () => {
+  it("shows the learner's own role, university and bio, and labels the XP level", () => {
     const { rerender } = render(<ProfileView data={answer({ headline: "Student", school: "Royal University of Phnom Penh", bio: "I study law." })} levels={LEVELS} />);
     expect(screen.getByText("Student · Royal University of Phnom Penh")).toBeInTheDocument();
     expect(within(screen.getByRole("region", { name: "About" })).getByText("I study law.")).toBeInTheDocument();
-    expect(screen.getByText(/XP rank/)).toHaveTextContent("Senior Officer");
+    expect(screen.getByText(/XP level/)).toHaveTextContent("Skilled Learner");
     rerender(<ProfileView data={answer()} levels={LEVELS} />);
     expect(screen.queryByRole("region", { name: "About" })).toBeNull();
     rerender(<ProfileView data={answer({ me: true })} levels={LEVELS} />);

@@ -68,8 +68,9 @@ describe("XP and the daily goal", () => {
 });
 
 describe("ranks", () => {
-  it("starts as a Candidate and climbs with XP", () => {
-    expect(rankOf(0).rank.title).toBe("Candidate");
+  it("starts as a New Learner and climbs with XP", () => {
+    expect(rankOf(0).rank.title).toBe("New Learner");
+    expect(rankOf(1186).rank.title).toBe("Dedicated Learner");
     expect(rankOf(0).next?.title).toBe(RANKS[1].title);
     const mid = rankOf(RANKS[1].xp + (RANKS[2].xp - RANKS[1].xp) / 2);
     expect(mid.rank).toBe(RANKS[1]);
@@ -78,6 +79,16 @@ describe("ranks", () => {
     expect(top.rank).toBe(RANKS[RANKS.length - 1]);
     expect(top.next).toBeNull();
     expect(top.pct).toBe(100);
+  });
+
+  it("never uses a job title: XP is about learning, not about a post in the civil service", () => {
+    for (const r of RANKS) {
+      expect(r.title).not.toMatch(/officer|clerk|director|chief|trainee|candidate|minister|secretary/i);
+      expect(r.km).not.toMatch(/មន្ត្រី|ស្មៀន|ប្រធាន|នាយក|បេក្ខជន|សិក្ខាកាម/);
+    }
+    expect(new Set(RANKS.map((r) => r.title)).size).toBe(RANKS.length);
+    expect(new Set(RANKS.map((r) => r.km)).size).toBe(RANKS.length);
+    expect(RANKS.map((r) => r.xp)).toEqual([0, 100, 300, 700, 1500, 3000, 5500, 9000, 14000]); // nobody moves down
   });
 
   it("has rising thresholds and a Khmer title for every rank", () => {

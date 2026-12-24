@@ -104,7 +104,7 @@ export function Leaderboard({ limit = 10 }: { limit?: number }) {
     <>
       <div className={styles.boards}>
         <Board id="xp" icon="flame" title="Most XP" km="ពិន្ទុរៀនច្រើនជាងគេ" note="10 XP for a right answer, 2 XP for trying." limit={limit} goal={["Start a lesson", "/#course"]}
-          rows={data?.xp ?? null} value={(r) => <b>{r.xp.toLocaleString("en-US")} XP</b>} detail={(r) => `XP rank: ${r.title}`} />
+          rows={data?.xp ?? null} value={(r) => <b>{r.xp.toLocaleString("en-US")} XP</b>} detail={(r) => r.title} />
         <Board id="exams" icon="target" title="Best exam scores" km="ពិន្ទុប្រឡងខ្ពស់ជាងគេ" note="The best score in a level exam (150 questions)." limit={limit} goal={["Take a level exam", "/b1/exam"]}
           rows={data?.exams ?? null} value={(r) => <b>{r.pct}%</b>} detail={(r) => `${r.level} exam`} />
         <Board id="certificates" icon="trophy" title="Highest certificates" km="វិញ្ញាបនបត្រខ្ពស់ជាងគេ" note="The highest level passed with 70% or more." limit={limit} goal={["Take a level exam", "/b1/exam"]}

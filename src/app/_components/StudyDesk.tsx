@@ -1,5 +1,5 @@
 "use client";
-// "Your study desk" on the home page: a greeting, today's goal, the student's rank, the exam
+// "Your study desk" on the home page: a greeting, today's goal, the student's XP level, the exam
 // countdown, a word of the day and badges. Everything is read from progress in this browser.
 import { useEffect, useState, type FormEvent } from "react";
 import Link from "next/link";
@@ -133,11 +133,11 @@ export function StudyDesk({ levels, words, store: injected, now: injectedNow }: 
         </div>
 
         <div className={styles.card}>
-          <div className={styles.cardHead}><span className={styles.lab}><Ico n="rank" />Your rank</span><span className={styles.meta}><b>{ctx.xp}</b> XP</span></div>
+          <div className={styles.cardHead}><span className={styles.lab}><Ico n="rank" />Your XP level</span><span className={styles.meta}><b>{ctx.xp}</b> XP</span></div>
           <p className={styles.big}><b>{rank.title}</b> <span lang="km">{rank.km}</span></p>
-          <div className={styles.bar} role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={pct} aria-label="Progress to the next rank"><i style={{ width: `${pct}%` }} /></div>
-          <p className={styles.small}>{next ? `${next.xp - ctx.xp} XP to ${next.title}` : "Top rank reached."}</p>
-          <p className={styles.tiny}>Rank {RANKS.indexOf(rank) + 1} of {RANKS.length} · 10 XP for a right answer, 2 for a try.</p>
+          <div className={styles.bar} role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={pct} aria-label="Progress to the next XP level"><i style={{ width: `${pct}%` }} /></div>
+          <p className={styles.small}>{next ? `${next.xp - ctx.xp} XP to ${next.title}` : "Top level reached."}</p>
+          <p className={styles.tiny}>XP level {RANKS.indexOf(rank) + 1} of {RANKS.length} · 10 XP for a right answer, 2 for a try.</p>
         </div>
 
         <div className={styles.card}>

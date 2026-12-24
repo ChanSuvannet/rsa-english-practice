@@ -3,7 +3,7 @@ import { describe, it, expect, vi, afterEach } from "vitest";
 import { render, screen, within } from "@testing-library/react";
 import { Leaderboard } from "@/components/Leaderboard";
 
-const person = (rank: number, name: string, xp: number, x = {}) => ({ rank, name, profile: `p${rank}`, xp, title: "Officer", ...x });
+const person = (rank: number, name: string, xp: number, x = {}) => ({ rank, name, profile: `p${rank}`, xp, title: "Dedicated Learner", ...x });
 const show = (xp: unknown[], me?: unknown, limit?: number) => {
   vi.stubGlobal("fetch", vi.fn(async () => ({ ok: true, json: async () => ({ enabled: true, xp, exams: [], certificates: [], ...(me ? { me } : {}) }) })));
   render(<Leaderboard limit={limit} />);

@@ -28,7 +28,7 @@ export function ProfileView({ data, levels }: { data: LearnerAnswer; levels: Lev
         <div className={styles.who}>
           <h1>{u.name}</h1>
           {aboutLine(u.headline, u.school) && <p className={styles.role}>{aboutLine(u.headline, u.school)}</p>}
-          <p className={styles.badgeXp}><Icon name="rank" size={15} /> XP rank: {p.title} <span lang="km">{p.titleKm}</span></p>
+          <p className={styles.badgeXp}><Icon name="rank" size={15} /> XP level: {p.title} <span lang="km">{p.titleKm}</span></p>
           <p className={styles.meta}><span className={`${styles.dot} ${styles[u.active]}`} aria-hidden="true" />{ACTIVE[u.active]} · learner since {since}</p>
         </div>
         {u.me && <Link className={styles.edit} href="/account?edit"><Icon name="grammar" size={16} /> Edit my profile</Link>}
