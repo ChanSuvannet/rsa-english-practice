@@ -1,7 +1,8 @@
 .goal { display: flex; gap: 12px; background: var(--sheet); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 10px; padding: 14px 16px; margin-bottom: 16px; box-shadow: var(--shadow); }
 .goal p { margin: 0; }
 .goal p + p { margin-top: 4px; color: var(--pencil); }
-.learn { font-size: 1.02rem; }
+.learn { font-size: 1.0625rem; line-height: 1.7; }
+.learn :global(.html-block) > :is(p, ul, ol) { max-width: 66ch; } /* short lines: the eye finds the next one easily */
 .km { margin-top: 12px; }
 .km summary { cursor: pointer; font-weight: 700; color: var(--accent); }
 .km div { margin-top: 8px; padding: 10px 12px; background: var(--accent-soft); border-radius: 8px; }
@@ -14,23 +15,25 @@
 .exCard:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .exTop { flex: 1; display: flex; gap: 12px; padding: 16px 18px 14px; }
 .exNum { flex: none; width: 28px; height: 28px; margin-top: 1px; border-radius: 9px; display: grid; place-items: center; font-weight: 700; font-size: .85rem; color: color-mix(in srgb, var(--ex) 62%, var(--ink)); background: color-mix(in srgb, var(--ex) 16%, var(--sheet)); border: 1px solid color-mix(in srgb, var(--ex) 35%, var(--line)); }
-.exSentence { min-width: 0; font-family: var(--serif); font-size: 1.1rem; line-height: 1.55; overflow-wrap: anywhere; }
+.exSentence { min-width: 0; font-family: var(--serif); font-weight: 400; font-size: 1.125rem; line-height: 1.6; overflow-wrap: anywhere; }
 .exSentence b { color: var(--accent); }
-.exNote { display: flex; gap: 10px; padding: 10px 18px 11px; font-size: .96rem; line-height: 1.5; color: var(--ink); background: color-mix(in srgb, var(--ex) 9%, var(--sheet)); border-top: 1px solid color-mix(in srgb, var(--ex) 22%, var(--line)); }
+.exNote { display: flex; gap: 10px; padding: 11px 18px 12px; font-size: 1rem; line-height: 1.6; color: var(--ink); background: color-mix(in srgb, var(--ex) 9%, var(--sheet)); border-top: 1px solid color-mix(in srgb, var(--ex) 22%, var(--line)); }
 .exNote b { color: color-mix(in srgb, var(--ex) 62%, var(--ink)); }
 .exBulb { flex: none; width: 28px; padding-top: 2px; text-align: center; line-height: 1; color: color-mix(in srgb, var(--ex) 62%, var(--ink)); }
-.trap { background: var(--gold-soft); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 12px; padding: 16px 18px; margin-bottom: 14px; }
+.trap { background: var(--gold-soft); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 12px; padding: 16px 18px; margin-bottom: 14px; font-size: 1.0625rem; line-height: 1.7; }
+.trap :global(.html-block) > :is(p, ul, ol) { max-width: 66ch; }
 .gloss { background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin-top: 14px; }
 .gloss summary { cursor: pointer; font-weight: 700; color: var(--accent); }
-.gloss table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: .95rem; }
+.gloss table { width: 100%; border-collapse: collapse; margin-top: 10px; line-height: 1.6; }
 .gloss th { text-align: left; color: var(--pencil); font-weight: 600; border-bottom: 2px solid var(--line); padding: 6px 8px 6px 0; }
 .gloss td { border-bottom: 1px solid var(--line); padding: 7px 8px 7px 0; vertical-align: top; }
-.passage { background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; font-family: var(--serif); line-height: 1.8; box-shadow: var(--shadow); }
+.passage { background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 22px 26px; font-family: var(--serif); font-weight: 400; font-size: var(--read); line-height: var(--read-line); box-shadow: var(--shadow); }
+div.passage p { margin-bottom: 1em; }
 .passage h3 { font-size: 1.15rem; margin: 0 0 8px; }
-.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: start; }
-.splitText { position: sticky; top: 127px; max-height: calc(100vh - 135px); overflow-y: auto; }
+.split { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.splitText { position: sticky; top: 127px; max-height: calc(100vh - 135px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--pencil) 40%, transparent) transparent; }
 @media (max-width: 900px) {
   .split { grid-template-columns: 1fr; }
   .splitText { position: static; max-height: none; overflow: visible; }
 }
-@media (max-width: 620px) { .passage { padding: 14px 16px; } }
+@media (max-width: 620px) { .passage { padding: 16px 16px 18px; } }

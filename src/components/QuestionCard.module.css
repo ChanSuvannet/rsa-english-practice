@@ -1,11 +1,12 @@
 .q { padding: 14px 0 4px; }
-.text { font-family: var(--serif); font-size: 1.07rem; line-height: 1.65; margin: 0 0 10px; }
+.text { font-family: var(--serif); font-weight: 500; font-size: 1.125rem; line-height: 1.6; margin: 0 0 12px; max-width: 66ch; }
 .text u { text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .n { font-family: var(--sans); font-weight: 700; color: var(--mark); margin-right: 6px; }
-.opts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+/* Two columns only when an answer gets 260px: a long answer in a narrow box is three words a line */
+.opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, max(260px, calc(50% - 4px))), 1fr)); gap: 8px; }
 .opt {
   display: flex; gap: 10px; align-items: center; text-align: left; background: var(--sheet);
-  border: 1.5px solid var(--line); border-radius: 10px; padding: 11px 12px; cursor: pointer; line-height: 1.35; min-height: 48px;
+  border: 1.5px solid var(--line); border-radius: 10px; padding: 11px 14px 11px 12px; cursor: pointer; line-height: 1.5; min-height: 50px;
 }
 .opt:hover:not(:disabled) { border-color: var(--accent); }
 .opt:disabled { cursor: default; }
@@ -14,12 +15,12 @@
   display: grid; place-items: center; font-size: .8rem; font-weight: 700; color: var(--pencil);
 }
 .sel { background: var(--accent-soft); border-color: var(--accent); }
-.sel .bub { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
-.right .bub { background: var(--mark); border-color: var(--mark); color: var(--sheet); }
+.sel .bub { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--on-fill); }
+.right .bub { background: var(--mark-fill); border-color: var(--mark-fill); color: var(--on-fill); }
 .right { background: var(--mark-soft); border-color: var(--mark); }
 .bad { background: var(--wrong-soft); border-color: var(--wrong); }
-.bad .bub { background: var(--wrong); border-color: var(--wrong); color: var(--sheet); }
-.fb { margin-top: 10px; padding: 10px 12px; border-radius: 6px; background: var(--paper); border-left: 3px solid var(--gold); font-size: .95rem; }
+.bad .bub { background: var(--wrong-fill); border-color: var(--wrong-fill); color: var(--on-fill); }
+.fb { margin-top: 12px; padding: 12px max(16px, calc(100% - 74ch)) 13px 16px; border-radius: 8px; background: var(--paper); border-left: 3px solid var(--gold); font-size: 1rem; line-height: 1.65; }
 .ok { color: var(--mark); font-weight: 700; }
 .no { color: var(--wrong); font-weight: 700; }
 @media (max-width: 620px) { .opts { grid-template-columns: 1fr; } }

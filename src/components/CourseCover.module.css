@@ -1,15 +1,15 @@
-.cover { position: relative; overflow: hidden; aspect-ratio: 16 / 8; color: #fff; isolation: isolate;
+.cover { filter: var(--art); position: relative; overflow: hidden; aspect-ratio: 16 / 8; color: #fff; isolation: isolate;
   background:
-    radial-gradient(120% 140% at 0% 0%, color-mix(in srgb, var(--lv) 55%, #fff 0%) 0%, transparent 60%),
+    radial-gradient(90% 140% at 100% 0%, color-mix(in srgb, var(--lv) 55%, transparent), transparent 60%), /* the light is on the right: the words stand on the deep colour */
     linear-gradient(135deg, var(--lv-deep) 0%, color-mix(in srgb, var(--lv) 55%, #0B1426) 100%); }
 .panel { aspect-ratio: 16 / 7; border-radius: 12px; }
 .art { position: absolute; inset: 0; width: 100%; height: 100%; color: rgba(255, 255, 255, .22); z-index: -1; }
 .kicker { position: absolute; left: 18px; top: 14px; font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
-  color: rgba(255, 255, 255, .85); }
+  color: rgba(255, 255, 255, .92); }
 .code { position: absolute; left: 16px; bottom: 10px; font-family: var(--serif); font-weight: 700; font-size: 4.6rem; line-height: 1;
   letter-spacing: -.03em; color: rgba(255, 255, 255, .95); text-shadow: 0 2px 18px rgba(0, 0, 0, .18); }
 .panel .code { font-size: 3.4rem; }
-.locked { filter: grayscale(.85) brightness(.85); }
-.lock { position: absolute; right: 12px; top: 12px; display: inline-flex; align-items: center; gap: 5px; font-size: .75rem; font-weight: 700;
+.locked { filter: grayscale(.85) brightness(.85) var(--art); }
+.lock { position: absolute; right: 12px; bottom: 12px; /* not beside the course name: on a small card they would touch */ display: inline-flex; align-items: center; gap: 5px; font-size: .75rem; font-weight: 700;
   color: #fff; background: rgba(11, 20, 38, .55); border-radius: 999px; padding: 4px 10px; }
 @media (max-width: 520px) { .cover:not(.panel) { aspect-ratio: 16 / 6; } .cover:not(.panel) .code { font-size: 3.6rem; } }

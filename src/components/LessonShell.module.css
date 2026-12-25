@@ -1,11 +1,11 @@
 /* Lesson bar, 56px: the way back, the module, the kind of lesson, its number and arrows; the line below fills with the course */
-.bar { position: sticky; top: 60px; z-index: 8; color: #fff; background: linear-gradient(100deg, #13223F 30%, color-mix(in srgb, var(--lv, var(--accent)) 42%, #13223F)); box-shadow: 0 6px 18px rgba(8, 14, 30, .14); }
+.bar { position: sticky; top: 60px; z-index: 8; color: #fff; background: linear-gradient(100deg, var(--hero) 30%, color-mix(in srgb, var(--lv, var(--accent)) 42%, var(--hero))); box-shadow: 0 6px 18px rgba(8, 14, 30, .14); }
 .barIn { display: flex; align-items: center; gap: 14px; height: 53px; max-width: 1320px; margin: 0 auto; padding: 0 18px; }
 .back { flex: none; display: inline-flex; align-items: center; gap: 9px; min-height: 40px; padding: 0 12px 0 8px; margin-left: -8px; border-radius: 10px; color: #fff; text-decoration: none; font-weight: 700; white-space: nowrap; }
 .back:hover { background: rgba(255,255,255,.12); }
 .arrow { font-size: 1.1rem; opacity: .85; transition: transform .15s; }
 .back:hover .arrow { transform: translateX(-3px); }
-.badge { padding: 3px 9px; border-radius: 8px; font-family: var(--serif); font-size: .95rem; line-height: 1.4; background: color-mix(in srgb, var(--lv, var(--accent)) 72%, #13223F); box-shadow: inset 0 0 0 1px rgba(255,255,255,.28); }
+.badge { padding: 3px 9px; border-radius: 8px; font-family: var(--serif); font-size: .95rem; line-height: 1.4; background: var(--lv-deep, var(--accent-fill)); box-shadow: inset 0 0 0 1px rgba(255,255,255,.28); }
 .crumb { flex: 1; min-width: 0; display: grid; padding-left: 14px; border-left: 1px solid rgba(255,255,255,.22); line-height: 1.25; }
 .crumb small { font-size: .75rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: rgba(255,255,255,.76); }
 .crumb span { font-weight: 600; font-size: .94rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -38,7 +38,7 @@
 .sideHead span { color: var(--pencil); font-size: .85rem; }
 @media (min-width: 1100px) {
   .frame { display: grid; grid-template-columns: 310px minmax(0, 1fr); max-width: 1320px; }
-  .side { display: block; position: sticky; top: 116px; align-self: start; height: calc(100vh - 116px); overflow-y: auto; overscroll-behavior: contain; padding: 0 12px 40px; border-right: 1px solid var(--line); background: var(--sheet); scrollbar-width: thin; }
+  .side { display: block; position: sticky; top: 116px; align-self: start; height: calc(100vh - 116px); overflow-y: auto; overscroll-behavior: contain; padding: 0 12px 40px; border-right: 1px solid var(--line); background: var(--sheet); scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--pencil) 40%, transparent) transparent; }
   .body { padding: 0 36px; max-width: 960px; }
   .sylBtn { display: none; }
   /* Outline closed: the lesson takes the full width */
@@ -59,8 +59,8 @@
 .tab:hover { color: var(--ink); background: color-mix(in srgb, var(--sheet) 60%, transparent); }
 .num { width: 1.6rem; height: 1.6rem; border-radius: 999px; display: grid; place-items: center; background: var(--sheet); border: 1px solid var(--line); font-size: .78rem; }
 .on { color: var(--ink); background: var(--sheet); box-shadow: 0 1px 3px rgba(16, 24, 40, .12); }
-.on .num { background: var(--lv-deep, var(--accent)); border-color: var(--lv-deep, var(--accent)); color: #fff; }
-.past .num { background: var(--mark); border-color: var(--mark); color: var(--sheet); }
+.on .num { background: var(--lv-deep, var(--accent-fill)); border-color: var(--lv-deep, var(--accent-fill)); color: #fff; }
+.past .num { background: var(--mark-fill); border-color: var(--mark-fill); color: var(--on-fill); }
 .panel { margin-top: 22px; }
 .nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); }
 .overlay { position: fixed; inset: 0; z-index: 50; background: rgba(8, 14, 30, .45); display: flex; justify-content: flex-start; }
@@ -79,7 +79,7 @@
 .unit:hover { background: var(--accent-soft); }
 .here { background: var(--accent-soft); font-weight: 700; box-shadow: inset 3px 0 0 var(--lv, var(--accent)); }
 .ico { flex: none; width: 1.7rem; height: 1.7rem; border-radius: 6px; display: grid; place-items: center; font-size: .75rem; font-weight: 700; background: var(--paper); color: var(--pencil); border: 1px solid var(--line); }
-.icoDone { background: var(--mark); color: var(--sheet); border-color: var(--mark); }
+.icoDone { background: var(--mark-fill); color: var(--on-fill); border-color: var(--mark-fill); }
 
 /* Phones: Back / Next stay at the thumb */
 @media (max-width: 640px) {

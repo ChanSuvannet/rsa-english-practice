@@ -1,41 +1,68 @@
-/* Shared look for the whole site: professional and warm – serif headlines, navy and gold, clear cards. */
+/* Shared look for the whole site: professional and warm – serif headlines, navy and gold, clear cards.
+   Made for long reading: light is warm paper (no pure white), dark is soft night (no black), and the main text
+   stays between 10:1 and 14:1. Rules for colours (tests/look.test.ts checks them):
+   - --accent, --mark, --wrong are for words, lines and icons: they turn pale in dark mode.
+   - --accent-fill, --mark-fill, --wrong-fill are for solid shapes with letters, always with --on-fill.
+   - The same colours are in public/paper-look.css for the practice papers: change both. */
 :root {
-  --paper: #F7F5F0; --sheet: #FFFFFF; --ink: #1A2233; --pencil: #5B6272; --line: #E7E2D8;
-  --mark: #13795B; --mark-soft: #E3F3EC; --wrong: #C23B4C; --wrong-soft: #FBE9EB;
-  --gold: #8F5F00; --gold-soft: #FBF3E1; --hero: #13223F; --lock: #A0A6B4; --sun: #E3A72F;
-  --accent: #1F4FBF; --accent-soft: #E9EFFB; --accent-ink: #FFFFFF;
+  --paper: #F3EEE3; --sheet: #FDFAF2; --ink: #242C3B; --pencil: #4C5465; --line: #E1DACA;
+  --mark: #0F6547; --mark-soft: #E0F0E6; --wrong: #A82F40; --wrong-soft: #F9E6E3;
+  --gold: #7A5000; --gold-soft: #F9EED6; --hero: #16264A; --hero-ink: #FFFFFF; --lock: #A0A6B4; --sun: #E3A72F;
+  --accent: #214AA6; --accent-soft: #E6EBF5;
+  --accent-fill: #2B57BD; --mark-fill: #14775A; --wrong-fill: #B93A4B; --on-fill: #FFFFFF;
   --saffron: #C98A1B; --lotus: #B4506C; --jade: #2C8A6E; --sky: #3A6FCF;
-  --jade-ink: #1F7159; --sky-ink: #2C5BB5; --saffron-ink: #855400; --lotus-ink: #9C3B5A;
-  --shadow: 0 1px 2px rgba(20, 33, 61, .05), 0 2px 8px rgba(20, 33, 61, .04);
-  --shadow-up: 0 2px 4px rgba(20, 33, 61, .06), 0 10px 24px rgba(20, 33, 61, .09);
+  --jade-ink: #1B6A53; --sky-ink: #2A56AC; --saffron-ink: #7A4D00; --lotus-ink: #923453;
+  --vocab-ink: #265F9C; --grammar-ink: #6A429F; --reading-ink: #9E395B;
+  --shadow: 0 1px 2px rgba(58, 46, 20, .05), 0 2px 8px rgba(58, 46, 20, .04);
+  --shadow-up: 0 2px 4px rgba(58, 46, 20, .06), 0 10px 24px rgba(58, 46, 20, .09);
+  --art: brightness(1); /* course covers and medals are a little dimmer at night */
+  --moon: 1; /* what the theme button shows: 1 = the moon, 0 = the sun */
+  --read: 1.125rem; --read-line: 1.75; /* passages and lesson text: made for an hour of reading */
   --serif: var(--font-literata), Georgia, "Times New Roman", serif;
   --sans: var(--font-public-sans), "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --display: var(--serif);
   --km: var(--font-khmer), var(--sans);
   --lattice: none;
+  color-scheme: light;
 }
-/* Dark: chosen with the theme switch, or the system setting when nothing is chosen. */
+@media (max-width: 620px) { :root { --read: 1.0625rem; --read-line: 1.7; } }
+/* Dark: chosen with the theme switch, or the system setting when nothing is chosen (keep both blocks the same). */
 :root[data-theme="dark"] {
-  --paper: #0E1320; --sheet: #161D2B; --ink: #E5E8EE; --pencil: #9AA2B3; --line: #273041;
-  --mark: #46C29A; --mark-soft: #12302A; --wrong: #F07C8A; --wrong-soft: #3A1C23;
-  --gold: #E2B45C; --gold-soft: #2F2715; --hero: #0B1426; --lock: #5E6678; --sun: #E9B54A;
-  --accent: #82A6FF; --accent-soft: #1B2846; --accent-ink: #0F141F;
-  --jade-ink: #5FC7A5; --sky-ink: #8AB0FF; --saffron-ink: #E9B45A; --lotus-ink: #EE93AE;
-  --shadow: 0 1px 2px rgba(0, 0, 0, .3);
-  --shadow-up: 0 8px 24px rgba(0, 0, 0, .35);
+  --paper: #12161D; --sheet: #1A202A; --ink: #DCDFE5; --pencil: #AFB6C3; --line: #313947;
+  --mark: #74CBAA; --mark-soft: #1B322D; --wrong: #F09AA3; --wrong-soft: #392428;
+  --gold: #E0BA74; --gold-soft: #30291C; --hero: #121C31; --hero-ink: #EDF0F6; --lock: #667086; --sun: #DDAE52;
+  --accent: #A3BDF7; --accent-soft: #222E48;
+  --accent-fill: #4668C4; --mark-fill: #2B7C62; --wrong-fill: #B54A59; --on-fill: #FFFFFF;
+  --saffron: #CF9A3E; --lotus: #CC6C87; --jade: #3C9C80; --sky: #5F8CDD;
+  --jade-ink: #74CBAA; --sky-ink: #9CBBF8; --saffron-ink: #E2B86C; --lotus-ink: #EBA3B8;
+  --vocab-ink: #96C1ED; --grammar-ink: #C5ABEA; --reading-ink: #EBA3B8;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .22);
+  --shadow-up: 0 10px 28px rgba(0, 0, 0, .32);
+  --art: brightness(.86); --moon: 0;
   color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --paper: #0E1320; --sheet: #161D2B; --ink: #E5E8EE; --pencil: #9AA2B3; --line: #273041;
-  --mark: #46C29A; --mark-soft: #12302A; --wrong: #F07C8A; --wrong-soft: #3A1C23;
-  --gold: #E2B45C; --gold-soft: #2F2715; --hero: #0B1426; --lock: #5E6678; --sun: #E9B54A;
-  --accent: #82A6FF; --accent-soft: #1B2846; --accent-ink: #0F141F;
-  --jade-ink: #5FC7A5; --sky-ink: #8AB0FF; --saffron-ink: #E9B45A; --lotus-ink: #EE93AE;
-  --shadow: 0 1px 2px rgba(0, 0, 0, .3);
-  --shadow-up: 0 8px 24px rgba(0, 0, 0, .35);
-  color-scheme: dark;
+    --paper: #12161D; --sheet: #1A202A; --ink: #DCDFE5; --pencil: #AFB6C3; --line: #313947;
+    --mark: #74CBAA; --mark-soft: #1B322D; --wrong: #F09AA3; --wrong-soft: #392428;
+    --gold: #E0BA74; --gold-soft: #30291C; --hero: #121C31; --hero-ink: #EDF0F6; --lock: #667086; --sun: #DDAE52;
+    --accent: #A3BDF7; --accent-soft: #222E48;
+    --accent-fill: #4668C4; --mark-fill: #2B7C62; --wrong-fill: #B54A59; --on-fill: #FFFFFF;
+    --saffron: #CF9A3E; --lotus: #CC6C87; --jade: #3C9C80; --sky: #5F8CDD;
+    --jade-ink: #74CBAA; --sky-ink: #9CBBF8; --saffron-ink: #E2B86C; --lotus-ink: #EBA3B8;
+    --vocab-ink: #96C1ED; --grammar-ink: #C5ABEA; --reading-ink: #EBA3B8;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .22);
+    --shadow-up: 0 10px 28px rgba(0, 0, 0, .32);
+    --art: brightness(.86); --moon: 0;
+    color-scheme: dark;
   }
+}
+/* Changing the theme: the new colours open as a circle from the button (src/lib/theme.ts) */
+html[data-switching]::view-transition-old(root), html[data-switching]::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+html[data-switching]::view-transition-new(root) { animation: theme-open .55s cubic-bezier(.4, 0, .2, 1) both; }
+@keyframes theme-open {
+  from { clip-path: circle(0 at var(--from-x) var(--from-y)); }
+  to { clip-path: circle(var(--reach) at var(--from-x) var(--from-y)); }
 }
 /* Level colours: --lv for lines and shapes, --lv-deep behind white letters, --lv-text for letters on the page */
 .lv-b1 { --lv: var(--jade); --lv-deep: #1F7159; --lv-text: var(--jade-ink); }
@@ -43,7 +70,8 @@
 .lv-c1 { --lv: var(--saffron); --lv-deep: #855400; --lv-text: var(--saffron-ink); }
 .lv-c2 { --lv: var(--lotus); --lv-deep: #9C3B5A; --lv-text: var(--lotus-ink); }
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-padding-top: 72px; }
+::selection { background: color-mix(in srgb, var(--accent) 28%, transparent); }
+html { scroll-padding-top: 72px; accent-color: var(--accent-fill); }
 body {
   margin: 0; min-height: 100vh; min-height: 100dvh; background: var(--paper); color: var(--ink); font-family: var(--sans);
   font-size: 16px; line-height: 1.55; padding-bottom: env(safe-area-inset-bottom, 0px);
@@ -76,9 +104,9 @@ h3 { font-family: var(--sans); font-weight: 700; line-height: 1.25; }
 }
 .btn:hover:not(:disabled) { border-color: var(--accent); }
 .btn:active:not(:disabled) { transform: translateY(1px); }
-.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn.primary { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--on-fill); }
 .btn.primary:hover:not(:disabled) { filter: brightness(1.08); }
-.btn.armed { background: var(--wrong); border-color: var(--wrong); color: var(--sheet); }
+.btn.armed { background: var(--wrong-fill); border-color: var(--wrong-fill); color: var(--on-fill); }
 .btn:disabled { opacity: .45; cursor: default; }
 .chip {
   display: inline-block;  font-size: .76rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
@@ -89,10 +117,10 @@ h3 { font-family: var(--sans); font-weight: 700; line-height: 1.25; }
 .html-block p { margin: 0 0 10px; }
 .html-block p:last-child { margin-bottom: 0; }
 .html-block ul { margin: 6px 0 10px; padding-left: 1.2em; }
-.html-block table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: .95rem; }
+.html-block table { border-collapse: collapse; width: 100%; margin: 8px 0; }
 .html-block th, .html-block td { border-bottom: 1px solid var(--line); padding: 6px 8px 6px 0; text-align: left; vertical-align: top; }
 .html-block th { color: var(--pencil); font-weight: 600; }
-.html-block .pn { font-family: var(--sans); font-weight: 700; color: var(--mark); }
+.html-block .pn { font-family: var(--sans); font-weight: 700; line-height: 1; color: var(--mark); } /* 1: its line is as high as the others */
 .html-block b.t { color: var(--gold); }
 .html-block table.form, .html-block table.compare { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; border-collapse: separate; border-spacing: 0; }
 .html-block table.form th, .html-block table.form td, .html-block table.compare th, .html-block table.compare td { padding: 8px 10px; }
@@ -101,7 +129,7 @@ h3 { font-family: var(--sans); font-weight: 700; line-height: 1.25; }
 .html-block table.form b { color: var(--accent); }
 .html-block tr:last-child td { border-bottom: 0; }
 @media (max-width: 620px) {
-  .html-block table.form, .html-block table.compare { display: block; max-width: 100%; overflow-x: auto; font-size: .9rem; }
+  .html-block table.form, .html-block table.compare { display: block; max-width: 100%; overflow-x: auto; font-size: .95rem; }
   .html-block table.form th, .html-block table.form td, .html-block table.compare th, .html-block table.compare td { padding: 7px 8px; min-width: 7.5em; }
 }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }

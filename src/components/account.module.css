@@ -3,7 +3,7 @@
 .who:hover { border-color: var(--accent); }
 .avatar { width: 26px; height: 26px; border-radius: 50%; object-fit: cover; display: inline-grid; place-items: center; flex: none;
   background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: .8rem; }
-.login { font-weight: 600; font-size: .85rem; text-decoration: none; color: var(--accent-ink); background: var(--accent);
+.login { font-weight: 600; font-size: .85rem; text-decoration: none; color: var(--on-fill); background: var(--accent-fill);
   display: inline-flex; align-items: center; min-height: 40px; padding: 6px 14px; border-radius: 8px; white-space: nowrap; }
 .login:hover { filter: brightness(1.08); }
 .authBtns { display: inline-flex; align-items: center; gap: 6px; }

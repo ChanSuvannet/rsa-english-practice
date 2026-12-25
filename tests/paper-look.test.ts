@@ -36,6 +36,17 @@ describe("the shared look of the practice papers", () => {
     expect(open("2027-day-01").documentElement.dataset.theme).toBeUndefined();
   });
 
+  it("switches between light and dark, and remembers it for the site", async () => {
+    const d = open("2027-day-01", { saved: { "rsa-theme": "light" } });
+    await loaded(d);
+    const button = d.querySelector(".look-theme") as HTMLElement;
+    expect(button.getAttribute("aria-label")).toBe("Switch to dark mode");
+    button.click();
+    expect(d.documentElement.dataset.theme).toBe("dark");
+    expect(d.defaultView!.localStorage.getItem("rsa-theme")).toBe("dark");
+    expect(button.getAttribute("aria-label")).toBe("Switch to light mode");
+  });
+
   it.each([["2027-day-01", "/practice/2027", "2027 practice papers"], ["day-03", "/practice/2026", "2026 practice papers"], ["past-paper-2016", "/practice/past-papers", "Real past papers"]])("%s links back to its own folder", async (name, href, text) => {
     const d = open(name);
     await loaded(d);

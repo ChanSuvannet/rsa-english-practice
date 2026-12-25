@@ -1,31 +1,27 @@
 "use client";
-// Light / dark switch. Until the student chooses, the system setting is used; the choice is
-// remembered, and a small script in the page head applies it before the first paint (no flash).
-import { useEffect, useState } from "react";
-import { THEME_KEY } from "@/lib/theme";
-
-type Theme = "light" | "dark";
-
-const current = (): Theme => {
-  const set = document.documentElement.dataset.theme;
-  if (set === "light" || set === "dark") return set;
-  return window.matchMedia?.("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-};
+// Light / dark switch: the moon turns into the sun. Until the student chooses, the device's setting is used; the
+// choice is remembered, and a small script in the page head applies it before the first paint (no flash).
+// The picture follows the CSS (--moon in globals.css), so it is right even before this code runs.
+import { useSyncExternalStore, type MouseEvent } from "react";
+import { chooseTheme, currentTheme, watchTheme } from "@/lib/theme";
+import styles from "./ThemeToggle.module.css";
 
 export function ThemeToggle() {
-  const [theme, setTheme] = useState<Theme | null>(null);
-  // eslint-disable-next-line react-hooks/set-state-in-effect -- the theme is only known in the browser
-  useEffect(() => setTheme(current()), []);
-  const next: Theme = theme === "dark" ? "light" : "dark";
-  const flip = () => {
-    document.documentElement.dataset.theme = next;
-    try { localStorage.setItem(THEME_KEY, next); } catch { /* storage blocked: still switch for this visit */ }
-    setTheme(next);
+  const theme = useSyncExternalStore(watchTheme, currentTheme, () => "light" as const);
+  const next = theme === "dark" ? "light" : "dark";
+  const flip = (e: MouseEvent<HTMLButtonElement>) => {
+    const box = e.currentTarget.getBoundingClientRect();
+    chooseTheme(next, { x: box.left + box.width / 2, y: box.top + box.height / 2 });
   };
   return (
-    <button type="button" onClick={flip} aria-label={`Switch to ${next} mode`} title={`Switch to ${next} mode`}
-      style={{ background: "none", border: "1px solid var(--line)", borderRadius: 999, width: 36, height: 36, cursor: "pointer", fontSize: "1rem", color: "var(--ink)" }}>
-      {theme === "dark" ? "☀" : "☾"}
+    <button type="button" className={styles.btn} onClick={flip} aria-label={`Switch to ${next} mode`} title={`Switch to ${next} mode`}>
+      <svg className={styles.pic} viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+        <mask id="theme-bite"><rect width="24" height="24" fill="#fff" /><circle className={styles.bite} cx="14.4" cy="9.8" r="4.2" fill="#000" /></mask>
+        <circle className={styles.disc} cx="12" cy="12" r="5" fill="currentColor" mask="url(#theme-bite)" />
+        <g className={styles.rays} stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+          <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+        </g>
+      </svg>
     </button>
   );
 }

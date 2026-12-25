@@ -37,7 +37,7 @@
 .nums { display: grid; grid-template-columns: repeat(auto-fill, minmax(42px, 1fr)); gap: 6px; }
 .nums button { min-height: 42px; border: 1.5px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); font-size: .9rem; font-weight: 600; font-variant-numeric: tabular-nums; cursor: pointer; }
 .nums button:hover { border-color: var(--accent); }
-.nums .full { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.nums .full { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--on-fill); }
 
 /* Questions and marked answers */
 .questions [id] { scroll-margin-top: 84px; }
@@ -45,7 +45,8 @@
 .h2, .answersHead h2 { font-size: 1.35rem; }
 .answersHead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding-bottom: 10px; }
 .answersHead h2 { margin: 0; }
-.passage { background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; font-family: var(--serif); line-height: 1.8; margin: 14px 0; }
+.passage { background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 24px 32px; font-family: var(--serif); font-weight: 400; font-size: var(--read); line-height: var(--read-line); margin: 14px 0; }
+div.passage p { margin-bottom: 1em; }
 .pick { display: inline-flex; padding: 3px; border-radius: 10px; background: var(--sheet); border: 1px solid var(--line); }
 .pick button { min-height: 40px; border: 0; border-radius: 8px; background: none; padding: 6px 14px; font-size: .92rem; font-weight: 600; color: var(--pencil); cursor: pointer; }
 .pick button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); }
@@ -68,6 +69,6 @@
   .line, .bottom .line { border-radius: 0; }
   .small { padding: 8px 12px; }
   .wide { display: none; }
-  .passage { padding: 14px 16px; }
+  .passage { padding: 16px 16px 18px; }
   .pick { width: 100%; } .pick button { flex: 1; padding: 6px 8px; }
 }

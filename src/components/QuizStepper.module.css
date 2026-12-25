@@ -5,8 +5,8 @@
 .dot { width: 2.5rem; height: 2.5rem; border-radius: 6px; border: 1px solid var(--line); background: var(--paper); font-size: .78rem; font-weight: 700; color: var(--pencil); cursor: pointer; }
 .dot:hover { border-color: var(--accent); }
 .cur { border-color: var(--accent); color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
-.ok { background: var(--mark); border-color: var(--mark); color: var(--sheet); }
-.no { background: var(--wrong); border-color: var(--wrong); color: var(--sheet); }
+.ok { background: var(--mark-fill); border-color: var(--mark-fill); color: var(--on-fill); }
+.no { background: var(--wrong-fill); border-color: var(--wrong-fill); color: var(--on-fill); }
 .actions { display: flex; justify-content: flex-end; margin-top: 14px; }
 .actions :global(.btn) { min-width: 11rem; }
 .result { text-align: center; background: var(--sheet); border: 1px solid var(--line); border-radius: 14px; padding: 26px 18px; box-shadow: var(--shadow); }

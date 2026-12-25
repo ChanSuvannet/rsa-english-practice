@@ -4,7 +4,7 @@
 .word { font-family: var(--serif); font-size: 1.2rem; }
 .pos { color: var(--pencil); font-size: .85rem; font-style: italic; }
 .tick { margin-left: auto; font-size: .82rem; color: var(--pencil); display: flex; gap: 6px; align-items: center; cursor: pointer; }
-.meaning { margin: 6px 0 0; }
-.km { margin: 2px 0 0; color: var(--mark); font-weight: 600; }
-.ex { margin: 6px 0 0; font-family: var(--serif); color: var(--pencil); font-size: .95rem; }
+.meaning { margin: 6px 0 0; line-height: 1.6; }
+.km { margin: 2px 0 0; color: var(--mark); font-weight: 600; font-size: 1.05rem; }
+.ex { margin: 6px 0 0; font-family: var(--serif); font-weight: 400; color: var(--ink); font-size: 1.02rem; line-height: 1.6; }
 .ex mark { background: var(--gold-soft); color: var(--ink); padding: 0 2px; border-radius: 3px; }

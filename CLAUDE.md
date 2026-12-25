@@ -46,6 +46,10 @@ All course content is JSON in the repo (pages read only the JSON; `npm run db:se
   Their look and phone behaviour are shared: change `public/paper-look.css` and `public/paper-look.js`, never the papers.
 - `src/components/TestPaper.tsx` – start screen, test bar with the question finder, and marked answers for every
   test (level exam, scholarship, placement). `src/components/EmptyState.tsx` – pages with nothing to show yet.
+- `src/app/globals.css` – every colour, light and dark (the file’s first lines give the rules). Words, lines and icons use
+  `--accent`, `--mark`, `--wrong`; a solid shape with letters on it uses `--accent-fill`, `--mark-fill`, `--wrong-fill` with
+  `--on-fill`. Passages use `--read` / `--read-line`. Pages are made for an hour of reading: main text 10–14:1, never pure
+  black or white. `public/paper-look.css` repeats the same colours; `tests/look.test.ts` checks all of it.
 - `tests/` – Vitest tests, including `tests/data.test.ts`, which checks every content rule.
 
 ## Accounts (username / phone / email + password, Neon Postgres)

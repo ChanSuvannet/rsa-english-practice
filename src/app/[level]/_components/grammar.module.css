@@ -1,14 +1,16 @@
 .lesson { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; min-width: 0; }
 .part { min-width: 0; background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; box-shadow: var(--shadow); }
 .h { margin: 0 0 10px; font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--pencil); font-weight: 700; }
-.part.part.idea :global(.html-block) { font-size: 1.12rem; line-height: 1.55; }
+.part { font-size: 1.0625rem; line-height: 1.65; }
+.part :global(.html-block) > :is(p, ul, ol) { max-width: 66ch; }
+.part.part.idea :global(.html-block) { font-size: var(--read); line-height: 1.7; max-width: 62ch; }
 .part.warn { border-left: 4px solid var(--gold); }
 .part.sum { background: var(--accent-soft); }
 .uses { margin: 0; padding: 0; list-style: none; counter-reset: use; display: grid; gap: 10px; }
 .uses li { counter-increment: use; display: grid; grid-template-columns: 28px 1fr; column-gap: 10px; }
-.uses li::before { content: counter(use); grid-row: span 2; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 700; font-size: .85rem; display: grid; place-items: center; }
+.uses li::before { content: counter(use); grid-row: span 2; width: 26px; height: 26px; border-radius: 50%; background: var(--accent-fill); color: var(--on-fill); font-weight: 700; font-size: .85rem; display: grid; place-items: center; }
 .useLabel { font-weight: 600; }
-.useEx { font-family: var(--serif); font-size: 1.05rem; color: var(--ink); margin-top: 2px; }
+.useEx { font-family: var(--serif); font-weight: 400; font-size: 1.0625rem; color: var(--ink); margin-top: 2px; }
 .useEx b, .mistakes b, .compare b { color: var(--accent); }
 .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .chips li { border: 1px solid var(--line); background: var(--paper); border-radius: 999px; padding: 3px 12px; font-size: .92rem; font-weight: 600; }
@@ -18,11 +20,11 @@
 .mistakes li:last-child { border-bottom: 0; padding-bottom: 0; }
 .mistakes p { margin: 0; }
 .wrong { color: var(--pencil); }
-.wrong > span:last-child { text-decoration: line-through; text-decoration-color: var(--wrong); }
+.wrong > span:last-child { text-decoration: line-through 1px color-mix(in srgb, var(--wrong) 55%, transparent); } /* thin: the wrong sentence must still be easy to read */
 .no { color: var(--wrong); font-weight: 700; }
 .right { font-weight: 600; margin-top: 2px !important; }
 .yes { color: var(--mark); font-weight: 700; }
-.why { color: var(--pencil); font-size: .92rem; margin-top: 2px !important; }
+.why { color: var(--pencil); font-size: 1rem; margin-top: 2px !important; }
 .steps { margin: 0; padding-left: 1.3em; display: grid; gap: 6px; }
 .remember { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; font-weight: 600; }
 .km { margin-top: 2px; }

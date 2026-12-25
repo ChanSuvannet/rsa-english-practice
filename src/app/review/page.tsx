@@ -10,7 +10,7 @@ export default async function ReviewPage() {
   const tests = await Promise.all(levels.map((l) => getTestSets(l.info.slug)));
   const withLessons = levels.filter((l, i) => l.units.length || tests[i].length).map((l) => ({ slug: l.info.slug, id: l.info.id, name: l.info.name }));
   return (
-    <main className="wrap">
+    <main className="narrow">
       <h1>Review my mistakes</h1>
       <p className="muted">Every question you answered wrong in a lesson. Try each one again – a right answer takes it off the list. Log in to keep this list on every device.</p>
       <ReviewMistakes levels={withLessons} />

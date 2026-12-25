@@ -10,7 +10,7 @@
 .hint { margin-top: 10px; color: var(--pencil); font-size: .85rem; }
 .meaning { font-size: 1.25rem; font-weight: 600; max-width: 34ch; }
 .km { font-size: 1.2rem; color: var(--mark); font-weight: 600; }
-.ex { font-family: var(--serif); color: var(--pencil); max-width: 44ch; }
+.ex { font-family: var(--serif); font-weight: 400; color: var(--ink); font-size: 1.0625rem; line-height: 1.6; max-width: 44ch; }
 .actions { display: flex; gap: 10px; justify-content: center; margin-top: 14px; }
 .actions :global(.btn) { min-width: 9.5rem; }
 .done { background: var(--sheet); border: 1px solid var(--line); border-radius: 14px; padding: 18px; text-align: center; }

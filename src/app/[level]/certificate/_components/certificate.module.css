@@ -12,6 +12,7 @@
 .go { font-weight: 700; text-decoration: none; color: var(--accent); }
 
 .cert { --paperc: #FFFDF6; --inkc: #1A2233; --goldc: #A47A1F; --soft: #6B6F7A;
+  --jade: #2C8A6E; --sky: #3A6FCF; --saffron: #C98A1B; --lotus: #B4506C; --wrong: #A82F40; /* paper: the light colours, also in dark mode */
   position: relative; container-type: inline-size; aspect-ratio: 297 / 210; width: 100%; overflow: hidden; isolation: isolate;
   color: var(--inkc); color-scheme: light; border-radius: 6px; box-shadow: var(--shadow-up);
   background:
@@ -40,11 +41,11 @@
 .kmTitle { margin-top: 1.4cqw !important; font-family: var(--km); font-size: 1.75cqw; line-height: 1.6; color: var(--lv); font-weight: 600; }
 .title { margin: .2cqw 0 0; font-family: var(--serif); font-weight: 700; font-size: 4.5cqw; line-height: 1.1; letter-spacing: .01em;
   color: var(--inkc); }
-.certify { margin-top: 1.6cqw !important; font-family: var(--serif); font-style: italic; font-size: 1.7cqw; color: var(--soft); }
+.certify { margin-top: 1.6cqw !important; font-family: var(--serif); font-weight: 600; font-style: italic; font-size: 1.7cqw; color: var(--soft); }
 .name { margin-top: .6cqw !important; min-width: 46cqw; padding: 0 2cqw .5cqw; border-bottom: .14cqw solid var(--goldc);
   font-family: var(--serif); font-style: italic; font-weight: 600; font-size: 4.2cqw; line-height: 1.25; color: var(--inkc);
   overflow-wrap: anywhere; }
-.body { margin-top: 1.5cqw !important; max-width: 62cqw; font-family: var(--serif); font-size: 1.75cqw; line-height: 1.5; }
+.body { margin-top: 1.5cqw !important; max-width: 62cqw; font-family: var(--serif); font-weight: 600; font-size: 1.75cqw; line-height: 1.5; }
 .body b { color: var(--lv); }
 .kmBody { margin-top: .5cqw !important; font-family: var(--km); font-size: 1.45cqw; line-height: 1.7; color: var(--soft); }
 .band { margin-top: .9cqw !important; padding: .35cqw 1.4cqw; border-radius: 99cqw; font-size: 1.15cqw; font-weight: 700; letter-spacing: .08em;

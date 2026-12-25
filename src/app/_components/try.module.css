@@ -18,9 +18,9 @@
 .letter { flex: none; width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; font-size: .78rem; font-weight: 700;
   background: var(--sheet); border: 1px solid var(--line); color: var(--pencil); }
 .right { border-color: var(--mark); background: var(--mark-soft); }
-.right .letter { background: var(--mark); border-color: var(--mark); color: #fff; }
+.right .letter { background: var(--mark-fill); border-color: var(--mark-fill); color: var(--on-fill); }
 .wrong { border-color: var(--wrong); background: var(--wrong-soft); }
-.wrong .letter { background: var(--wrong); border-color: var(--wrong); color: #fff; }
+.wrong .letter { background: var(--wrong-fill); border-color: var(--wrong-fill); color: var(--on-fill); }
 .dim { opacity: .55; }
 .why { margin-top: 10px; padding: 10px 12px; border-radius: 11px; font-size: .88rem; animation: rise .25s ease-out; }
 .whyRight { background: var(--mark-soft); }
@@ -31,7 +31,7 @@
 @keyframes rise { from { opacity: 0; transform: translateY(4px); } }
 .foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
 .hint { font-size: .85rem; color: var(--pencil); }
-.next { border: 0; background: var(--accent); color: var(--accent-ink); font-weight: 700; padding: 8px 14px; border-radius: 9px; cursor: pointer; }
+.next { border: 0; background: var(--accent-fill); color: var(--on-fill); font-weight: 700; padding: 8px 14px; border-radius: 9px; cursor: pointer; }
 .next:hover { filter: brightness(1.08); }
 .lesson { display: inline-flex; align-items: center; min-height: 40px; font-size: .85rem; font-weight: 600; color: var(--accent); }
 
@@ -40,7 +40,7 @@
   box-shadow: 0 10px 24px rgba(4, 10, 24, .35); animation: bob 5s ease-in-out infinite; }
 .float b { font-weight: 700; }
 .f1 { top: -18px; left: -26px; background: var(--sun); color: #1A1406; font-family: var(--km), var(--sans); transform: rotate(-4deg); }
-.f2 { top: 42%; right: -30px; background: var(--mark); color: #fff; font-weight: 700; animation-delay: -2.5s; transform: rotate(3deg); }
+.f2 { top: 42%; right: -30px; background: var(--mark-fill); color: var(--on-fill); font-weight: 700; animation-delay: -2.5s; transform: rotate(3deg); }
 @keyframes bob { 50% { translate: 0 -6px; } }
 @media (max-width: 1120px) { .f1 { left: -8px; } .f2 { right: -10px; } }
 @media (max-width: 860px) { .float { display: none; } }

@@ -20,7 +20,7 @@
   background: color-mix(in srgb, var(--lv) 18%, var(--sheet)); border: 1px solid color-mix(in srgb, var(--lv) 50%, var(--line)); }
 .levels a[aria-current] { box-shadow: 0 0 0 2px var(--lv); }
 .item[aria-current] { background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent); }
-.item[aria-current] .ico { color: var(--accent-ink); background: var(--accent); }
+.item[aria-current] .ico { color: var(--on-fill); background: var(--accent-fill); }
 .item { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 6px; border-radius: 12px; color: var(--ink); font-weight: 600; text-decoration: none; }
 .item:hover { background: var(--accent-soft); }
 .item small { display: block; font-weight: 400; font-size: .82rem; line-height: 1.5; color: var(--pencil); }

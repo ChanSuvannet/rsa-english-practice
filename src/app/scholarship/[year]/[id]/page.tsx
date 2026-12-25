@@ -21,7 +21,7 @@ export default async function ScholarshipTestPage({ params }: Params) {
   const test = await getScholarshipTest(p.id);
   if (!test || String(test.year) !== p.year) notFound();
   return (
-    <main className="wrap" style={{ paddingBottom: 48 }}>
+    <main className="narrow" style={{ paddingBottom: 48 }}>
       <p className="back"><Link href={`/scholarship/${test.year}`}>← {test.year} scholarship tests</Link></p>
       <h1 style={{ margin: "4px 0 12px" }}>{test.title}</h1>
       <ScholarshipRunner test={test} />

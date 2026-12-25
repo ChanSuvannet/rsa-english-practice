@@ -1,5 +1,5 @@
 /* Course landing page: dark hero, a sticky course card on the right, the content on the left. */
-.hero { position: relative; overflow: hidden; color: #fff; padding: 26px 0 46px;
+.hero { position: relative; overflow: hidden; color: var(--hero-ink); padding: 26px 0 46px;
   background: radial-gradient(55% 130% at 100% 0%, color-mix(in srgb, var(--lv) 42%, transparent), transparent 70%),
               radial-gradient(40% 90% at 0% 100%, color-mix(in srgb, var(--lv) 18%, transparent), transparent 70%), var(--hero); }
 .heroIn { position: relative; padding-right: 380px; }
@@ -7,9 +7,9 @@
 .crumb a { display: inline-flex; align-items: center; min-height: 40px; color: rgba(255,255,255,.88); font-weight: 600; text-decoration: none; }
 .crumb a:hover { text-decoration: underline; }
 .eyebrow { display: inline-block; margin-top: 22px; font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
-  color: color-mix(in srgb, var(--lv) 55%, #fff); }
+  color: color-mix(in srgb, var(--lv) 42%, #fff); }
 .titleRow { margin: 6px 0 12px; }
-.titleRow h1 { margin: 0; font-size: clamp(2.1rem, 5.5vw, 3.3rem); color: #fff; letter-spacing: -.02em; }
+.titleRow h1 { margin: 0; font-size: clamp(2.1rem, 5.5vw, 3.3rem); color: var(--hero-ink); letter-spacing: -.02em; }
 .lead { margin: 0; color: rgba(255,255,255,.82); font-size: 1.06rem; max-width: 62ch; }
 .heroMeta { list-style: none; margin: 22px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: .9rem; color: rgba(255,255,255,.85); }
 .heroMeta li { display: inline-flex; align-items: center; gap: 7px; }
@@ -24,7 +24,7 @@
 .stats { --ring: var(--lv); display: flex; gap: 14px; align-items: center; padding-bottom: 6px; }
 .stats ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; color: var(--pencil); font-size: .9rem; }
 .stats b { color: var(--ink); font-size: 1.05rem; margin-right: 2px; }
-.go { display: block; text-align: center; background: var(--accent); color: var(--accent-ink); font-weight: 700; text-decoration: none;
+.go { display: block; text-align: center; background: var(--accent-fill); color: var(--on-fill); font-weight: 700; text-decoration: none;
   padding: 13px 18px; border-radius: 10px; transition: filter .15s; }
 .go:hover { filter: brightness(1.08); }
 .ghost { display: block; text-align: center; color: var(--ink); font-weight: 600; text-decoration: none; padding: 11px 18px; border-radius: 10px;
@@ -55,8 +55,8 @@
 .modSum:hover { background: color-mix(in srgb, var(--accent) 4%, transparent); }
 .node { flex: none; width: 2.6rem; height: 2.6rem; border-radius: 12px; display: grid; place-items: center; font-weight: 700;
   background: var(--paper); border: 1.5px solid var(--line); color: var(--pencil); }
-.stopDone .node { background: var(--mark); border-color: var(--mark); color: #fff; }
-.stopNow .node { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.stopDone .node { background: var(--mark-fill); border-color: var(--mark-fill); color: var(--on-fill); }
+.stopNow .node { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--on-fill); }
 .modInfo { flex: 1; min-width: 0; display: grid; gap: 1px; }
 .modLabel { font-size: .75rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--pencil); }
 .stopNow .modLabel { color: var(--accent); }
@@ -85,15 +85,15 @@
 .rowText small { color: var(--pencil); font-size: .84rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .rowStatus { font-size: .76rem; font-weight: 700; color: var(--pencil); white-space: nowrap; }
 .rowDone { background: var(--mark-soft); }
-.rowDone .rowMark { background: var(--mark); border-color: var(--mark); color: #fff; }
+.rowDone .rowMark { background: var(--mark-fill); border-color: var(--mark-fill); color: var(--on-fill); }
 .rowDone .rowStatus { color: var(--mark); }
 .rowNext { border-color: var(--accent); }
-.rowNext .rowMark { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.rowNext .rowMark { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--on-fill); }
 .rowNext .rowStatus { color: var(--accent); }
 
 /* Final exam */
 .finish { margin-top: 8px; }
-.examCard { display: flex; gap: 16px; align-items: flex-start; padding: 20px; border-radius: 14px; color: #fff;
+.examCard { display: flex; gap: 16px; align-items: flex-start; padding: 20px; border-radius: 14px; color: var(--hero-ink);
   background: radial-gradient(70% 140% at 100% 0%, color-mix(in srgb, var(--lv) 40%, transparent), transparent 70%), var(--hero); }
 .examIco { flex: none; width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; background: var(--sun); color: #1A1406; }
 .examCard .modLabel { color: rgba(255,255,255,.7); }
@@ -105,12 +105,12 @@
 .soonRow { display: flex; align-items: center; gap: 12px; padding: 10px 4px; opacity: .65; }
 .soonRow span:nth-child(2) { flex: 1; }
 
-.k.vocab { color: #2F6FB3; }
-.k.grammar { color: #7A4FB5; }
-.k.reading { color: #B5476B; }
-.vocab .chipIco { color: #2F6FB3; background: color-mix(in srgb, #2F6FB3 10%, var(--sheet)); border-color: color-mix(in srgb, #2F6FB3 25%, var(--line)); }
-.grammar .chipIco { color: #7A4FB5; background: color-mix(in srgb, #7A4FB5 10%, var(--sheet)); border-color: color-mix(in srgb, #7A4FB5 25%, var(--line)); }
-.reading .chipIco { color: #B5476B; background: color-mix(in srgb, #B5476B 10%, var(--sheet)); border-color: color-mix(in srgb, #B5476B 25%, var(--line)); }
+.k.vocab { color: var(--vocab-ink); }
+.k.grammar { color: var(--grammar-ink); }
+.k.reading { color: var(--reading-ink); }
+.vocab .chipIco { color: var(--vocab-ink); background: color-mix(in srgb, var(--vocab-ink) 10%, var(--sheet)); border-color: color-mix(in srgb, var(--vocab-ink) 25%, var(--line)); }
+.grammar .chipIco { color: var(--grammar-ink); background: color-mix(in srgb, var(--grammar-ink) 10%, var(--sheet)); border-color: color-mix(in srgb, var(--grammar-ink) 25%, var(--line)); }
+.reading .chipIco { color: var(--reading-ink); background: color-mix(in srgb, var(--reading-ink) 10%, var(--sheet)); border-color: color-mix(in srgb, var(--reading-ink) 25%, var(--line)); }
 
 /* Section links that stay under the header, and (small screens) the next lesson at the thumb */
 .anchor { scroll-margin-top: 56px; } /* added to the 72px of html { scroll-padding-top }: the section stops just under this bar */
@@ -127,7 +127,7 @@
   .dockText { flex: 1; min-width: 0; display: grid; }
   .dockText small { color: var(--pencil); font-size: .78rem; }
   .dockText b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .dockGo { flex: none; min-height: 46px; display: inline-flex; align-items: center; padding: 0 20px; border-radius: 10px; font-weight: 700; text-decoration: none; background: var(--accent); color: var(--accent-ink); }
+  .dockGo { flex: none; min-height: 46px; display: inline-flex; align-items: center; padding: 0 20px; border-radius: 10px; font-weight: 700; text-decoration: none; background: var(--accent-fill); color: var(--on-fill); }
   .heroIn { padding-right: 18px; }
   .layout { grid-template-columns: 1fr; gap: 0; }
   .side { grid-column: 1; grid-row: 1; position: static; margin-top: -26px; }

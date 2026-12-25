@@ -1,10 +1,10 @@
 .go { position: relative; margin: 28px 0 8px; display: flex; gap: 18px; align-items: center; flex-wrap: wrap; background: var(--sheet); color: var(--ink); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; box-shadow: var(--shadow-up); z-index: 2; }
-.goIco { flex: none; width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; color: #fff; background: var(--lv-deep, var(--accent)); }
+.goIco { flex: none; width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; color: #fff; background: var(--lv-deep, var(--accent-fill)); }
 .goTxt { flex: 1; min-width: 200px; }
 .goLab { font-size: .75rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 700; color: var(--gold); }
 .goWhat { font-family: var(--serif); font-size: 1.45rem; font-weight: 700; line-height: 1.2; margin-top: 2px; }
 .goSub { color: var(--pencil); font-size: .9rem; margin-top: 2px; }
-.goBtn { background: var(--accent); color: var(--accent-ink); font-weight: 700; text-decoration: none; padding: 13px 24px; border-radius: 10px; white-space: nowrap; }
+.goBtn { background: var(--accent-fill); color: var(--on-fill); font-weight: 700; text-decoration: none; padding: 13px 24px; border-radius: 10px; white-space: nowrap; }
 .goBtn:hover { filter: brightness(1.08); }
 .h2 { font-size: clamp(1.5rem, 3.4vw, 1.9rem); margin: 44px 0 4px; }
 .sub { margin: 0 0 18px; color: var(--pencil); max-width: 72ch; }
@@ -62,9 +62,9 @@
 .roadTitle { font-weight: 600; }
 .roadMeta { font-size: .85rem; color: var(--pencil); }
 .roadStatus { margin-top: 6px; font-size: .85rem; font-weight: 600; color: var(--pencil); }
-.roadDone .roadNode { background: var(--mark); border-color: var(--mark); color: #fff; }
+.roadDone .roadNode { background: var(--mark-fill); border-color: var(--mark-fill); color: var(--on-fill); }
 .roadDone .roadStatus { color: var(--mark); }
-.roadNext .roadNode { background: var(--accent); border-color: var(--accent); color: #fff; }
+.roadNext .roadNode { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--on-fill); }
 .roadNext .roadCard { border-color: var(--accent); }
 
 .folderIco { width: 28px; height: 28px; border-radius: 8px; display: inline-grid; place-items: center; margin-right: 8px; color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); vertical-align: middle; }

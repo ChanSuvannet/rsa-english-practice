@@ -6,6 +6,24 @@
   try { var t = localStorage.getItem("rsa-theme"); if (t === "light" || t === "dark") root.dataset.theme = t; } catch (e) { /* storage blocked */ }
 
   function make(tag, props, parent) { var el = Object.assign(document.createElement(tag), props); if (parent) parent.appendChild(el); return el; }
+  // The same as src/lib/theme.ts: change the theme (the new colours open as a circle), and colour the phone's browser bar.
+  function calm() { return matchMedia("(prefers-reduced-motion: reduce)").matches; }
+  function paintBar() {
+    var meta = document.querySelector('meta[name="theme-color"]') || make("meta", { name: "theme-color" }, document.head);
+    meta.content = getComputedStyle(root).getPropertyValue("--sheet").trim();
+  }
+  function change(theme, button, done) {
+    var apply = function () { root.dataset.theme = theme; done(); };
+    if (!button || !document.startViewTransition || calm()) return apply();
+    var b = button.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2;
+    root.style.setProperty("--from-x", x + "px");
+    root.style.setProperty("--from-y", y + "px");
+    root.style.setProperty("--reach", Math.ceil(Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y))) + "px");
+    root.dataset.switching = "";
+    var t = document.startViewTransition(apply);
+    t.ready.catch(function () { /* the browser skipped the animation: the theme has changed anyway */ });
+    t.finished.finally(function () { delete root.dataset.switching; });
+  }
   function dark() { return root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches; }
 
   document.addEventListener("DOMContentLoaded", function () {
@@ -24,12 +42,15 @@
     make("a", { className: "look-brand", href: "/", innerHTML: '<i aria-hidden="true">Aa</i><span>RSA <b>English</b></span>' }, top);
     top.appendChild(back);
     var theme = make("button", { type: "button", className: "look-theme" }, top);
-    var paintTheme = function () { theme.textContent = dark() ? "☀" : "☾"; theme.setAttribute("aria-label", "Switch to " + (dark() ? "light" : "dark") + " mode"); };
+    theme.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><mask id="look-bite"><rect width="24" height="24" fill="#fff"/><circle class="look-bite" cx="14.4" cy="9.8" r="4.2"/></mask><circle class="look-disc" cx="12" cy="12" r="5" fill="currentColor" mask="url(#look-bite)"/><path class="look-rays" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 2v2M12 20v2M2 12h2M20 12h2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>';
+    var paintTheme = function () { theme.title = "Switch to " + (dark() ? "light" : "dark") + " mode"; theme.setAttribute("aria-label", theme.title); paintBar(); };
     theme.onclick = function () {
-      root.dataset.theme = dark() ? "light" : "dark";
-      try { localStorage.setItem("rsa-theme", root.dataset.theme); } catch (e) { /* switch for this visit only */ }
-      paintTheme();
+      var next = dark() ? "light" : "dark";
+      try { localStorage.setItem("rsa-theme", next); } catch (e) { /* switch for this visit only */ }
+      change(next, theme, paintTheme);
     };
+    matchMedia("(prefers-color-scheme: dark)").addEventListener("change", paintTheme);
+    addEventListener("storage", function (e) { if (e.key === "rsa-theme" && (e.newValue === "light" || e.newValue === "dark")) change(e.newValue, null, paintTheme); });
     paintTheme();
 
     // A line under the bar that fills with the answers

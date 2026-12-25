@@ -1,0 +1,9 @@
+/* --moon (globals.css) is 1 in light mode and 0 in dark mode, so the picture shows what a tap will bring */
+.btn { flex: none; display: grid; place-items: center; width: 42px; height: 42px; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: var(--paper); color: var(--gold); cursor: pointer; transition: border-color .15s, transform .15s; }
+.btn:hover { border-color: var(--gold); }
+.btn:active { transform: scale(.94); }
+.pic { display: block; overflow: visible; }
+.disc, .rays { transform-origin: 12px 12px; }
+.disc { transform: rotate(calc((1 - var(--moon)) * 50deg)) scale(calc(1 + var(--moon) * .75)); transition: transform .5s cubic-bezier(.3, 1.3, .5, 1); }
+.bite { transform: translate(calc((1 - var(--moon)) * 9px), calc((1 - var(--moon)) * -9px)); transition: transform .5s ease; }
+.rays { opacity: calc(1 - var(--moon)); transform: rotate(calc(var(--moon) * -60deg)) scale(calc(1 - var(--moon) * .5)); transition: transform .5s cubic-bezier(.3, 1.3, .5, 1), opacity .3s ease; }

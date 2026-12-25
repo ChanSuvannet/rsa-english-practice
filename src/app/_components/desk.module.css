@@ -36,19 +36,19 @@
 .goals .tiny { margin-right: 2px; }
 .goals button { min-height: 40px; border: 1px solid var(--line); background: var(--sheet); border-radius: 8px; padding: 4px 10px; font-size: .8rem; font-weight: 600; cursor: pointer; color: var(--pencil); }
 .goals button:hover { border-color: var(--accent); }
-.goals .goalOn { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.goals .goalOn { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--on-fill); }
 .dateLab { display: grid; gap: 4px; font-size: .85rem; font-weight: 600; }
 
 .wordMain { margin: 0; font-size: 1.6rem; line-height: 1.15; }
 .wordMain i { font-size: .85rem; font-weight: 400; color: var(--pencil); }
-.example { margin: 0; font-family: var(--serif); font-style: italic; }
+.example { margin: 0; font-family: var(--serif); font-weight: 400; font-size: 1.04rem; line-height: 1.6; font-style: italic; }
 .km { margin: 0; font-size: 1.15rem; color: var(--accent); }
 .kmBtn { align-self: flex-start; padding: 6px 14px; }
 
 .miles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 4px 16px; }
 .miles li { display: flex; align-items: center; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line); color: var(--pencil); }
 .check { flex: none; width: 1.3rem; height: 1.3rem; border-radius: 50%; border: 1.5px solid var(--line); display: grid; place-items: center; font-size: .75rem; font-weight: 700; }
-.has .check { background: var(--mark); border-color: var(--mark); color: #fff; }
+.has .check { background: var(--mark-fill); border-color: var(--mark-fill); color: var(--on-fill); }
 .has { color: var(--ink); }
 .mileText { display: grid; min-width: 0; flex: 1; }
 .mileText b { font-size: .88rem; font-weight: 600; }

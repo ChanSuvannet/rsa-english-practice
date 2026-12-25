@@ -11,7 +11,9 @@ import { SiteNav } from "@/components/SiteNav";
 import "./globals.css";
 import styles from "./layout.module.css";
 
-const literata = Literata({ subsets: ["latin"], weight: ["600", "700"], variable: "--font-literata" });
+// Literata is the reading font: all weights are in one file. Passages need 400 – when only bold weights are
+// loaded, the browser shows every passage in semi-bold, which tires the eyes.
+const literata = Literata({ subsets: ["latin"], variable: "--font-literata" });
 const publicSans = Public_Sans({ subsets: ["latin"], weight: ["400", "600", "700"], variable: "--font-public-sans" });
 const khmer = Noto_Sans_Khmer({ subsets: ["khmer"], weight: ["400", "600"], variable: "--font-khmer" });
 
@@ -21,7 +23,9 @@ export const metadata: Metadata = {
     "Free English course (B1 to C2) and practice papers for the Royal School of Administration (RSA) entrance exam, with Khmer explanations.",
 };
 
-export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
+export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover",
+  // The phone's browser bar has the colour of the header (--sheet); the theme button keeps it right after a choice.
+  themeColor: [{ media: "(prefers-color-scheme: light)", color: "#FDFAF2" }, { media: "(prefers-color-scheme: dark)", color: "#1A202A" }] };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

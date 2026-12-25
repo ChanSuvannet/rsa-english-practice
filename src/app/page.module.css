@@ -1,4 +1,4 @@
-.hero { position: relative; overflow: hidden; color: #fff; padding: 60px 0 68px; isolation: isolate;
+.hero { position: relative; overflow: hidden; color: var(--hero-ink); padding: 60px 0 68px; isolation: isolate;
   background: radial-gradient(800px 380px at 88% -12%, rgba(227, 167, 47, .22), transparent 62%),
               radial-gradient(700px 480px at -8% 118%, rgba(58, 111, 207, .30), transparent 60%), var(--hero); }
 .heroIn { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 56px; align-items: center; }
@@ -8,7 +8,7 @@
   mask-image: linear-gradient(100deg, transparent 25%, #000 75%); }
 .tryCol { position: relative; }
 .kicker { display: inline-flex; align-items: center; gap: 6px; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #F3D28C; background: rgba(227, 167, 47, .12); border: 1px solid rgba(227, 167, 47, .35); border-radius: 999px; padding: 5px 12px; }
-.heroText h1 { font-size: clamp(2.1rem, 5vw, 3.35rem); line-height: 1.1; margin: 16px 0 16px; color: #fff; letter-spacing: -.015em; }
+.heroText h1 { font-size: clamp(2.1rem, 5vw, 3.35rem); line-height: 1.1; margin: 16px 0 16px; color: var(--hero-ink); letter-spacing: -.015em; }
 .hl { color: var(--sun); font-style: italic; }
 .heroText p { margin: 0; color: rgba(255,255,255,.82); font-size: 1.07rem; max-width: 58ch; }
 .km { margin-top: 8px !important; font-size: 1rem !important; color: rgba(255,255,255,.7) !important; }
@@ -23,7 +23,7 @@
 .stats li { display: flex; align-items: center; gap: 10px; font-size: .84rem; color: rgba(255,255,255,.7); }
 .stats li > span:last-child { display: grid; line-height: 1.25; }
 .statIco { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; background: rgba(255,255,255,.08); color: var(--sun); }
-.stats b { font-size: 1.3rem; color: #fff; font-weight: 700; }
+.stats b { font-size: 1.3rem; color: var(--hero-ink); font-weight: 700; }
 .journeyCard { border-radius: 16px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.13); padding: 18px 20px 10px; backdrop-filter: none; }
 .journeyHead { margin: 0 0 4px !important; font-size: .75rem !important; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #F3D28C !important; }
 .journey { list-style: none; margin: 0; padding: 0; display: grid; position: relative; }

@@ -1,10 +1,10 @@
-.road { position: relative; overflow: hidden; margin: 28px 0 0; border-radius: 20px; color: #fff; padding: 26px 28px 10px;
+.road { position: relative; overflow: hidden; margin: 28px 0 0; border-radius: 20px; color: var(--hero-ink); padding: 26px 28px 10px;
   background:
     radial-gradient(50% 80% at 100% 0%, rgba(227, 167, 47, .18), transparent 70%),
     radial-gradient(50% 90% at 0% 100%, rgba(58, 111, 207, .28), transparent 70%), var(--hero); }
 .head { max-width: 560px; }
 .kicker { font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #F3D28C; }
-.head h2 { margin: 4px 0 6px; color: #fff; font-size: clamp(1.4rem, 3.2vw, 1.8rem); }
+.head h2 { margin: 4px 0 6px; color: var(--hero-ink); font-size: clamp(1.4rem, 3.2vw, 1.8rem); }
 .head p { margin: 0; color: rgba(255, 255, 255, .75); font-size: .94rem; }
 
 .stage { position: relative; height: 300px; margin-top: -14px; }
@@ -23,7 +23,7 @@
 .label small { color: rgba(255, 255, 255, .65); font-size: .8rem; }
 .locked .badge, .soon .badge { background: #3A4254; color: rgba(255, 255, 255, .75); }
 .locked .label b, .soon .label b { color: rgba(255, 255, 255, .7); }
-.done .badge { background: var(--mark); }
+.done .badge { background: var(--mark-fill); }
 .now .badge { box-shadow: 0 0 0 6px var(--hero), 0 0 0 9px var(--sun), 0 10px 24px rgba(0, 0, 0, .35); }
 .goal .badge { width: 64px; height: 64px; background: var(--sun); color: #1A1406; }
 .pin { position: absolute; bottom: calc(100% - 18px); transform: translateY(-14px); white-space: nowrap; font-size: .75rem; font-weight: 700;

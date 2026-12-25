@@ -1,22 +1,37 @@
 /* The look of every practice paper (public/papers/*.html), on top of the styles inside each paper.
-   Change the look here: the papers themselves hold the questions and must stay as they are. */
+   Change the look here: the papers themselves hold the questions and must stay as they are.
+   The colours are the ones in src/app/globals.css (the rules are explained there): change both. */
 :root{
-  --paper:#F7F5F0; --sheet:#FFFFFF; --ink:#1A2233; --pencil:#5B6272; --line:#E7E2D8;
-  --mark:#13795B; --mark-soft:#E3F3EC; --wrong:#C23B4C; --wrong-soft:#FBE9EB; --gold:#8F5F00;
-  --accent:#1F4FBF; --accent-soft:#E9EFFB; --accent-ink:#FFFFFF; --hero:#13223F;
+  --paper:#F3EEE3; --sheet:#FDFAF2; --ink:#242C3B; --pencil:#4C5465; --line:#E1DACA;
+  --mark:#0F6547; --mark-soft:#E0F0E6; --wrong:#A82F40; --wrong-soft:#F9E6E3; --gold:#7A5000;
+  --accent:#214AA6; --accent-soft:#E6EBF5; --hero:#16264A; --moon:1;
+  --accent-fill:#2B57BD; --mark-fill:#14775A; --wrong-fill:#B93A4B; --on-fill:#FFFFFF;
+  --read:1.125rem; --read-line:1.75;
+  color-scheme:light;
 }
+@media (max-width:620px){:root{--read:1.0625rem;--read-line:1.7}}
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --paper:#0E1320; --sheet:#161D2B; --ink:#E5E8EE; --pencil:#9AA2B3; --line:#273041;
-    --mark:#46C29A; --mark-soft:#12302A; --wrong:#F07C8A; --wrong-soft:#3A1C23; --gold:#E2B45C;
-    --accent:#82A6FF; --accent-soft:#1B2846; --accent-ink:#0F141F; --hero:#0B1426;
+    --paper:#12161D; --sheet:#1A202A; --ink:#DCDFE5; --pencil:#AFB6C3; --line:#313947;
+    --mark:#74CBAA; --mark-soft:#1B322D; --wrong:#F09AA3; --wrong-soft:#392428; --gold:#E0BA74;
+    --accent:#A3BDF7; --accent-soft:#222E48; --hero:#121C31; --moon:0;
+    --accent-fill:#4668C4; --mark-fill:#2B7C62; --wrong-fill:#B54A59; --on-fill:#FFFFFF;
+    color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
-  --paper:#0E1320; --sheet:#161D2B; --ink:#E5E8EE; --pencil:#9AA2B3; --line:#273041;
-  --mark:#46C29A; --mark-soft:#12302A; --wrong:#F07C8A; --wrong-soft:#3A1C23; --gold:#E2B45C;
-  --accent:#82A6FF; --accent-soft:#1B2846; --accent-ink:#0F141F; --hero:#0B1426;
+  --paper:#12161D; --sheet:#1A202A; --ink:#DCDFE5; --pencil:#AFB6C3; --line:#313947;
+  --mark:#74CBAA; --mark-soft:#1B322D; --wrong:#F09AA3; --wrong-soft:#392428; --gold:#E0BA74;
+  --accent:#A3BDF7; --accent-soft:#222E48; --hero:#121C31; --moon:0;
+  --accent-fill:#4668C4; --mark-fill:#2B7C62; --wrong-fill:#B54A59; --on-fill:#FFFFFF;
+  color-scheme:dark;
 }
+html{accent-color:var(--accent-fill)}
+::selection{background:color-mix(in srgb,var(--accent) 28%,transparent)}
+/* Changing the theme: the new colours open as a circle from the button (paper-look.js) */
+html[data-switching]::view-transition-old(root),html[data-switching]::view-transition-new(root){animation:none;mix-blend-mode:normal}
+html[data-switching]::view-transition-new(root){animation:theme-open .55s cubic-bezier(.4,0,.2,1) both}
+@keyframes theme-open{from{clip-path:circle(0 at var(--from-x) var(--from-y))}to{clip-path:circle(var(--reach) at var(--from-x) var(--from-y))}}
 
 /* Top line: the site name, back to the folder, light or dark */
 header.top{padding-top:12px}
@@ -26,24 +41,44 @@ header.top{padding-top:12px}
 .look-brand b{color:var(--accent)}
 .home-link{display:inline-flex;align-items:center;min-height:44px;margin:0;color:var(--accent)}
 .home-link:hover{text-decoration:underline}
-.look-theme{margin-left:auto;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:none;cursor:pointer}
+.look-theme{margin-left:auto;display:grid;place-items:center;width:42px;height:42px;padding:0;border-radius:50%;border:1px solid var(--line);background:var(--sheet);color:var(--gold);cursor:pointer}
+.look-theme:hover{border-color:var(--gold)}
+/* The same moon and sun as the site (src/components/ThemeToggle.module.css) */
+.look-theme svg{display:block;overflow:visible}
+.look-disc,.look-rays{transform-origin:12px 12px}
+.look-disc{transform:rotate(calc((1 - var(--moon))*50deg)) scale(calc(1 + var(--moon)*.75));transition:transform .5s cubic-bezier(.3,1.3,.5,1)}
+.look-bite{transform:translate(calc((1 - var(--moon))*9px),calc((1 - var(--moon))*-9px));transition:transform .5s ease}
+.look-rays{opacity:calc(1 - var(--moon));transform:rotate(calc(var(--moon)*-60deg)) scale(calc(1 - var(--moon)*.5));transition:transform .5s cubic-bezier(.3,1.3,.5,1),opacity .3s ease}
+@media (prefers-reduced-motion:reduce){.look-theme *{transition:none}}
 .day{color:var(--accent)}
 
 /* Bar: buttons like the site, and a line that fills with your answers */
 .bar{box-shadow:0 4px 18px rgba(16,24,40,.05)}
 .btn{min-height:42px;border-color:var(--line);border-radius:8px;background:var(--sheet)}
 .btn:hover:not(:disabled){border-color:var(--accent)}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.btn.armed{background:var(--wrong);border-color:var(--wrong);color:var(--sheet)}
+.btn.primary{background:var(--accent-fill);border-color:var(--accent-fill);color:var(--on-fill)}
+.btn.armed{background:var(--wrong-fill);border-color:var(--wrong-fill);color:var(--on-fill)}
 .look-line{position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--line)}
 .look-line i{display:block;width:0;height:100%;background:var(--accent);transition:width .25s ease}
 
+/* Long reading: the same text size and open lines as the lessons on the site */
+.passage{padding:24px 32px;font-size:var(--read);line-height:var(--read-line)}
+.passage p{margin-bottom:1em}
+.passage .pn{line-height:1} /* its line is as high as the others */
+.passage,.q,.gloss{max-width:45rem} /* one column of about 75 letters a line */
+.q-text{font-size:1.125rem;line-height:1.6}
+.ex{padding:12px 16px 13px;border-radius:8px;font-size:1rem;line-height:1.65}
+.tbl .k{font-size:.92rem}
+.gloss table{font-size:1rem;line-height:1.6}
+
 /* Answers: clear cards that are easy to tap */
 .opts{gap:8px}
-.opt{align-items:center;min-height:46px;padding:9px 12px;background:var(--sheet);border:1.5px solid var(--line);border-radius:10px}
+.opt{align-items:center;min-height:48px;padding:9px 14px 9px 12px;line-height:1.5;background:var(--sheet);border:1.5px solid var(--line);border-radius:10px}
 .opt:hover:not(:disabled){border-color:var(--accent)}
 .opt.sel{background:var(--accent-soft);border-color:var(--accent)}
-.opt.sel .bub{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.opt.sel .bub{background:var(--accent-fill);border-color:var(--accent-fill);color:var(--on-fill)}
+.q.done .opt.right .bub{background:var(--mark-fill);border-color:var(--mark-fill);color:var(--on-fill)}
+.q.done .opt.sel.bad .bub{background:var(--wrong-fill);border-color:var(--wrong-fill);color:var(--on-fill)}
 .letters .opt{min-height:44px}
 .passage,.gloss,.notice,.sheet{border-radius:12px}
 .notice{border-left-color:var(--accent)}
@@ -56,7 +91,9 @@ header.top{padding-top:12px}
 .grid{grid-template-columns:repeat(10,minmax(0,1fr))}
 .cell{font-size:.75rem;border-radius:7px;color:var(--ink)}
 .cell:hover{border-color:var(--accent)}
-.cell.ans{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.cell.ans{background:var(--accent-fill);border-color:var(--accent-fill);color:var(--on-fill)}
+.cell.good{background:var(--mark-fill);border-color:var(--mark-fill);color:var(--on-fill)}
+.cell.badc{background:var(--wrong-fill);border-color:var(--wrong-fill);color:var(--on-fill)}
 .grid-label{font-size:.8rem;font-weight:600}
 .look-tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .look-close{display:none}
@@ -83,4 +120,5 @@ header.top{padding-top:12px}
   .count{font-size:.82rem;white-space:nowrap}
   .bar .btn{padding:7px 12px}
   .wrap{padding:14px 16px 80px}
+  .passage{padding:16px 16px 18px}
 }
